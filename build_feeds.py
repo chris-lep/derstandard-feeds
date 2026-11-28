@@ -1,0 +1,342 @@
+#!/usr/bin/env python3
+"""Build section-filtered RSS feeds from derStandard's official RSS feeds.
+
+For every feed in feeds.toml:
+  1. read the official source feed,
+  2. look up the section of each article not seen before (from the <title>
+     of the article page) and remember it in state/sections.json,
+  3. merge the matching articles into docs/<slug>.xml, newest first.
+
+Items are copied unchanged from the official feed. A feed file is only
+rewritten when its items change, so runs without news produce no diff.
+Standard library only (Python 3.11+).
+"""
+
+from __future__ import annotations
+
+import copy
+import datetime as dt
+import email.utils
+import html
+import json
+import logging
+import re
+import sys
+import time
+import tomllib
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from dataclasses import dataclass
+from pathlib import Path
+
+log = logging.getLogger("build_feeds")
+
+USER_AGENT = "derstandard-feeds/1.0 (+https://github.com/chris-lep/derstandard-feeds)"
+TIMEOUT_SECONDS = 30
+RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
+RETRY_BACKOFF_SECONDS = 5.0  # doubled after every failed attempt
+PAUSE_SECONDS = 1.0  # between article page requests, to be polite
+MAX_LOOKUP_ATTEMPTS = 3  # runs in which an article's section may fail before we give up
+FORGET_AFTER_DAYS = 30  # forget articles that left all source feeds this long ago
+
+ATOM_NS = "http://www.w3.org/2005/Atom"
+ET.register_namespace("media", "http://search.yahoo.com/mrss/")
+ET.register_namespace("atom", ATOM_NS)
+
+SLUG = re.compile(r"[a-z0-9-]+(/[a-z0-9-]+)*")  # path of a feed below docs/, without .xml
+STORY_ID = re.compile(r"/story/(\d+)/")
+HTML_TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+# "<headline> - <section> - derStandard.at › <ressort>". The headline may
+# contain " - " itself, so the greedy first group leaves the last segment
+# before "derStandard.at" as the section.
+TITLE_PARTS = re.compile(
+    r"^(?P<headline>.*) - (?P<section>.+?) - derStandard\.at\s*›\s*(?P<ressort>.+)$", re.S
+)
+
+State = dict[str, dict]
+
+
+class LookupFailedError(RuntimeError):
+    """Every article lookup of a run failed: something systematic is wrong."""
+
+
+@dataclass(frozen=True)
+class Paths:
+    config: Path
+    state: Path
+    docs: Path
+
+    @classmethod
+    def under(cls, root: Path) -> Paths:
+        return cls(root / "feeds.toml", root / "state" / "sections.json", root / "docs")
+
+
+@dataclass(frozen=True)
+class Feed:
+    """One output feed. Set exactly one of `section` or `other`.
+
+    `other = true` makes a catch-all feed: every article of its source that no
+    section feed with the same source covers.
+    """
+
+    slug: str
+    title: str
+    description: str
+    link: str
+    source: str
+    max_items: int
+    section: str | None = None
+    other: bool = False
+
+    def __post_init__(self) -> None:
+        if not SLUG.fullmatch(self.slug):
+            raise ValueError(f"feed {self.slug!r}: slug must look like 'department/name'")
+        if (self.section is None) != self.other:
+            raise ValueError(f"feed {self.slug!r}: set either `section` or `other = true`")
+
+
+# --- network -----------------------------------------------------------------
+
+
+def fetch(url: str) -> bytes:
+    """GET a URL, retrying transient errors with exponential backoff."""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    delay = RETRY_BACKOFF_SECONDS
+    for attempt in range(1, RETRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or attempt == RETRIES:
+                raise
+            log.warning("%s: HTTP %s, retrying in %.0f s", url, error.code, delay)
+        except (urllib.error.URLError, TimeoutError) as error:
+            if attempt == RETRIES:
+                raise
+            log.warning("%s: %s, retrying in %.0f s", url, error, delay)
+        time.sleep(delay)
+        delay *= 2
+    raise AssertionError("unreachable")
+
+
+# --- parsing -----------------------------------------------------------------
+
+
+def strip_whitespace(element: ET.Element) -> ET.Element:
+    """Remove indentation so items compare equal however they were formatted."""
+    for node in element.iter():
+        if node.text is not None and not node.text.strip():
+            node.text = None
+        if node.tail is not None and not node.tail.strip():
+            node.tail = None
+    element.tail = None
+    return element
+
+
+def parse_items(xml: bytes) -> list[ET.Element]:
+    channel = ET.fromstring(xml).find("channel")
+    if channel is None:
+        raise ValueError("RSS document has no <channel>")
+    return [strip_whitespace(item) for item in channel.findall("item")]
+
+
+def article_id(item: ET.Element) -> str | None:
+    match = STORY_ID.search(item.findtext("link") or "")
+    return match.group(1) if match else None
+
+
+def article_url(item: ET.Element) -> str:
+    """The article link without query parameters (drops the ?ref=rss tracking tag)."""
+    return (item.findtext("link") or "").split("?")[0]
+
+
+def published(item: ET.Element) -> dt.datetime:
+    try:
+        return email.utils.parsedate_to_datetime(item.findtext("pubDate") or "")
+    except (TypeError, ValueError):
+        return dt.datetime.min.replace(tzinfo=dt.UTC)
+
+
+def parse_section(page: str) -> tuple[str, str] | None:
+    """Return (section, ressort) from an article page, or None if it isn't one.
+
+    An article without a section yields ("", ressort).
+    """
+    match = HTML_TITLE.search(page)
+    title = html.unescape(match.group(1)).strip() if match else ""
+    if "derStandard.at ›" not in title:
+        return None
+    parts = TITLE_PARTS.match(title)
+    if not parts:
+        return "", title.rsplit("›", 1)[-1].strip()
+    return parts["section"].strip(), parts["ressort"].strip()
+
+
+# --- state -------------------------------------------------------------------
+
+
+def load_state(path: Path) -> State:
+    return json.loads(path.read_text("utf-8")) if path.exists() else {}
+
+
+def save_state(path: Path, state: State) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True)
+    path.write_text(text + "\n", "utf-8")
+
+
+def update_sections(state: State, items: list[ET.Element], today: dt.date) -> None:
+    """Look up and remember the section of every article not seen before.
+
+    Raises LookupFailedError if several lookups ran and all of them failed.
+    """
+    lookups = failures = 0
+    for item in items:
+        aid = article_id(item)
+        if aid is None:
+            continue
+        entry = state.setdefault(aid, {})
+        entry["last_seen"] = today.isoformat()
+        if "section" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS:
+            continue
+        if lookups:
+            time.sleep(PAUSE_SECONDS)
+        lookups += 1
+        url = article_url(item)
+        try:
+            result = parse_section(fetch(url).decode("utf-8", errors="replace"))
+        except (urllib.error.URLError, TimeoutError) as error:
+            log.warning("%s: %s", url, error)
+            result = None
+        else:
+            if result is None:
+                log.warning("%s: page title names no section", url)
+        if result is None:
+            entry["attempts"] = entry.get("attempts", 0) + 1
+            failures += 1
+        else:
+            entry.pop("attempts", None)
+            entry["section"], entry["ressort"] = result
+    log.info("Looked up %d new article(s), %d failed", lookups, failures)
+    if lookups >= 3 and failures == lookups:
+        raise LookupFailedError(f"all {lookups} article lookups failed")
+
+
+def forget_old(state: State, today: dt.date) -> None:
+    cutoff = (today - dt.timedelta(days=FORGET_AFTER_DAYS)).isoformat()
+    for aid in [aid for aid, entry in state.items() if entry["last_seen"] < cutoff]:
+        del state[aid]
+
+
+# --- feed output -------------------------------------------------------------
+
+
+def merge_items(
+    old: list[ET.Element], current: list[ET.Element], max_items: int
+) -> list[ET.Element]:
+    """Union of old and current items by article, newest first, capped at max_items.
+
+    For articles in both, the current version wins (it may have been edited).
+    """
+    merged = {article_id(item): item for item in old}
+    merged.update((article_id(item), item) for item in current)
+    return sorted(merged.values(), key=published, reverse=True)[:max_items]
+
+
+def _serialize(items: list[ET.Element]) -> list[str]:
+    return [ET.tostring(item, encoding="unicode") for item in items]
+
+
+def render_feed(feed: Feed, site_url: str, items: list[ET.Element], now: dt.datetime) -> bytes:
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = feed.title
+    ET.SubElement(channel, "link").text = feed.link
+    ET.SubElement(channel, "description").text = feed.description
+    ET.SubElement(channel, "language").text = "de-AT"
+    ET.SubElement(
+        channel,
+        f"{{{ATOM_NS}}}link",
+        href=f"{site_url}/{feed.slug}.xml",
+        rel="self",
+        type="application/rss+xml",
+    )
+    ET.SubElement(channel, "lastBuildDate").text = email.utils.format_datetime(now, usegmt=True)
+    channel.extend(copy.deepcopy(item) for item in items)
+    ET.indent(rss, space="  ")
+    return ET.tostring(rss, encoding="utf-8", xml_declaration=True) + b"\n"
+
+
+def select_items(
+    feed: Feed, feeds: list[Feed], source: list[ET.Element], state: State
+) -> list[ET.Element]:
+    """The items of `source` that belong in `feed`."""
+    entries = [(item, state.get(article_id(item) or "")) for item in source]
+    if not feed.other:
+        return [item for item, entry in entries if entry and entry.get("section") == feed.section]
+    covered = {f.section for f in feeds if f.source == feed.source and not f.other}
+    return [
+        item
+        for item, entry in entries
+        if entry
+        # Wait for pending lookups; articles whose section is still unknown
+        # after MAX_LOOKUP_ATTEMPTS land here rather than nowhere.
+        and ("section" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS)
+        and entry.get("section") not in covered
+    ]
+
+
+def update_feed(feed: Feed, site_url: str, matching: list[ET.Element], docs: Path) -> bool:
+    """Merge `matching` into docs/<slug>.xml if that changes it. Returns True if written."""
+    path = docs / f"{feed.slug}.xml"
+    old = parse_items(path.read_bytes()) if path.exists() else []
+    new = merge_items(old, matching, feed.max_items)
+    changed = _serialize(new) != _serialize(old)
+    log.info(
+        "%s: %d matching in source, %d in feed%s",
+        feed.slug,
+        len(matching),
+        len(new),
+        "" if changed else ", unchanged",
+    )
+    if changed:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(render_feed(feed, site_url, new, dt.datetime.now(dt.UTC)))
+    return changed
+
+
+# --- main --------------------------------------------------------------------
+
+
+def run(paths: Paths, today: dt.date) -> None:
+    config = tomllib.loads(paths.config.read_text("utf-8"))
+    feeds = [Feed(**entry) for entry in config["feed"]]
+    state = load_state(paths.state)
+
+    sources: dict[str, list[ET.Element]] = {}
+    for feed in feeds:
+        if feed.source not in sources:
+            log.info("Reading %s", feed.source)
+            sources[feed.source] = parse_items(fetch(feed.source))
+            update_sections(state, sources[feed.source], today)
+
+    forget_old(state, today)
+    save_state(paths.state, state)
+    for feed in feeds:
+        matching = select_items(feed, feeds, sources[feed.source], state)
+        update_feed(feed, config["site_url"], matching, paths.docs)
+
+
+def main() -> int:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    try:
+        run(Paths.under(Path(__file__).resolve().parent), dt.date.today())
+    except LookupFailedError as error:
+        log.error("%s; nothing saved. Has derStandard changed its pages?", error)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

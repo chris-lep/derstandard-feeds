@@ -1,0 +1,98 @@
+# Each [[feed]] block produces one RSS feed at docs/<slug>.xml, served at
+# <site_url>/<slug>.xml. Slugs start with the department ("wissenschaft/...")
+# so feeds from other departments can be added later without name clashes.
+#
+# How a feed is built: every article in `source` (an official derStandard
+# RSS feed) is looked up once; its section is read from the article page's
+# <title>, e.g. "... - Künstliche Intelligenz - derStandard.at › Wissenschaft".
+#   section = "<name>"  takes the articles whose section matches exactly.
+#   other = true        takes every article of `source` that no section feed
+#                       with the same source covers (blogs, series, new
+#                       sections, articles whose section couldn't be read).
+# `link` is only shown by feed readers as the feed's website.
+#
+# Slugs become public URLs that subscribers depend on: don't change them.
+# state/sections.json lists every section seen so far.
+
+site_url = "https://chris-lep.github.io/derstandard-feeds"
+
+[[feed]]
+slug = "wissenschaft/archaeologie"
+title = "derStandard · Archäologie (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Archäologie."
+link = "https://www.derstandard.at/wissenschaft/zeit/archaeologie"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Archäologie"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/klima"
+title = "derStandard · Klima (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima."
+link = "https://www.derstandard.at/wissenschaft/klima"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Klima"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/kuenstliche-intelligenz"
+title = "derStandard · Künstliche Intelligenz (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz."
+link = "https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Künstliche Intelligenz"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/mensch"
+title = "derStandard · Mensch (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Mensch."
+link = "https://www.derstandard.at/wissenschaft/mensch"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Mensch"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/natur"
+title = "derStandard · Natur (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur."
+link = "https://www.derstandard.at/wissenschaft/natur"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Natur"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/technik"
+title = "derStandard · Technik (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Technik."
+link = "https://www.derstandard.at/wissenschaft/technik"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Technik"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/weltraum"
+title = "derStandard · Weltraum (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum."
+link = "https://www.derstandard.at/wissenschaft/weltraum"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Weltraum"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/zeit"
+title = "derStandard · Zeit (inoffiziell)"
+description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit."
+link = "https://www.derstandard.at/wissenschaft/zeit"
+source = "https://www.derstandard.at/rss/wissenschaft"
+section = "Zeit"
+max_items = 50
+
+[[feed]]
+slug = "wissenschaft/sonstiges"
+title = "derStandard · Wissenschaft Sonstiges (inoffiziell)"
+description = "Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken)."
+link = "https://www.derstandard.at/wissenschaft"
+source = "https://www.derstandard.at/rss/wissenschaft"
+other = true
+max_items = 50

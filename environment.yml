@@ -1,0 +1,10 @@
+# Local development environment. The feed builder itself needs only the
+# Python standard library; ruff is for linting and formatting.
+#   conda env create -f environment.yml
+#   conda activate derstandard-feeds
+name: derstandard-feeds
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ruff=0.17.6
