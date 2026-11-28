@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>derStandard · Zeit (inoffiziell)</title>
+    <link>https://www.derstandard.at/wissenschaft/zeit</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 21:48:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350922/jede-fuenfte-frau-im-deutschen-reich-war-in-ns-verbaenden-organisiert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350922/jede-fuenfte-frau-im-deutschen-reich-war-in-ns-verbaenden-organisiert?ref=rss</link>
+      <title>Jede fünfte Frau im Deutschen Reich war in NS-Verbänden organisiert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7BEUKQ/rs:fill:150:0/plain/lido-images/2026/11/25/9fa2b6e6-68fd-4366-af2b-507ae80ae54e.jpg"&gt;Eine neue Auswertung zeigt, dass die nationalsozialistischen Frauenverbände deutlich mehr Mitglieder hatten als bisher angenommen. Auch in Österreich war der Zulauf enorm</description>
+      <pubDate>Wed, 25 Nov 2026 11:55:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7BEUKQ/rs:fill:150:0/plain/lido-images/2026/11/25/9fa2b6e6-68fd-4366-af2b-507ae80ae54e.jpg" />
+        <media:content width="800" url="https://i.ds.at/GsIKgA/rs:fill:800:0/plain/lido-images/2026/11/25/9fa2b6e6-68fd-4366-af2b-507ae80ae54e.jpg" />
+        <media:credit>IMAGO/Funke Foto Services</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7BEUKQ/rs:fill:150:0/plain/lido-images/2026/11/25/9fa2b6e6-68fd-4366-af2b-507ae80ae54e.jpg" />
+      <media:credit>IMAGO/Funke Foto Services</media:credit>
+    </item>
+  </channel>
+</rss>

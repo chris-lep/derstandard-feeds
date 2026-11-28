@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>derStandard · Künstliche Intelligenz (inoffiziell)</title>
+    <link>https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 21:48:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss</link>
+      <title>Gerüchte um große KI-Entdeckung zu Verschlüsselung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fLyCaA/rs:fill:150:0/plain/lido-images/2026/11/28/f26cb37b-bb53-469b-be86-faeb6ab41976.jpg"&gt;KI-Modelle könnten Entdeckungen gemacht haben, die aktuellen Verschlüsselungsmethoden wie dem RSA-Verfahren die Grundlage nehmen</description>
+      <pubDate>Sat, 28 Nov 2026 08:14:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fLyCaA/rs:fill:150:0/plain/lido-images/2026/11/28/f26cb37b-bb53-469b-be86-faeb6ab41976.jpg" />
+        <media:content width="800" url="https://i.ds.at/CbcVbw/rs:fill:800:0/plain/lido-images/2026/11/28/f26cb37b-bb53-469b-be86-faeb6ab41976.jpg" />
+        <media:credit>KanawatTH - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fLyCaA/rs:fill:150:0/plain/lido-images/2026/11/28/f26cb37b-bb53-469b-be86-faeb6ab41976.jpg" />
+      <media:credit>KanawatTH - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351002/was-in-dem-monumentalen-ki-beweis-der-riemannschen-vermutung-steht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351002/was-in-dem-monumentalen-ki-beweis-der-riemannschen-vermutung-steht?ref=rss</link>
+      <title>Was in dem monumentalen KI-Beweis der Riemannschen Vermutung steht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-CvxnA/rs:fill:150:0/plain/lido-images/2026/11/27/106b0c43-8cb6-470c-ad00-99eef4392a89.jpg"&gt;Fachleute arbeiten intensiv daran, den von Levent Alpöge veröffentlichten Lean-Beweis zu entschlüsseln. Die KI bediente sich offenbar historischer Ideen aus dem 19. Jahrhundert</description>
+      <pubDate>Sat, 28 Nov 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-CvxnA/rs:fill:150:0/plain/lido-images/2026/11/27/106b0c43-8cb6-470c-ad00-99eef4392a89.jpg" />
+        <media:content width="800" url="https://i.ds.at/GOSUgw/rs:fill:800:0/plain/lido-images/2026/11/27/106b0c43-8cb6-470c-ad00-99eef4392a89.jpg" />
+        <media:credit>KanawatTH - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-CvxnA/rs:fill:150:0/plain/lido-images/2026/11/27/106b0c43-8cb6-470c-ad00-99eef4392a89.jpg" />
+      <media:credit>KanawatTH - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351358/ein-ki-ergebnis-erschuettert-eine-alte-annahme-der-informatik?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351358/ein-ki-ergebnis-erschuettert-eine-alte-annahme-der-informatik?ref=rss</link>
+      <title>Ein KI-Ergebnis erschüttert eine alte Annahme der Informatik</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DylHlA/rs:fill:150:0/plain/lido-images/2026/11/19/9a87f065-d4b8-4f49-809a-f3182146da08.jpg"&gt;Die Multiplikation von Matrizen ist eine der wichtigsten Operationen für Computer. Effizienz ist hier besonders wichtig, doch offenbar gibt es eine bisher unbekannte Grenze</description>
+      <pubDate>Fri, 27 Nov 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DylHlA/rs:fill:150:0/plain/lido-images/2026/11/19/9a87f065-d4b8-4f49-809a-f3182146da08.jpg" />
+        <media:content width="800" url="https://i.ds.at/qMvA_g/rs:fill:800:0/plain/lido-images/2026/11/19/9a87f065-d4b8-4f49-809a-f3182146da08.jpg" />
+        <media:credit>your123 - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DylHlA/rs:fill:150:0/plain/lido-images/2026/11/19/9a87f065-d4b8-4f49-809a-f3182146da08.jpg" />
+      <media:credit>your123 - stock.adobe.com</media:credit>
+    </item>
+  </channel>
+</rss>

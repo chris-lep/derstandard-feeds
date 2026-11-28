@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>derStandard · Klima (inoffiziell)</title>
+    <link>https://www.derstandard.at/wissenschaft/klima</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 21:48:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351394/von-hitze-zu-frau-holle-herbst-war-zu-warm-und-zu-trocken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351394/von-hitze-zu-frau-holle-herbst-war-zu-warm-und-zu-trocken?ref=rss</link>
+      <title>Von Hitze zu Frau Holle: Herbst war zu warm und zu trocken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CXkh4Q/rs:fill:150:0/plain/lido-images/2026/11/27/1c8bd6a4-d721-44f1-b8ca-60875d3f4d91.jpg"&gt;Auch die Schneefälle konnten die langanhaltende Trockenheit in Österreich bisher nicht mildern. Landwirte klagen über den Futtermangel</description>
+      <pubDate>Fri, 27 Nov 2026 12:32:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CXkh4Q/rs:fill:150:0/plain/lido-images/2026/11/27/1c8bd6a4-d721-44f1-b8ca-60875d3f4d91.jpg" />
+        <media:content width="800" url="https://i.ds.at/ILFBsg/rs:fill:800:0/plain/lido-images/2026/11/27/1c8bd6a4-d721-44f1-b8ca-60875d3f4d91.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CXkh4Q/rs:fill:150:0/plain/lido-images/2026/11/27/1c8bd6a4-d721-44f1-b8ca-60875d3f4d91.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351283/wasserhaushalt-reagiert-sensibler-auf-den-klimawandel-als-gedacht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351283/wasserhaushalt-reagiert-sensibler-auf-den-klimawandel-als-gedacht?ref=rss</link>
+      <title>Wasserhaushalt reagiert sensibler auf den Klimawandel als gedacht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bs1pAg/rs:fill:150:0/plain/lido-images/2026/11/26/63a32ec8-a406-4d1f-8974-7f83af132da2.jpg"&gt;Das verfügbare Wasser ist in Rekordhitzejahren stark zurückgegangen, teils um fast zehn Prozent. Rückkopplungseffekte erhöhen den Druck</description>
+      <pubDate>Thu, 26 Nov 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bs1pAg/rs:fill:150:0/plain/lido-images/2026/11/26/63a32ec8-a406-4d1f-8974-7f83af132da2.jpg" />
+        <media:content width="800" url="https://i.ds.at/UgaY_g/rs:fill:800:0/plain/lido-images/2026/11/26/63a32ec8-a406-4d1f-8974-7f83af132da2.jpg" />
+        <media:credit>EPA/ACHILLEAS CHIRAS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bs1pAg/rs:fill:150:0/plain/lido-images/2026/11/26/63a32ec8-a406-4d1f-8974-7f83af132da2.jpg" />
+      <media:credit>EPA/ACHILLEAS CHIRAS</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351143/erstmals-sechs-tage-in-folge-mehr-als-zwei-grad-erderwaermung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351143/erstmals-sechs-tage-in-folge-mehr-als-zwei-grad-erderwaermung?ref=rss</link>
+      <title>Erstmals sechs Tage in Folge mehr als zwei Grad Erderwärmung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ysFLlQ/rs:fill:150:0/plain/lido-images/2026/11/26/e8f87964-8afb-4ef6-a988-dafb0df2de0a.jpg"&gt;Trotz Kälte in Österreich erreicht die Erde einen historischen Temperaturhöhepunkt. Fachleute sehen darin einen Vorgeschmack auf die Zukunft</description>
+      <pubDate>Thu, 26 Nov 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ysFLlQ/rs:fill:150:0/plain/lido-images/2026/11/26/e8f87964-8afb-4ef6-a988-dafb0df2de0a.jpg" />
+        <media:content width="800" url="https://i.ds.at/KHVU8A/rs:fill:800:0/plain/lido-images/2026/11/26/e8f87964-8afb-4ef6-a988-dafb0df2de0a.jpg" />
+        <media:credit>AFP/MUDA SAGALA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ysFLlQ/rs:fill:150:0/plain/lido-images/2026/11/26/e8f87964-8afb-4ef6-a988-dafb0df2de0a.jpg" />
+      <media:credit>AFP/MUDA SAGALA</media:credit>
+    </item>
+  </channel>
+</rss>
