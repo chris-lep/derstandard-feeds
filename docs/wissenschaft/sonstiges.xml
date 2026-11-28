@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title>derStandard · Wissenschaft Sonstiges (inoffiziell)</title>
+    <title>Sonstiges · derStandard Wissenschaft (inoffiziell)</title>
     <link>https://www.derstandard.at/wissenschaft</link>
     <description>Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken).</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 21:48:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:04:54 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000347190/die-heiklen-aspekte-wenn-ki-bei-rechtlichen-fragen-und-vertraegen-beraet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000347190/die-heiklen-aspekte-wenn-ki-bei-rechtlichen-fragen-und-vertraegen-beraet?ref=rss</link>

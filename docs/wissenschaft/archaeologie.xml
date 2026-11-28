@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-    <title>derStandard · Archäologie (inoffiziell)</title>
+    <title>Archäologie · derStandard Wissenschaft (inoffiziell)</title>
     <link>https://www.derstandard.at/wissenschaft/zeit/archaeologie</link>
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Archäologie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 21:48:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:04:54 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss</link>
