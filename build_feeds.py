@@ -244,10 +244,6 @@ def merge_items(
     return sorted(merged.values(), key=published, reverse=True)[:max_items]
 
 
-def _serialize(items: list[ET.Element]) -> list[str]:
-    return [ET.tostring(item, encoding="unicode") for item in items]
-
-
 def render_feed(feed: Feed, site_url: str, items: list[ET.Element], now: dt.datetime) -> bytes:
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
@@ -287,12 +283,27 @@ def select_items(
     ]
 
 
+def last_build(xml: bytes) -> dt.datetime | None:
+    try:
+        return email.utils.parsedate_to_datetime(
+            ET.fromstring(xml).findtext("channel/lastBuildDate")
+        )
+    except (TypeError, ValueError):
+        return None
+
+
 def update_feed(feed: Feed, site_url: str, matching: list[ET.Element], docs: Path) -> bool:
-    """Merge `matching` into docs/<slug>.xml if that changes it. Returns True if written."""
+    """Merge `matching` into docs/<slug>.xml if that changes it. Returns True if written.
+
+    Changes to the feed's settings (title, description, ...) count as changes,
+    a different lastBuildDate alone does not.
+    """
     path = docs / f"{feed.slug}.xml"
-    old = parse_items(path.read_bytes()) if path.exists() else []
+    old_xml = path.read_bytes() if path.exists() else b""
+    old = parse_items(old_xml) if old_xml else []
     new = merge_items(old, matching, feed.max_items)
-    changed = _serialize(new) != _serialize(old)
+    built = last_build(old_xml) if old_xml else None
+    changed = built is None or render_feed(feed, site_url, new, built) != old_xml
     log.info(
         "%s: %d matching in source, %d in feed%s",
         feed.slug,

@@ -233,6 +233,14 @@ class UpdateFeedTest(unittest.TestCase):
         self.assertFalse(bf.update_feed(FEED, "https://x.io", items(ITEM_A, ITEM_C), self.docs))
         self.assertEqual((self.docs / "ki.xml").read_bytes(), before)
 
+    def test_changed_settings_rewrite_the_feed(self) -> None:
+        bf.update_feed(FEED, "https://x.io", items(ITEM_A), self.docs)
+        renamed = feed(title="New title")
+        self.assertTrue(bf.update_feed(renamed, "https://x.io", items(ITEM_A), self.docs))
+        root = ET.parse(self.docs / "ki.xml").getroot()
+        self.assertEqual(root.findtext("channel/title"), "New title")
+        self.assertEqual(self.feed_ids(), ["1"])
+
     def test_keeps_articles_that_left_the_source(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A), self.docs)
         bf.update_feed(FEED, "https://x.io", items(ITEM_C), self.docs)

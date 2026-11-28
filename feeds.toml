@@ -18,7 +18,7 @@ site_url = "https://chris-lep.github.io/derstandard-feeds"
 
 [[feed]]
 slug = "wissenschaft/archaeologie"
-title = "derStandard · Archäologie (inoffiziell)"
+title = "Archäologie · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Archäologie."
 link = "https://www.derstandard.at/wissenschaft/zeit/archaeologie"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -27,7 +27,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/klima"
-title = "derStandard · Klima (inoffiziell)"
+title = "Klima · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima."
 link = "https://www.derstandard.at/wissenschaft/klima"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -36,7 +36,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/kuenstliche-intelligenz"
-title = "derStandard · Künstliche Intelligenz (inoffiziell)"
+title = "Künstliche Intelligenz · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz."
 link = "https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -45,7 +45,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/mensch"
-title = "derStandard · Mensch (inoffiziell)"
+title = "Mensch · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Mensch."
 link = "https://www.derstandard.at/wissenschaft/mensch"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -54,7 +54,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/natur"
-title = "derStandard · Natur (inoffiziell)"
+title = "Natur · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur."
 link = "https://www.derstandard.at/wissenschaft/natur"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -63,7 +63,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/technik"
-title = "derStandard · Technik (inoffiziell)"
+title = "Technik · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Technik."
 link = "https://www.derstandard.at/wissenschaft/technik"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -72,7 +72,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/weltraum"
-title = "derStandard · Weltraum (inoffiziell)"
+title = "Weltraum · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum."
 link = "https://www.derstandard.at/wissenschaft/weltraum"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -81,7 +81,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/zeit"
-title = "derStandard · Zeit (inoffiziell)"
+title = "Zeit · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit."
 link = "https://www.derstandard.at/wissenschaft/zeit"
 source = "https://www.derstandard.at/rss/wissenschaft"
@@ -90,7 +90,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/sonstiges"
-title = "derStandard · Wissenschaft Sonstiges (inoffiziell)"
+title = "Sonstiges · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken)."
 link = "https://www.derstandard.at/wissenschaft"
 source = "https://www.derstandard.at/rss/wissenschaft"
