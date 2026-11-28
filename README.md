@@ -18,8 +18,8 @@ Feed URLs: `https://chris-lep.github.io/derstandard-feeds/` followed by
 | Everything else (blogs, series, other sections) | [`wissenschaft/sonstiges.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml) |
 
 Subscribed together, the nine feeds contain every article of the official
-Wissenschaft feed. Updated twice a day (06:07 and 18:07 Vienna
-time) by a GitHub Actions workflow.
+Wissenschaft feed. Updated twice a day (06:07 and 18:07 Vienna time) by a
+GitHub Actions workflow.
 
 ## How it works
 
@@ -78,6 +78,6 @@ python build_feeds.py  # live run: updates docs/ and state/
 - Feed items (titles, teasers, image links) are copied from derStandard's own
   public RSS feed; their content belongs to derStandard. The [MIT license](LICENSE)
   covers only the code in this repository.
-- If every article lookup in a run fails (for example because derStandard
-  changed its page titles), the workflow fails without changing anything, and
-  GitHub sends a notification email.
+- If derStandard changes its pages so that sections can no longer be read, the
+  feeds stop updating until the script is adapted. They don't fill up with
+  wrongly sorted articles in the meantime.
