@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken).</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 14:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:04:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</link>
+      <title>Wien-Ottakring: Wo Österreichs Uhrzeit gemacht wird</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg"&gt;In einem Wiener Amtsgebäude steht eine der präzisesten Atomuhren der Welt. Sie misst die Zeit so genau, dass Einsteins Relativitätstheorie berücksichtigt werden muss – und könnte die Definition der Sekunde verändern</description>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
+        <media:content width="800" url="https://i.ds.at/hHC0Tw/rs:fill:800:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350312/bildungsforscher-die-ki-uebernimmt-fuer-schueler-das-denken?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350312/bildungsforscher-die-ki-uebernimmt-fuer-schueler-das-denken?ref=rss</link>
