@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken).</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 23:04:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:46:56 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</link>
+      <title>Günstiger Strom: Sind Energiegemeinschaften die Lösung?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg"&gt;PV-Anlagen auf dem Dach haben zu neuen und billigeren Formen der Energieerzeugung geführt. Sozial Benachteiligte profitieren davon aber kaum</description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
+        <media:content width="800" url="https://i.ds.at/IJHDHg/rs:fill:800:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
+        <media:credit>IMAGO/Christian Ender</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
+      <media:credit>IMAGO/Christian Ender</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350769/schilddruesenkrebs-nach-tschernobyl-strahlendosis-erklaert-nicht-alle-haeufungen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350769/schilddruesenkrebs-nach-tschernobyl-strahlendosis-erklaert-nicht-alle-haeufungen?ref=rss</link>
+      <title>Schilddrüsenkrebs nach Tschernobyl: Strahlendosis erklärt nicht alle Häufungen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ocqDgg/rs:fill:150:0/plain/lido-images/2026/03/11/ebb9b4d8-c1f7-4741-81f0-c9708321c3b9.jpg"&gt;Neue Analysen zeigen, dass die Erforschung der gesundheitlichen Folgen des Reaktorunglücks komplexer ist als vielfach angenommen</description>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ocqDgg/rs:fill:150:0/plain/lido-images/2026/03/11/ebb9b4d8-c1f7-4741-81f0-c9708321c3b9.jpg" />
+        <media:content width="800" url="https://i.ds.at/9n0GqA/rs:fill:800:0/plain/lido-images/2026/03/11/ebb9b4d8-c1f7-4741-81f0-c9708321c3b9.jpg" />
+        <media:credit>IMAGO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ocqDgg/rs:fill:150:0/plain/lido-images/2026/03/11/ebb9b4d8-c1f7-4741-81f0-c9708321c3b9.jpg" />
+      <media:credit>IMAGO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</link>
