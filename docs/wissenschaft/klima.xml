@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 22:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:24:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352002/extremer-november-heftigster-schneefall-seit-40-jahren-in-wien-minus-162-grad-in-galtuer?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352002/extremer-november-heftigster-schneefall-seit-40-jahren-in-wien-minus-162-grad-in-galtuer?ref=rss</link>
+      <title>Extremer November: Heftigster Schneefall seit 40 Jahren in Wien, minus 16,2 Grad in Galtür</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jCycFA/rs:fill:150:0/plain/lido-images/2026/11/26/ee290eb9-8369-4452-9c5e-ba93a655f9a3.jpg"&gt;In Österreich war der vergangene November überdurchschnittlich kalt und schneereich, aber das Niederschlagsdefizit bleibt</description>
+      <pubDate>Tue, 01 Dec 2026 12:30:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jCycFA/rs:fill:150:0/plain/lido-images/2026/11/26/ee290eb9-8369-4452-9c5e-ba93a655f9a3.jpg" />
+        <media:content width="800" url="https://i.ds.at/A3oX6g/rs:fill:800:0/plain/lido-images/2026/11/26/ee290eb9-8369-4452-9c5e-ba93a655f9a3.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jCycFA/rs:fill:150:0/plain/lido-images/2026/11/26/ee290eb9-8369-4452-9c5e-ba93a655f9a3.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351394/von-hitze-zu-frau-holle-herbst-war-zu-warm-und-zu-trocken?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351394/von-hitze-zu-frau-holle-herbst-war-zu-warm-und-zu-trocken?ref=rss</link>

@@ -6,7 +6,77 @@
     <description>Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken).</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 16:46:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:24:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</link>
+      <title>Das Chromosom ist nicht so symmetrisch wie gedacht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png"&gt;Die beiden Hälften eines Chromosoms zeigen eine überraschende Asymmetrie. Diese Entdeckung wirft neuen Fragen über Organisation und Reparatur unserer DNA auf</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
+        <media:content width="800" url="https://i.ds.at/fHlFSQ/rs:fill:800:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
+        <media:credit>Anton Goloborodko, generiert mit ChatGPT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
+      <media:credit>Anton Goloborodko, generiert mit ChatGPT</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</link>
+      <title>Verstörende Fakten zum weltgrößten Wissenschaftsjournal</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg"&gt;Die Fachzeitschrift "Scientific Reports" publiziert rund 50.000 Artikel pro Jahr – und macht mit ihrem problematischen Geschäftsmodell nicht nur sehr viel Umsatz</description>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+        <media:content width="800" url="https://i.ds.at/Fl0k3Q/rs:fill:800:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+        <media:credit>tippapatt - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+      <media:credit>tippapatt - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352023/tiefseewurm-nach-dolly-parton-benannt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352023/tiefseewurm-nach-dolly-parton-benannt?ref=rss</link>
+      <title>Tiefseewurm nach Dolly Parton benannt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/J5Yt5Q/rs:fill:150:0/plain/lido-images/2026/12/01/2cfce657-f937-458c-bc8c-5f8286d092f7.jpg"&gt;Bathyadmetella dollypartonae erinnert die Forscher an Dolly Partons Haarpracht. Mit der Namensgebung solle das Vermächtnis der verstorbenen US-Countrysängerin geehrt werden</description>
+      <pubDate>Tue, 01 Dec 2026 12:39:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/J5Yt5Q/rs:fill:150:0/plain/lido-images/2026/12/01/2cfce657-f937-458c-bc8c-5f8286d092f7.jpg" />
+        <media:content width="800" url="https://i.ds.at/qD1Mcg/rs:fill:800:0/plain/lido-images/2026/12/01/2cfce657-f937-458c-bc8c-5f8286d092f7.jpg" />
+        <media:credit>Lenka Neal</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/J5Yt5Q/rs:fill:150:0/plain/lido-images/2026/12/01/2cfce657-f937-458c-bc8c-5f8286d092f7.jpg" />
+      <media:credit>Lenka Neal</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351448/wie-oesterreichs-neuer-supercomputer-die-forschung-beschleunigt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351448/wie-oesterreichs-neuer-supercomputer-die-forschung-beschleunigt?ref=rss</link>
+      <title>Wie Österreichs neuer Supercomputer die Forschung beschleunigt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg"&gt;Musica, Österreichs neuer Supercomputer für wissenschaftliche Anwendungen ist vielseitig, resilient und energieeffizient. Seit Montag ist ein Quantencomputer angedockt</description>
+      <pubDate>Tue, 01 Dec 2026 10:51:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
+        <media:content width="800" url="https://i.ds.at/SCfxZw/rs:fill:800:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
+        <media:credit>APA/TUW/ASC/MATTHIAS HEISSLER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
+      <media:credit>APA/TUW/ASC/MATTHIAS HEISSLER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350127/problemkind-zement-wie-viel-co-muss-wirklich-unter-die-erde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350127/problemkind-zement-wie-viel-co-muss-wirklich-unter-die-erde?ref=rss</link>
+      <title>Problemkind Zement: Wie viel CO₂ muss wirklich unter die Erde?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg"&gt;Um klimaneutral zu werden, plant die Industrie große Mengen CO₂ abzuscheiden und unterirdisch zu speichern. Doch es gibt auch Alternativen zu dem umstrittenen Vorhaben</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
+        <media:content width="800" url="https://i.ds.at/QMEiog/rs:fill:800:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
+        <media:credit>Michal - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
+      <media:credit>Michal - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</link>
