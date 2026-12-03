@@ -600,13 +600,14 @@ def render_index(config: Config, template: str, list_changed: dt.date) -> str:
         departments = [(key, config.departments[key]) for key in unsplit]
         rows = [render_row(d.name, f"{SITE}/{key}", d.source) for key, d in departments]
         before = (
-            '\n  <p class="muted">Diese Ressorts sind hier nicht in Rubriken aufgeteilt. '
-            "Hier stehen die offiziellen Feeds von derStandard.</p>"
+            '\n  <p class="muted">Für diese Ressorts gibt es hier keine Rubrik-Feeds, '
+            "sondern die offiziellen Feeds von derStandard.</p>"
         )
         after = (
             '\n  <p class="muted">Einen Feed mit allen Artikeln aller Ressorts bietet '
             f'derStandard unter <a href="{NEWSROOM}">{NEWSROOM.split("://")[1]}</a> an. Er '
-            "fehlt in der OPML-Datei, weil er alle anderen Feeds wiederholt.</p>"
+            "ist nicht in der OPML-Datei, weil er dieselben Artikel wie alle anderen Feeds "
+            "enthält.</p>"
         )
         sections.append(render_section(UNSPLIT_ANCHOR, UNSPLIT_HEADING, rows, before, after))
     return string.Template(template).substitute(
