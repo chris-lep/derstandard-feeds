@@ -5,10 +5,12 @@ For every feed in feeds.toml:
   1. read the official source feed,
   2. look up the section of each article not seen before (from the <title>
      of the article page) and remember it in state/sections.json,
-  3. merge the matching articles into docs/<slug>.xml, newest first.
+  3. merge the matching articles into docs/<slug>.xml, newest first,
+and writes a landing page (docs/index.html) and an OPML file listing all feeds.
 
 Items are copied unchanged from the official feed. A feed file is only
-rewritten when its items change, so runs without news produce no diff.
+rewritten when its items change, so runs without news produce no diff. The
+landing page and the OPML file depend on feeds.toml alone.
 Standard library only (Python 3.11+).
 """
 
@@ -21,6 +23,7 @@ import html
 import json
 import logging
 import re
+import string
 import sys
 import time
 import tomllib
@@ -32,7 +35,8 @@ from pathlib import Path
 
 log = logging.getLogger("build_feeds")
 
-USER_AGENT = "derstandard-feeds/1.0 (+https://github.com/chris-lep/derstandard-feeds)"
+REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
+USER_AGENT = f"derstandard-feeds/1.0 (+{REPO_URL})"
 TIMEOUT_SECONDS = 30
 RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
 RETRY_BACKOFF_SECONDS = 5.0  # doubled after every failed attempt
@@ -40,11 +44,15 @@ PAUSE_SECONDS = 1.0  # between article page requests, to be polite
 MAX_LOOKUP_ATTEMPTS = 3  # runs in which an article's section may fail before we give up
 FORGET_AFTER_DAYS = 30  # forget articles that left all source feeds this long ago
 
+INDEX_TEMPLATE = Path(__file__).resolve().parent / "templates" / "index.html"
+OPML_FILE = "derstandard-feeds.opml"  # below docs/; also the name of the downloaded file
+
 ATOM_NS = "http://www.w3.org/2005/Atom"
 ET.register_namespace("media", "http://search.yahoo.com/mrss/")
 ET.register_namespace("atom", ATOM_NS)
 
-SLUG = re.compile(r"[a-z0-9-]+(/[a-z0-9-]+)*")  # path of a feed below docs/, without .xml
+# Path of a feed below docs/, without .xml: "<department>/<name>[/...]".
+SLUG = re.compile(r"[a-z0-9-]+(/[a-z0-9-]+)+")
 STORY_ID = re.compile(r"/story/(\d+)/")
 HTML_TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 # "<headline> - <section> - derStandard.at › <ressort>". The headline may
@@ -81,6 +89,7 @@ class Feed:
     """
 
     slug: str
+    name: str
     title: str
     description: str
     link: str
@@ -94,6 +103,38 @@ class Feed:
             raise ValueError(f"feed {self.slug!r}: slug must look like 'department/name'")
         if (self.section is None) != self.other:
             raise ValueError(f"feed {self.slug!r}: set either `section` or `other = true`")
+
+    @property
+    def department(self) -> str:
+        return self.slug.split("/", 1)[0]
+
+
+@dataclass(frozen=True)
+class Config:
+    site_url: str
+    departments: dict[str, str]  # slug prefix -> display name
+    feeds: list[Feed]
+
+    def __post_init__(self) -> None:
+        for feed in self.feeds:
+            if feed.department not in self.departments:
+                raise ValueError(f"feed {feed.slug!r}: add {feed.department!r} to [departments]")
+
+    def by_department(self) -> dict[str, list[Feed]]:
+        """Feeds grouped by department, both in config order."""
+        groups: dict[str, list[Feed]] = {}
+        for feed in self.feeds:
+            groups.setdefault(feed.department, []).append(feed)
+        return groups
+
+
+def load_config(path: Path) -> Config:
+    config = tomllib.loads(path.read_text("utf-8"))
+    return Config(
+        site_url=config["site_url"],
+        departments=config["departments"],
+        feeds=[Feed(**entry) for entry in config["feed"]],
+    )
 
 
 # --- network -----------------------------------------------------------------
@@ -317,12 +358,121 @@ def update_feed(feed: Feed, site_url: str, matching: list[ET.Element], docs: Pat
     return changed
 
 
+# --- landing page and OPML --------------------------------------------------
+
+
+def feed_url(site_url: str, feed: Feed) -> str:
+    return f"{site_url}/{feed.slug}.xml"
+
+
+def render_index_row(feed: Feed, config: Config) -> str:
+    esc = html.escape
+    url = esc(feed_url(config.site_url, feed))
+    # Long URLs may wrap after a slash only, not at the hyphens inside a segment.
+    scheme, rest = url.split("://", 1)
+    shown = f"{scheme}://" + "/<wbr>".join(f"<span>{part}</span>" for part in rest.split("/"))
+    department = esc(config.departments[feed.department])
+    hint = (
+        f" <small>alles, was in keinem anderen {department}-Feed landet</small>"
+        if feed.other
+        else ""
+    )
+    return (
+        "    <li>\n"
+        '      <span class="name">'
+        f'<input type="checkbox" class="pick" value="{url}" '
+        f'aria-label="{esc(feed.name)} auswählen" data-js hidden>'
+        f'<a href="{esc(feed.link)}">{esc(feed.name)}</a>{hint}</span>\n'
+        f'      <button type="button" data-copy="{url}" hidden>Kopieren</button>\n'
+        f'      <code><a href="{url}">{shown}</a></code>\n'
+        "    </li>"
+    )
+
+
+def render_index(config: Config, template: str) -> str:
+    """The landing page: every feed with its URL, a copy button and a checkbox for the
+    OPML selection, grouped by department."""
+    esc = html.escape
+    alternates = "\n".join(
+        f'<link rel="alternate" type="application/rss+xml" title="{esc(feed.title)}" '
+        f'href="{esc(feed_url(config.site_url, feed))}">'
+        for feed in config.feeds
+    )
+    sections = []
+    for department, feeds in config.by_department().items():
+        rows = [render_index_row(feed, config) for feed in feeds]
+        name = esc(config.departments[department])
+        complete = "".join(
+            f'\n  <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des '
+            f'<a href="{esc(feed.source)}">offiziellen {name}-Feeds</a>.</p>'
+            for feed in feeds
+            if feed.other
+        )
+        items = "\n".join(rows)
+        sections.append(
+            '\n  <section class="department">\n'
+            '  <div class="department-head">\n'
+            f"    <h2>{name}</h2>\n"
+            '    <label class="all" data-js hidden>'
+            '<input type="checkbox" class="pick-all"> alle auswählen</label>\n'
+            "  </div>\n"
+            f'  <ul class="feeds">\n{items}\n  </ul>{complete}\n'
+            "  </section>\n"
+        )
+    return string.Template(template).substitute(
+        alternates=alternates,
+        departments="".join(sections),
+        opml_href=OPML_FILE,
+        repo_url=esc(REPO_URL),
+    )
+
+
+def render_opml(config: Config) -> bytes:
+    """An OPML 2.0 subscription list with one folder per department."""
+    opml = ET.Element("opml", version="2.0")
+    head = ET.SubElement(opml, "head")
+    ET.SubElement(head, "title").text = "derStandard-Rubrik-Feeds (inoffiziell)"
+    ET.SubElement(head, "ownerId").text = REPO_URL
+    body = ET.SubElement(opml, "body")
+    for department, feeds in config.by_department().items():
+        folder_name = f"derStandard {config.departments[department]}"
+        folder = ET.SubElement(body, "outline", text=folder_name, title=folder_name)
+        for feed in feeds:
+            ET.SubElement(
+                folder,
+                "outline",
+                type="rss",
+                text=feed.title,
+                title=feed.title,
+                xmlUrl=feed_url(config.site_url, feed),
+                htmlUrl=feed.link,
+                language="de-AT",
+            )
+    ET.indent(opml, space="  ")
+    return ET.tostring(opml, encoding="utf-8", xml_declaration=True) + b"\n"
+
+
+def write_if_changed(path: Path, content: bytes) -> bool:
+    """Write `content` to `path` unless it is there already. Returns True if written."""
+    if path.exists() and path.read_bytes() == content:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(content)
+    log.info("%s: written", path.name)
+    return True
+
+
+def update_pages(config: Config, docs: Path, template: str) -> None:
+    write_if_changed(docs / "index.html", render_index(config, template).encode("utf-8"))
+    write_if_changed(docs / OPML_FILE, render_opml(config))
+
+
 # --- main --------------------------------------------------------------------
 
 
 def run(paths: Paths, today: dt.date) -> None:
-    config = tomllib.loads(paths.config.read_text("utf-8"))
-    feeds = [Feed(**entry) for entry in config["feed"]]
+    config = load_config(paths.config)
+    feeds = config.feeds
     state = load_state(paths.state)
 
     sources: dict[str, list[ET.Element]] = {}
@@ -336,7 +486,8 @@ def run(paths: Paths, today: dt.date) -> None:
     save_state(paths.state, state)
     for feed in feeds:
         matching = select_items(feed, feeds, sources[feed.source], state)
-        update_feed(feed, config["site_url"], matching, paths.docs)
+        update_feed(feed, config.site_url, matching, paths.docs)
+    update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"))
 
 
 def main() -> int:

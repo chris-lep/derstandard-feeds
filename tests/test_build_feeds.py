@@ -47,7 +47,8 @@ ITEM_B = item_xml(2, "B", "Sat, 28 Nov 2026 10:00:00 Z")
 ITEM_C = item_xml(3, "C", "Thu, 26 Nov 2026 10:00:00 Z")
 
 FEED = bf.Feed(
-    slug="ki",
+    slug="w/ki",
+    name="KI",
     title="T",
     description="D",
     link="https://example.org",
@@ -171,7 +172,7 @@ class FeedConfigTest(unittest.TestCase):
         self.assertTrue(feed(section=None, other=True).other)
 
     def test_slug_must_be_url_safe(self) -> None:
-        for bad in ("Klima", "ki.xml", "/ki", "wissenschaft/", "a//b", "../x"):
+        for bad in ("ki", "Klima/ki", "w/ki.xml", "/ki", "wissenschaft/", "a//b", "../x"):
             with self.subTest(slug=bad), self.assertRaises(ValueError):
                 feed(slug=bad)
         self.assertEqual(feed(slug="wissenschaft/ki").slug, "wissenschaft/ki")
@@ -186,7 +187,7 @@ class SelectItemsTest(unittest.TestCase):
             "3": {"attempts": 1},  # lookup pending
             "4": {"attempts": bf.MAX_LOOKUP_ATTEMPTS},  # lookup given up
         }
-        self.other = feed(slug="other", section=None, other=True)
+        self.other = feed(slug="w/other", section=None, other=True)
 
     def ids(self, selected: list[ET.Element]) -> list[str | None]:
         return [bf.article_id(i) for i in selected]
@@ -200,7 +201,7 @@ class SelectItemsTest(unittest.TestCase):
         self.assertEqual(self.ids(selected), ["2", "4"])
 
     def test_other_feed_ignores_section_feeds_of_other_sources(self) -> None:
-        web_ki = feed(slug="web-ki", source="https://www.derstandard.at/rss/web")
+        web_ki = feed(slug="web/ki", source="https://www.derstandard.at/rss/web")
         selected = bf.select_items(self.other, [web_ki, self.other], self.source, self.state)
         self.assertEqual(self.ids(selected), ["1", "2", "4"])
 
@@ -209,35 +210,35 @@ class UpdateFeedTest(unittest.TestCase):
     def setUp(self) -> None:
         self.docs = Path(self.enterContext(tempfile.TemporaryDirectory()))
 
-    def feed_ids(self, slug: str = "ki") -> list[str | None]:
+    def feed_ids(self, slug: str = "w/ki") -> list[str | None]:
         path = self.docs / f"{slug}.xml"
         return [bf.article_id(i) for i in bf.parse_items(path.read_bytes())]
 
     def test_writes_feed(self) -> None:
         self.assertTrue(bf.update_feed(FEED, "https://x.io", items(ITEM_C, ITEM_A), self.docs))
         self.assertEqual(self.feed_ids(), ["1", "3"])
-        root = ET.parse(self.docs / "ki.xml").getroot()
+        root = ET.parse(self.docs / "w/ki.xml").getroot()
         self.assertEqual(root.findtext("channel/title"), "T")
         self.assertEqual(
-            root.find(f"channel/{{{bf.ATOM_NS}}}link").get("href"), "https://x.io/ki.xml"
+            root.find(f"channel/{{{bf.ATOM_NS}}}link").get("href"), "https://x.io/w/ki.xml"
         )
 
-    def test_nested_slug(self) -> None:
-        nested = feed(slug="wissenschaft/ki")
+    def test_deeper_slug(self) -> None:
+        nested = feed(slug="w/ki/extra")
         bf.update_feed(nested, "https://x.io", items(ITEM_A), self.docs)
-        self.assertEqual(self.feed_ids("wissenschaft/ki"), ["1"])
+        self.assertEqual(self.feed_ids("w/ki/extra"), ["1"])
 
     def test_unchanged_feed_is_not_rewritten(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A, ITEM_C), self.docs)
-        before = (self.docs / "ki.xml").read_bytes()
+        before = (self.docs / "w/ki.xml").read_bytes()
         self.assertFalse(bf.update_feed(FEED, "https://x.io", items(ITEM_A, ITEM_C), self.docs))
-        self.assertEqual((self.docs / "ki.xml").read_bytes(), before)
+        self.assertEqual((self.docs / "w/ki.xml").read_bytes(), before)
 
     def test_changed_settings_rewrite_the_feed(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A), self.docs)
         renamed = feed(title="New title")
         self.assertTrue(bf.update_feed(renamed, "https://x.io", items(ITEM_A), self.docs))
-        root = ET.parse(self.docs / "ki.xml").getroot()
+        root = ET.parse(self.docs / "w/ki.xml").getroot()
         self.assertEqual(root.findtext("channel/title"), "New title")
         self.assertEqual(self.feed_ids(), ["1"])
 
@@ -248,9 +249,96 @@ class UpdateFeedTest(unittest.TestCase):
 
     def test_media_namespace_survives_round_trip(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A), self.docs)
-        text = (self.docs / "ki.xml").read_text("utf-8")
+        text = (self.docs / "w/ki.xml").read_text("utf-8")
         self.assertIn(f'xmlns:media="{MEDIA_NS}"', text)
         self.assertIn("<media:content", text)
+
+
+def config(*feeds: bf.Feed) -> bf.Config:
+    return bf.Config(site_url="https://x.io", departments={"w": "W", "v": "V"}, feeds=list(feeds))
+
+
+OTHER = feed(slug="w/other", name="Rest", section=None, other=True)
+TECH = feed(slug="v/tech", name="Technik & <Co>", section="Technik", link="https://e.org/?a=1&b=2")
+
+
+class ConfigTest(unittest.TestCase):
+    def test_department_must_be_listed(self) -> None:
+        with self.assertRaisesRegex(ValueError, "x.*departments"):
+            config(feed(slug="x/ki"))
+
+    def test_groups_by_department_in_config_order(self) -> None:
+        groups = config(FEED, TECH, OTHER).by_department()
+        self.assertEqual(list(groups), ["w", "v"])
+        self.assertEqual(groups["w"], [FEED, OTHER])
+
+    def test_repository_config_is_valid(self) -> None:
+        loaded = bf.load_config(Path(bf.__file__).with_name("feeds.toml"))
+        self.assertTrue(loaded.feeds)
+
+
+class PagesTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.config = config(FEED, OTHER, TECH)
+        self.index = bf.render_index(self.config, bf.INDEX_TEMPLATE.read_text("utf-8"))
+
+    def test_index_lists_every_feed(self) -> None:
+        for slug in ("w/ki", "w/other", "v/tech"):
+            url = f"https://x.io/{slug}.xml"
+            department, name = slug.split("/")
+            shown = (
+                f"https://<span>x.io</span>/<wbr><span>{department}</span>/<wbr>"
+                f"<span>{name}.xml</span>"
+            )
+            with self.subTest(slug=slug):
+                self.assertIn(f'<code><a href="{url}">{shown}</a></code>', self.index)
+                self.assertIn(f'data-copy="{url}"', self.index)
+                self.assertIn(f'type="application/rss+xml" title="T" href="{url}"', self.index)
+        self.assertIn(f'href="{bf.OPML_FILE}" download', self.index)
+
+    def test_index_has_a_checkbox_per_feed_and_department(self) -> None:
+        for slug in ("w/ki", "w/other", "v/tech"):
+            with self.subTest(slug=slug):
+                self.assertIn(f'class="pick" value="https://x.io/{slug}.xml"', self.index)
+        self.assertEqual(self.index.count('class="pick-all"'), 2)
+        # The selection is cut from the full OPML file, so the page must point to it.
+        self.assertIn(f'id="selection-download" data-opml="{bf.OPML_FILE}"', self.index)
+
+    def test_index_groups_and_explains_catch_all(self) -> None:
+        self.assertLess(self.index.index("<h2>W</h2>"), self.index.index("<h2>V</h2>"))
+        self.assertEqual(self.index.count("in keinem anderen W-Feed"), 1)
+        self.assertIn('<a href="https://www.derstandard.at/rss/wissenschaft">', self.index)
+
+    def test_index_has_media_law_disclosure(self) -> None:
+        # Required on every Austrian website (§ 25 MedienG); keep it on the page.
+        self.assertIn("Offenlegung gemäß § 25 Mediengesetz", self.index)
+        self.assertIn("Medieninhaber: Christopher Lepenik, Wien", self.index)
+
+    def test_index_escapes_config_values(self) -> None:
+        self.assertIn("Technik &amp; &lt;Co&gt;", self.index)
+        self.assertIn('href="https://e.org/?a=1&amp;b=2"', self.index)
+        self.assertNotIn("<Co>", self.index)
+
+    def test_opml(self) -> None:
+        opml = ET.fromstring(bf.render_opml(self.config))
+        self.assertEqual(opml.get("version"), "2.0")
+        folders = opml.findall("body/outline")
+        self.assertEqual([f.get("text") for f in folders], ["derStandard W", "derStandard V"])
+        tech = folders[1].find("outline")
+        self.assertEqual(tech.get("type"), "rss")
+        self.assertEqual(tech.get("xmlUrl"), "https://x.io/v/tech.xml")
+        self.assertEqual(tech.get("htmlUrl"), "https://e.org/?a=1&b=2")
+
+    def test_pages_are_only_rewritten_when_config_changes(self) -> None:
+        docs = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        template = bf.INDEX_TEMPLATE.read_text("utf-8")
+        bf.update_pages(self.config, docs, template)
+        index = docs / "index.html"
+        self.assertFalse(bf.write_if_changed(index, index.read_bytes()))
+        with self.assertLogs(bf.log, "INFO") as logs:
+            bf.update_pages(config(FEED), docs, template)
+        self.assertEqual(len(logs.records), 2)
+        self.assertNotIn("v/tech", index.read_text("utf-8"))
 
 
 class RunTest(unittest.TestCase):
@@ -258,9 +346,9 @@ class RunTest(unittest.TestCase):
         root = Path(self.enterContext(tempfile.TemporaryDirectory()))
         common = 'title = "T"\ndescription = "D"\nlink = "https://e.org"\nsource = "https://src"\n'
         (root / "feeds.toml").write_text(
-            'site_url = "https://x.io"\n'
-            f'[[feed]]\nslug = "w/ki"\n{common}section = "{KI}"\nmax_items = 50\n'
-            f'[[feed]]\nslug = "w/other"\n{common}other = true\nmax_items = 50\n',
+            'site_url = "https://x.io"\n[departments]\nw = "W"\n'
+            f'[[feed]]\nslug = "w/ki"\nname = "KI"\n{common}section = "{KI}"\nmax_items = 50\n'
+            f'[[feed]]\nslug = "w/other"\nname = "O"\n{common}other = true\nmax_items = 50\n',
             "utf-8",
         )
         pages = {
@@ -282,6 +370,8 @@ class RunTest(unittest.TestCase):
             written = bf.parse_items((paths.docs / f"{slug}.xml").read_bytes())
             self.assertEqual([bf.article_id(i) for i in written], expected)
         self.assertEqual(bf.load_state(paths.state)["2"]["section"], "Natur")
+        self.assertIn("https://x.io/w/ki.xml", (paths.docs / "index.html").read_text("utf-8"))
+        self.assertTrue((paths.docs / bf.OPML_FILE).exists())
 
 
 if __name__ == "__main__":

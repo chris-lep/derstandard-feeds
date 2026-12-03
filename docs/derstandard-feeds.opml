@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>derStandard-Rubrik-Feeds (inoffiziell)</title>
+    <ownerId>https://github.com/chris-lep/derstandard-feeds</ownerId>
+  </head>
+  <body>
+    <outline text="derStandard Wissenschaft" title="derStandard Wissenschaft">
+      <outline type="rss" text="Archäologie · derStandard Wissenschaft (inoffiziell)" title="Archäologie · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit/archaeologie" language="de-AT" />
+      <outline type="rss" text="Klima · derStandard Wissenschaft (inoffiziell)" title="Klima · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" htmlUrl="https://www.derstandard.at/wissenschaft/klima" language="de-AT" />
+      <outline type="rss" text="Künstliche Intelligenz · derStandard Wissenschaft (inoffiziell)" title="Künstliche Intelligenz · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" htmlUrl="https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz" language="de-AT" />
+      <outline type="rss" text="Mensch · derStandard Wissenschaft (inoffiziell)" title="Mensch · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml" htmlUrl="https://www.derstandard.at/wissenschaft/mensch" language="de-AT" />
+      <outline type="rss" text="Natur · derStandard Wissenschaft (inoffiziell)" title="Natur · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" htmlUrl="https://www.derstandard.at/wissenschaft/natur" language="de-AT" />
+      <outline type="rss" text="Technik · derStandard Wissenschaft (inoffiziell)" title="Technik · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml" htmlUrl="https://www.derstandard.at/wissenschaft/technik" language="de-AT" />
+      <outline type="rss" text="Weltraum · derStandard Wissenschaft (inoffiziell)" title="Weltraum · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" htmlUrl="https://www.derstandard.at/wissenschaft/weltraum" language="de-AT" />
+      <outline type="rss" text="Zeit · derStandard Wissenschaft (inoffiziell)" title="Zeit · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit" language="de-AT" />
+      <outline type="rss" text="Sonstiges · derStandard Wissenschaft (inoffiziell)" title="Sonstiges · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" htmlUrl="https://www.derstandard.at/wissenschaft" language="de-AT" />
+    </outline>
+  </body>
+</opml>
