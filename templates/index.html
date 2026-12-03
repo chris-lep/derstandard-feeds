@@ -78,6 +78,8 @@ $alternates
   button:hover { border-color: var(--fg); }
   button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
   button.primary:hover { background: #c00072; }
+  nav.jump { margin-top: 2.5rem; }
+  nav.jump ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0 0 0.5rem; padding: 0; }
   .department-head {
     display: flex;
     flex-wrap: wrap;
@@ -128,6 +130,13 @@ $alternates
   <p><a class="opml" href="$opml_href" download>Alle Feeds als OPML-Datei</a></p>
   <p data-js hidden>Oder unten nur die gewünschten Feeds ankreuzen und die Auswahl
     herunterladen.</p>
+
+  <nav class="jump" aria-label="Ressorts">
+  <ul>
+$jump
+  </ul>
+  </nav>
+  <p class="muted">Liste der Feeds zuletzt geändert am $list_changed.</p>
 $departments
   <div class="selection" id="selection" hidden>
     <span class="count" id="selection-count"></span>

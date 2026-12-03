@@ -2,112 +2,589 @@
 # <site_url>/<slug>.xml. Slugs start with a department listed in
 # [departments] below ("wissenschaft/...").
 #
-# How a feed is built: every article in `source` (an official derStandard
-# RSS feed) is looked up once; its section is read from the article page's
-# <title>, e.g. "... - Künstliche Intelligenz - derStandard.at › Wissenschaft".
-#   section = "<name>"  takes the articles whose section matches exactly.
-#   other = true        takes every article of `source` that no section feed
-#                       with the same source covers (blogs, series, new
-#                       sections, articles whose section couldn't be read).
-# `link` is only shown by feed readers as the feed's website.
-# `name` is the short name on the landing page (docs/index.html).
+# How a feed is built: every article in the department's `source` (an official
+# derStandard RSS feed) is looked up once; its section path is read from the
+# article page, e.g. "wissenschaft/zeit/archaeologie".
+#   path = "<path>"   takes the articles in that section and in all sections
+#                     below it ("wissenschaft/zeit" includes Archäologie).
+#                     A list of paths takes all of them.
+#   other = true      takes every article of the department's source that no
+#                     other feed of the department covers (sections without a
+#                     feed, articles in the department only, articles of other
+#                     departments listed in its source).
+# `name` is the short name on the landing page. Title, description and the link
+# to derStandard (https://www.derstandard.at/<first path>) follow from it;
+# `link = "..."` overrides the link.
 #
 # Slugs become public URLs that subscribers depend on: don't change them.
-# state/sections.json lists every section seen so far.
+# state/sections.json lists the section path of every recent article, and each
+# run logs the paths that ended up in the catch-all feeds.
+#
+# Not covered: Newsroom (all departments), Live, Video and Podcast, and
+# Wirtschaft and Karriere, whose articles hardly name a section below the
+# department.
 
 site_url = "https://chris-lep.github.io/derstandard-feeds"
 
-# Display name of each department, keyed by the first part of the slug. Used as
-# heading on the landing page and as folder name in the OPML file.
-[departments]
-wissenschaft = "Wissenschaft"
+# Display name (landing page heading, OPML folder) and official RSS feed of each
+# department, in the order of the landing page.
+[departments.international]
+name = "International"
+source = "https://www.derstandard.at/rss/international"
+
+[departments.inland]
+name = "Inland"
+source = "https://www.derstandard.at/rss/inland"
+
+[departments.web]
+name = "Web"
+source = "https://www.derstandard.at/rss/web"
+
+[departments.sport]
+name = "Sport"
+source = "https://www.derstandard.at/rss/sport"
+
+[departments.panorama]
+name = "Panorama"
+source = "https://www.derstandard.at/rss/panorama"
+
+[departments.etat]
+name = "Etat"
+source = "https://www.derstandard.at/rss/etat"
+
+[departments.kultur]
+name = "Kultur"
+source = "https://www.derstandard.at/rss/kultur"
+
+[departments.wissenschaft]
+name = "Wissenschaft"
+source = "https://www.derstandard.at/rss/wissenschaft"
+
+[departments.gesundheit]
+name = "Gesundheit"
+source = "https://www.derstandard.at/rss/gesundheit"
+
+[departments.lifestyle]
+name = "Lifestyle"
+source = "https://www.derstandard.at/rss/lifestyle"
+
+[departments.immobilien]
+name = "Immobilien"
+source = "https://www.derstandard.at/rss/immobilien"
+
+[departments.diskurs]
+name = "Diskurs"
+source = "https://www.derstandard.at/rss/diskurs"
+
+[departments.diestandard]
+name = "dieStandard"
+source = "https://www.derstandard.at/rss/diestandard"
+
+[departments.recht]
+name = "Recht"
+source = "https://www.derstandard.at/rss/recht"
+
+# --- International -------------------------------------------------------------
+
+[[feed]]
+slug = "international/europa"
+name = "Europa"
+path = "international/europa"
+
+[[feed]]
+slug = "international/amerika"
+name = "Amerika"
+path = "international/amerika"
+
+[[feed]]
+slug = "international/asien"
+name = "Asien"
+path = "international/asien"
+
+[[feed]]
+slug = "international/nahost"
+name = "Nahost"
+path = "international/nahost"
+
+[[feed]]
+slug = "international/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Inland --------------------------------------------------------------------
+
+[[feed]]
+slug = "inland/bildung"
+name = "Bildung"
+path = "inland/bildung"
+
+[[feed]]
+slug = "inland/sachpolitik"
+name = "Sachpolitik"
+path = "inland/sachpolitik"
+
+[[feed]]
+slug = "inland/bundeslaender"
+name = "Bundesländer"
+path = "inland/bundeslaender"
+
+[[feed]]
+slug = "inland/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Web -----------------------------------------------------------------------
+
+[[feed]]
+slug = "web/games"
+name = "Games"
+path = "web/games"
+
+[[feed]]
+slug = "web/innovationen"
+name = "Innovationen"
+path = "web/innovationen"
+
+[[feed]]
+slug = "web/it-business"
+name = "IT-Business"
+path = "web/itbusiness"
+
+[[feed]]
+slug = "web/netzpolitik"
+name = "Netzpolitik"
+path = "web/netzpolitik"
+
+[[feed]]
+slug = "web/personal-tech"
+name = "Personal Tech"
+path = "web/personaltech"
+
+[[feed]]
+slug = "web/telekom"
+name = "Telekom"
+path = "web/telekom"
+
+[[feed]]
+slug = "web/webmix"
+name = "Webmix"
+path = "web/webmix"
+
+[[feed]]
+slug = "web/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Sport ---------------------------------------------------------------------
+
+[[feed]]
+slug = "sport/basketball"
+name = "Basketball"
+path = "sport/basketball"
+
+[[feed]]
+slug = "sport/fussball"
+name = "Fußball"
+path = "sport/fussball"
+
+[[feed]]
+slug = "sport/motorsport"
+name = "Motorsport"
+path = "sport/motorsport"
+
+[[feed]]
+slug = "sport/radsport"
+name = "Radsport"
+path = "sport/radsport"
+
+[[feed]]
+slug = "sport/schach"
+name = "Schach"
+path = "sport/schach"
+
+[[feed]]
+slug = "sport/tennis"
+name = "Tennis"
+path = "sport/tennis"
+
+[[feed]]
+slug = "sport/wintersport"
+name = "Wintersport"
+path = "sport/wintersport"
+
+[[feed]]
+slug = "sport/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Panorama ------------------------------------------------------------------
+
+[[feed]]
+slug = "panorama/oesterreich"
+name = "Österreich"
+path = "panorama/oesterreich"
+
+[[feed]]
+slug = "panorama/weltchronik"
+name = "Weltchronik"
+path = "panorama/weltchronik"
+
+[[feed]]
+slug = "panorama/wien"
+name = "Wien"
+path = "panorama/wien"
+
+[[feed]]
+slug = "panorama/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Etat ----------------------------------------------------------------------
+
+[[feed]]
+slug = "etat/medien"
+name = "Medien"
+path = "etat/medien"
+
+[[feed]]
+slug = "etat/orf"
+name = "ORF"
+path = "etat/orf"
+
+[[feed]]
+slug = "etat/tv-streaming"
+name = "TV & Streaming"
+path = "etat/tv"
+
+[[feed]]
+slug = "etat/werbung"
+name = "Werbung"
+path = "etat/werbung"
+
+[[feed]]
+slug = "etat/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Kultur --------------------------------------------------------------------
+
+[[feed]]
+slug = "kultur/buehne"
+name = "Bühne"
+path = "kultur/buehne"
+
+[[feed]]
+slug = "kultur/film"
+name = "Film"
+path = "kultur/film"
+
+[[feed]]
+slug = "kultur/kulturpolitik"
+name = "Kulturpolitik"
+path = "kultur/kulturpolitik"
+
+[[feed]]
+slug = "kultur/kunst"
+name = "Kunst"
+path = "kultur/kunst"
+
+[[feed]]
+slug = "kultur/literatur"
+name = "Literatur"
+path = "kultur/literatur"
+
+[[feed]]
+slug = "kultur/musik"
+name = "Musik"
+path = "kultur/musik"
+
+[[feed]]
+slug = "kultur/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Wissenschaft --------------------------------------------------------------
 
 [[feed]]
 slug = "wissenschaft/archaeologie"
 name = "Archäologie"
-title = "Archäologie · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Archäologie."
-link = "https://www.derstandard.at/wissenschaft/zeit/archaeologie"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Archäologie"
-max_items = 50
+path = "wissenschaft/zeit/archaeologie"
+
+[[feed]]
+slug = "wissenschaft/blogs"
+name = "Blogs"
+path = "wissenschaft/wissensblogs"
+
+[[feed]]
+slug = "wissenschaft/forschung-spezial"
+name = "Forschung Spezial"
+path = "wissenschaft/forschungspezial"
 
 [[feed]]
 slug = "wissenschaft/klima"
 name = "Klima"
-title = "Klima · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima."
-link = "https://www.derstandard.at/wissenschaft/klima"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Klima"
-max_items = 50
+path = "wissenschaft/klima"
 
 [[feed]]
 slug = "wissenschaft/kuenstliche-intelligenz"
 name = "Künstliche Intelligenz"
-title = "Künstliche Intelligenz · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz."
-link = "https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Künstliche Intelligenz"
-max_items = 50
+path = "wissenschaft/kuenstlicheintelligenz"
+
+[[feed]]
+slug = "wissenschaft/materie"
+name = "Materie"
+path = "wissenschaft/materie"
 
 [[feed]]
 slug = "wissenschaft/mensch"
 name = "Mensch"
-title = "Mensch · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Mensch."
-link = "https://www.derstandard.at/wissenschaft/mensch"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Mensch"
-max_items = 50
+path = "wissenschaft/mensch"
 
 [[feed]]
 slug = "wissenschaft/natur"
 name = "Natur"
-title = "Natur · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur."
-link = "https://www.derstandard.at/wissenschaft/natur"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Natur"
-max_items = 50
+path = "wissenschaft/natur"
 
 [[feed]]
 slug = "wissenschaft/technik"
 name = "Technik"
-title = "Technik · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Technik."
-link = "https://www.derstandard.at/wissenschaft/technik"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Technik"
-max_items = 50
+path = "wissenschaft/technik"
+
+[[feed]]
+slug = "wissenschaft/welt"
+name = "Welt"
+path = "wissenschaft/welt"
 
 [[feed]]
 slug = "wissenschaft/weltraum"
 name = "Weltraum"
-title = "Weltraum · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum."
-link = "https://www.derstandard.at/wissenschaft/weltraum"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Weltraum"
-max_items = 50
+path = "wissenschaft/weltraum"
 
 [[feed]]
 slug = "wissenschaft/zeit"
 name = "Zeit"
-title = "Zeit · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit."
-link = "https://www.derstandard.at/wissenschaft/zeit"
-source = "https://www.derstandard.at/rss/wissenschaft"
-section = "Zeit"
-max_items = 50
+path = "wissenschaft/zeit"
 
 [[feed]]
 slug = "wissenschaft/sonstiges"
 name = "Sonstiges"
-title = "Sonstiges · derStandard Wissenschaft (inoffiziell)"
-description = "Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken)."
-link = "https://www.derstandard.at/wissenschaft"
-source = "https://www.derstandard.at/rss/wissenschaft"
 other = true
-max_items = 50
+
+# --- Gesundheit ----------------------------------------------------------------
+
+[[feed]]
+slug = "gesundheit/bewegung-fitness"
+name = "Bewegung & Fitness"
+path = "gesundheit/bewegungfitness"
+
+[[feed]]
+slug = "gesundheit/erkrankungen-therapie"
+name = "Erkrankungen & Therapie"
+path = "gesundheit/erkrankungentherapie"
+
+[[feed]]
+slug = "gesundheit/ernaehrung"
+name = "Ernährung"
+path = "gesundheit/ernaehrung"
+
+[[feed]]
+slug = "gesundheit/forschung"
+name = "Forschung"
+path = "gesundheit/dieforschung"
+
+[[feed]]
+slug = "gesundheit/fragen-der-gesundheit"
+name = "Fragen der Gesundheit"
+path = "gesundheit/fragendergesundheit"
+
+[[feed]]
+slug = "gesundheit/gesundheitsforum"
+name = "Gesundheitsforum"
+path = "gesundheit/gesundheitsforum"
+
+[[feed]]
+slug = "gesundheit/psyche"
+name = "Psyche"
+path = "gesundheit/psyche"
+
+[[feed]]
+slug = "gesundheit/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Lifestyle -----------------------------------------------------------------
+
+[[feed]]
+slug = "lifestyle/beziehungen"
+name = "Beziehungen"
+path = "lifestyle/beziehungen"
+
+[[feed]]
+slug = "lifestyle/design-interieur"
+name = "Design & Interieur"
+path = "lifestyle/designinterieur"
+
+[[feed]]
+slug = "lifestyle/essen-trinken"
+name = "Essen & Trinken"
+path = [
+  "lifestyle/essentrinken",
+  "lifestyle/essbar-rezepte",
+]
+link = "https://www.derstandard.at/lifestyle"
+
+[[feed]]
+slug = "lifestyle/familie"
+name = "Familie"
+path = "lifestyle/familie"
+
+[[feed]]
+slug = "lifestyle/mehr-lifestyle"
+name = "Mehr Lifestyle"
+path = "lifestyle/mehrlifestyle"
+
+[[feed]]
+slug = "lifestyle/mobilitaet"
+name = "Mobilität"
+path = "lifestyle/mobilitaet"
+
+[[feed]]
+slug = "lifestyle/mode-beauty"
+name = "Mode & Beauty"
+path = "lifestyle/modebeauty"
+
+[[feed]]
+slug = "lifestyle/raetsel"
+name = "Rätsel"
+path = "lifestyle/raetsel-sudoku"
+
+[[feed]]
+slug = "lifestyle/reisen"
+name = "Reisen"
+path = "lifestyle/reisen"
+
+[[feed]]
+slug = "lifestyle/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Immobilien ----------------------------------------------------------------
+
+[[feed]]
+slug = "immobilien/architektur-stadt"
+name = "Architektur & Stadt"
+path = "immobilien/architekturundstadt"
+
+[[feed]]
+slug = "immobilien/bauen-wohnen"
+name = "Bauen & Wohnen"
+path = "immobilien/bauenwohnen"
+
+[[feed]]
+slug = "immobilien/gewerbeimmobilien"
+name = "Gewerbeimmobilien"
+path = "immobilien/immogewerbe"
+
+[[feed]]
+slug = "immobilien/realitaeten"
+name = "Realitäten"
+path = "immobilien/realitaeten"
+
+[[feed]]
+slug = "immobilien/wohnpolitik"
+name = "Wohnpolitik"
+path = "immobilien/wohnpolitik"
+
+[[feed]]
+slug = "immobilien/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Diskurs -------------------------------------------------------------------
+
+[[feed]]
+slug = "diskurs/blogs"
+name = "Blogs"
+path = "diskurs/blogs"
+
+[[feed]]
+slug = "diskurs/cartoons"
+name = "Cartoons"
+path = "diskurs/cartoons"
+
+[[feed]]
+slug = "diskurs/community"
+name = "Community"
+path = "diskurs/community"
+
+[[feed]]
+slug = "diskurs/kolumnen"
+name = "Kolumnen"
+path = "diskurs/kolumnen"
+
+[[feed]]
+slug = "diskurs/kommentare"
+name = "Kommentare"
+path = "diskurs/kommentare"
+
+[[feed]]
+slug = "diskurs/kommentare-der-anderen"
+name = "Kommentare der anderen"
+path = "diskurs/debatten"
+
+[[feed]]
+slug = "diskurs/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- dieStandard ---------------------------------------------------------------
+
+[[feed]]
+slug = "diestandard/alltag"
+name = "Alltag"
+path = "diestandard/alltag"
+
+[[feed]]
+slug = "diestandard/debatte"
+name = "Debatte"
+path = "diestandard/debatte"
+
+[[feed]]
+slug = "diestandard/geschlechterpolitik"
+name = "Geschlechterpolitik"
+path = "diestandard/geschlechterpolitik"
+
+[[feed]]
+slug = "diestandard/wissenschaft"
+name = "Wissenschaft"
+path = "diestandard/diewissenschaft"
+
+[[feed]]
+slug = "diestandard/sonstiges"
+name = "Sonstiges"
+other = true
+
+# --- Recht ---------------------------------------------------------------------
+
+[[feed]]
+slug = "recht/blogs"
+name = "Blogs"
+path = [
+  "recht/blog-alles-was-recht-ist",
+  "recht/blog-it-recht-entschluesselt",
+  "recht/blog-medizinrecht",
+  "recht/blog-recht-unkompliziert",
+  "recht/blog-rechte-in-der-familie",
+  "recht/blog-tierisch-recht",
+]
+link = "https://www.derstandard.at/recht"
+
+[[feed]]
+slug = "recht/wirtschaftsrecht"
+name = "Wirtschaftsrecht"
+path = "recht/wirtschaftrecht"
+
+[[feed]]
+slug = "recht/sonstiges"
+name = "Sonstiges"
+other = true

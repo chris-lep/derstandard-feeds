@@ -18,7 +18,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # A run looks up each new article once, one per second: a few minutes
+    # normally, about 15 when many articles are new (first run, added departments).
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
