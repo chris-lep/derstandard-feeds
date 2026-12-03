@@ -94,5 +94,11 @@
   "wissenschaft/welt",
   "wissenschaft/weltraum",
   "wissenschaft/zeit"
+ ],
+ "official": [
+  "karriere",
+  "live",
+  "podcast",
+  "wirtschaft"
  ]
 }

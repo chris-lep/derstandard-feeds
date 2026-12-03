@@ -193,14 +193,26 @@ class FeedTest(unittest.TestCase):
             with self.subTest(path=bad), self.assertRaises(ValueError):
                 feed(paths=(bad,))
 
-    def test_covers_its_paths_and_everything_below(self) -> None:
+    def test_matches_its_paths_and_everything_below(self) -> None:
         zeit = feed(paths=("w/zeit", "w/blog-a"))
-        for path in ("w/zeit", "w/zeit/archaeologie", "w/zeit/a/b", "w/blog-a"):
+        for path in ("w/zeit", "w/zeit/archaeologie", "w/zeit/a/b"):
             with self.subTest(path=path):
-                self.assertTrue(zeit.covers(path))
+                self.assertEqual(zeit.match(path), len("w/zeit"))
+        self.assertEqual(zeit.match("w/blog-a"), len("w/blog-a"))
         for path in ("w", "w/zeitgeschichte", "x/zeit", "w/blog-b", None):
             with self.subTest(path=path):
-                self.assertFalse(zeit.covers(path))
+                self.assertEqual(zeit.match(path), 0)
+
+    def test_most_specific_feed_owns_an_article(self) -> None:
+        zeit = feed(slug="w/zeit", paths=("w/zeit",))
+        archaeology = feed(slug="w/archaeologie", paths=("w/zeit/archaeologie",))
+        elsewhere = feed(slug="v/zeit", source="https://other", paths=("w/zeit/archaeologie/x",))
+        feeds = [zeit, archaeology, elsewhere]
+        source = zeit.source
+        self.assertIs(bf.owner(feeds, source, "w/zeit/archaeologie/x"), archaeology)
+        self.assertIs(bf.owner(feeds, source, "w/zeit/geschichte"), zeit)
+        self.assertIsNone(bf.owner(feeds, source, "w/natur"))
+        self.assertIsNone(bf.owner(feeds, source, None))
 
     def test_slug_must_be_url_safe(self) -> None:
         for bad in ("ki", "Klima/ki", "w/ki.xml", "/ki", "wissenschaft/", "a//b", "../x"):
@@ -235,6 +247,21 @@ class SelectItemsTest(unittest.TestCase):
         web_ki = feed(slug="web/ki", source="https://www.derstandard.at/rss/web")
         selected = bf.select_items(self.other, [web_ki, self.other], self.source, self.state)
         self.assertEqual(self.ids(selected), ["1", "2", "4"])
+
+    def test_article_goes_to_one_feed_only(self) -> None:
+        zeit = feed(slug="w/zeit", paths=("w",))
+        feeds = [FEED, zeit, self.other]
+        selected = {
+            f.slug: self.ids(bf.select_items(f, feeds, self.source, self.state)) for f in feeds
+        }
+        self.assertEqual(selected, {"w/ki": ["1"], "w/zeit": ["2"], "w/other": ["4"]})
+
+    def test_taken_elsewhere(self) -> None:
+        zeit = feed(slug="w/zeit", paths=("w",))
+        feeds = [FEED, zeit, self.other]
+        self.assertEqual(bf.taken_elsewhere(FEED, feeds, self.state), {"2"})
+        self.assertEqual(bf.taken_elsewhere(zeit, feeds, self.state), {"1"})
+        self.assertEqual(bf.taken_elsewhere(self.other, feeds, self.state), {"1", "2"})
 
     def test_log_uncovered_counts_section_paths(self) -> None:
         selected = bf.select_items(self.other, [FEED, self.other], self.source, self.state)
@@ -281,6 +308,11 @@ class UpdateFeedTest(unittest.TestCase):
         self.assertEqual(root.findtext("channel/title"), "New title")
         self.assertEqual(self.feed_ids(), ["1"])
 
+    def test_drops_old_articles_taken_by_another_feed(self) -> None:
+        bf.update_feed(FEED, "https://x.io", items(ITEM_A, ITEM_C), self.docs)
+        bf.update_feed(FEED, "https://x.io", items(ITEM_B), self.docs, frozenset({"1"}))
+        self.assertEqual(self.feed_ids(), ["2", "3"])
+
     def test_keeps_articles_that_left_the_source(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A), self.docs)
         bf.update_feed(FEED, "https://x.io", items(ITEM_C), self.docs)
@@ -315,6 +347,15 @@ class ConfigTest(unittest.TestCase):
             config(feed(slug="x/ki"))
         with self.assertRaisesRegex(ValueError, "x.*departments"):
             bf.feed_from_config({"slug": "x/ki", "name": "KI", "path": "x/ki"}, DEPARTMENTS)
+
+    def test_a_path_belongs_to_one_feed_per_source(self) -> None:
+        with self.assertRaisesRegex(ValueError, "'w/ki' is taken by 'w/ki'"):
+            config(FEED, feed(slug="w/ki2"))
+        config(FEED, feed(slug="v/ki", source="https://other"))
+
+    def test_departments_without_feeds_are_unsplit(self) -> None:
+        self.assertEqual(config(FEED).unsplit(), ["v"])
+        self.assertEqual(config(FEED, TECH).unsplit(), [])
 
     def test_groups_by_department_in_department_order(self) -> None:
         groups = config(TECH, FEED, OTHER).by_department()
@@ -370,6 +411,9 @@ class FeedListTest(unittest.TestCase):
         self.assertEqual(bf.update_feed_list(self.path, config(FEED, OTHER), later), TODAY)
         self.assertEqual(bf.update_feed_list(self.path, config(OTHER, FEED), later), TODAY)
         self.assertEqual(bf.update_feed_list(self.path, config(FEED, TECH), later), later)
+        # Dropping V's only feed leaves V with its official feed: also a change.
+        latest = later + dt.timedelta(days=1)
+        self.assertEqual(bf.update_feed_list(self.path, config(FEED), latest), latest)
 
     def test_german_date(self) -> None:
         self.assertEqual(bf.german_date(dt.date(2027, 1, 7)), "7. Jänner 2027")
@@ -403,6 +447,16 @@ class PagesTest(unittest.TestCase):
         # The selection is cut from the full OPML file, so the page must point to it.
         self.assertIn(f'id="selection-download" data-opml="{bf.OPML_FILE}"', self.index)
 
+    def test_index_offers_official_feeds_of_unsplit_departments(self) -> None:
+        index = bf.render_index(config(FEED, OTHER), bf.INDEX_TEMPLATE.read_text("utf-8"), TODAY)
+        self.assertIn('<li><a href="#v">V</a></li>', self.index)
+        self.assertIn('<li><a href="#weitere">Weitere Ressorts</a></li>', index)
+        self.assertIn('<section class="department" id="weitere">', index)
+        self.assertIn('class="pick" value="https://www.derstandard.at/rss/v"', index)
+        self.assertIn('<a href="https://www.derstandard.at/v">V</a>', index)
+        self.assertIn(f'<a href="{bf.NEWSROOM}">', index)
+        self.assertNotIn('id="weitere"', self.index)  # every department has feeds
+
     def test_index_jumps_to_departments_and_dates_the_list(self) -> None:
         self.assertIn('<li><a href="#w">W</a></li>\n    <li><a href="#v">V</a></li>', self.index)
         self.assertIn('<section class="department" id="w">', self.index)
@@ -432,6 +486,13 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(tech.get("type"), "rss")
         self.assertEqual(tech.get("xmlUrl"), "https://x.io/v/tech.xml")
         self.assertEqual(tech.get("htmlUrl"), "https://e.org/?a=1&b=2")
+
+    def test_opml_lists_official_feeds_of_unsplit_departments(self) -> None:
+        folders = ET.fromstring(bf.render_opml(config(FEED))).findall("body/outline")
+        self.assertEqual(folders[-1].get("text"), "derStandard (offizielle Feeds)")
+        official = folders[-1].find("outline")
+        self.assertEqual(official.get("text"), "derStandard V")
+        self.assertEqual(official.get("xmlUrl"), "https://www.derstandard.at/rss/v")
 
     def test_pages_are_only_rewritten_when_config_changes(self) -> None:
         docs = Path(self.enterContext(tempfile.TemporaryDirectory()))

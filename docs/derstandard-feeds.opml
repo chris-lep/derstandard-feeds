@@ -61,7 +61,6 @@
       <outline type="rss" text="Sonstiges · derStandard Kultur (inoffiziell)" title="Sonstiges · derStandard Kultur (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" htmlUrl="https://www.derstandard.at/kultur" language="de-AT" />
     </outline>
     <outline text="derStandard Wissenschaft" title="derStandard Wissenschaft">
-      <outline type="rss" text="Archäologie · derStandard Wissenschaft (inoffiziell)" title="Archäologie · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit/archaeologie" language="de-AT" />
       <outline type="rss" text="Blogs · derStandard Wissenschaft (inoffiziell)" title="Blogs · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" htmlUrl="https://www.derstandard.at/wissenschaft/wissensblogs" language="de-AT" />
       <outline type="rss" text="Forschung Spezial · derStandard Wissenschaft (inoffiziell)" title="Forschung Spezial · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" htmlUrl="https://www.derstandard.at/wissenschaft/forschungspezial" language="de-AT" />
       <outline type="rss" text="Klima · derStandard Wissenschaft (inoffiziell)" title="Klima · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" htmlUrl="https://www.derstandard.at/wissenschaft/klima" language="de-AT" />
@@ -72,7 +71,8 @@
       <outline type="rss" text="Technik · derStandard Wissenschaft (inoffiziell)" title="Technik · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml" htmlUrl="https://www.derstandard.at/wissenschaft/technik" language="de-AT" />
       <outline type="rss" text="Welt · derStandard Wissenschaft (inoffiziell)" title="Welt · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/welt.xml" htmlUrl="https://www.derstandard.at/wissenschaft/welt" language="de-AT" />
       <outline type="rss" text="Weltraum · derStandard Wissenschaft (inoffiziell)" title="Weltraum · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" htmlUrl="https://www.derstandard.at/wissenschaft/weltraum" language="de-AT" />
-      <outline type="rss" text="Zeit · derStandard Wissenschaft (inoffiziell)" title="Zeit · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit" language="de-AT" />
+      <outline type="rss" text="Zeit › Archäologie · derStandard Wissenschaft (inoffiziell)" title="Zeit › Archäologie · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit/archaeologie" language="de-AT" />
+      <outline type="rss" text="Zeit › Sonstiges · derStandard Wissenschaft (inoffiziell)" title="Zeit › Sonstiges · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" htmlUrl="https://www.derstandard.at/wissenschaft/zeit" language="de-AT" />
       <outline type="rss" text="Sonstiges · derStandard Wissenschaft (inoffiziell)" title="Sonstiges · derStandard Wissenschaft (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" htmlUrl="https://www.derstandard.at/wissenschaft" language="de-AT" />
     </outline>
     <outline text="derStandard Gesundheit" title="derStandard Gesundheit">
@@ -125,6 +125,12 @@
       <outline type="rss" text="Blogs · derStandard Recht (inoffiziell)" title="Blogs · derStandard Recht (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/recht/blogs.xml" htmlUrl="https://www.derstandard.at/recht" language="de-AT" />
       <outline type="rss" text="Wirtschaftsrecht · derStandard Recht (inoffiziell)" title="Wirtschaftsrecht · derStandard Recht (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/recht/wirtschaftsrecht.xml" htmlUrl="https://www.derstandard.at/recht/wirtschaftrecht" language="de-AT" />
       <outline type="rss" text="Sonstiges · derStandard Recht (inoffiziell)" title="Sonstiges · derStandard Recht (inoffiziell)" xmlUrl="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" htmlUrl="https://www.derstandard.at/recht" language="de-AT" />
+    </outline>
+    <outline text="derStandard (offizielle Feeds)" title="derStandard (offizielle Feeds)">
+      <outline type="rss" text="derStandard Wirtschaft" title="derStandard Wirtschaft" xmlUrl="https://www.derstandard.at/rss/wirtschaft" htmlUrl="https://www.derstandard.at/wirtschaft" language="de-AT" />
+      <outline type="rss" text="derStandard Karriere" title="derStandard Karriere" xmlUrl="https://www.derstandard.at/rss/karriere" htmlUrl="https://www.derstandard.at/karriere" language="de-AT" />
+      <outline type="rss" text="derStandard Podcast" title="derStandard Podcast" xmlUrl="https://www.derstandard.at/rss/podcast" htmlUrl="https://www.derstandard.at/podcast" language="de-AT" />
+      <outline type="rss" text="derStandard Live" title="derStandard Live" xmlUrl="https://www.derstandard.at/rss/live" htmlUrl="https://www.derstandard.at/live" language="de-AT" />
     </outline>
   </body>
 </opml>
