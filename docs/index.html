@@ -35,6 +35,7 @@
     }
   }
   * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   body {
     margin: 0;
     background: var(--bg);
@@ -88,6 +89,41 @@
     min-width: 6.5rem;
   }
   button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+  .department-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    margin: 2.5rem 0 0.5rem;
+  }
+  .department-head h2 { margin: 0; }
+  label.all { font-size: 0.9rem; color: var(--muted); cursor: pointer; }
+  input[type="checkbox"] {
+    width: 1.05rem;
+    height: 1.05rem;
+    margin: 0 0.5rem 0 0;
+    vertical-align: -0.15rem;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  label.all input { margin-right: 0.35rem; }
+  .selection {
+    position: sticky;
+    bottom: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1rem;
+    background: var(--bg);
+    border: 1px solid var(--accent);
+    border-radius: 0.4rem;
+    box-shadow: 0 0.25rem 1.25rem rgb(0 0 0 / 0.15);
+  }
+  .selection .count { font-weight: 600; margin-right: auto; }
   footer { margin-top: 3rem; font-size: 0.9rem; }
 </style>
 </head>
@@ -100,59 +136,72 @@
 
   <h2>Abonnieren</h2>
   <p>Feed-Adresse kopieren und im Feedreader (etwa Feedly, Inoreader, NetNewsWire oder
-    Thunderbird) als neues Abo einfügen. Oder alle Feeds auf einmal importieren:</p>
+    Thunderbird) als neues Abo einfügen. Mehrere Feeds auf einmal gehen mit einer
+    OPML-Datei, die fast jeder Feedreader importieren kann:</p>
   <p><a class="opml" href="derstandard-feeds.opml" download>Alle Feeds als OPML-Datei</a></p>
+  <p data-js hidden>Oder unten nur die gewünschten Feeds ankreuzen und die Auswahl
+    herunterladen.</p>
 
-  <h2>Wissenschaft</h2>
+  <section class="department">
+  <div class="department-head">
+    <h2>Wissenschaft</h2>
+    <label class="all" data-js hidden><input type="checkbox" class="pick-all"> alle auswählen</label>
+  </div>
   <ul class="feeds">
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/zeit/archaeologie">Archäologie</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" aria-label="Archäologie auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/zeit/archaeologie">Archäologie</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>archaeologie.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/klima">Klima</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" aria-label="Klima auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/klima">Klima</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>klima.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz">Künstliche Intelligenz</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" aria-label="Künstliche Intelligenz auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz">Künstliche Intelligenz</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>kuenstliche-intelligenz.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/mensch">Mensch</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml" aria-label="Mensch auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/mensch">Mensch</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>mensch.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/natur">Natur</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" aria-label="Natur auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/natur">Natur</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>natur.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/technik">Technik</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml" aria-label="Technik auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/technik">Technik</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>technik.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/weltraum">Weltraum</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" aria-label="Weltraum auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/weltraum">Weltraum</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>weltraum.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft/zeit">Zeit</a></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" aria-label="Zeit auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft/zeit">Zeit</a></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>zeit.xml</span></a></code>
     </li>
     <li>
-      <span class="name"><a href="https://www.derstandard.at/wissenschaft">Sonstiges</a> <small>alles, was in keinem anderen Wissenschaft-Feed landet</small></span>
+      <span class="name"><input type="checkbox" class="pick" value="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" aria-label="Sonstiges auswählen" data-js hidden><a href="https://www.derstandard.at/wissenschaft">Sonstiges</a> <small>alles, was in keinem anderen Wissenschaft-Feed landet</small></span>
       <button type="button" data-copy="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" hidden>Kopieren</button>
       <code><a href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml">https://<span>chris-lep.github.io</span>/<wbr><span>derstandard-feeds</span>/<wbr><span>wissenschaft</span>/<wbr><span>sonstiges.xml</span></a></code>
     </li>
   </ul>
   <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des <a href="https://www.derstandard.at/rss/wissenschaft">offiziellen Wissenschaft-Feeds</a>.</p>
+  </section>
 
+  <div class="selection" id="selection" hidden>
+    <span class="count" id="selection-count"></span>
+    <button type="button" id="selection-clear">Aufheben</button>
+    <button type="button" class="primary" id="selection-download" data-opml="derstandard-feeds.opml">Als OPML herunterladen</button>
+  </div>
   <footer>
     <p>Die Feeds werden zweimal täglich aktualisiert, um 6:07 und 18:07 Uhr.
       Titel, Teaser und Bilder stammen aus dem öffentlichen RSS-Feed von derStandard
@@ -179,6 +228,75 @@
       });
     }
   }
+
+  // Selecting feeds for an OPML file. Without JavaScript the checkboxes stay
+  // hidden and the link to the file with all feeds remains. (No dollar signs in
+  // this file: it is a Python string.Template.)
+  const picks = [...document.querySelectorAll("input.pick")];
+  const pickAlls = [...document.querySelectorAll("input.pick-all")];
+  const bar = document.getElementById("selection");
+  const count = document.getElementById("selection-count");
+  const download = document.getElementById("selection-download");
+  const picksOf = (element) => [...element.closest("section").querySelectorAll("input.pick")];
+
+  function updateSelection() {
+    for (const all of pickAlls) {
+      const checked = picksOf(all).filter((pick) => pick.checked).length;
+      all.checked = checked === picksOf(all).length;
+      all.indeterminate = checked > 0 && !all.checked;
+    }
+    const checked = picks.filter((pick) => pick.checked).length;
+    bar.hidden = checked === 0;
+    count.textContent = (checked === 1 ? "1 Feed" : checked + " Feeds") + " ausgewählt";
+  }
+
+  // The file with all feeds, minus the feeds that aren't ticked and empty folders.
+  async function selectedOpml() {
+    const wanted = new Set(picks.filter((pick) => pick.checked).map((pick) => pick.value));
+    const response = await fetch(download.dataset.opml);
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const opml = new DOMParser().parseFromString(await response.text(), "application/xml");
+    const drop = (node) => {
+      const before = node.previousSibling;
+      if (before && before.nodeType === Node.TEXT_NODE && !before.textContent.trim()) before.remove();
+      node.remove();
+    };
+    for (const feed of opml.querySelectorAll("outline[type=rss]")) {
+      if (!wanted.has(feed.getAttribute("xmlUrl"))) drop(feed);
+    }
+    for (const folder of opml.querySelectorAll("body > outline:not([type])")) {
+      if (!folder.querySelector("outline")) drop(folder);
+    }
+    const xml = new XMLSerializer().serializeToString(opml.documentElement);
+    return '<?xml version="1.0" encoding="utf-8"?>\n' + xml + "\n";
+  }
+
+  download.addEventListener("click", async () => {
+    try {
+      const blob = new Blob([await selectedOpml()], { type: "text/x-opml" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = download.dataset.opml.replace(/\.opml/, "-auswahl.opml");
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+    } catch {
+      count.textContent = "Download fehlgeschlagen. Bitte die Datei mit allen Feeds nehmen.";
+    }
+  });
+
+  for (const element of document.querySelectorAll("[data-js]")) element.hidden = false;
+  for (const pick of picks) pick.addEventListener("change", updateSelection);
+  for (const all of pickAlls) {
+    all.addEventListener("change", () => {
+      for (const pick of picksOf(all)) pick.checked = all.checked;
+      updateSelection();
+    });
+  }
+  document.getElementById("selection-clear").addEventListener("click", () => {
+    for (const pick of picks) pick.checked = false;
+    updateSelection();
+  });
+  updateSelection(); // browsers may restore ticked boxes on reload
 </script>
 </body>
 </html>

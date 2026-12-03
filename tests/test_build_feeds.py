@@ -296,6 +296,14 @@ class PagesTest(unittest.TestCase):
                 self.assertIn(f'type="application/rss+xml" title="T" href="{url}"', self.index)
         self.assertIn(f'href="{bf.OPML_FILE}" download', self.index)
 
+    def test_index_has_a_checkbox_per_feed_and_department(self) -> None:
+        for slug in ("w/ki", "w/other", "v/tech"):
+            with self.subTest(slug=slug):
+                self.assertIn(f'class="pick" value="https://x.io/{slug}.xml"', self.index)
+        self.assertEqual(self.index.count('class="pick-all"'), 2)
+        # The selection is cut from the full OPML file, so the page must point to it.
+        self.assertIn(f'id="selection-download" data-opml="{bf.OPML_FILE}"', self.index)
+
     def test_index_groups_and_explains_catch_all(self) -> None:
         self.assertLess(self.index.index("<h2>W</h2>"), self.index.index("<h2>V</h2>"))
         self.assertEqual(self.index.count("in keinem anderen W-Feed"), 1)

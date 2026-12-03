@@ -379,7 +379,10 @@ def render_index_row(feed: Feed, config: Config) -> str:
     )
     return (
         "    <li>\n"
-        f'      <span class="name"><a href="{esc(feed.link)}">{esc(feed.name)}</a>{hint}</span>\n'
+        '      <span class="name">'
+        f'<input type="checkbox" class="pick" value="{url}" '
+        f'aria-label="{esc(feed.name)} auswählen" data-js hidden>'
+        f'<a href="{esc(feed.link)}">{esc(feed.name)}</a>{hint}</span>\n'
         f'      <button type="button" data-copy="{url}" hidden>Kopieren</button>\n'
         f'      <code><a href="{url}">{shown}</a></code>\n'
         "    </li>"
@@ -387,7 +390,8 @@ def render_index_row(feed: Feed, config: Config) -> str:
 
 
 def render_index(config: Config, template: str) -> str:
-    """The landing page: every feed with its URL, a copy button and the OPML link."""
+    """The landing page: every feed with its URL, a copy button and a checkbox for the
+    OPML selection, grouped by department."""
     esc = html.escape
     alternates = "\n".join(
         f'<link rel="alternate" type="application/rss+xml" title="{esc(feed.title)}" '
@@ -405,7 +409,16 @@ def render_index(config: Config, template: str) -> str:
             if feed.other
         )
         items = "\n".join(rows)
-        sections.append(f'\n  <h2>{name}</h2>\n  <ul class="feeds">\n{items}\n  </ul>{complete}\n')
+        sections.append(
+            '\n  <section class="department">\n'
+            '  <div class="department-head">\n'
+            f"    <h2>{name}</h2>\n"
+            '    <label class="all" data-js hidden>'
+            '<input type="checkbox" class="pick-all"> alle auswählen</label>\n'
+            "  </div>\n"
+            f'  <ul class="feeds">\n{items}\n  </ul>{complete}\n'
+            "  </section>\n"
+        )
     return string.Template(template).substitute(
         alternates=alternates,
         departments="".join(sections),
