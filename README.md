@@ -27,18 +27,23 @@ Every article page names its section path in a meta tag:
 2. requests each article page once to read its section path, and remembers it in
    [`state/sections.json`](state/sections.json),
 3. copies the items of each feed's sections (and the sections below them)
-   unchanged into `docs/<slug>.xml`, keeping the newest 50; each department's
+   unchanged into `docs/<slug>.xml`, keeping the newest 50. Each article goes
+   to one feed only: the one with the most specific path, so Archäologie
+   (`wissenschaft/zeit/archaeologie`) is not also in Zeit. Each department's
    catch-all feed (`other = true`) gets every article its other feeds don't
-   cover,
+   take. Live blogs and forums (`/jetzt/livebericht/...`) go to no feed: their
+   title changes with every update. The landing page points to the official
+   Live feed instead,
 4. writes the landing page `docs/index.html` (from
    [`templates/index.html`](templates/index.html)) and the OPML file
    `docs/derstandard-feeds.opml`. They change only when `feeds.toml` or the
    template does. The page shows the day the list of feeds last changed, kept in
    [`state/feed-list.json`](state/feed-list.json).
 
-Not every department is covered: Wirtschaft and Karriere articles hardly ever name
-a section below the department, and Newsroom, Live, Video and Podcast have no
-sections worth splitting.
+Not every department is split: Wirtschaft and Karriere articles hardly ever name
+a section below the department, and Podcast and Live have no sections worth
+splitting. The landing page and the OPML file list their official feeds instead.
+Newsroom (all departments) is only linked, and Video's official feed returns 404.
 
 GitHub Pages serves `docs/`. Only new articles are requested, one per second,
 with a user agent that identifies this project. The workflow commits only when
@@ -54,8 +59,8 @@ Add a `[[feed]]` block with `slug`, `name` and `path` to
 `[departments]`. `state/sections.json` lists the section path of every recent
 article, and each run logs the paths that ended up in the catch-all feeds, so
 sections that deserve a feed of their own show up in the workflow log. From then
-on, articles of that section go to the new feed instead of the catch-all feed
-(articles already in the catch-all feed stay there). The new feed starts with
+on, articles of that section go to the new feed instead of the catch-all feed,
+which also drops those it already has. The new feed starts with
 the matching articles still in the official feed, which covers the last few
 days. The landing page and the OPML file pick up the new feed on the next run.
 

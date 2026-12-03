@@ -39,6 +39,7 @@ log = logging.getLogger("build_feeds")
 
 REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
 SITE = "https://www.derstandard.at"
+NEWSROOM = f"{SITE}/rss"  # derStandard's feed of all departments
 USER_AGENT = f"derstandard-feeds/1.0 (+{REPO_URL})"
 TIMEOUT_SECONDS = 30
 RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
@@ -48,6 +49,9 @@ MAX_LOOKUP_ATTEMPTS = 3  # runs in which an article's section may fail before we
 FORGET_AFTER_DAYS = 30  # forget articles that left all source feeds this long ago
 MAX_ITEMS = 50  # per feed
 
+UNSPLIT_ANCHOR = "weitere"  # landing page section of the departments without feeds
+UNSPLIT_HEADING = "Weitere Ressorts"
+LIVE = "live"  # department of the live blogs and forums, which no feed here takes
 INDEX_TEMPLATE = Path(__file__).resolve().parent / "templates" / "index.html"
 OPML_FILE = "derstandard-feeds.opml"  # below docs/; also the name of the downloaded file
 
@@ -110,9 +114,10 @@ class Paths:
 class Feed:
     """One output feed. Set exactly one of `paths` or `other`.
 
-    A section feed takes the articles in any of its section `paths` or below.
+    A section feed takes the articles in any of its section `paths` or below,
+    unless a feed with a longer matching path takes them (see `owner`).
     `other = True` makes a catch-all feed: every article of its source that no
-    section feed with the same source covers.
+    section feed with the same source takes.
     """
 
     slug: str
@@ -138,11 +143,32 @@ class Feed:
     def department(self) -> str:
         return self.slug.split("/", 1)[0]
 
-    def covers(self, section_path: str | None) -> bool:
-        """True if the article with this section path belongs in this section feed."""
-        return section_path is not None and any(
-            section_path == path or section_path.startswith(path + "/") for path in self.paths
+    def match(self, section_path: str | None) -> int:
+        """Length of the longest of this feed's paths that contains `section_path`
+        (the path itself or one above it), 0 if none does."""
+        if section_path is None:
+            return 0
+        return max(
+            (
+                len(path)
+                for path in self.paths
+                if section_path == path or section_path.startswith(path + "/")
+            ),
+            default=0,
         )
+
+
+def owner(feeds: list[Feed], source: str, section_path: str | None) -> Feed | None:
+    """The section feed of `source` that takes an article: the one with the most
+    specific matching path, so "wissenschaft/zeit/archaeologie" goes to Archäologie
+    and not also to Zeit. None if no section feed matches."""
+    best, best_length = None, 0
+    for feed in feeds:
+        if feed.source == source and not feed.other:
+            length = feed.match(section_path)
+            if length > best_length:
+                best, best_length = feed, length
+    return best
 
 
 @dataclass(frozen=True)
@@ -158,9 +184,15 @@ class Config:
     feeds: list[Feed]
 
     def __post_init__(self) -> None:
+        seen: dict[tuple[str, str], str] = {}  # (source, path) -> slug
         for feed in self.feeds:
             if feed.department not in self.departments:
                 raise ValueError(f"feed {feed.slug!r}: add {feed.department!r} to [departments]")
+            for path in feed.paths:
+                if (feed.source, path) in seen:
+                    other = seen[feed.source, path]
+                    raise ValueError(f"feed {feed.slug!r}: path {path!r} is taken by {other!r}")
+                seen[feed.source, path] = feed.slug
 
     def by_department(self) -> dict[str, list[Feed]]:
         """Feeds grouped by department, departments in config order, then feeds."""
@@ -168,6 +200,12 @@ class Config:
         for feed in self.feeds:
             groups[feed.department].append(feed)
         return {key: feeds for key, feeds in groups.items() if feeds}
+
+    def unsplit(self) -> list[str]:
+        """Departments without feeds of their own: the page and the OPML file offer
+        their official feed instead."""
+        split = {feed.department for feed in self.feeds}
+        return [key for key in self.departments if key not in split]
 
 
 FEED_KEYS = {"slug", "name", "path", "other", "link"}
@@ -261,6 +299,8 @@ def parse_items(xml: bytes) -> list[ET.Element]:
 
 
 def article_id(item: ET.Element) -> str | None:
+    """The story ID, or None for live blogs and forums (/jetzt/livebericht/...),
+    whose title changes with every update: they go to no feed."""
     match = STORY_ID.search(item.findtext("link") or "")
     return match.group(1) if match else None
 
@@ -392,8 +432,11 @@ def select_items(
     """The items of `source` that belong in `feed`."""
     entries = [(item, state.get(article_id(item) or "")) for item in source]
     if not feed.other:
-        return [item for item, entry in entries if entry and feed.covers(entry.get("path"))]
-    siblings = [f for f in feeds if f.source == feed.source and not f.other]
+        return [
+            item
+            for item, entry in entries
+            if entry and owner(feeds, feed.source, entry.get("path")) is feed
+        ]
     return [
         item
         for item, entry in entries
@@ -401,8 +444,20 @@ def select_items(
         # Wait for pending lookups; articles whose section is still unknown
         # after MAX_LOOKUP_ATTEMPTS land here rather than nowhere.
         and ("path" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS)
-        and not any(f.covers(entry.get("path")) for f in siblings)
+        and owner(feeds, feed.source, entry.get("path")) is None
     ]
+
+
+def taken_elsewhere(feed: Feed, feeds: list[Feed], state: State) -> frozenset[str]:
+    """The articles with a known section path that another feed takes now, e.g.
+    after a feed for a more specific section was added. They leave `feed` too, not
+    only the articles still in the source."""
+    mine = None if feed.other else feed
+    return frozenset(
+        aid
+        for aid, entry in state.items()
+        if "path" in entry and owner(feeds, feed.source, entry["path"]) is not mine
+    )
 
 
 def log_uncovered(feed: Feed, matching: list[ET.Element], state: State) -> None:
@@ -424,15 +479,22 @@ def last_build(xml: bytes) -> dt.datetime | None:
         return None
 
 
-def update_feed(feed: Feed, site_url: str, matching: list[ET.Element], docs: Path) -> bool:
+def update_feed(
+    feed: Feed,
+    site_url: str,
+    matching: list[ET.Element],
+    docs: Path,
+    drop: frozenset[str] = frozenset(),
+) -> bool:
     """Merge `matching` into docs/<slug>.xml if that changes it. Returns True if written.
 
-    Changes to the feed's settings (title, description, ...) count as changes,
-    a different lastBuildDate alone does not.
+    Articles in `drop` are removed from the old items. Changes to the feed's
+    settings (title, description, ...) count as changes, a different
+    lastBuildDate alone does not.
     """
     path = docs / f"{feed.slug}.xml"
     old_xml = path.read_bytes() if path.exists() else b""
-    old = parse_items(old_xml) if old_xml else []
+    old = [item for item in parse_items(old_xml) if article_id(item) not in drop] if old_xml else []
     new = merge_items(old, matching, feed.max_items)
     built = last_build(old_xml) if old_xml else None
     changed = built is None or render_feed(feed, site_url, new, built) != old_xml
@@ -456,27 +518,45 @@ def feed_url(site_url: str, feed: Feed) -> str:
     return f"{site_url}/{feed.slug}.xml"
 
 
-def render_index_row(feed: Feed, config: Config) -> str:
+def render_row(name: str, link: str, url: str, hint: str = "") -> str:
+    """One feed on the landing page: name, copy button, URL and checkbox. Escapes."""
     esc = html.escape
-    url = esc(feed_url(config.site_url, feed))
+    url = esc(url)
     # Long URLs may wrap after a slash only, not at the hyphens inside a segment.
     scheme, rest = url.split("://", 1)
     shown = f"{scheme}://" + "/<wbr>".join(f"<span>{part}</span>" for part in rest.split("/"))
-    department = esc(config.departments[feed.department].name)
-    hint = (
-        f" <small>alles, was in keinem anderen {department}-Feed landet</small>"
-        if feed.other
-        else ""
-    )
+    hint = f" <small>{esc(hint)}</small>" if hint else ""
     return (
         "    <li>\n"
         '      <span class="name">'
         f'<input type="checkbox" class="pick" value="{url}" '
-        f'aria-label="{esc(feed.name)} auswählen" data-js hidden>'
-        f'<a href="{esc(feed.link)}">{esc(feed.name)}</a>{hint}</span>\n'
+        f'aria-label="{esc(name)} auswählen" data-js hidden>'
+        f'<a href="{esc(link)}">{esc(name)}</a>{hint}</span>\n'
         f'      <button type="button" data-copy="{url}" hidden>Kopieren</button>\n'
         f'      <code><a href="{url}">{shown}</a></code>\n'
         "    </li>"
+    )
+
+
+def render_feed_row(feed: Feed, config: Config) -> str:
+    department = config.departments[feed.department].name
+    hint = f"alles, was in keinem anderen {department}-Feed landet" if feed.other else ""
+    return render_row(feed.name, feed.link, feed_url(config.site_url, feed), hint)
+
+
+def render_section(anchor: str, heading: str, rows: list[str], before: str, after: str) -> str:
+    """A list of feeds with a heading and an "alle auswählen" box. `before` and
+    `after` are HTML."""
+    items = "\n".join(rows)
+    return (
+        f'\n  <section class="department" id="{anchor}">\n'
+        '  <div class="department-head">\n'
+        f"    <h2>{html.escape(heading)}</h2>\n"
+        '    <label class="all" data-js hidden>'
+        '<input type="checkbox" class="pick-all"> alle auswählen</label>\n'
+        f"  </div>{before}\n"
+        f'  <ul class="feeds">\n{items}\n  </ul>{after}\n'
+        "  </section>\n"
     )
 
 
@@ -489,35 +569,46 @@ def render_index(config: Config, template: str, list_changed: dt.date) -> str:
     OPML selection, grouped by department."""
     esc = html.escape
     groups = config.by_department()
-    jump = "\n".join(
-        f'    <li><a href="#{key}">{esc(config.departments[key].name)}</a></li>' for key in groups
-    )
+    unsplit = config.unsplit()
+    anchors = [(key, config.departments[key].name) for key in groups]
+    if unsplit:
+        anchors.append((UNSPLIT_ANCHOR, UNSPLIT_HEADING))
+    jump = "\n".join(f'    <li><a href="#{key}">{esc(name)}</a></li>' for key, name in anchors)
     alternates = "\n".join(
         f'<link rel="alternate" type="application/rss+xml" title="{esc(feed.title)}" '
         f'href="{esc(feed_url(config.site_url, feed))}">'
         for feed in config.feeds
     )
     sections = []
+    # Live blogs and forums have no story ID and go to no feed (see article_id).
+    if LIVE in unsplit:
+        live = f'<a href="#{UNSPLIT_ANCHOR}">Live-Feed</a>'
+    else:
+        live = f'<a href="{SITE}/rss/{LIVE}">Live-Feed</a> von derStandard'
     for key, feeds in groups.items():
-        rows = [render_index_row(feed, config) for feed in feeds]
-        name = esc(config.departments[key].name)
+        rows = [render_feed_row(feed, config) for feed in feeds]
+        name = config.departments[key].name
         complete = "".join(
             f'\n  <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des '
-            f'<a href="{esc(feed.source)}">offiziellen {name}-Feeds</a>.</p>'
+            f'<a href="{esc(feed.source)}">offiziellen {esc(name)}-Feeds</a>, außer '
+            f"Liveberichten und Foren; die gibt es im {live}.</p>"
             for feed in feeds
             if feed.other
         )
-        items = "\n".join(rows)
-        sections.append(
-            f'\n  <section class="department" id="{key}">\n'
-            '  <div class="department-head">\n'
-            f"    <h2>{name}</h2>\n"
-            '    <label class="all" data-js hidden>'
-            '<input type="checkbox" class="pick-all"> alle auswählen</label>\n'
-            "  </div>\n"
-            f'  <ul class="feeds">\n{items}\n  </ul>{complete}\n'
-            "  </section>\n"
+        sections.append(render_section(key, name, rows, "", complete))
+    if unsplit:
+        departments = [(key, config.departments[key]) for key in unsplit]
+        rows = [render_row(d.name, f"{SITE}/{key}", d.source) for key, d in departments]
+        before = (
+            '\n  <p class="muted">Diese Ressorts sind hier nicht in Rubriken aufgeteilt. '
+            "Hier stehen die offiziellen Feeds von derStandard.</p>"
         )
+        after = (
+            '\n  <p class="muted">Einen Feed mit allen Artikeln aller Ressorts bietet '
+            f'derStandard unter <a href="{NEWSROOM}">{NEWSROOM.split("://")[1]}</a> an. Er '
+            "fehlt in der OPML-Datei, weil er alle anderen Feeds wiederholt.</p>"
+        )
+        sections.append(render_section(UNSPLIT_ANCHOR, UNSPLIT_HEADING, rows, before, after))
     return string.Template(template).substitute(
         alternates=alternates,
         jump=jump,
@@ -529,7 +620,8 @@ def render_index(config: Config, template: str, list_changed: dt.date) -> str:
 
 
 def render_opml(config: Config) -> bytes:
-    """An OPML 2.0 subscription list with one folder per department."""
+    """An OPML 2.0 subscription list with one folder per department, and one with the
+    official feeds of the departments without feeds of their own."""
     opml = ET.Element("opml", version="2.0")
     head = ET.SubElement(opml, "head")
     ET.SubElement(head, "title").text = "derStandard-Rubrik-Feeds (inoffiziell)"
@@ -549,6 +641,21 @@ def render_opml(config: Config) -> bytes:
                 htmlUrl=feed.link,
                 language="de-AT",
             )
+    if unsplit := config.unsplit():
+        folder_name = "derStandard (offizielle Feeds)"
+        folder = ET.SubElement(body, "outline", text=folder_name, title=folder_name)
+        for key in unsplit:
+            name = f"derStandard {config.departments[key].name}"
+            ET.SubElement(
+                folder,
+                "outline",
+                type="rss",
+                text=name,
+                title=name,
+                xmlUrl=config.departments[key].source,
+                htmlUrl=f"{SITE}/{key}",
+                language="de-AT",
+            )
     ET.indent(opml, space="  ")
     return ET.tostring(opml, encoding="utf-8", xml_declaration=True) + b"\n"
 
@@ -564,17 +671,21 @@ def write_if_changed(path: Path, content: bytes) -> bool:
 
 
 def update_feed_list(path: Path, config: Config, today: dt.date) -> dt.date:
-    """Remember the slugs of all feeds and the day they last changed; return that day.
+    """Remember the slugs of all feeds, the departments offered with their official
+    feed, and the day either last changed; return that day.
 
     The landing page shows the day, so readers can tell when feeds were added or
     removed.
     """
-    slugs = sorted(feed.slug for feed in config.feeds)  # reordering is no change
+    lists = {  # sorted: reordering is no change
+        "feeds": sorted(feed.slug for feed in config.feeds),
+        "official": sorted(config.unsplit()),
+    }
     old = json.loads(path.read_text("utf-8")) if path.exists() else {}
-    if old.get("feeds") == slugs:
+    if all(old.get(key) == value for key, value in lists.items()):
         return dt.date.fromisoformat(old["changed"])
     path.parent.mkdir(parents=True, exist_ok=True)
-    text = json.dumps({"changed": today.isoformat(), "feeds": slugs}, indent=1)
+    text = json.dumps({"changed": today.isoformat(), **lists}, indent=1)
     path.write_text(text + "\n", "utf-8")
     log.info("%s: the list of feeds changed", path.name)
     return today
@@ -607,7 +718,8 @@ def run(paths: Paths, today: dt.date) -> None:
         matching = select_items(feed, feeds, sources[feed.source], state)
         if feed.other:
             log_uncovered(feed, matching, state)
-        update_feed(feed, config.site_url, matching, paths.docs)
+        drop = taken_elsewhere(feed, feeds, state)
+        update_feed(feed, config.site_url, matching, paths.docs, drop)
     list_changed = update_feed_list(paths.feed_list, config, today)
     update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"), list_changed)
 

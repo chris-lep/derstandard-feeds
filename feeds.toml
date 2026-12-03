@@ -6,8 +6,10 @@
 # derStandard RSS feed) is looked up once; its section path is read from the
 # article page, e.g. "wissenschaft/zeit/archaeologie".
 #   path = "<path>"   takes the articles in that section and in all sections
-#                     below it ("wissenschaft/zeit" includes Archäologie).
-#                     A list of paths takes all of them.
+#                     below it, except those of a feed with a more specific
+#                     path: "wissenschaft/zeit" takes Zeit without Archäologie,
+#                     which has a feed of its own. A list of paths takes all of
+#                     them.
 #   other = true      takes every article of the department's source that no
 #                     other feed of the department covers (sections without a
 #                     feed, articles in the department only, articles of other
@@ -20,14 +22,16 @@
 # state/sections.json lists the section path of every recent article, and each
 # run logs the paths that ended up in the catch-all feeds.
 #
-# Not covered: Newsroom (all departments), Live, Video and Podcast, and
-# Wirtschaft and Karriere, whose articles hardly name a section below the
-# department.
+# Departments without feeds (Wirtschaft and Karriere, whose articles hardly name
+# a section below the department, Podcast and Live) are listed on the landing
+# page and in the OPML file with their official feed. Not listed: Newsroom (all
+# departments; the page links to it) and Video (its feed returns 404).
 
 site_url = "https://chris-lep.github.io/derstandard-feeds"
 
 # Display name (landing page heading, OPML folder) and official RSS feed of each
-# department, in the order of the landing page.
+# department, in the order of the landing page. Departments without feeds come
+# last on the page, under "Weitere Ressorts".
 [departments.international]
 name = "International"
 source = "https://www.derstandard.at/rss/international"
@@ -83,6 +87,22 @@ source = "https://www.derstandard.at/rss/diestandard"
 [departments.recht]
 name = "Recht"
 source = "https://www.derstandard.at/rss/recht"
+
+[departments.wirtschaft]
+name = "Wirtschaft"
+source = "https://www.derstandard.at/rss/wirtschaft"
+
+[departments.karriere]
+name = "Karriere"
+source = "https://www.derstandard.at/rss/karriere"
+
+[departments.podcast]
+name = "Podcast"
+source = "https://www.derstandard.at/rss/podcast"
+
+[departments.live]
+name = "Live"
+source = "https://www.derstandard.at/rss/live"
 
 # --- International -------------------------------------------------------------
 
@@ -306,11 +326,6 @@ other = true
 # --- Wissenschaft --------------------------------------------------------------
 
 [[feed]]
-slug = "wissenschaft/archaeologie"
-name = "Archäologie"
-path = "wissenschaft/zeit/archaeologie"
-
-[[feed]]
 slug = "wissenschaft/blogs"
 name = "Blogs"
 path = "wissenschaft/wissensblogs"
@@ -361,8 +376,13 @@ name = "Weltraum"
 path = "wissenschaft/weltraum"
 
 [[feed]]
+slug = "wissenschaft/archaeologie"
+name = "Zeit › Archäologie"
+path = "wissenschaft/zeit/archaeologie"
+
+[[feed]]
 slug = "wissenschaft/zeit"
-name = "Zeit"
+name = "Zeit › Sonstiges"
 path = "wissenschaft/zeit"
 
 [[feed]]
