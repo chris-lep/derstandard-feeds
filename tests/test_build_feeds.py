@@ -15,6 +15,7 @@ import build_feeds as bf
 
 TODAY = dt.date(2026, 11, 28)
 KI = "Künstliche Intelligenz"
+KI_PATH = "wissenschaft/kuenstlicheintelligenz"
 MEDIA_NS = "http://search.yahoo.com/mrss/"
 
 
@@ -38,8 +39,10 @@ def source_xml(*items: str) -> bytes:
     ).encode()
 
 
-def page(section_title: str) -> bytes:
-    return f"<html><head><title>{section_title}</title></head></html>".encode()
+def page(path: str | None, title: str = "A - Rubrik - derStandard.at › Ressort") -> bytes:
+    """An article page; `path` None leaves out the section path."""
+    meta = f'<meta name="cXenseParse:taxonomy" content="{path}" />' if path is not None else ""
+    return f"<html><head><title>{title}</title>{meta}</head></html>".encode()
 
 
 ITEM_A = item_xml(1, "A", "Fri, 27 Nov 2026 10:00:00 Z")
@@ -53,8 +56,7 @@ FEED = bf.Feed(
     description="D",
     link="https://example.org",
     source="https://www.derstandard.at/rss/wissenschaft",
-    section=KI,
-    max_items=50,
+    paths=("w/ki",),
 )
 
 
@@ -62,28 +64,35 @@ def items(*xml: str) -> list[ET.Element]:
     return bf.parse_items(source_xml(*xml))
 
 
-class ParseSectionTest(unittest.TestCase):
-    def test_section_and_ressort(self) -> None:
+class ParseArticleTest(unittest.TestCase):
+    def parse(self, path: str | None, title: str) -> tuple[str, str] | None:
+        return bf.parse_article(page(path, title).decode())
+
+    def test_path_and_section_name(self) -> None:
         title = "Gerüchte um KI - Künstliche Intelligenz - derStandard.at &#x203A; Wissenschaft"
-        self.assertEqual(bf.parse_section(page(title).decode()), (KI, "Wissenschaft"))
+        self.assertEqual(self.parse(KI_PATH, title), (KI_PATH, KI))
 
     def test_headline_containing_separator(self) -> None:
         title = "KI - Hype oder Wende? - Forschung Spezial - derStandard.at › Wissenschaft"
-        self.assertEqual(
-            bf.parse_section(page(title).decode()), ("Forschung Spezial", "Wissenschaft")
-        )
+        self.assertEqual(self.parse("w/f", title), ("w/f", "Forschung Spezial"))
 
     def test_hyphenated_section(self) -> None:
         title = "Neues Auto - E-Mobilität - derStandard.at › Wirtschaft"
-        self.assertEqual(bf.parse_section(page(title).decode()), ("E-Mobilität", "Wirtschaft"))
+        self.assertEqual(self.parse("w/e", title), ("w/e", "E-Mobilität"))
 
-    def test_article_without_section(self) -> None:
+    def test_department_only(self) -> None:
         title = "Kurzmeldung - derStandard.at › Wissenschaft"
-        self.assertEqual(bf.parse_section(page(title).decode()), ("", "Wissenschaft"))
+        self.assertEqual(self.parse("wissenschaft", title), ("wissenschaft", ""))
 
-    def test_not_an_article(self) -> None:
-        self.assertIsNone(bf.parse_section(page("derStandard.at").decode()))
-        self.assertIsNone(bf.parse_section("<html></html>"))
+    def test_path_is_normalised(self) -> None:
+        self.assertEqual(self.parse(" /Sport/Fussball/ ", "x"), ("sport/fussball", ""))
+
+    def test_no_section_path(self) -> None:
+        title = "A - Natur - derStandard.at › Wissenschaft"
+        self.assertIsNone(self.parse(None, title))
+        self.assertIsNone(self.parse("", title))
+        self.assertIsNone(self.parse("a b", title))
+        self.assertIsNone(bf.parse_article("<html></html>"))
 
 
 class ItemHelpersTest(unittest.TestCase):
@@ -124,13 +133,21 @@ class UpdateSectionsTest(unittest.TestCase):
         self.addCleanup(patcher.stop)
 
     def test_looks_up_only_new_articles(self) -> None:
-        state: bf.State = {"1": {"section": "Natur", "ressort": "Wissenschaft"}}
+        state: bf.State = {"1": {"path": "wissenschaft/natur", "section": "Natur"}}
         title = "B - Künstliche Intelligenz - derStandard.at › Wissenschaft"
-        with mock.patch.object(bf, "fetch", return_value=page(title)) as fetch:
+        with mock.patch.object(bf, "fetch", return_value=page(KI_PATH, title)) as fetch:
             bf.update_sections(state, items(ITEM_A, ITEM_B), TODAY)
         fetch.assert_called_once_with("https://www.derstandard.at/story/2/slug")
-        self.assertEqual(state["2"]["section"], KI)
+        self.assertEqual(state["2"], {"last_seen": "2026-11-28", "path": KI_PATH, "section": KI})
         self.assertEqual(state["1"]["last_seen"], "2026-11-28")
+
+    def test_entries_of_earlier_versions_are_looked_up_again(self) -> None:
+        state: bf.State = {"1": {"section": KI, "ressort": "Wissenschaft"}}
+        with mock.patch.object(
+            bf, "fetch", return_value=page(KI_PATH, "A - KI - derStandard.at › W")
+        ):
+            bf.update_sections(state, items(ITEM_A), TODAY)
+        self.assertEqual(state["1"], {"last_seen": "2026-11-28", "path": KI_PATH, "section": "KI"})
 
     def test_failed_lookup_is_retried_until_limit(self) -> None:
         state: bf.State = {}
@@ -142,11 +159,11 @@ class UpdateSectionsTest(unittest.TestCase):
             for _ in range(bf.MAX_LOOKUP_ATTEMPTS + 2):
                 bf.update_sections(state, items(ITEM_A), TODAY)
         self.assertEqual(fetch.call_count, bf.MAX_LOOKUP_ATTEMPTS)
-        self.assertNotIn("section", state["1"])
+        self.assertNotIn("path", state["1"])
 
     def test_all_lookups_failing_raises(self) -> None:
         with (
-            mock.patch.object(bf, "fetch", return_value=page("derStandard.at")),
+            mock.patch.object(bf, "fetch", return_value=page(None, "derStandard.at")),
             self.assertLogs(bf.log, "WARNING") as logs,
             self.assertRaises(bf.LookupFailedError),
         ):
@@ -163,13 +180,27 @@ def feed(**overrides: object) -> bf.Feed:
     return dataclasses.replace(FEED, **overrides)
 
 
-class FeedConfigTest(unittest.TestCase):
-    def test_needs_exactly_one_of_section_or_other(self) -> None:
+class FeedTest(unittest.TestCase):
+    def test_needs_exactly_one_of_paths_or_other(self) -> None:
         with self.assertRaises(ValueError):
-            feed(section=None)
+            feed(paths=())
         with self.assertRaises(ValueError):
             feed(other=True)
-        self.assertTrue(feed(section=None, other=True).other)
+        self.assertTrue(feed(paths=(), other=True).other)
+
+    def test_paths_must_be_section_paths(self) -> None:
+        for bad in ("", "w/", "/w", "W/ki", "w//ki", "w/k i"):
+            with self.subTest(path=bad), self.assertRaises(ValueError):
+                feed(paths=(bad,))
+
+    def test_covers_its_paths_and_everything_below(self) -> None:
+        zeit = feed(paths=("w/zeit", "w/blog-a"))
+        for path in ("w/zeit", "w/zeit/archaeologie", "w/zeit/a/b", "w/blog-a"):
+            with self.subTest(path=path):
+                self.assertTrue(zeit.covers(path))
+        for path in ("w", "w/zeitgeschichte", "x/zeit", "w/blog-b", None):
+            with self.subTest(path=path):
+                self.assertFalse(zeit.covers(path))
 
     def test_slug_must_be_url_safe(self) -> None:
         for bad in ("ki", "Klima/ki", "w/ki.xml", "/ki", "wissenschaft/", "a//b", "../x"):
@@ -182,12 +213,12 @@ class SelectItemsTest(unittest.TestCase):
     def setUp(self) -> None:
         self.source = items(ITEM_A, ITEM_B, ITEM_C, item_xml(4, "D", "Thu, 26 Nov 2026 09:00:00 Z"))
         self.state: bf.State = {
-            "1": {"section": KI},
-            "2": {"section": "Natur"},
+            "1": {"path": "w/ki/chatbots"},
+            "2": {"path": "w/natur"},
             "3": {"attempts": 1},  # lookup pending
             "4": {"attempts": bf.MAX_LOOKUP_ATTEMPTS},  # lookup given up
         }
-        self.other = feed(slug="w/other", section=None, other=True)
+        self.other = feed(slug="w/other", paths=(), other=True)
 
     def ids(self, selected: list[ET.Element]) -> list[str | None]:
         return [bf.article_id(i) for i in selected]
@@ -204,6 +235,14 @@ class SelectItemsTest(unittest.TestCase):
         web_ki = feed(slug="web/ki", source="https://www.derstandard.at/rss/web")
         selected = bf.select_items(self.other, [web_ki, self.other], self.source, self.state)
         self.assertEqual(self.ids(selected), ["1", "2", "4"])
+
+    def test_log_uncovered_counts_section_paths(self) -> None:
+        selected = bf.select_items(self.other, [FEED, self.other], self.source, self.state)
+        with self.assertLogs(bf.log, "INFO") as logs:
+            bf.log_uncovered(self.other, selected, self.state)
+        self.assertEqual(
+            logs.output, ["INFO:build_feeds:w/other: section paths: (unknown) (1), w/natur (1)"]
+        )
 
 
 class UpdateFeedTest(unittest.TestCase):
@@ -254,33 +293,93 @@ class UpdateFeedTest(unittest.TestCase):
         self.assertIn("<media:content", text)
 
 
+DEPARTMENTS = {
+    "w": bf.Department("W", "https://www.derstandard.at/rss/wissenschaft"),
+    "v": bf.Department("V", "https://www.derstandard.at/rss/v"),
+}
+
+
 def config(*feeds: bf.Feed) -> bf.Config:
-    return bf.Config(site_url="https://x.io", departments={"w": "W", "v": "V"}, feeds=list(feeds))
+    return bf.Config(site_url="https://x.io", departments=DEPARTMENTS, feeds=list(feeds))
 
 
-OTHER = feed(slug="w/other", name="Rest", section=None, other=True)
-TECH = feed(slug="v/tech", name="Technik & <Co>", section="Technik", link="https://e.org/?a=1&b=2")
+OTHER = feed(slug="w/other", name="Rest", paths=(), other=True)
+TECH = feed(
+    slug="v/tech", name="Technik & <Co>", paths=("v/technik",), link="https://e.org/?a=1&b=2"
+)
 
 
 class ConfigTest(unittest.TestCase):
     def test_department_must_be_listed(self) -> None:
         with self.assertRaisesRegex(ValueError, "x.*departments"):
             config(feed(slug="x/ki"))
+        with self.assertRaisesRegex(ValueError, "x.*departments"):
+            bf.feed_from_config({"slug": "x/ki", "name": "KI", "path": "x/ki"}, DEPARTMENTS)
 
-    def test_groups_by_department_in_config_order(self) -> None:
-        groups = config(FEED, TECH, OTHER).by_department()
+    def test_groups_by_department_in_department_order(self) -> None:
+        groups = config(TECH, FEED, OTHER).by_department()
         self.assertEqual(list(groups), ["w", "v"])
         self.assertEqual(groups["w"], [FEED, OTHER])
+        self.assertEqual(list(config(TECH).by_department()), ["v"])
+
+    def test_feed_settings_follow_from_department_and_name(self) -> None:
+        ki = bf.feed_from_config({"slug": "w/ki", "name": "KI", "path": "w/k-i"}, DEPARTMENTS)
+        self.assertEqual(ki.title, "KI · derStandard W (inoffiziell)")
+        self.assertEqual(ki.description, "Inoffizieller Feed der derStandard-Rubrik W › KI.")
+        self.assertEqual(ki.link, "https://www.derstandard.at/w/k-i")
+        self.assertEqual(ki.source, "https://www.derstandard.at/rss/wissenschaft")
+        self.assertEqual(ki.paths, ("w/k-i",))
+        self.assertEqual(ki.max_items, bf.MAX_ITEMS)
+
+    def test_catch_all_feed_settings(self) -> None:
+        rest = bf.feed_from_config({"slug": "w/rest", "name": "R", "other": True}, DEPARTMENTS)
+        self.assertTrue(rest.other)
+        self.assertEqual(rest.link, "https://www.derstandard.at/w")
+        self.assertIn("in keinem anderen W-Feed", rest.description)
+
+    def test_path_list_and_link(self) -> None:
+        entry = {"slug": "w/b", "name": "B", "path": ["w/a", "w/b"], "link": "https://e.org"}
+        blogs = bf.feed_from_config(entry, DEPARTMENTS)
+        self.assertEqual((blogs.paths, blogs.link), (("w/a", "w/b"), "https://e.org"))
+
+    def test_unknown_keys_are_rejected(self) -> None:
+        entry = {"slug": "w/ki", "name": "KI", "path": "w/ki", "section": "KI"}
+        with self.assertRaisesRegex(ValueError, "section"):
+            bf.feed_from_config(entry, DEPARTMENTS)
 
     def test_repository_config_is_valid(self) -> None:
         loaded = bf.load_config(Path(bf.__file__).with_name("feeds.toml"))
         self.assertTrue(loaded.feeds)
+        slugs = [f.slug for f in loaded.feeds]
+        self.assertEqual(len(slugs), len(set(slugs)))
+        for key, feeds in loaded.by_department().items():
+            with self.subTest(department=key):
+                self.assertEqual(sum(f.other for f in feeds), 1)
+                # A feed outside its department's section would get almost nothing.
+                for f in feeds:
+                    self.assertTrue(all(p.split("/")[0] == key for p in f.paths), f.slug)
+
+
+class FeedListTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.path = Path(self.enterContext(tempfile.TemporaryDirectory())) / "feed-list.json"
+
+    def test_date_changes_only_with_the_list(self) -> None:
+        later = TODAY + dt.timedelta(days=5)
+        self.assertEqual(bf.update_feed_list(self.path, config(FEED, OTHER), TODAY), TODAY)
+        self.assertEqual(bf.update_feed_list(self.path, config(FEED, OTHER), later), TODAY)
+        self.assertEqual(bf.update_feed_list(self.path, config(OTHER, FEED), later), TODAY)
+        self.assertEqual(bf.update_feed_list(self.path, config(FEED, TECH), later), later)
+
+    def test_german_date(self) -> None:
+        self.assertEqual(bf.german_date(dt.date(2027, 1, 7)), "7. Jänner 2027")
+        self.assertEqual(bf.german_date(dt.date(2026, 12, 3)), "3. Dezember 2026")
 
 
 class PagesTest(unittest.TestCase):
     def setUp(self) -> None:
         self.config = config(FEED, OTHER, TECH)
-        self.index = bf.render_index(self.config, bf.INDEX_TEMPLATE.read_text("utf-8"))
+        self.index = bf.render_index(self.config, bf.INDEX_TEMPLATE.read_text("utf-8"), TODAY)
 
     def test_index_lists_every_feed(self) -> None:
         for slug in ("w/ki", "w/other", "v/tech"):
@@ -303,6 +402,11 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(self.index.count('class="pick-all"'), 2)
         # The selection is cut from the full OPML file, so the page must point to it.
         self.assertIn(f'id="selection-download" data-opml="{bf.OPML_FILE}"', self.index)
+
+    def test_index_jumps_to_departments_and_dates_the_list(self) -> None:
+        self.assertIn('<li><a href="#w">W</a></li>\n    <li><a href="#v">V</a></li>', self.index)
+        self.assertIn('<section class="department" id="w">', self.index)
+        self.assertIn("zuletzt geändert am 28. November 2026.", self.index)
 
     def test_index_groups_and_explains_catch_all(self) -> None:
         self.assertLess(self.index.index("<h2>W</h2>"), self.index.index("<h2>V</h2>"))
@@ -332,11 +436,11 @@ class PagesTest(unittest.TestCase):
     def test_pages_are_only_rewritten_when_config_changes(self) -> None:
         docs = Path(self.enterContext(tempfile.TemporaryDirectory()))
         template = bf.INDEX_TEMPLATE.read_text("utf-8")
-        bf.update_pages(self.config, docs, template)
+        bf.update_pages(self.config, docs, template, TODAY)
         index = docs / "index.html"
         self.assertFalse(bf.write_if_changed(index, index.read_bytes()))
         with self.assertLogs(bf.log, "INFO") as logs:
-            bf.update_pages(config(FEED), docs, template)
+            bf.update_pages(config(FEED), docs, template, TODAY)
         self.assertEqual(len(logs.records), 2)
         self.assertNotIn("v/tech", index.read_text("utf-8"))
 
@@ -344,20 +448,18 @@ class PagesTest(unittest.TestCase):
 class RunTest(unittest.TestCase):
     def test_end_to_end(self) -> None:
         root = Path(self.enterContext(tempfile.TemporaryDirectory()))
-        common = 'title = "T"\ndescription = "D"\nlink = "https://e.org"\nsource = "https://src"\n'
         (root / "feeds.toml").write_text(
-            'site_url = "https://x.io"\n[departments]\nw = "W"\n'
-            f'[[feed]]\nslug = "w/ki"\nname = "KI"\n{common}section = "{KI}"\nmax_items = 50\n'
-            f'[[feed]]\nslug = "w/other"\nname = "O"\n{common}other = true\nmax_items = 50\n',
+            'site_url = "https://x.io"\n'
+            '[departments.w]\nname = "W"\nsource = "https://src"\n'
+            '[[feed]]\nslug = "w/ki"\nname = "KI"\npath = "w/ki"\n'
+            '[[feed]]\nslug = "w/other"\nname = "O"\nother = true\n',
             "utf-8",
         )
         pages = {
             "https://src": source_xml(ITEM_A, ITEM_B),
-            "https://www.derstandard.at/story/1/slug": page(
-                "A - Künstliche Intelligenz - derStandard.at › Wissenschaft"
-            ),
+            "https://www.derstandard.at/story/1/slug": page("w/ki/chatbots"),
             "https://www.derstandard.at/story/2/slug": page(
-                "B - Natur - derStandard.at › Wissenschaft"
+                "w/natur", "B - Natur - derStandard.at › W"
             ),
         }
         paths = bf.Paths.under(root)
@@ -370,8 +472,11 @@ class RunTest(unittest.TestCase):
             written = bf.parse_items((paths.docs / f"{slug}.xml").read_bytes())
             self.assertEqual([bf.article_id(i) for i in written], expected)
         self.assertEqual(bf.load_state(paths.state)["2"]["section"], "Natur")
-        self.assertIn("https://x.io/w/ki.xml", (paths.docs / "index.html").read_text("utf-8"))
+        index = (paths.docs / "index.html").read_text("utf-8")
+        self.assertIn("https://x.io/w/ki.xml", index)
+        self.assertIn("zuletzt geändert am 28. November 2026", index)
         self.assertTrue((paths.docs / bf.OPML_FILE).exists())
+        self.assertTrue(paths.feed_list.exists())
 
 
 if __name__ == "__main__":

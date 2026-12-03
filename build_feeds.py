@@ -3,19 +3,21 @@
 
 For every feed in feeds.toml:
   1. read the official source feed,
-  2. look up the section of each article not seen before (from the <title>
-     of the article page) and remember it in state/sections.json,
+  2. look up the section path of each article not seen before (from the
+     article page) and remember it in state/sections.json,
   3. merge the matching articles into docs/<slug>.xml, newest first.
 Then write the landing page (docs/index.html) and an OPML file listing all feeds.
 
 Items are copied unchanged from the official feed. A feed file is only
 rewritten when its items change, so runs without news produce no diff. The
-landing page and the OPML file depend only on feeds.toml and the page template.
+landing page and the OPML file depend only on feeds.toml, the page template and
+the date the list of feeds last changed (state/feed-list.json).
 Standard library only (Python 3.11+).
 """
 
 from __future__ import annotations
 
+import collections
 import copy
 import datetime as dt
 import email.utils
@@ -36,6 +38,7 @@ from pathlib import Path
 log = logging.getLogger("build_feeds")
 
 REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
+SITE = "https://www.derstandard.at"
 USER_AGENT = f"derstandard-feeds/1.0 (+{REPO_URL})"
 TIMEOUT_SECONDS = 30
 RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
@@ -43,6 +46,7 @@ RETRY_BACKOFF_SECONDS = 5.0  # doubled after every failed attempt
 PAUSE_SECONDS = 1.0  # between article page requests, to be polite
 MAX_LOOKUP_ATTEMPTS = 3  # runs in which an article's section may fail before we give up
 FORGET_AFTER_DAYS = 30  # forget articles that left all source feeds this long ago
+MAX_ITEMS = 50  # per feed
 
 INDEX_TEMPLATE = Path(__file__).resolve().parent / "templates" / "index.html"
 OPML_FILE = "derstandard-feeds.opml"  # below docs/; also the name of the downloaded file
@@ -53,14 +57,32 @@ ET.register_namespace("atom", ATOM_NS)
 
 # Path of a feed below docs/, without .xml: "<department>/<name>[/...]".
 SLUG = re.compile(r"[a-z0-9-]+(/[a-z0-9-]+)+")
+# derStandard's section path of an article, e.g. "sport/fussball/premierleague".
+SECTION_PATH = re.compile(r"[a-z0-9-]+(/[a-z0-9-]+)*")
 STORY_ID = re.compile(r"/story/(\d+)/")
 HTML_TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+# The section path in an article page; also used by derStandard's analytics.
+TAXONOMY = re.compile(r'<meta\s+name="cXenseParse:taxonomy"\s+content="([^"]*)"', re.I)
 # "<headline> - <section> - derStandard.at › <ressort>". The headline may
 # contain " - " itself, so the greedy first group leaves the last segment
 # before "derStandard.at" as the section.
 TITLE_PARTS = re.compile(
     r"^(?P<headline>.*) - (?P<section>.+?) - derStandard\.at\s*›\s*(?P<ressort>.+)$", re.S
 )
+GERMAN_MONTHS = [
+    "Jänner",
+    "Februar",
+    "März",
+    "April",
+    "Mai",
+    "Juni",
+    "Juli",
+    "August",
+    "September",
+    "Oktober",
+    "November",
+    "Dezember",
+]
 
 State = dict[str, dict]
 
@@ -73,18 +95,23 @@ class LookupFailedError(RuntimeError):
 class Paths:
     config: Path
     state: Path
+    feed_list: Path
     docs: Path
 
     @classmethod
     def under(cls, root: Path) -> Paths:
-        return cls(root / "feeds.toml", root / "state" / "sections.json", root / "docs")
+        state = root / "state"
+        return cls(
+            root / "feeds.toml", state / "sections.json", state / "feed-list.json", root / "docs"
+        )
 
 
 @dataclass(frozen=True)
 class Feed:
-    """One output feed. Set exactly one of `section` or `other`.
+    """One output feed. Set exactly one of `paths` or `other`.
 
-    `other = true` makes a catch-all feed: every article of its source that no
+    A section feed takes the articles in any of its section `paths` or below.
+    `other = True` makes a catch-all feed: every article of its source that no
     section feed with the same source covers.
     """
 
@@ -94,25 +121,40 @@ class Feed:
     description: str
     link: str
     source: str
-    max_items: int
-    section: str | None = None
+    paths: tuple[str, ...] = ()
     other: bool = False
+    max_items: int = MAX_ITEMS
 
     def __post_init__(self) -> None:
         if not SLUG.fullmatch(self.slug):
             raise ValueError(f"feed {self.slug!r}: slug must look like 'department/name'")
-        if (self.section is None) != self.other:
-            raise ValueError(f"feed {self.slug!r}: set either `section` or `other = true`")
+        if bool(self.paths) == self.other:
+            raise ValueError(f"feed {self.slug!r}: set either `path` or `other = true`")
+        for path in self.paths:
+            if not SECTION_PATH.fullmatch(path):
+                raise ValueError(f"feed {self.slug!r}: bad path {path!r}")
 
     @property
     def department(self) -> str:
         return self.slug.split("/", 1)[0]
 
+    def covers(self, section_path: str | None) -> bool:
+        """True if the article with this section path belongs in this section feed."""
+        return section_path is not None and any(
+            section_path == path or section_path.startswith(path + "/") for path in self.paths
+        )
+
+
+@dataclass(frozen=True)
+class Department:
+    name: str  # display name
+    source: str  # the official RSS feed
+
 
 @dataclass(frozen=True)
 class Config:
     site_url: str
-    departments: dict[str, str]  # slug prefix -> display name
+    departments: dict[str, Department]  # keyed by the first part of the slugs
     feeds: list[Feed]
 
     def __post_init__(self) -> None:
@@ -121,19 +163,55 @@ class Config:
                 raise ValueError(f"feed {feed.slug!r}: add {feed.department!r} to [departments]")
 
     def by_department(self) -> dict[str, list[Feed]]:
-        """Feeds grouped by department, both in config order."""
-        groups: dict[str, list[Feed]] = {}
+        """Feeds grouped by department, departments in config order, then feeds."""
+        groups: dict[str, list[Feed]] = {key: [] for key in self.departments}
         for feed in self.feeds:
-            groups.setdefault(feed.department, []).append(feed)
-        return groups
+            groups[feed.department].append(feed)
+        return {key: feeds for key, feeds in groups.items() if feeds}
+
+
+FEED_KEYS = {"slug", "name", "path", "other", "link"}
+
+
+def feed_from_config(entry: dict, departments: dict[str, Department]) -> Feed:
+    """A feed from its [[feed]] block. Title, description, link and source follow from
+    the department, the name and the path."""
+    slug, name = entry["slug"], entry["name"]
+    if unknown := set(entry) - FEED_KEYS:
+        raise ValueError(f"feed {slug!r}: unknown keys {sorted(unknown)}")
+    key = slug.split("/", 1)[0]
+    if key not in departments:
+        raise ValueError(f"feed {slug!r}: add {key!r} to [departments]")
+    department = departments[key]
+    path = entry.get("path", ())
+    paths = (path,) if isinstance(path, str) else tuple(path)
+    other = entry.get("other", False)
+    if other:
+        description = (
+            f"Inoffizieller Feed: Artikel des derStandard-Ressorts {department.name}, "
+            f"die in keinem anderen {department.name}-Feed dieses Projekts landen."
+        )
+    else:
+        description = f"Inoffizieller Feed der derStandard-Rubrik {department.name} › {name}."
+    return Feed(
+        slug=slug,
+        name=name,
+        title=f"{name} · derStandard {department.name} (inoffiziell)",
+        description=description,
+        link=entry.get("link", f"{SITE}/{paths[0] if paths else key}"),
+        source=department.source,
+        paths=paths,
+        other=other,
+    )
 
 
 def load_config(path: Path) -> Config:
     config = tomllib.loads(path.read_text("utf-8"))
+    departments = {key: Department(**value) for key, value in config["departments"].items()}
     return Config(
         site_url=config["site_url"],
-        departments=config["departments"],
-        feeds=[Feed(**entry) for entry in config["feed"]],
+        departments=departments,
+        feeds=[feed_from_config(entry, departments) for entry in config["feed"]],
     )
 
 
@@ -199,19 +277,21 @@ def published(item: ET.Element) -> dt.datetime:
         return dt.datetime.min.replace(tzinfo=dt.UTC)
 
 
-def parse_section(page: str) -> tuple[str, str] | None:
-    """Return (section, ressort) from an article page, or None if it isn't one.
+def parse_article(page: str) -> tuple[str, str] | None:
+    """Return (section path, section name) from an article page, or None if the page
+    names no section path.
 
-    An article without a section yields ("", ressort).
+    The path ("wissenschaft/zeit/archaeologie") decides which feeds an article goes
+    to. The name ("Archäologie", from the <title>) only makes the state and the log
+    readable; it is "" if the title has none.
     """
-    match = HTML_TITLE.search(page)
-    title = html.unescape(match.group(1)).strip() if match else ""
-    if "derStandard.at ›" not in title:
+    match = TAXONOMY.search(page)
+    path = html.unescape(match.group(1)).strip().strip("/").lower() if match else ""
+    if not SECTION_PATH.fullmatch(path):
         return None
-    parts = TITLE_PARTS.match(title)
-    if not parts:
-        return "", title.rsplit("›", 1)[-1].strip()
-    return parts["section"].strip(), parts["ressort"].strip()
+    match = HTML_TITLE.search(page)
+    parts = TITLE_PARTS.match(html.unescape(match.group(1)).strip()) if match else None
+    return path, parts["section"].strip() if parts else ""
 
 
 # --- state -------------------------------------------------------------------
@@ -228,7 +308,7 @@ def save_state(path: Path, state: State) -> None:
 
 
 def update_sections(state: State, items: list[ET.Element], today: dt.date) -> None:
-    """Look up and remember the section of every article not seen before.
+    """Look up and remember the section path of every article not seen before.
 
     Raises LookupFailedError if several lookups ran and all of them failed.
     """
@@ -239,26 +319,27 @@ def update_sections(state: State, items: list[ET.Element], today: dt.date) -> No
             continue
         entry = state.setdefault(aid, {})
         entry["last_seen"] = today.isoformat()
-        if "section" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS:
+        if "path" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS:
             continue
         if lookups:
             time.sleep(PAUSE_SECONDS)
         lookups += 1
         url = article_url(item)
         try:
-            result = parse_section(fetch(url).decode("utf-8", errors="replace"))
+            result = parse_article(fetch(url).decode("utf-8", errors="replace"))
         except (urllib.error.URLError, TimeoutError) as error:
             log.warning("%s: %s", url, error)
             result = None
         else:
             if result is None:
-                log.warning("%s: page title names no section", url)
+                log.warning("%s: page names no section path", url)
         if result is None:
             entry["attempts"] = entry.get("attempts", 0) + 1
             failures += 1
         else:
             entry.pop("attempts", None)
-            entry["section"], entry["ressort"] = result
+            entry.pop("ressort", None)  # stored by earlier versions
+            entry["path"], entry["section"] = result
     log.info("Looked up %d new article(s), %d failed", lookups, failures)
     if lookups >= 3 and failures == lookups:
         raise LookupFailedError(f"all {lookups} article lookups failed")
@@ -311,17 +392,27 @@ def select_items(
     """The items of `source` that belong in `feed`."""
     entries = [(item, state.get(article_id(item) or "")) for item in source]
     if not feed.other:
-        return [item for item, entry in entries if entry and entry.get("section") == feed.section]
-    covered = {f.section for f in feeds if f.source == feed.source and not f.other}
+        return [item for item, entry in entries if entry and feed.covers(entry.get("path"))]
+    siblings = [f for f in feeds if f.source == feed.source and not f.other]
     return [
         item
         for item, entry in entries
         if entry
         # Wait for pending lookups; articles whose section is still unknown
         # after MAX_LOOKUP_ATTEMPTS land here rather than nowhere.
-        and ("section" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS)
-        and entry.get("section") not in covered
+        and ("path" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS)
+        and not any(f.covers(entry.get("path")) for f in siblings)
     ]
+
+
+def log_uncovered(feed: Feed, matching: list[ET.Element], state: State) -> None:
+    """Log the section paths in a catch-all feed's selection, to spot sections that
+    deserve a feed of their own."""
+    counts = collections.Counter(
+        state.get(article_id(item) or "", {}).get("path", "(unknown)") for item in matching
+    )
+    listed = ", ".join(f"{path} ({count})" for path, count in sorted(counts.items()))
+    log.info("%s: section paths: %s", feed.slug, listed or "none")
 
 
 def last_build(xml: bytes) -> dt.datetime | None:
@@ -371,7 +462,7 @@ def render_index_row(feed: Feed, config: Config) -> str:
     # Long URLs may wrap after a slash only, not at the hyphens inside a segment.
     scheme, rest = url.split("://", 1)
     shown = f"{scheme}://" + "/<wbr>".join(f"<span>{part}</span>" for part in rest.split("/"))
-    department = esc(config.departments[feed.department])
+    department = esc(config.departments[feed.department].name)
     hint = (
         f" <small>alles, was in keinem anderen {department}-Feed landet</small>"
         if feed.other
@@ -389,19 +480,27 @@ def render_index_row(feed: Feed, config: Config) -> str:
     )
 
 
-def render_index(config: Config, template: str) -> str:
+def german_date(day: dt.date) -> str:
+    return f"{day.day}. {GERMAN_MONTHS[day.month - 1]} {day.year}"
+
+
+def render_index(config: Config, template: str, list_changed: dt.date) -> str:
     """The landing page: every feed with its URL, a copy button and a checkbox for the
     OPML selection, grouped by department."""
     esc = html.escape
+    groups = config.by_department()
+    jump = "\n".join(
+        f'    <li><a href="#{key}">{esc(config.departments[key].name)}</a></li>' for key in groups
+    )
     alternates = "\n".join(
         f'<link rel="alternate" type="application/rss+xml" title="{esc(feed.title)}" '
         f'href="{esc(feed_url(config.site_url, feed))}">'
         for feed in config.feeds
     )
     sections = []
-    for department, feeds in config.by_department().items():
+    for key, feeds in groups.items():
         rows = [render_index_row(feed, config) for feed in feeds]
-        name = esc(config.departments[department])
+        name = esc(config.departments[key].name)
         complete = "".join(
             f'\n  <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des '
             f'<a href="{esc(feed.source)}">offiziellen {name}-Feeds</a>.</p>'
@@ -410,7 +509,7 @@ def render_index(config: Config, template: str) -> str:
         )
         items = "\n".join(rows)
         sections.append(
-            '\n  <section class="department">\n'
+            f'\n  <section class="department" id="{key}">\n'
             '  <div class="department-head">\n'
             f"    <h2>{name}</h2>\n"
             '    <label class="all" data-js hidden>'
@@ -421,6 +520,8 @@ def render_index(config: Config, template: str) -> str:
         )
     return string.Template(template).substitute(
         alternates=alternates,
+        jump=jump,
+        list_changed=german_date(list_changed),
         departments="".join(sections),
         opml_href=OPML_FILE,
         repo_url=esc(REPO_URL),
@@ -435,7 +536,7 @@ def render_opml(config: Config) -> bytes:
     ET.SubElement(head, "ownerId").text = REPO_URL
     body = ET.SubElement(opml, "body")
     for department, feeds in config.by_department().items():
-        folder_name = f"derStandard {config.departments[department]}"
+        folder_name = f"derStandard {config.departments[department].name}"
         folder = ET.SubElement(body, "outline", text=folder_name, title=folder_name)
         for feed in feeds:
             ET.SubElement(
@@ -462,8 +563,26 @@ def write_if_changed(path: Path, content: bytes) -> bool:
     return True
 
 
-def update_pages(config: Config, docs: Path, template: str) -> None:
-    write_if_changed(docs / "index.html", render_index(config, template).encode("utf-8"))
+def update_feed_list(path: Path, config: Config, today: dt.date) -> dt.date:
+    """Remember the slugs of all feeds and the day they last changed; return that day.
+
+    The landing page shows the day, so readers can tell when feeds were added or
+    removed.
+    """
+    slugs = sorted(feed.slug for feed in config.feeds)  # reordering is no change
+    old = json.loads(path.read_text("utf-8")) if path.exists() else {}
+    if old.get("feeds") == slugs:
+        return dt.date.fromisoformat(old["changed"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps({"changed": today.isoformat(), "feeds": slugs}, indent=1)
+    path.write_text(text + "\n", "utf-8")
+    log.info("%s: the list of feeds changed", path.name)
+    return today
+
+
+def update_pages(config: Config, docs: Path, template: str, list_changed: dt.date) -> None:
+    index = render_index(config, template, list_changed)
+    write_if_changed(docs / "index.html", index.encode("utf-8"))
     write_if_changed(docs / OPML_FILE, render_opml(config))
 
 
@@ -486,8 +605,11 @@ def run(paths: Paths, today: dt.date) -> None:
     save_state(paths.state, state)
     for feed in feeds:
         matching = select_items(feed, feeds, sources[feed.source], state)
+        if feed.other:
+            log_uncovered(feed, matching, state)
         update_feed(feed, config.site_url, matching, paths.docs)
-    update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"))
+    list_changed = update_feed_list(paths.feed_list, config, today)
+    update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"), list_changed)
 
 
 def main() -> int:
