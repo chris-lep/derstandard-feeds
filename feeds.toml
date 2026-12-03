@@ -1,6 +1,6 @@
 # Each [[feed]] block produces one RSS feed at docs/<slug>.xml, served at
-# <site_url>/<slug>.xml. Slugs start with the department ("wissenschaft/...")
-# so feeds from other departments can be added later without name clashes.
+# <site_url>/<slug>.xml. Slugs start with a department listed in
+# [departments] below ("wissenschaft/...").
 #
 # How a feed is built: every article in `source` (an official derStandard
 # RSS feed) is looked up once; its section is read from the article page's

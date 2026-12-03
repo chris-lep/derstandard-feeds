@@ -5,12 +5,12 @@ For every feed in feeds.toml:
   1. read the official source feed,
   2. look up the section of each article not seen before (from the <title>
      of the article page) and remember it in state/sections.json,
-  3. merge the matching articles into docs/<slug>.xml, newest first,
-and writes a landing page (docs/index.html) and an OPML file listing all feeds.
+  3. merge the matching articles into docs/<slug>.xml, newest first.
+Then write the landing page (docs/index.html) and an OPML file listing all feeds.
 
 Items are copied unchanged from the official feed. A feed file is only
 rewritten when its items change, so runs without news produce no diff. The
-landing page and the OPML file depend on feeds.toml alone.
+landing page and the OPML file depend only on feeds.toml and the page template.
 Standard library only (Python 3.11+).
 """
 

@@ -8,9 +8,6 @@ that have no feed of their own. Not affiliated with derStandard.
 The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and
 offers them as an OPML file to import into a feed reader, all at once or a selection.
 
-A department can have a catch-all feed for every article none of its section
-feeds take; its feeds together then contain the whole official department feed.
-
 The feeds are updated twice a day (06:07 and 18:07 Vienna time) by a GitHub
 Actions workflow.
 
@@ -34,8 +31,8 @@ Ein KI-Ergebnis erschüttert eine alte Annahme der Informatik - Künstliche Inte
    every article no section feed covers,
 4. writes the landing page `docs/index.html` (from
    [`templates/index.html`](templates/index.html)) and the OPML file
-   `docs/derstandard-feeds.opml`. Both depend on `feeds.toml` alone, so
-   they only change when it does.
+   `docs/derstandard-feeds.opml`. Both depend only on `feeds.toml` and
+   the template, so they only change when one of those does.
 
 GitHub Pages serves `docs/`. Only new articles are requested, one per second,
 with a user agent that identifies this project. The workflow commits only when
