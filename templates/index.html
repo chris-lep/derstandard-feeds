@@ -7,24 +7,16 @@
 <meta name="description" content="Inoffizielle RSS-Feeds für einzelne Rubriken von derStandard.at, für alle, die nicht das ganze Ressort lesen wollen.">
 $alternates
 <style>
+  /* Colours of derStandard's default theme. Light only, like derStandard. */
   :root {
-    color-scheme: light dark;
-    --bg: #fbfaf7;
-    --fg: #1d1d1b;
-    --muted: #5f5e59;
-    --line: #dddad2;
-    --accent: #8a1c2b;
-    --code-bg: #f0eee8;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #18181a;
-      --fg: #ececea;
-      --muted: #a3a29d;
-      --line: #34343a;
-      --accent: #f08c97;
-      --code-bg: #232327;
-    }
+    color-scheme: light;
+    --bg: #f2f2f2;
+    --surface: #ffffff;
+    --fg: #212121;
+    --muted: #595959;
+    --line: #d6d6d6;
+    --underline: #707070;
+    --accent: #e00085;
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
@@ -38,16 +30,19 @@ $alternates
   h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 0.75rem; }
   h2 { font-size: 1.25rem; margin: 2.5rem 0 0.5rem; }
   p { margin: 0 0 1rem; }
-  a { color: var(--accent); }
+  a { color: var(--fg); text-decoration-color: var(--underline); text-underline-offset: 0.15em; }
+  a:hover { text-decoration-color: var(--accent); }
   .muted, footer { color: var(--muted); }
   .opml {
     display: inline-block;
     padding: 0.5rem 0.9rem;
-    border: 1px solid var(--accent);
-    border-radius: 0.4rem;
+    border-radius: 0.25rem;
+    background: var(--accent);
+    color: #fff;
     text-decoration: none;
     font-weight: 600;
   }
+  .opml:hover { background: #c00072; }
   ul.feeds { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
   ul.feeds li {
     display: grid;
@@ -62,26 +57,27 @@ $alternates
   code {
     grid-column: 1 / -1;
     font: 0.8rem/1.4 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-    background: var(--code-bg);
+    background: var(--surface);
     padding: 0.3rem 0.45rem;
-    border-radius: 0.3rem;
+    border-radius: 0.25rem;
     user-select: all;
   }
   code span { white-space: nowrap; }
-  code a { color: inherit; text-decoration: none; }
+  code a { text-decoration: none; }
   button {
     font: inherit;
     font-size: 0.9rem;
     padding: 0.3rem 0.7rem;
     border: 1px solid var(--line);
-    border-radius: 0.3rem;
-    background: transparent;
+    border-radius: 0.25rem;
+    background: var(--surface);
     color: var(--fg);
     cursor: pointer;
     min-width: 6.5rem;
   }
-  button:hover { border-color: var(--accent); }
-  button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+  button:hover { border-color: var(--fg); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button.primary:hover { background: #c00072; }
   .department-head {
     display: flex;
     flex-wrap: wrap;
@@ -110,10 +106,9 @@ $alternates
     gap: 0.5rem 0.75rem;
     margin-top: 1.5rem;
     padding: 0.75rem 1rem;
-    background: var(--bg);
-    border: 1px solid var(--accent);
-    border-radius: 0.4rem;
-    box-shadow: 0 0.25rem 1.25rem rgb(0 0 0 / 0.15);
+    background: var(--surface);
+    border-radius: 0.25rem;
+    box-shadow: 0 0.25rem 1.25rem rgb(0 0 0 / 0.18);
   }
   .selection .count { font-weight: 600; margin-right: auto; }
   footer { margin-top: 3rem; font-size: 0.9rem; }
