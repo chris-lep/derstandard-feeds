@@ -1,13 +1,12 @@
 # derstandard-feeds
 
 **Feeds abonnieren: [chris-lep.github.io/derstandard-feeds](https://chris-lep.github.io/derstandard-feeds/)**
-(alle Feeds mit Kopier-Knopf und als OPML-Datei für den Feedreader)
 
 Unofficial RSS feeds for individual sections of [derStandard.at](https://www.derstandard.at)
 that have no feed of their own. Not affiliated with derStandard.
 
-The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and offers
-an OPML file to import them all at once.
+The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and
+offers them as an OPML file to import into a feed reader, all at once or a selection.
 
 A department can have a catch-all feed for every article none of its section
 feeds take; its feeds together then contain the whole official department feed.
