@@ -301,6 +301,11 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(self.index.count("in keinem anderen W-Feed"), 1)
         self.assertIn('<a href="https://www.derstandard.at/rss/wissenschaft">', self.index)
 
+    def test_index_has_media_law_disclosure(self) -> None:
+        # Required on every Austrian website (§ 25 MedienG); keep it on the page.
+        self.assertIn("Offenlegung gemäß § 25 Mediengesetz", self.index)
+        self.assertIn("Medieninhaber: Christopher Lepenik, Wien", self.index)
+
     def test_index_escapes_config_values(self) -> None:
         self.assertIn("Technik &amp; &lt;Co&gt;", self.index)
         self.assertIn('href="https://e.org/?a=1&amp;b=2"', self.index)
