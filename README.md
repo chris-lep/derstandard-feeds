@@ -1,23 +1,16 @@
 # derstandard-feeds
 
+**Feeds abonnieren: [chris-lep.github.io/derstandard-feeds](https://chris-lep.github.io/derstandard-feeds/)**
+(alle Feeds mit Kopier-Knopf und als OPML-Datei für den Feedreader)
+
 Unofficial RSS feeds for individual sections of [derStandard.at](https://www.derstandard.at)
-that have no feed of their own. Not affiliated with derStandard.
+that have no feed of their own, starting with the sections of
+[Wissenschaft](https://www.derstandard.at/wissenschaft). Not affiliated with derStandard.
 
-Feed URLs: `https://chris-lep.github.io/derstandard-feeds/` followed by
+The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and offers
+an OPML file to import them all at once.
 
-| Section of [Wissenschaft](https://www.derstandard.at/wissenschaft) | Feed |
-| --- | --- |
-| [Archäologie](https://www.derstandard.at/wissenschaft/zeit/archaeologie) | [`wissenschaft/archaeologie.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml) |
-| [Klima](https://www.derstandard.at/wissenschaft/klima) | [`wissenschaft/klima.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml) |
-| [Künstliche Intelligenz](https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz) | [`wissenschaft/kuenstliche-intelligenz.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml) |
-| [Mensch](https://www.derstandard.at/wissenschaft/mensch) | [`wissenschaft/mensch.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml) |
-| [Natur](https://www.derstandard.at/wissenschaft/natur) | [`wissenschaft/natur.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml) |
-| [Technik](https://www.derstandard.at/wissenschaft/technik) | [`wissenschaft/technik.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml) |
-| [Weltraum](https://www.derstandard.at/wissenschaft/weltraum) | [`wissenschaft/weltraum.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml) |
-| [Zeit](https://www.derstandard.at/wissenschaft/zeit) | [`wissenschaft/zeit.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml) |
-| Everything else (blogs, series, other sections) | [`wissenschaft/sonstiges.xml`](https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml) |
-
-Subscribed together, the nine feeds contain every article of the official
+Subscribed together, the Wissenschaft feeds contain every article of the official
 Wissenschaft feed. Updated twice a day (06:07 and 18:07 Vienna time) by a
 GitHub Actions workflow.
 
@@ -38,7 +31,11 @@ Ein KI-Ergebnis erschüttert eine alte Annahme der Informatik - Künstliche Inte
    [`state/sections.json`](state/sections.json),
 3. copies the items of each wanted section unchanged into `docs/<slug>.xml`,
    keeping the newest `max_items`; a catch-all feed (`other = true`) gets
-   every article no section feed covers.
+   every article no section feed covers,
+4. writes the landing page `docs/index.html` (from
+   [`templates/index.html`](templates/index.html)) and the OPML file
+   `docs/derstandard-feeds.opml`. Both depend on `feeds.toml` alone, so
+   they only change when it does.
 
 GitHub Pages serves `docs/`. Only new articles are requested, one per second,
 with a user agent that identifies this project. The workflow commits only when
@@ -49,12 +46,14 @@ An article in the official feed stays there for a few days, so a missed run
 
 ## Adding a feed
 
-Add a `[[feed]]` block to [`feeds.toml`](feeds.toml). The `section` must match
+Add a `[[feed]]` block to [`feeds.toml`](feeds.toml); a feed of a new
+department also needs an entry in `[departments]`. The `section` must match
 the section name in the article titles exactly; `state/sections.json` lists all
 sections seen so far. From then on, articles of that section go to the new
 feed instead of the catch-all feed (articles already in the catch-all feed stay
 there). The new feed starts with the matching articles still in the official
-feed, which covers the last few days.
+feed, which covers the last few days. The landing page and the OPML file pick
+up the new feed on the next run.
 
 Slugs are public URLs: changing one breaks existing subscriptions.
 

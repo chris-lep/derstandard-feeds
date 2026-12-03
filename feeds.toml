@@ -10,14 +10,21 @@
 #                       with the same source covers (blogs, series, new
 #                       sections, articles whose section couldn't be read).
 # `link` is only shown by feed readers as the feed's website.
+# `name` is the short name on the landing page (docs/index.html).
 #
 # Slugs become public URLs that subscribers depend on: don't change them.
 # state/sections.json lists every section seen so far.
 
 site_url = "https://chris-lep.github.io/derstandard-feeds"
 
+# Display name of each department, keyed by the first part of the slug. Used as
+# heading on the landing page and as folder name in the OPML file.
+[departments]
+wissenschaft = "Wissenschaft"
+
 [[feed]]
 slug = "wissenschaft/archaeologie"
+name = "Archäologie"
 title = "Archäologie · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Archäologie."
 link = "https://www.derstandard.at/wissenschaft/zeit/archaeologie"
@@ -27,6 +34,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/klima"
+name = "Klima"
 title = "Klima · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima."
 link = "https://www.derstandard.at/wissenschaft/klima"
@@ -36,6 +44,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/kuenstliche-intelligenz"
+name = "Künstliche Intelligenz"
 title = "Künstliche Intelligenz · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz."
 link = "https://www.derstandard.at/wissenschaft/kuenstlicheintelligenz"
@@ -45,6 +54,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/mensch"
+name = "Mensch"
 title = "Mensch · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Mensch."
 link = "https://www.derstandard.at/wissenschaft/mensch"
@@ -54,6 +64,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/natur"
+name = "Natur"
 title = "Natur · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur."
 link = "https://www.derstandard.at/wissenschaft/natur"
@@ -63,6 +74,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/technik"
+name = "Technik"
 title = "Technik · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Technik."
 link = "https://www.derstandard.at/wissenschaft/technik"
@@ -72,6 +84,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/weltraum"
+name = "Weltraum"
 title = "Weltraum · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum."
 link = "https://www.derstandard.at/wissenschaft/weltraum"
@@ -81,6 +94,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/zeit"
+name = "Zeit"
 title = "Zeit · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit."
 link = "https://www.derstandard.at/wissenschaft/zeit"
@@ -90,6 +104,7 @@ max_items = 50
 
 [[feed]]
 slug = "wissenschaft/sonstiges"
+name = "Sonstiges"
 title = "Sonstiges · derStandard Wissenschaft (inoffiziell)"
 description = "Inoffizieller Feed: Artikel der derStandard-Rubrik Wissenschaft, die in keinem der anderen Feeds dieses Projekts landen (Blogs, Serien, weitere Rubriken)."
 link = "https://www.derstandard.at/wissenschaft"
