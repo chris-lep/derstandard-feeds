@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Nahost.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/nahost.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:44:30 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352305/nahost-hisbollah-anh228nger-protestieren-in-beirut?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352305/nahost-hisbollah-anh228nger-protestieren-in-beirut?ref=rss</link>
@@ -76,6 +76,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/21KN8Q/rs:fill:150:0/plain/lido-images/2026/12/02/50d0c648-80a3-4c06-bfac-535481031e5d.jpg" />
       <media:credit>REUTERS/Ramadan Abed</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351961/uno-menschenrechtsb252ro-wirft-israel-im-libanon-kriegsverbrechen-vor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351961/uno-menschenrechtsb252ro-wirft-israel-im-libanon-kriegsverbrechen-vor?ref=rss</link>
+      <title>Uno-Menschenrechtsbüro wirft Israel im Libanon Kriegsverbrechen vor</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2guseQ/rs:fill:150:0/plain/lido-images/2026/12/01/689c21a0-6314-450e-a49a-519a2db1cecc.jpg"&gt;Experten sehen Verbrechen gegen die Menschlichkeit. Uno-Hochkommissar Volker Türk beklagt mangelnde Rechenschaft</description>
+      <pubDate>Tue, 01 Dec 2026 09:52:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2guseQ/rs:fill:150:0/plain/lido-images/2026/12/01/689c21a0-6314-450e-a49a-519a2db1cecc.jpg" />
+        <media:content width="800" url="https://i.ds.at/Kli3rg/rs:fill:800:0/plain/lido-images/2026/12/01/689c21a0-6314-450e-a49a-519a2db1cecc.jpg" />
+        <media:credit>REUTERS/Zohra Bensemra</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2guseQ/rs:fill:150:0/plain/lido-images/2026/12/01/689c21a0-6314-450e-a49a-519a2db1cecc.jpg" />
+      <media:credit>REUTERS/Zohra Bensemra</media:credit>
     </item>
   </channel>
 </rss>

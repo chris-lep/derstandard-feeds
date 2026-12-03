@@ -6,35 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</link>
-      <title>Das Chromosom ist nicht so symmetrisch wie gedacht</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png"&gt;Die beiden Hälften eines Chromosoms zeigen eine überraschende Asymmetrie. Diese Entdeckung wirft neuen Fragen über Organisation und Reparatur unserer DNA auf</description>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
-        <media:content width="800" url="https://i.ds.at/fHlFSQ/rs:fill:800:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
-        <media:credit>Anton Goloborodko, generiert mit ChatGPT</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/INUwgw/rs:fill:150:0/plain/lido-images/2026/11/04/d2930c7c-2715-4cc4-89eb-fe9386b7907d.png" />
-      <media:credit>Anton Goloborodko, generiert mit ChatGPT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</link>
-      <title>Verstörende Fakten zum weltgrößten Wissenschaftsjournal</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg"&gt;Die Fachzeitschrift "Scientific Reports" publiziert rund 50.000 Artikel pro Jahr – und macht mit ihrem problematischen Geschäftsmodell nicht nur sehr viel Umsatz</description>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
-        <media:content width="800" url="https://i.ds.at/Fl0k3Q/rs:fill:800:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
-        <media:credit>tippapatt - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
-      <media:credit>tippapatt - stock.adobe.com</media:credit>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352023/tiefseewurm-nach-dolly-parton-benannt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352023/tiefseewurm-nach-dolly-parton-benannt?ref=rss</link>
@@ -48,48 +20,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/J5Yt5Q/rs:fill:150:0/plain/lido-images/2026/12/01/2cfce657-f937-458c-bc8c-5f8286d092f7.jpg" />
       <media:credit>Lenka Neal</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351448/wie-oesterreichs-neuer-supercomputer-die-forschung-beschleunigt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351448/wie-oesterreichs-neuer-supercomputer-die-forschung-beschleunigt?ref=rss</link>
-      <title>Wie Österreichs neuer Supercomputer die Forschung beschleunigt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg"&gt;Musica, Österreichs neuer Supercomputer für wissenschaftliche Anwendungen ist vielseitig, resilient und energieeffizient. Seit Montag ist ein Quantencomputer angedockt</description>
-      <pubDate>Tue, 01 Dec 2026 10:51:47 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
-        <media:content width="800" url="https://i.ds.at/SCfxZw/rs:fill:800:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
-        <media:credit>APA/TUW/ASC/MATTHIAS HEISSLER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Ykowzg/rs:fill:150:0/plain/lido-images/2026/07/03/4d9e18b6-6975-49ac-939f-535098bdbdf6.jpg" />
-      <media:credit>APA/TUW/ASC/MATTHIAS HEISSLER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350127/problemkind-zement-wie-viel-co-muss-wirklich-unter-die-erde?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350127/problemkind-zement-wie-viel-co-muss-wirklich-unter-die-erde?ref=rss</link>
-      <title>Problemkind Zement: Wie viel CO₂ muss wirklich unter die Erde?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg"&gt;Um klimaneutral zu werden, plant die Industrie große Mengen CO₂ abzuscheiden und unterirdisch zu speichern. Doch es gibt auch Alternativen zu dem umstrittenen Vorhaben</description>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
-        <media:content width="800" url="https://i.ds.at/QMEiog/rs:fill:800:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
-        <media:credit>Michal - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Vz4cXg/rs:fill:150:0/plain/lido-images/2026/11/19/fc3db50e-b018-4a2f-9c49-e21919a7cd8f.jpg" />
-      <media:credit>Michal - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000346633/guenstiger-strom-sind-energiegemeinschaften-die-loesung?ref=rss</link>
-      <title>Günstiger Strom: Sind Energiegemeinschaften die Lösung?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg"&gt;PV-Anlagen auf dem Dach haben zu neuen und billigeren Formen der Energieerzeugung geführt. Sozial Benachteiligte profitieren davon aber kaum</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
-        <media:content width="800" url="https://i.ds.at/IJHDHg/rs:fill:800:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
-        <media:credit>IMAGO/Christian Ender</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/gEB3Ug/rs:fill:150:0/plain/lido-images/2025/06/20/a0a83619-f228-4473-8677-17ed00375c32.jpeg" />
-      <media:credit>IMAGO/Christian Ender</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350769/schilddruesenkrebs-nach-tschernobyl-strahlendosis-erklaert-nicht-alle-haeufungen?ref=rss</guid>
@@ -106,62 +36,6 @@
       <media:credit>IMAGO</media:credit>
     </item>
     <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350620/wien-ottakring-wo-oesterreichs-uhrzeit-gemacht-wird?ref=rss</link>
-      <title>Wien-Ottakring: Wo Österreichs Uhrzeit gemacht wird</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg"&gt;In einem Wiener Amtsgebäude steht eine der präzisesten Atomuhren der Welt. Sie misst die Zeit so genau, dass Einsteins Relativitätstheorie berücksichtigt werden muss – und könnte die Definition der Sekunde verändern</description>
-      <pubDate>Sun, 29 Nov 2026 15:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
-        <media:content width="800" url="https://i.ds.at/hHC0Tw/rs:fill:800:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
-        <media:credit>Getty Images/iStockphoto</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/oHI4hw/rs:fill:150:0/plain/lido-images/2026/11/24/3ff326a5-f69d-4275-aba2-da824c4d1d75.jpg" />
-      <media:credit>Getty Images/iStockphoto</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350312/bildungsforscher-die-ki-uebernimmt-fuer-schueler-das-denken?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350312/bildungsforscher-die-ki-uebernimmt-fuer-schueler-das-denken?ref=rss</link>
-      <title>Bildungsforscher: "Die KI übernimmt für Schüler das Denken"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Ofd0-A/rs:fill:150:0/plain/lido-images/2026/11/23/be80b8f8-06de-479d-a111-9e417bc0815b.jpg"&gt;Österreichs Schulen rücken wissenschaftliche Grundbildung in den Fokus. Die Bildungsexperten Jonathan Osborne und Christian Bertsch zeigen, wie das im Zeitalter von Fake News und KI gelingt</description>
-      <pubDate>Sun, 29 Nov 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Ofd0-A/rs:fill:150:0/plain/lido-images/2026/11/23/be80b8f8-06de-479d-a111-9e417bc0815b.jpg" />
-        <media:content width="800" url="https://i.ds.at/4uKUUA/rs:fill:800:0/plain/lido-images/2026/11/23/be80b8f8-06de-479d-a111-9e417bc0815b.jpg" />
-        <media:credit>Martin Hörmandinger/ISTA</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Ofd0-A/rs:fill:150:0/plain/lido-images/2026/11/23/be80b8f8-06de-479d-a111-9e417bc0815b.jpg" />
-      <media:credit>Martin Hörmandinger/ISTA</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347190/die-heiklen-aspekte-wenn-ki-bei-rechtlichen-fragen-und-vertraegen-beraet?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000347190/die-heiklen-aspekte-wenn-ki-bei-rechtlichen-fragen-und-vertraegen-beraet?ref=rss</link>
-      <title>Die heiklen Aspekte, wenn KI bei rechtlichen Fragen und Verträgen berät</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/rUNlLA/rs:fill:150:0/plain/lido-images/2026/02/09/c0f9ae1a-92f8-478b-9ada-e59fa252abb6.jpg"&gt;KI wird zunehmend zur Rechtsberatung genutzt. Das birgt Risiken: Wer bei fehlerhaften Empfehlungen haftet, ist gänzlich ungeklärt</description>
-      <pubDate>Sat, 28 Nov 2026 15:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/rUNlLA/rs:fill:150:0/plain/lido-images/2026/02/09/c0f9ae1a-92f8-478b-9ada-e59fa252abb6.jpg" />
-        <media:content width="800" url="https://i.ds.at/OC18cQ/rs:fill:800:0/plain/lido-images/2026/02/09/c0f9ae1a-92f8-478b-9ada-e59fa252abb6.jpg" />
-        <media:credit>IMAGO/Christoph Hardt</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/rUNlLA/rs:fill:150:0/plain/lido-images/2026/02/09/c0f9ae1a-92f8-478b-9ada-e59fa252abb6.jpg" />
-      <media:credit>IMAGO/Christoph Hardt</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351351/oesterreichischer-comicpreis-erstmals-an-drei-kuenstlerinnen-und-kuenstler-vergeben?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351351/oesterreichischer-comicpreis-erstmals-an-drei-kuenstlerinnen-und-kuenstler-vergeben?ref=rss</link>
-      <title>Österreichischer Comicpreis erstmals an drei Künstlerinnen und Künstler vergeben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Fkg1qg/rs:fill:150:0/plain/lido-images/2026/11/28/9513b3e0-765c-4502-b98e-ce93ed2cf4b2.jpg"&gt;Bei der Buch Wien wurden am Samstag zum zweiten Mal Comicpreise vergeben. Sie gingen an Regina Hofer, Bettina Egger und Matthias Molzer</description>
-      <pubDate>Sat, 28 Nov 2026 13:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Fkg1qg/rs:fill:150:0/plain/lido-images/2026/11/28/9513b3e0-765c-4502-b98e-ce93ed2cf4b2.jpg" />
-        <media:content width="800" url="https://i.ds.at/OeNNFQ/rs:fill:800:0/plain/lido-images/2026/11/28/9513b3e0-765c-4502-b98e-ce93ed2cf4b2.jpg" />
-        <media:credit>DER STANDARD</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Fkg1qg/rs:fill:150:0/plain/lido-images/2026/11/28/9513b3e0-765c-4502-b98e-ce93ed2cf4b2.jpg" />
-      <media:credit>DER STANDARD</media:credit>
-    </item>
-    <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350957/wie-achtsamkeit-bei-uebermaessigem-social-media-konsum-helfen-kann?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350957/wie-achtsamkeit-bei-uebermaessigem-social-media-konsum-helfen-kann?ref=rss</link>
       <title>Wie Achtsamkeit bei übermäßigem Social-Media-Konsum helfen kann</title>
@@ -174,34 +48,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/g4HsTQ/rs:fill:150:0/plain/lido-images/2026/05/28/e1aa0023-8232-466e-aa75-ffcae5fae32c.jpg" />
       <media:credit>BuyOutFelix06/peopleimages.com -</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350405/frauen-die-geschichte-machten-und-lange-uebersehen-wurden?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350405/frauen-die-geschichte-machten-und-lange-uebersehen-wurden?ref=rss</link>
-      <title>Frauen, die Geschichte machten und lange übersehen wurden</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Yz7IKQ/rs:fill:150:0/plain/lido-images/2026/11/22/47360b58-3cc3-440b-a6dc-b601e2b6ebb3.jpg"&gt;Die Rolle von Frauen, etwa in der Medizin, wurde und wird immer noch unterschätzt, zwei Bücher unterstreichen einmal mehr deren Bedeutung</description>
-      <pubDate>Fri, 27 Nov 2026 07:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Yz7IKQ/rs:fill:150:0/plain/lido-images/2026/11/22/47360b58-3cc3-440b-a6dc-b601e2b6ebb3.jpg" />
-        <media:content width="800" url="https://i.ds.at/sX6n6A/rs:fill:800:0/plain/lido-images/2026/11/22/47360b58-3cc3-440b-a6dc-b601e2b6ebb3.jpg" />
-        <media:credit>Bildarchiv / Österreichische Nationalbibliothek</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Yz7IKQ/rs:fill:150:0/plain/lido-images/2026/11/22/47360b58-3cc3-440b-a6dc-b601e2b6ebb3.jpg" />
-      <media:credit>Bildarchiv / Österreichische Nationalbibliothek</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350205/warum-unser-gehirn-staendig-in-die-zukunft-denkt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350205/warum-unser-gehirn-staendig-in-die-zukunft-denkt?ref=rss</link>
-      <title>Warum unser Gehirn ständig in die Zukunft denkt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/5OqZbw/rs:fill:150:0/plain/lido-images/2026/11/23/7b8f7247-4756-454b-aa04-ad822f9ec86a.jpg"&gt;Ob Hunger, Durst oder Stress: Unser Gehirn reagiert nicht nur auf die Gegenwart, sondern bereitet den Körper auch auf das vor, was noch kommen könnte</description>
-      <pubDate>Wed, 25 Nov 2026 11:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/5OqZbw/rs:fill:150:0/plain/lido-images/2026/11/23/7b8f7247-4756-454b-aa04-ad822f9ec86a.jpg" />
-        <media:content width="800" url="https://i.ds.at/AhMw-w/rs:fill:800:0/plain/lido-images/2026/11/23/7b8f7247-4756-454b-aa04-ad822f9ec86a.jpg" />
-        <media:credit>Stephen Douglass and Lenny</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/5OqZbw/rs:fill:150:0/plain/lido-images/2026/11/23/7b8f7247-4756-454b-aa04-ad822f9ec86a.jpg" />
-      <media:credit>Stephen Douglass and Lenny</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000349854/seltene-krankheiten-wenn-patienten-mehr-wissen-als-ihre-aerzte?ref=rss</guid>
@@ -218,76 +64,6 @@
       <media:credit>Regine Hendrich</media:credit>
     </item>
     <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350010/warum-es-schwerfaellt-erlebte-sexuelle-gewalt-als-solche-zu-benennen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350010/warum-es-schwerfaellt-erlebte-sexuelle-gewalt-als-solche-zu-benennen?ref=rss</link>
-      <title>Warum es schwerfällt, erlebte sexuelle Gewalt als solche zu benennen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/bwAkfg/rs:fill:150:0/plain/lido-images/2026/09/29/691032ba-3314-418f-83cd-bb328ccdc1b1.jpg"&gt;Jede dritte Frau in Österreich erfährt körperliche oder sexuelle Gewalt. Selbstvorwürfe, Scham und tradierte Mythen führen dazu, dass viele Betroffene das Erlebte nicht als Gewalt einstufen</description>
-      <pubDate>Tue, 24 Nov 2026 11:00:32 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/bwAkfg/rs:fill:150:0/plain/lido-images/2026/09/29/691032ba-3314-418f-83cd-bb328ccdc1b1.jpg" />
-        <media:content width="800" url="https://i.ds.at/gj5QxA/rs:fill:800:0/plain/lido-images/2026/09/29/691032ba-3314-418f-83cd-bb328ccdc1b1.jpg" />
-        <media:credit>jirakit - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/bwAkfg/rs:fill:150:0/plain/lido-images/2026/09/29/691032ba-3314-418f-83cd-bb328ccdc1b1.jpg" />
-      <media:credit>jirakit - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347735/uebernimmt-die-ki-bald-die-arbeit-menschlicher-hacker?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000347735/uebernimmt-die-ki-bald-die-arbeit-menschlicher-hacker?ref=rss</link>
-      <title>Übernimmt die KI bald die "Arbeit" menschlicher Hacker?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/wdJ1sQ/rs:fill:150:0/plain/lido-images/2026/11/06/a30c3543-b371-4763-84da-178b5970316d.jpg"&gt;Immer wieder brechen KI-Modelle bei Sicherheitstests aus und hacken sogar fremde Systeme. Wie gefährlich ist das wirklich?</description>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/wdJ1sQ/rs:fill:150:0/plain/lido-images/2026/11/06/a30c3543-b371-4763-84da-178b5970316d.jpg" />
-        <media:content width="800" url="https://i.ds.at/Fm9MSg/rs:fill:800:0/plain/lido-images/2026/11/06/a30c3543-b371-4763-84da-178b5970316d.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/wdJ1sQ/rs:fill:150:0/plain/lido-images/2026/11/06/a30c3543-b371-4763-84da-178b5970316d.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000346794/jungforscher-verbessert-logik-des-maschinellen-lernens?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000346794/jungforscher-verbessert-logik-des-maschinellen-lernens?ref=rss</link>
-      <title>Jungforscher verbessert Logik des maschinellen Lernens</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QmX36w/rs:fill:150:0/plain/lido-images/2026/10/30/55317ae8-08f5-4ecb-ba42-a654d3a87dd3.jpg"&gt;Aleksandar Pavlović nutzt graphentheoretische Ansätze, um Künstliche Intelligenz noch effizienter zu gestalten</description>
-      <pubDate>Sat, 21 Nov 2026 20:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QmX36w/rs:fill:150:0/plain/lido-images/2026/10/30/55317ae8-08f5-4ecb-ba42-a654d3a87dd3.jpg" />
-        <media:content width="800" url="https://i.ds.at/x3q0Mw/rs:fill:800:0/plain/lido-images/2026/10/30/55317ae8-08f5-4ecb-ba42-a654d3a87dd3.jpg" />
-        <media:credit>Klaus Ranger</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QmX36w/rs:fill:150:0/plain/lido-images/2026/10/30/55317ae8-08f5-4ecb-ba42-a654d3a87dd3.jpg" />
-      <media:credit>Klaus Ranger</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347390/wie-man-bei-ewigkeitschemikalien-feuer-mit-feuer-bekaempft?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000347390/wie-man-bei-ewigkeitschemikalien-feuer-mit-feuer-bekaempft?ref=rss</link>
-      <title>Wie man bei Ewigkeitschemikalien Feuer mit Feuer bekämpft</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/zIWItg/rs:fill:150:0/plain/lido-images/2026/11/04/fd1a47a7-a3ef-4c3a-b6db-d7e5637fd5d4.jpg"&gt;Die Regulierung von PFAS in der EU wird strikter. Forschende arbeiten an einer neuen Filtertechnologie, um die problematischen Stoffe aus Wasser zu entfernen</description>
-      <pubDate>Sat, 21 Nov 2026 15:42:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/zIWItg/rs:fill:150:0/plain/lido-images/2026/11/04/fd1a47a7-a3ef-4c3a-b6db-d7e5637fd5d4.jpg" />
-        <media:content width="800" url="https://i.ds.at/06icaw/rs:fill:800:0/plain/lido-images/2026/11/04/fd1a47a7-a3ef-4c3a-b6db-d7e5637fd5d4.jpg" />
-        <media:credit>IMAGO/imageBROKER/Martina</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/zIWItg/rs:fill:150:0/plain/lido-images/2026/11/04/fd1a47a7-a3ef-4c3a-b6db-d7e5637fd5d4.jpg" />
-      <media:credit>IMAGO/imageBROKER/Martina</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000348035/war-selbst-die-zukunft-frueher-besser?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000348035/war-selbst-die-zukunft-frueher-besser?ref=rss</link>
-      <title>War selbst die Zukunft früher besser?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/zVq16w/rs:fill:150:0/plain/lido-images/2026/11/07/9b218b67-6c02-45b4-948e-8ce02ad152b0.jpg"&gt;1975 entwarf Ernest Callenbach eine Blaupause für ein Leben im Gleichgewicht mit der Natur. Fast fünfzig Jahre später erscheint vieles davon noch immer utopisch</description>
-      <pubDate>Fri, 20 Nov 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/zVq16w/rs:fill:150:0/plain/lido-images/2026/11/07/9b218b67-6c02-45b4-948e-8ce02ad152b0.jpg" />
-        <media:content width="800" url="https://i.ds.at/xUEyYQ/rs:fill:800:0/plain/lido-images/2026/11/07/9b218b67-6c02-45b4-948e-8ce02ad152b0.jpg" />
-        <media:credit>Favoritbüro</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/zVq16w/rs:fill:150:0/plain/lido-images/2026/11/07/9b218b67-6c02-45b4-948e-8ce02ad152b0.jpg" />
-      <media:credit>Favoritbüro</media:credit>
-    </item>
-    <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000345374/was-mit-einer-verlassenen-alm-passiert-wenn-die-natur-sie-zurueckerobert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000345374/was-mit-einer-verlassenen-alm-passiert-wenn-die-natur-sie-zurueckerobert?ref=rss</link>
       <title>Was mit einer verlassenen Alm passiert, wenn die Natur sie zurückerobert</title>
@@ -300,20 +76,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/euVUcg/rs:fill:150:0/plain/lido-images/2026/10/21/02b0e172-87f8-423d-b26a-4f3042e977e8.jpg" />
       <media:credit>Martin Stepanek</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000348182/7000-jahre-alte-keramik-erforschen-gemeinsam-mit-citizen-scientists?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000348182/7000-jahre-alte-keramik-erforschen-gemeinsam-mit-citizen-scientists?ref=rss</link>
-      <title>7000 Jahre alte Keramik erforschen: Gemeinsam mit Citizen Scientists</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/yo-efQ/rs:fill:150:0/plain/lido-images/2026/11/09/26803fc2-c75c-411c-aa23-f84c42d9c409.jpg"&gt;Im Projekt reCLAYm können Interessierte bei der Analyse neolithischer Funde aus Asparn/Schletz mitwirken und archäologische Forschung aktiv mitgestalten</description>
-      <pubDate>Thu, 19 Nov 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/yo-efQ/rs:fill:150:0/plain/lido-images/2026/11/09/26803fc2-c75c-411c-aa23-f84c42d9c409.jpg" />
-        <media:content width="800" url="https://i.ds.at/Gyo53w/rs:fill:800:0/plain/lido-images/2026/11/09/26803fc2-c75c-411c-aa23-f84c42d9c409.jpg" />
-        <media:credit>Landessammlungen Niederösterreich</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/yo-efQ/rs:fill:150:0/plain/lido-images/2026/11/09/26803fc2-c75c-411c-aa23-f84c42d9c409.jpg" />
-      <media:credit>Landessammlungen Niederösterreich</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000348817/wien-wie-es-war-in-den-1980ern-und-kindheitserinnerungen?ref=rss</guid>

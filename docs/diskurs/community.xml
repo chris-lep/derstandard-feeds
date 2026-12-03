@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Community.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/community.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352403/gewinnspiel-wie-beschreibt-ihr-dune-in-einem-satz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352403/gewinnspiel-wie-beschreibt-ihr-dune-in-einem-satz?ref=rss</link>
+      <title>Gewinnspiel: Wie beschreibt ihr "Dune" in einem Satz?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/srzAwA/rs:fill:150:0/plain/lido-images/2024/03/04/0fd02871-0f95-4cd6-bd1b-61d3650ba32f.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 03 Dec 2026 10:34:53 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/srzAwA/rs:fill:150:0/plain/lido-images/2024/03/04/0fd02871-0f95-4cd6-bd1b-61d3650ba32f.jpeg" />
+        <media:content width="800" url="https://i.ds.at/q8FA-Q/rs:fill:800:0/plain/lido-images/2024/03/04/0fd02871-0f95-4cd6-bd1b-61d3650ba32f.jpeg" />
+        <media:credit>Warner Bros. Pictures</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/srzAwA/rs:fill:150:0/plain/lido-images/2024/03/04/0fd02871-0f95-4cd6-bd1b-61d3650ba32f.jpeg" />
+      <media:credit>Warner Bros. Pictures</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352386/habt-ihr-einen-adventkalender?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352386/habt-ihr-einen-adventkalender?ref=rss</link>

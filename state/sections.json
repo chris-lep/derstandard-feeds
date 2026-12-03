@@ -869,6 +869,11 @@
   "path": "wissenschaft/zeit/archaeologie",
   "section": "Archäologie"
  },
+ "3000000351357": {
+  "last_seen": "2026-12-03",
+  "path": "lifestyle/reisen/reiseaktuell",
+  "section": "Reisen aktuell"
+ },
  "3000000351358": {
   "last_seen": "2026-12-03",
   "path": "wissenschaft/kuenstlicheintelligenz",
@@ -1459,6 +1464,11 @@
   "path": "kultur/kunst",
   "section": "Kunst"
  },
+ "3000000351961": {
+  "last_seen": "2026-12-03",
+  "path": "international/nahost/nahostkonflikt",
+  "section": "Nahost-Konflikt"
+ },
  "3000000351962": {
   "last_seen": "2026-12-03",
   "path": "etat/medien",
@@ -1588,6 +1598,11 @@
   "last_seen": "2026-12-03",
   "path": "lifestyle/reisen/reiseaktuell",
   "section": "Reisen aktuell"
+ },
+ "3000000352021": {
+  "last_seen": "2026-12-03",
+  "path": "kultur/film",
+  "section": "Film"
  },
  "3000000352023": {
   "last_seen": "2026-12-03",
@@ -2484,9 +2499,29 @@
   "path": "sport/fussball",
   "section": "Fußball"
  },
+ "3000000352391": {
+  "last_seen": "2026-12-03",
+  "path": "kultur/literatur",
+  "section": "Literatur"
+ },
  "3000000352392": {
   "last_seen": "2026-12-03",
   "path": "panorama/weltchronik",
   "section": "Weltchronik"
+ },
+ "3000000352402": {
+  "last_seen": "2026-12-03",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000352403": {
+  "last_seen": "2026-12-03",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
+ "3000000352404": {
+  "last_seen": "2026-12-03",
+  "path": "etat/medien",
+  "section": "Medien"
  }
 }

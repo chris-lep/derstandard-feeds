@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</link>
@@ -48,6 +48,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7P9OFg/rs:fill:150:0/plain/lido-images/2026/12/01/3543ea92-0a2b-424a-8f9a-ca98c3bf37e2.jpg" />
       <media:credit>EPA/DANIEL DEME</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352021/77-berlinale-hollywoodstar-willem-dafoe-wird-jurypr228sident?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352021/77-berlinale-hollywoodstar-willem-dafoe-wird-jurypr228sident?ref=rss</link>
+      <title>77. Berlinale: Hollywoodstar Willem Dafoe wird Jurypräsident</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg"&gt;Das Filmfestival findet von 10. bis 21. Februar in der deutschen Hauptstadt statt</description>
+      <pubDate>Tue, 01 Dec 2026 12:15:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
+        <media:content width="800" url="https://i.ds.at/NuZktQ/rs:fill:800:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
+        <media:credit>AFP/TIZIANA FABI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
+      <media:credit>AFP/TIZIANA FABI</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351926/trailer-zeigt-ryan-gosling-als-raumpilot-in-neuem-star-wars?ref=rss</guid>

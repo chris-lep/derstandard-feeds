@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352404/ganze-woche-f252hrte-leser-in-die-irre-presserat-r252gte-zeitschrift?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352404/ganze-woche-f252hrte-leser-in-die-irre-presserat-r252gte-zeitschrift?ref=rss</link>
+      <title>Autorin schrieb über Bruder: Presserat rügt "Ganze Woche" wegen Irreführung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg"&gt;Die Autorin verfasste einen kritischen Bericht über das Bundesheer auf Basis von Infos ihres Bruders. Das Medium wollte die familiären Hintergründe offenbar bewusst verschleiern</description>
+      <pubDate>Thu, 03 Dec 2026 10:24:45 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
+        <media:content width="800" url="https://i.ds.at/C8ygqQ/rs:fill:800:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
+        <media:credit>Die Ganze Woche</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
+      <media:credit>Die Ganze Woche</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352351/apple-und-spotify-kueren-standard-podcasts-zu-top-shows-2026?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352351/apple-und-spotify-kueren-standard-podcasts-zu-top-shows-2026?ref=rss</link>
       <title>Apple und Spotify küren STANDARD-Podcasts zu "Top Shows 2026"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/btFgvw/rs:fill:150:0/plain/lido-images/2026/12/03/27772744-3d70-4754-a0a4-11427978cee8.jpg"&gt;"Thema des Tages", "Inside Austria" und "Schuldfrage" gehörten zu den erfolgreichsten Formaten. Der Nachrichtenpodcast schaffte es bei beiden Plattformen an die Spitze</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/btFgvw/rs:fill:150:0/plain/lido-images/2026/12/03/27772744-3d70-4754-a0a4-11427978cee8.jpg"&gt;"Thema des Tages", "Inside Austria" und "Schuldfrage" gehören zu den erfolgreichsten Formaten des Jahres. Der Nachrichtenpodcast schaffte es bei beiden Plattformen an die Spitze</description>
       <pubDate>Thu, 03 Dec 2026 10:00:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/btFgvw/rs:fill:150:0/plain/lido-images/2026/12/03/27772744-3d70-4754-a0a4-11427978cee8.jpg" />
