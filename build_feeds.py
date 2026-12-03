@@ -51,6 +51,7 @@ MAX_ITEMS = 50  # per feed
 
 UNSPLIT_ANCHOR = "weitere"  # landing page section of the departments without feeds
 UNSPLIT_HEADING = "Weitere Ressorts"
+LIVE = "live"  # department of the live blogs and forums, which no feed here takes
 INDEX_TEMPLATE = Path(__file__).resolve().parent / "templates" / "index.html"
 OPML_FILE = "derstandard-feeds.opml"  # below docs/; also the name of the downloaded file
 
@@ -298,6 +299,8 @@ def parse_items(xml: bytes) -> list[ET.Element]:
 
 
 def article_id(item: ET.Element) -> str | None:
+    """The story ID, or None for live blogs and forums (/jetzt/livebericht/...),
+    whose title changes with every update: they go to no feed."""
     match = STORY_ID.search(item.findtext("link") or "")
     return match.group(1) if match else None
 
@@ -577,12 +580,18 @@ def render_index(config: Config, template: str, list_changed: dt.date) -> str:
         for feed in config.feeds
     )
     sections = []
+    # Live blogs and forums have no story ID and go to no feed (see article_id).
+    if LIVE in unsplit:
+        live = f'<a href="#{UNSPLIT_ANCHOR}">Live-Feed</a>'
+    else:
+        live = f'<a href="{SITE}/rss/{LIVE}">Live-Feed</a> von derStandard'
     for key, feeds in groups.items():
         rows = [render_feed_row(feed, config) for feed in feeds]
         name = config.departments[key].name
         complete = "".join(
             f'\n  <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des '
-            f'<a href="{esc(feed.source)}">offiziellen {esc(name)}-Feeds</a>.</p>'
+            f'<a href="{esc(feed.source)}">offiziellen {esc(name)}-Feeds</a>, außer '
+            f"Liveberichten und Foren; die gibt es im {live}.</p>"
             for feed in feeds
             if feed.other
         )

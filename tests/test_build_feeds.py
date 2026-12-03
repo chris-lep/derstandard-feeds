@@ -466,6 +466,7 @@ class PagesTest(unittest.TestCase):
         self.assertLess(self.index.index("<h2>W</h2>"), self.index.index("<h2>V</h2>"))
         self.assertEqual(self.index.count("in keinem anderen W-Feed"), 1)
         self.assertIn('<a href="https://www.derstandard.at/rss/wissenschaft">', self.index)
+        self.assertIn("außer Liveberichten und Foren; die gibt es im <a href=", self.index)
 
     def test_index_has_media_law_disclosure(self) -> None:
         # Required on every Austrian website (§ 25 MedienG); keep it on the page.

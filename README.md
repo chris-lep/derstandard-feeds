@@ -31,7 +31,9 @@ Every article page names its section path in a meta tag:
    to one feed only: the one with the most specific path, so Archäologie
    (`wissenschaft/zeit/archaeologie`) is not also in Zeit. Each department's
    catch-all feed (`other = true`) gets every article its other feeds don't
-   take,
+   take. Live blogs and forums (`/jetzt/livebericht/...`) go to no feed: their
+   title changes with every update. The landing page points to the official
+   Live feed instead,
 4. writes the landing page `docs/index.html` (from
    [`templates/index.html`](templates/index.html)) and the OPML file
    `docs/derstandard-feeds.opml`. They change only when `feeds.toml` or the
