@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352413/einst-genial-nun-potenzial-erste-ausfahrt-audi-a2-e-tron?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352413/einst-genial-nun-potenzial-erste-ausfahrt-audi-a2-e-tron?ref=rss</link>
+      <title>Einst genial, nun Potenzial? Erste Ausfahrt Audi A2 e-tron</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bV_12Q/rs:fill:150:0/plain/lido-images/2026/12/03/5f5f923d-5674-4393-879a-cb66be5cba56.jpg"&gt;Die Lücke, die die Einstiegsmodelle A1 und Q2 hinterlassen, kann das E-Basismodell nicht füllen. Seine Rolle unterm Q4 e-tron findet der Kompakte aber souverän</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bV_12Q/rs:fill:150:0/plain/lido-images/2026/12/03/5f5f923d-5674-4393-879a-cb66be5cba56.jpg" />
+        <media:content width="800" url="https://i.ds.at/fKMQ2Q/rs:fill:800:0/plain/lido-images/2026/12/03/5f5f923d-5674-4393-879a-cb66be5cba56.jpg" />
+        <media:credit>Andreas Stockinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bV_12Q/rs:fill:150:0/plain/lido-images/2026/12/03/5f5f923d-5674-4393-879a-cb66be5cba56.jpg" />
+      <media:credit>Andreas Stockinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351503/ein-bmw-550e-xdrive-touring-mit-individual-und-m-sport-extras?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351503/ein-bmw-550e-xdrive-touring-mit-individual-und-m-sport-extras?ref=rss</link>

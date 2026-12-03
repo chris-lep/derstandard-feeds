@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352096/das-gibt-es-in-keiner-anderen-ballsportart-in-oesterreich-was-ist-fuer-oesterreich-bei-der-handball-em-moeglich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352096/das-gibt-es-in-keiner-anderen-ballsportart-in-oesterreich-was-ist-fuer-oesterreich-bei-der-handball-em-moeglich?ref=rss</link>
+      <title>"Das gibt es in keiner anderen Ballsportart in Österreich": Was ist für Österreich bei der Handball-EM möglich?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sg09iQ/rs:fill:150:0/plain/lido-images/2026/12/02/5327f907-c5f3-4c86-b853-14f1c7ba5ac3.jpg"&gt;Jung, international, hungrig: Die ÖHB-Auswahl will bei der Europameisterschaft in die zweite Turnierphase kommen. Im Hintergrund schwebt eine große Vision. Fragen und Antworten zur anstehenden EM</description>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sg09iQ/rs:fill:150:0/plain/lido-images/2026/12/02/5327f907-c5f3-4c86-b853-14f1c7ba5ac3.jpg" />
+        <media:content width="800" url="https://i.ds.at/HIkg5A/rs:fill:800:0/plain/lido-images/2026/12/02/5327f907-c5f3-4c86-b853-14f1c7ba5ac3.jpg" />
+        <media:credit>Jozo Cabraja / kolektiff</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sg09iQ/rs:fill:150:0/plain/lido-images/2026/12/02/5327f907-c5f3-4c86-b853-14f1c7ba5ac3.jpg" />
+      <media:credit>Jozo Cabraja / kolektiff</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352282/tennistrainer-bresnik-ueber-potapova-wuerde-das-empfehlungsschreiben-wieder-machen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352282/tennistrainer-bresnik-ueber-potapova-wuerde-das-empfehlungsschreiben-wieder-machen?ref=rss</link>

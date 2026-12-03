@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352397/warum-der-extremsommer-2026-noch-jahrelang-milliarden-kostet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352397/warum-der-extremsommer-2026-noch-jahrelang-milliarden-kostet?ref=rss</link>
+      <title>Warum der Extremsommer 2026 noch jahrelang Milliarden kostet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ly5d5g/rs:fill:150:0/plain/lido-images/2026/08/24/da0ee35c-9712-46b7-9449-36df5d45309b.jpg"&gt;Eine neue Studie beziffert die Wirtschaftskosten von Extremwetter für die EU in diesem Jahr auf 112 Milliarden Euro. Im Süden sinkt die Wirtschaftsleistung demnach um rund 5 Prozent, auch Österreich verliert Milliarden</description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ly5d5g/rs:fill:150:0/plain/lido-images/2026/08/24/da0ee35c-9712-46b7-9449-36df5d45309b.jpg" />
+        <media:content width="800" url="https://i.ds.at/l5zCxA/rs:fill:800:0/plain/lido-images/2026/08/24/da0ee35c-9712-46b7-9449-36df5d45309b.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ly5d5g/rs:fill:150:0/plain/lido-images/2026/08/24/da0ee35c-9712-46b7-9449-36df5d45309b.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss</link>

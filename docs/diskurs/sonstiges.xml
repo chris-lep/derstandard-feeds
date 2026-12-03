@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Diskurs, die in keinem anderen Diskurs-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352435/gibt-es-in-ihrer-firma-weihnachtsgeschenke?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352435/gibt-es-in-ihrer-firma-weihnachtsgeschenke?ref=rss</link>
+      <title>Gibt es in Ihrer Firma Weihnachtsgeschenke?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Hwhb3g/rs:fill:150:0/plain/lido-images/2025/11/28/1d07d052-927f-49db-acdf-2adea221339d.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Hwhb3g/rs:fill:150:0/plain/lido-images/2025/11/28/1d07d052-927f-49db-acdf-2adea221339d.jpeg" />
+        <media:content width="800" url="https://i.ds.at/gvk51g/rs:fill:800:0/plain/lido-images/2025/11/28/1d07d052-927f-49db-acdf-2adea221339d.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Hwhb3g/rs:fill:150:0/plain/lido-images/2025/11/28/1d07d052-927f-49db-acdf-2adea221339d.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352390/homeoffice-zu-zweit-eure-meinungen-und-tipps?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352390/homeoffice-zu-zweit-eure-meinungen-und-tipps?ref=rss</link>
+      <title>Homeoffice zu zweit – eure Meinungen und Tipps</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/rVlsqw/rs:fill:150:0/plain/lido-images/2026/12/03/f2b1be4d-cc0f-46ad-9277-a5eb4fe36c4d.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/rVlsqw/rs:fill:150:0/plain/lido-images/2026/12/03/f2b1be4d-cc0f-46ad-9277-a5eb4fe36c4d.jpg" />
+        <media:content width="800" url="https://i.ds.at/astkWw/rs:fill:800:0/plain/lido-images/2026/12/03/f2b1be4d-cc0f-46ad-9277-a5eb4fe36c4d.jpg" />
+        <media:credit>Monkey Business - stock.adobe.co</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/rVlsqw/rs:fill:150:0/plain/lido-images/2026/12/03/f2b1be4d-cc0f-46ad-9277-a5eb4fe36c4d.jpg" />
+      <media:credit>Monkey Business - stock.adobe.co</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352406/ist-ein-kindername-tabu-wenn-freundinnen-ihn-schon-fuer-ihr-kind-wollen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352406/ist-ein-kindername-tabu-wenn-freundinnen-ihn-schon-fuer-ihr-kind-wollen?ref=rss</link>
+      <title>Ist ein Kindername tabu, wenn Freund:innen ihn schon für ihr Kind wollen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nNa-YA/rs:fill:150:0/plain/lido-images/2026/05/12/2168a3bf-f505-4f4c-bfb2-8da8a7804a5d.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nNa-YA/rs:fill:150:0/plain/lido-images/2026/05/12/2168a3bf-f505-4f4c-bfb2-8da8a7804a5d.jpg" />
+        <media:content width="800" url="https://i.ds.at/mTg1Ow/rs:fill:800:0/plain/lido-images/2026/05/12/2168a3bf-f505-4f4c-bfb2-8da8a7804a5d.jpg" />
+        <media:credit>Miljan Živkovic - stock.adobe.co</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nNa-YA/rs:fill:150:0/plain/lido-images/2026/05/12/2168a3bf-f505-4f4c-bfb2-8da8a7804a5d.jpg" />
+      <media:credit>Miljan Živkovic - stock.adobe.co</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351075/mehr-als-nur-schlechte-laune-depression-erkennen-und-gezielt-vorbeugen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351075/mehr-als-nur-schlechte-laune-depression-erkennen-und-gezielt-vorbeugen?ref=rss</link>

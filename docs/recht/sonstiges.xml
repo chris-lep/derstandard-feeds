@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352272/unterbringungsverfahren-gegen-33-jaehrigen-der-opfer-mit-gitarre-spitalsreif-pruegelte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352272/unterbringungsverfahren-gegen-33-jaehrigen-der-opfer-mit-gitarre-spitalsreif-pruegelte?ref=rss</link>
+      <title>Unterbringungsverfahren gegen 33-Jährigen, der Opfer mit Gitarre spitalsreif prügelte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/r-Co3w/rs:fill:150:0/plain/lido-images/2026/02/19/7f98a9fb-64d3-4d6b-ae8c-513723bb1782.jpg"&gt;Ein vorbestrafter psychisch Kranker soll bei drei Gelegenheiten Menschen angegriffen und zum Teil verletzt haben. Er selbst ist überzeugt, gesund und nur Opfer zu sein</description>
+      <pubDate>Thu, 03 Dec 2026 15:14:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/r-Co3w/rs:fill:150:0/plain/lido-images/2026/02/19/7f98a9fb-64d3-4d6b-ae8c-513723bb1782.jpg" />
+        <media:content width="800" url="https://i.ds.at/msuEYw/rs:fill:800:0/plain/lido-images/2026/02/19/7f98a9fb-64d3-4d6b-ae8c-513723bb1782.jpg" />
+        <media:credit>APA-Images / Hans Punz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/r-Co3w/rs:fill:150:0/plain/lido-images/2026/02/19/7f98a9fb-64d3-4d6b-ae8c-513723bb1782.jpg" />
+      <media:credit>APA-Images / Hans Punz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352295/paket-gegen-slapp-klagen-im-justizausschuss-auf-den-weg-gebracht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352295/paket-gegen-slapp-klagen-im-justizausschuss-auf-den-weg-gebracht?ref=rss</link>

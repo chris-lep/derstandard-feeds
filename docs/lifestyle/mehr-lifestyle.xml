@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352163/es-sollte-erlaubt-sein-zu-sagen-ich-mag-keine-hunde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352163/es-sollte-erlaubt-sein-zu-sagen-ich-mag-keine-hunde?ref=rss</link>
+      <title>Es sollte erlaubt sein zu sagen: Ich mag keine Hunde!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ifpH7Q/rs:fill:150:0/plain/lido-images/2026/12/02/66583413-35cc-4ba5-8bb8-fab52f7a93f9.jpg"&gt;Hunde im Restaurant, Hunde in der Arbeit, Hunde, die einen anspringen – und das alles muss man auch noch für gut befinden? Sicher nicht!</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ifpH7Q/rs:fill:150:0/plain/lido-images/2026/12/02/66583413-35cc-4ba5-8bb8-fab52f7a93f9.jpg" />
+        <media:content width="800" url="https://i.ds.at/wvAtsQ/rs:fill:800:0/plain/lido-images/2026/12/02/66583413-35cc-4ba5-8bb8-fab52f7a93f9.jpg" />
+        <media:credit>UT - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ifpH7Q/rs:fill:150:0/plain/lido-images/2026/12/02/66583413-35cc-4ba5-8bb8-fab52f7a93f9.jpg" />
+      <media:credit>UT - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351150/entspannt-kekse-essen-wie-schaltet-man-im-advent-ab?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351150/entspannt-kekse-essen-wie-schaltet-man-im-advent-ab?ref=rss</link>

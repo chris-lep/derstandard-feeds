@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352271/nathan-fielder-hat-einen-film-des-jahres-gedreht-kann-man-ihm-trauen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352271/nathan-fielder-hat-einen-film-des-jahres-gedreht-kann-man-ihm-trauen?ref=rss</link>
+      <title>Nathan Fielder hat einen Film des Jahres gedreht. Kann man ihm trauen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FTrcFQ/rs:fill:150:0/plain/lido-images/2026/12/03/10b9aa02-10f4-4451-824f-c3f5580eafae.jpg"&gt;Der kanadische Komiker ist Protagonist und Co-Regisseur der vieldiskutierten Doku „You Can See Everything“. Wie genau er es mit der Wahrheit nimmt, ist oft unklar</description>
+      <pubDate>Thu, 03 Dec 2026 15:58:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FTrcFQ/rs:fill:150:0/plain/lido-images/2026/12/03/10b9aa02-10f4-4451-824f-c3f5580eafae.jpg" />
+        <media:content width="800" url="https://i.ds.at/kPkPSw/rs:fill:800:0/plain/lido-images/2026/12/03/10b9aa02-10f4-4451-824f-c3f5580eafae.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/DIA D</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FTrcFQ/rs:fill:150:0/plain/lido-images/2026/12/03/10b9aa02-10f4-4451-824f-c3f5580eafae.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/DIA D</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</link>
