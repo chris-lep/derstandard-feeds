@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Gesundheitsforum · derStandard Gesundheit (inoffiziell)</title>
+    <link>https://www.derstandard.at/gesundheit/gesundheitsforum</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Gesundheitsforum.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/gesundheitsforum.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352211/was-war-euer-kuriosestes-erlebnis-waehrend-eines-krankenstands?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352211/was-war-euer-kuriosestes-erlebnis-waehrend-eines-krankenstands?ref=rss</link>
+      <title>Was war euer kuriosestes Erlebnis während eines Krankenstands?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1sqLsQ/rs:fill:150:0/plain/lido-images/2026/10/02/65554507-1b50-45d6-a2c4-39570f340635.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1sqLsQ/rs:fill:150:0/plain/lido-images/2026/10/02/65554507-1b50-45d6-a2c4-39570f340635.jpg" />
+        <media:content width="800" url="https://i.ds.at/wyjAhg/rs:fill:800:0/plain/lido-images/2026/10/02/65554507-1b50-45d6-a2c4-39570f340635.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1sqLsQ/rs:fill:150:0/plain/lido-images/2026/10/02/65554507-1b50-45d6-a2c4-39570f340635.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351942/ihre-erfahrungen-mit-der-heilung-von-tinnitus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351942/ihre-erfahrungen-mit-der-heilung-von-tinnitus?ref=rss</link>
+      <title>Ihre Erfahrungen mit der Heilung von Tinnitus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/shKggw/rs:fill:150:0/plain/lido-images/2025/05/15/227c9a8f-4f12-46b7-800f-534e19b7403b.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Wed, 02 Dec 2026 12:30:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/shKggw/rs:fill:150:0/plain/lido-images/2025/05/15/227c9a8f-4f12-46b7-800f-534e19b7403b.jpeg" />
+        <media:content width="800" url="https://i.ds.at/jvTAgA/rs:fill:800:0/plain/lido-images/2025/05/15/227c9a8f-4f12-46b7-800f-534e19b7403b.jpeg" />
+        <media:credit>bnenin - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/shKggw/rs:fill:150:0/plain/lido-images/2025/05/15/227c9a8f-4f12-46b7-800f-534e19b7403b.jpeg" />
+      <media:credit>bnenin - stock.adobe.com</media:credit>
+    </item>
+  </channel>
+</rss>

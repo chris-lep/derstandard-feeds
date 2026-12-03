@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ORF · derStandard Etat (inoffiziell)</title>
+    <link>https://www.derstandard.at/etat/orf</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352385/vorarlberger-orf-landesdirektor-klement-wechselt-in-privatwirtschaft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352385/vorarlberger-orf-landesdirektor-klement-wechselt-in-privatwirtschaft?ref=rss</link>
+      <title>Vorarlberger ORF-Landesdirektor Klement wechselt in Privatwirtschaft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1b3u0A/rs:fill:150:0/plain/lido-images/2026/12/03/cc620c95-da47-4028-ab1e-0671376ee776.jpg"&gt;Er wird in dieser Funktion von Julia Ortner abgelöst. Der 51-Jährige wird ab 1. Jänner neuer CEO des Photovoltaik-Anbieters Hansesun AG in der Schweiz</description>
+      <pubDate>Thu, 03 Dec 2026 09:50:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1b3u0A/rs:fill:150:0/plain/lido-images/2026/12/03/cc620c95-da47-4028-ab1e-0671376ee776.jpg" />
+        <media:content width="800" url="https://i.ds.at/KvobIQ/rs:fill:800:0/plain/lido-images/2026/12/03/cc620c95-da47-4028-ab1e-0671376ee776.jpg" />
+        <media:credit>Birgit Riedmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1b3u0A/rs:fill:150:0/plain/lido-images/2026/12/03/cc620c95-da47-4028-ab1e-0671376ee776.jpg" />
+      <media:credit>Birgit Riedmann</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352008/am-schauplatz-geschaef-orf-stiftungsratschef-lederer-soll-interveniert-haben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352008/am-schauplatz-geschaef-orf-stiftungsratschef-lederer-soll-interveniert-haben?ref=rss</link>
+      <title>"Am Schauplatz" Geschäft: ORF-Stiftungsratschef Lederer soll interveniert haben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EJuQpA/rs:fill:150:0/plain/lido-images/2026/12/01/ad3086ae-a618-4232-b5e1-4c340deb8c18.jpg"&gt;Nach STANDARD-Infos wollte Heinz Lederer im Namen einer Kundin oder eines Kunden wegen einer Sendung über einen windigen Immobiliendeal Einfluss auf Redaktion nehmen – ohne Erfolg</description>
+      <pubDate>Tue, 01 Dec 2026 15:15:41 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EJuQpA/rs:fill:150:0/plain/lido-images/2026/12/01/ad3086ae-a618-4232-b5e1-4c340deb8c18.jpg" />
+        <media:content width="800" url="https://i.ds.at/xKnXlQ/rs:fill:800:0/plain/lido-images/2026/12/01/ad3086ae-a618-4232-b5e1-4c340deb8c18.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EJuQpA/rs:fill:150:0/plain/lido-images/2026/12/01/ad3086ae-a618-4232-b5e1-4c340deb8c18.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Sonstiges · derStandard Etat (inoffiziell)</title>
+    <link>https://www.derstandard.at/etat</link>
+    <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352010/vorwurf-der-252blen-nachrede-stadt-leipzig-zeigt-bill-kaulitz-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352010/vorwurf-der-252blen-nachrede-stadt-leipzig-zeigt-bill-kaulitz-an?ref=rss</link>
+      <title>Vorwurf der üblen Nachrede: Stadt Leipzig zeigt Bill Kaulitz an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg"&gt;Der Sänger hatte bei einem Auftritt Mitte November einen Sachbearbeiter des Ordnungsamts namentlich genannt. Zuvor war bei einem Konzert die Pyrotechnik teilweise untersagt worden</description>
+      <pubDate>Tue, 01 Dec 2026 11:42:10 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
+        <media:content width="800" url="https://i.ds.at/BUtzMA/rs:fill:800:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
+        <media:credit>IMAGO/Peter Hartenfelser</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
+      <media:credit>IMAGO/Peter Hartenfelser</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/2000144278929/preise?ref=rss</guid>
+      <link>https://www.derstandard.at/story/2000144278929/preise?ref=rss</link>
+      <title>ÖZIV-Medienpreise an "Dossier", APA und Gebärdenwelt TV</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_RToJQ/rs:fill:150:0/plain/lido-images/2026/01/23/05d4d581-0f5f-4517-9035-4764f8a6d7ee.jpg"&gt;Auszeichnungen der Kommunikationsbranche im Überblick</description>
+      <pubDate>Wed, 08 Mar 2023 12:26:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_RToJQ/rs:fill:150:0/plain/lido-images/2026/01/23/05d4d581-0f5f-4517-9035-4764f8a6d7ee.jpg" />
+        <media:content width="800" url="https://i.ds.at/BT8R1A/rs:fill:800:0/plain/lido-images/2026/01/23/05d4d581-0f5f-4517-9035-4764f8a6d7ee.jpg" />
+        <media:credit>DER STANDARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_RToJQ/rs:fill:150:0/plain/lido-images/2026/01/23/05d4d581-0f5f-4517-9035-4764f8a6d7ee.jpg" />
+      <media:credit>DER STANDARD</media:credit>
+    </item>
+  </channel>
+</rss>

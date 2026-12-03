@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Personal Tech · derStandard Web (inoffiziell)</title>
+    <link>https://www.derstandard.at/web/personaltech</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Web › Personal Tech.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/personal-tech.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351392/wie-ich-mich-an-meinem-hochzeitstag-selbst-geswattet-habe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351392/wie-ich-mich-an-meinem-hochzeitstag-selbst-geswattet-habe?ref=rss</link>
+      <title>Wie ich mich an meinem Hochzeitstag selbst geswattet habe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-kU9zg/rs:fill:150:0/plain/lido-images/2026/11/27/d25add0b-1374-436a-872a-5432c9a1bb99.jpg"&gt;Ein romantischer Abend mit gutem Essen im Hotel hätte so schön sein können. Stattdessen stand die Polizei vor der Tür. Nur, weil mein Smartphone schlecht eingestellt war</description>
+      <pubDate>Sat, 28 Nov 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-kU9zg/rs:fill:150:0/plain/lido-images/2026/11/27/d25add0b-1374-436a-872a-5432c9a1bb99.jpg" />
+        <media:content width="800" url="https://i.ds.at/gjXs6w/rs:fill:800:0/plain/lido-images/2026/11/27/d25add0b-1374-436a-872a-5432c9a1bb99.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-kU9zg/rs:fill:150:0/plain/lido-images/2026/11/27/d25add0b-1374-436a-872a-5432c9a1bb99.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
+  </channel>
+</rss>

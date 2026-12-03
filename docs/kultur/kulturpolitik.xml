@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Kulturpolitik · derStandard Kultur (inoffiziell)</title>
+    <link>https://www.derstandard.at/kultur/kulturpolitik</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kulturpolitik.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kulturpolitik.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352033/jeunesse-chefin-warnt-wien-profitiert-von-der-jeunesse-als-musikstadt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352033/jeunesse-chefin-warnt-wien-profitiert-von-der-jeunesse-als-musikstadt?ref=rss</link>
+      <title>Jeunesse-Chefin warnt: "Wien profitiert von der Jeunesse als Musikstadt"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/T3C_PQ/rs:fill:150:0/plain/lido-images/2026/12/01/5dd6b664-15da-4867-803f-312532e48b47.jpg"&gt;Chefin Birgit Hinterholzer über das drohende Aus des Konzertveranstalters aufgrund der Sparpläne der Gemeinde Wien. 39 Prozent weniger Förderungen soll man erhalten</description>
+      <pubDate>Tue, 01 Dec 2026 14:05:16 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/T3C_PQ/rs:fill:150:0/plain/lido-images/2026/12/01/5dd6b664-15da-4867-803f-312532e48b47.jpg" />
+        <media:content width="800" url="https://i.ds.at/py5hkw/rs:fill:800:0/plain/lido-images/2026/12/01/5dd6b664-15da-4867-803f-312532e48b47.jpg" />
+        <media:credit>Peter Griesser</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/T3C_PQ/rs:fill:150:0/plain/lido-images/2026/12/01/5dd6b664-15da-4867-803f-312532e48b47.jpg" />
+      <media:credit>Peter Griesser</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351898/kultur-k252rzungen-kulturinitiativen-rufen-zur-demonstration-auf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351898/kultur-k252rzungen-kulturinitiativen-rufen-zur-demonstration-auf?ref=rss</link>
+      <title>Kulturinitiativen rufen wegen Kürzungen durch Stadt Wien zu Demonstration auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eSsyeQ/rs:fill:150:0/plain/lido-images/2026/12/01/16c1f124-2b15-405b-bec7-4f5500641c92.jpg"&gt;Am 15. Dezember ist eine Demo vor dem Museumsquartier geplant. Kulturstadträtin Kaup-Hasler sieht bei Jeunesse die Bundesländer gefordert, andere Fragen seien "an die Finanzstadträtin zu richten"</description>
+      <pubDate>Tue, 01 Dec 2026 06:49:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eSsyeQ/rs:fill:150:0/plain/lido-images/2026/12/01/16c1f124-2b15-405b-bec7-4f5500641c92.jpg" />
+        <media:content width="800" url="https://i.ds.at/1qAhAw/rs:fill:800:0/plain/lido-images/2026/12/01/16c1f124-2b15-405b-bec7-4f5500641c92.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eSsyeQ/rs:fill:150:0/plain/lido-images/2026/12/01/16c1f124-2b15-405b-bec7-4f5500641c92.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
+  </channel>
+</rss>

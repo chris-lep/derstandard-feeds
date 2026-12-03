@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Architektur &amp; Stadt · derStandard Immobilien (inoffiziell)</title>
+    <link>https://www.derstandard.at/immobilien/architekturundstadt</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Architektur &amp; Stadt.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/architektur-stadt.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350970/los-angeles-die-stadt-die-keine-plaetze-hat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350970/los-angeles-die-stadt-die-keine-plaetze-hat?ref=rss</link>
+      <title>Los Angeles: Die Stadt, die keine Plätze hat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qqpWpw/rs:fill:150:0/plain/lido-images/2026/11/26/d8c67557-4db7-43ed-bdfb-650f4bf337e8.jpg"&gt;Der neue LACMA-Bau von Peter Zumthor schafft mitten in der Autostadt einen überraschenden Ort der Begegnung</description>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qqpWpw/rs:fill:150:0/plain/lido-images/2026/11/26/d8c67557-4db7-43ed-bdfb-650f4bf337e8.jpg" />
+        <media:content width="800" url="https://i.ds.at/fmgW3Q/rs:fill:800:0/plain/lido-images/2026/11/26/d8c67557-4db7-43ed-bdfb-650f4bf337e8.jpg" />
+        <media:credit>Sabine Pollak</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qqpWpw/rs:fill:150:0/plain/lido-images/2026/11/26/d8c67557-4db7-43ed-bdfb-650f4bf337e8.jpg" />
+      <media:credit>Sabine Pollak</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000349513/wie-ein-reihenhaus-als-regenbogenzeitmaschine-fuenf-jahrzehnte-ueberstehen-konnte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000349513/wie-ein-reihenhaus-als-regenbogenzeitmaschine-fuenf-jahrzehnte-ueberstehen-konnte?ref=rss</link>
+      <title>Wie ein Reihenhaus als Regenbogenzeitmaschine fünf Jahrzehnte überstehen konnte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/48z8-Q/rs:fill:150:0/plain/lido-images/2026/11/18/6f771934-ca98-4eed-8f5b-17b5f65a68b1.jpg"&gt;In Wien-Ottakring wurde ein Reihenhaus mit Partykeller, Panton-Chairs, Porzellangeschirr in Knallorange verkauft. Was macht man mit so einer Immobilie überhaupt?</description>
+      <pubDate>Sun, 22 Nov 2026 16:15:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/48z8-Q/rs:fill:150:0/plain/lido-images/2026/11/18/6f771934-ca98-4eed-8f5b-17b5f65a68b1.jpg" />
+        <media:content width="800" url="https://i.ds.at/8pxd_g/rs:fill:800:0/plain/lido-images/2026/11/18/6f771934-ca98-4eed-8f5b-17b5f65a68b1.jpg" />
+        <media:credit>Schober Real</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/48z8-Q/rs:fill:150:0/plain/lido-images/2026/11/18/6f771934-ca98-4eed-8f5b-17b5f65a68b1.jpg" />
+      <media:credit>Schober Real</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000349786/wie-klimafit-ist-meine-strasse-machen-sie-den-test?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000349786/wie-klimafit-ist-meine-strasse-machen-sie-den-test?ref=rss</link>
+      <title>Wie klimafit ist meine Straße? Machen Sie den Test!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YQ0jSA/rs:fill:150:0/plain/lido-images/2026/11/19/d92ee4d6-0b0e-4c80-ac20-240fa6ddfdca.jpg"&gt;Ein Rundgang mit einer Forscherin durch die Wiener Heigerleinstraße zeigt, was Bäume, Asphalt und Parkplätze ausmachen. Und mit unserem Datentool können Sie Ihre Straße auf Klimafitness testen!</description>
+      <pubDate>Fri, 20 Nov 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YQ0jSA/rs:fill:150:0/plain/lido-images/2026/11/19/d92ee4d6-0b0e-4c80-ac20-240fa6ddfdca.jpg" />
+        <media:content width="800" url="https://i.ds.at/GOyFew/rs:fill:800:0/plain/lido-images/2026/11/19/d92ee4d6-0b0e-4c80-ac20-240fa6ddfdca.jpg" />
+        <media:credit>Sophia Aigner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YQ0jSA/rs:fill:150:0/plain/lido-images/2026/11/19/d92ee4d6-0b0e-4c80-ac20-240fa6ddfdca.jpg" />
+      <media:credit>Sophia Aigner</media:credit>
+    </item>
+  </channel>
+</rss>

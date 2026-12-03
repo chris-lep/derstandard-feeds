@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Motorsport · derStandard Sport (inoffiziell)</title>
+    <link>https://www.derstandard.at/sport/motorsport</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Sport › Motorsport.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/motorsport.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352302/verstappen-geht-beim-klassiker-in-daytona-an-den-start?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352302/verstappen-geht-beim-klassiker-in-daytona-an-den-start?ref=rss</link>
+      <title>Verstappen geht beim Klassiker in Daytona an den Start</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/y815og/rs:fill:150:0/plain/lido-images/2026/12/02/a267b643-1832-42cc-b92d-ccebe79662f4.jpg"&gt;Niederländer startet in einem Mercedes beim legendären 24-Stunden-Rennen</description>
+      <pubDate>Wed, 02 Dec 2026 21:28:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/y815og/rs:fill:150:0/plain/lido-images/2026/12/02/a267b643-1832-42cc-b92d-ccebe79662f4.jpg" />
+        <media:content width="800" url="https://i.ds.at/2rsZwg/rs:fill:800:0/plain/lido-images/2026/12/02/a267b643-1832-42cc-b92d-ccebe79662f4.jpg" />
+        <media:credit>Pool via REUTERS/ALI HAIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/y815og/rs:fill:150:0/plain/lido-images/2026/12/02/a267b643-1832-42cc-b92d-ccebe79662f4.jpg" />
+      <media:credit>Pool via REUTERS/ALI HAIDER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352087/motorsport-ex-f1-champion-villeneuve-f228hrt-2027-f252r-lechner-team?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352087/motorsport-ex-f1-champion-villeneuve-f228hrt-2027-f252r-lechner-team?ref=rss</link>
+      <title>Ex-F1-Champion Villeneuve fährt 2027 für Lechner-Team im Porsche Supercup</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NflZGA/rs:fill:150:0/plain/lido-images/2026/12/01/d9adf9e0-0b54-494f-b933-806a36f45846.jpg"&gt;Der 55-jährige Kanadier, 1997 Weltmeister in der Königsklasse, bestritt heuer als Gastfahrer bereits sechs Rennen für die Equipe von Robert Lechner</description>
+      <pubDate>Tue, 01 Dec 2026 18:59:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NflZGA/rs:fill:150:0/plain/lido-images/2026/12/01/d9adf9e0-0b54-494f-b933-806a36f45846.jpg" />
+        <media:content width="800" url="https://i.ds.at/i6lBGg/rs:fill:800:0/plain/lido-images/2026/12/01/d9adf9e0-0b54-494f-b933-806a36f45846.jpg" />
+        <media:credit>IMAGO/David Ash</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NflZGA/rs:fill:150:0/plain/lido-images/2026/12/01/d9adf9e0-0b54-494f-b933-806a36f45846.jpg" />
+      <media:credit>IMAGO/David Ash</media:credit>
+    </item>
+  </channel>
+</rss>

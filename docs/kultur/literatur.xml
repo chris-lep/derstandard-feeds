@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Literatur · derStandard Kultur (inoffiziell)</title>
+    <link>https://www.derstandard.at/kultur/literatur</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352175/214sterreichische-nationalbibliothek-neue-chefin-mit-neuen-pl228nen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352175/214sterreichische-nationalbibliothek-neue-chefin-mit-neuen-pl228nen?ref=rss</link>
+      <title>Österreichische Nationalbibliothek: Neue Chefin mit neuen Plänen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3xYLkA/rs:fill:150:0/plain/lido-images/2026/03/16/d82faead-c1fe-4404-9db6-2bacc6a262d5.jpg"&gt;Michaela Mayr präsentierte die Jahresvorhaben der ÖNB, dazu gehören Ausstellungen zu Prinz Eugen und den Frauen der Antike sowie Umbauten am Josefsplatz</description>
+      <pubDate>Wed, 02 Dec 2026 10:45:01 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3xYLkA/rs:fill:150:0/plain/lido-images/2026/03/16/d82faead-c1fe-4404-9db6-2bacc6a262d5.jpg" />
+        <media:content width="800" url="https://i.ds.at/Fbf01A/rs:fill:800:0/plain/lido-images/2026/03/16/d82faead-c1fe-4404-9db6-2bacc6a262d5.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3xYLkA/rs:fill:150:0/plain/lido-images/2026/03/16/d82faead-c1fe-4404-9db6-2bacc6a262d5.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+  </channel>
+</rss>

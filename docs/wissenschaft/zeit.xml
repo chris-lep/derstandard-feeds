@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 22:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss</link>
+      <title>Verbrannter und durchbohrter Papyrus mit antiken Flüchen entdeckt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/E54VFw/rs:fill:150:0/plain/lido-images/2026/11/27/0377bf86-6d49-4269-adb3-570d8bce7359.jpg"&gt;Das altägyptische Ritual, bei dem die "Chaosschlange" bespuckt, getreten und angekokelt wurde, ist offenbar tausend Jahre älter als gedacht</description>
+      <pubDate>Sat, 28 Nov 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/E54VFw/rs:fill:150:0/plain/lido-images/2026/11/27/0377bf86-6d49-4269-adb3-570d8bce7359.jpg" />
+        <media:content width="800" url="https://i.ds.at/h0XRJA/rs:fill:800:0/plain/lido-images/2026/11/27/0377bf86-6d49-4269-adb3-570d8bce7359.jpg" />
+        <media:credit>Fredrik Hagen, Universität Kopenhagen</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/E54VFw/rs:fill:150:0/plain/lido-images/2026/11/27/0377bf86-6d49-4269-adb3-570d8bce7359.jpg" />
+      <media:credit>Fredrik Hagen, Universität Kopenhagen</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350922/jede-fuenfte-frau-im-deutschen-reich-war-in-ns-verbaenden-organisiert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350922/jede-fuenfte-frau-im-deutschen-reich-war-in-ns-verbaenden-organisiert?ref=rss</link>
@@ -20,6 +34,48 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7BEUKQ/rs:fill:150:0/plain/lido-images/2026/11/25/9fa2b6e6-68fd-4366-af2b-507ae80ae54e.jpg" />
       <media:credit>IMAGO/Funke Foto Services</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000348814/ein-koenig-im-antiken-anatolien-schickte-medusa-in-den-krieg-gegen-rom?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000348814/ein-koenig-im-antiken-anatolien-schickte-medusa-in-den-krieg-gegen-rom?ref=rss</link>
+      <title>Ein König im antiken Anatolien schickte Medusa in den Krieg gegen Rom</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/OZ2pMQ/rs:fill:150:0/plain/lido-images/2026/11/12/f7df4d95-711d-4619-becf-766cc5c87ad7.jpg"&gt;Mithridates VI. von Pontos ließ Perseus mit dem abgeschlagenen Kopf der Gorgone auf Münzen prägen. Forschende sehen darin Propaganda und Einschüchterung der Gegner</description>
+      <pubDate>Sun, 22 Nov 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/OZ2pMQ/rs:fill:150:0/plain/lido-images/2026/11/12/f7df4d95-711d-4619-becf-766cc5c87ad7.jpg" />
+        <media:content width="800" url="https://i.ds.at/NR1C-w/rs:fill:800:0/plain/lido-images/2026/11/12/f7df4d95-711d-4619-becf-766cc5c87ad7.jpg" />
+        <media:credit>Abel Dionis</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/OZ2pMQ/rs:fill:150:0/plain/lido-images/2026/11/12/f7df4d95-711d-4619-becf-766cc5c87ad7.jpg" />
+      <media:credit>Abel Dionis</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000349545/augenzeuge-der-ankunft-der-ersten-bauern-entdeckt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000349545/augenzeuge-der-ankunft-der-ersten-bauern-entdeckt?ref=rss</link>
+      <title>Augenzeuge der Ankunft der ersten Bauern entdeckt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_WPTWA/rs:fill:150:0/plain/lido-images/2026/11/19/1afc61f3-7466-4c51-acd9-852473392ec0.jpg"&gt;Die Zähne eines 6000 Jahre alten Skeletts aus Dänemark zeigen, dass der Mann ab der Jugend deutlich mehr Nahrung vom Land aß. Vermutlich verdankte er das Essen den bäuerlichen Zuwanderern aus dem Süden</description>
+      <pubDate>Sat, 21 Nov 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_WPTWA/rs:fill:150:0/plain/lido-images/2026/11/19/1afc61f3-7466-4c51-acd9-852473392ec0.jpg" />
+        <media:content width="800" url="https://i.ds.at/15U7Jw/rs:fill:800:0/plain/lido-images/2026/11/19/1afc61f3-7466-4c51-acd9-852473392ec0.jpg" />
+        <media:credit>John Lee, National Museum of Denmark</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_WPTWA/rs:fill:150:0/plain/lido-images/2026/11/19/1afc61f3-7466-4c51-acd9-852473392ec0.jpg" />
+      <media:credit>John Lee, National Museum of Denmark</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000349147/raetsel-um-antikes-zyklopen-maedchen-aus-peru-geloest?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000349147/raetsel-um-antikes-zyklopen-maedchen-aus-peru-geloest?ref=rss</link>
+      <title>Rätsel um antikes "Zyklopen"-Mädchen aus Peru gelöst</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qATVcQ/rs:fill:150:0/plain/lido-images/2026/11/13/751d0816-d4a0-4824-8046-3fa80d223c08.jpg"&gt;In einem 1600 Jahre alten Grab der Nazca-Kultur wurden zwei Säuglinge bestattet. Eines der Kinder hatte eine außergewöhnliche Fehlbildung, deren Ursache nun geklärt wurde</description>
+      <pubDate>Sun, 15 Nov 2026 15:57:37 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qATVcQ/rs:fill:150:0/plain/lido-images/2026/11/13/751d0816-d4a0-4824-8046-3fa80d223c08.jpg" />
+        <media:content width="800" url="https://i.ds.at/iTApRA/rs:fill:800:0/plain/lido-images/2026/11/13/751d0816-d4a0-4824-8046-3fa80d223c08.jpg" />
+        <media:credit>Proceedings of the National Acad</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qATVcQ/rs:fill:150:0/plain/lido-images/2026/11/13/751d0816-d4a0-4824-8046-3fa80d223c08.jpg" />
+      <media:credit>Proceedings of the National Acad</media:credit>
     </item>
   </channel>
 </rss>

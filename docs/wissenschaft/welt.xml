@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Welt · derStandard Wissenschaft (inoffiziell)</title>
+    <link>https://www.derstandard.at/wissenschaft/welt</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Welt.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/welt.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351999/leicht-verstoerende-fakten-zum-weltgroessten-wissenschaftsjournal?ref=rss</link>
+      <title>Verstörende Fakten zum weltgrößten Wissenschaftsjournal</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg"&gt;Die Fachzeitschrift "Scientific Reports" publiziert rund 50.000 Artikel pro Jahr – und macht mit ihrem problematischen Geschäftsmodell nicht nur sehr viel Umsatz</description>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+        <media:content width="800" url="https://i.ds.at/Fl0k3Q/rs:fill:800:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+        <media:credit>tippapatt - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fIUg9g/rs:fill:150:0/plain/lido-images/2026/12/01/41aef77c-0619-47ca-8ec6-eb556dd4ca17.jpg" />
+      <media:credit>tippapatt - stock.adobe.com</media:credit>
+    </item>
+  </channel>
+</rss>

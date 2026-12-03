@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Schach · derStandard Sport (inoffiziell)</title>
+    <link>https://www.derstandard.at/sport/schach</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Sport › Schach.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/schach.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351883/schach-wm-ein-fulminanter-sindarov-gewinnt-die-zweite-partie-in-folge?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351883/schach-wm-ein-fulminanter-sindarov-gewinnt-die-zweite-partie-in-folge?ref=rss</link>
+      <title>Schach-WM: Fulminanter Sindarov gewinnt die zweite Partie in Folge</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YXrIhA/rs:fill:150:0/plain/lido-images/2026/11/30/8e7deffa-4f0f-49bb-a9f4-1253861b5dce.jpg"&gt;Der Herausforderer überrascht Weltmeister Gukesh mit Schwarz mit der Drachenvariante und stellt per Königsangriff auf 4:2. Der 20-jährige Usbeke setzt im WM-Duell auf vollen Angriff</description>
+      <pubDate>Mon, 30 Nov 2026 20:55:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YXrIhA/rs:fill:150:0/plain/lido-images/2026/11/30/8e7deffa-4f0f-49bb-a9f4-1253861b5dce.jpg" />
+        <media:content width="800" url="https://i.ds.at/RfPVtw/rs:fill:800:0/plain/lido-images/2026/11/30/8e7deffa-4f0f-49bb-a9f4-1253861b5dce.jpg" />
+        <media:credit>AFP/FABRICE COFFRINI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YXrIhA/rs:fill:150:0/plain/lido-images/2026/11/30/8e7deffa-4f0f-49bb-a9f4-1253861b5dce.jpg" />
+      <media:credit>AFP/FABRICE COFFRINI</media:credit>
+    </item>
+  </channel>
+</rss>

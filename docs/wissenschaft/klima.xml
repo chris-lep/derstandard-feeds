@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 14:24:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss</link>
+      <title>Steuert die Erde auf den stärksten El Niño der Messgeschichte zu?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nv9y1w/rs:fill:150:0/plain/lido-images/2026/12/02/d81de815-6f30-4c04-acaf-dd70fe61a3ce.jpg"&gt;Das Klimaphänomen hält laut Weltwetterorganisation noch bis mindestens März an. Den Höhepunkt könnte es im Dezember oder Jänner erreichen</description>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nv9y1w/rs:fill:150:0/plain/lido-images/2026/12/02/d81de815-6f30-4c04-acaf-dd70fe61a3ce.jpg" />
+        <media:content width="800" url="https://i.ds.at/I2veAw/rs:fill:800:0/plain/lido-images/2026/12/02/d81de815-6f30-4c04-acaf-dd70fe61a3ce.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/AFP/BENJAMIN FANJOY</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nv9y1w/rs:fill:150:0/plain/lido-images/2026/12/02/d81de815-6f30-4c04-acaf-dd70fe61a3ce.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/AFP/BENJAMIN FANJOY</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352002/extremer-november-heftigster-schneefall-seit-40-jahren-in-wien-minus-162-grad-in-galtuer?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352002/extremer-november-heftigster-schneefall-seit-40-jahren-in-wien-minus-162-grad-in-galtuer?ref=rss</link>

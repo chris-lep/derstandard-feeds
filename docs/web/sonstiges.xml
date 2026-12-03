@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Sonstiges · derStandard Web (inoffiziell)</title>
+    <link>https://www.derstandard.at/web</link>
+    <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</link>
+      <title>US-Luftfahrtbehörde will endlich die Disketten ausmustern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg"&gt;Bis Ende 2028 sollen die Systeme, die noch auf Datenträger aus den 1980ern angewiesen sind, mit einer digitalen Plattform ersetzt werden</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
+        <media:content width="800" url="https://i.ds.at/h7kH5g/rs:fill:800:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
+        <media:credit>Pexels/S J</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
+      <media:credit>Pexels/S J</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352293/usa-sehen-kryptografie-durch-ki-fortschritte-nicht-gef228hrdet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352293/usa-sehen-kryptografie-durch-ki-fortschritte-nicht-gef228hrdet?ref=rss</link>
+      <title>USA sehen Kryptografie durch KI-Fortschritte nicht gefährdet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg"&gt;Laut NSA und Behörden stellen diese keine "unmittelbare und weitreichende" Bedrohung dar. Die NSA empfiehlt jedoch den Umstieg auf modernere Verschlüsselungsverfahren</description>
+      <pubDate>Wed, 02 Dec 2026 19:32:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
+        <media:content width="800" url="https://i.ds.at/cd_Ekw/rs:fill:800:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351920/investoren-z246gern-bei-neuer-kapitalspritze-f252r-openai-bericht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351920/investoren-z246gern-bei-neuer-kapitalspritze-f252r-openai-bericht?ref=rss</link>
+      <title>Investoren zögern offenbar mit neuer Kapitalspritze für OpenAI</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_yvSMw/rs:fill:150:0/plain/lido-images/2026/11/27/51941f05-e239-4d68-aa61-c4df37c28668.jpg"&gt;Laut "Financial Times" hat die US-amerikanische KI-Firma Schwierigkeiten, eine 20 Milliarden Dollar schwere Finanzierungsrunde abzuschließen</description>
+      <pubDate>Tue, 01 Dec 2026 08:24:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_yvSMw/rs:fill:150:0/plain/lido-images/2026/11/27/51941f05-e239-4d68-aa61-c4df37c28668.jpg" />
+        <media:content width="800" url="https://i.ds.at/YkgPJw/rs:fill:800:0/plain/lido-images/2026/11/27/51941f05-e239-4d68-aa61-c4df37c28668.jpg" />
+        <media:credit>REUTERS/Carlos Barria</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_yvSMw/rs:fill:150:0/plain/lido-images/2026/11/27/51941f05-e239-4d68-aa61-c4df37c28668.jpg" />
+      <media:credit>REUTERS/Carlos Barria</media:credit>
+    </item>
+  </channel>
+</rss>

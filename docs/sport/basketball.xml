@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Basketball · derStandard Sport (inoffiziell)</title>
+    <link>https://www.derstandard.at/sport/basketball</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Sport › Basketball.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/basketball.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352338/basketball-ersatzgeschw228chte-raptors-verloren-bei-p246ltls-ex-club?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352338/basketball-ersatzgeschw228chte-raptors-verloren-bei-p246ltls-ex-club?ref=rss</link>
+      <title>Ersatzgeschwächte Raptors verlieren in NBA bei Pöltls Ex-Klub</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Gd8BBg/rs:fill:150:0/plain/lido-images/2026/12/03/6c9a6a02-a99f-43c1-a689-962722fcbdb2.jpg"&gt;Der Wiener erzielte beim 109:120 in San Antonio sein 125. Karriere-Double-Double und sah trotz der Niederlage "eine sehr gute Leistung von uns"</description>
+      <pubDate>Thu, 03 Dec 2026 08:43:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Gd8BBg/rs:fill:150:0/plain/lido-images/2026/12/03/6c9a6a02-a99f-43c1-a689-962722fcbdb2.jpg" />
+        <media:content width="800" url="https://i.ds.at/PGaUXg/rs:fill:800:0/plain/lido-images/2026/12/03/6c9a6a02-a99f-43c1-a689-962722fcbdb2.jpg" />
+        <media:credit>IMAGN IMAGES via Reuters Connect</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Gd8BBg/rs:fill:150:0/plain/lido-images/2026/12/03/6c9a6a02-a99f-43c1-a689-962722fcbdb2.jpg" />
+      <media:credit>IMAGN IMAGES via Reuters Connect</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352165/toronto-verliert-in-nba-mit-poeltl-in-houston?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352165/toronto-verliert-in-nba-mit-poeltl-in-houston?ref=rss</link>
+      <title>Toronto verliert in NBA mit Pöltl in Houston</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/l8jJbg/rs:fill:150:0/plain/lido-images/2026/12/02/508b90a0-db55-4300-bd74-ca3ca86115b3.jpg"&gt;Der 31-jährige Wiener erzielte elf Punkte und acht Rebounds und zeigte sich mit der Leistung insgesamt zufrieden: "Top-Team voll gefordert, Entwicklung stimmt"</description>
+      <pubDate>Wed, 02 Dec 2026 10:05:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/l8jJbg/rs:fill:150:0/plain/lido-images/2026/12/02/508b90a0-db55-4300-bd74-ca3ca86115b3.jpg" />
+        <media:content width="800" url="https://i.ds.at/RlKz8Q/rs:fill:800:0/plain/lido-images/2026/12/02/508b90a0-db55-4300-bd74-ca3ca86115b3.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/ALEX</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/l8jJbg/rs:fill:150:0/plain/lido-images/2026/12/02/508b90a0-db55-4300-bd74-ca3ca86115b3.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/ALEX</media:credit>
+    </item>
+  </channel>
+</rss>

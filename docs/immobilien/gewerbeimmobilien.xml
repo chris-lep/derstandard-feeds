@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Gewerbeimmobilien · derStandard Immobilien (inoffiziell)</title>
+    <link>https://www.derstandard.at/immobilien/immogewerbe</link>
+    <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Gewerbeimmobilien.</description>
+    <language>de-AT</language>
+    <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/gewerbeimmobilien.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350944/der-deutsche-praesident-arbeitet-jetzt-in-einem-holzbau-aus-vorarlberg?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350944/der-deutsche-praesident-arbeitet-jetzt-in-einem-holzbau-aus-vorarlberg?ref=rss</link>
+      <title>Der deutsche Präsident arbeitet jetzt in einem Holzbau aus Vorarlberg</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YQhOUA/rs:fill:150:0/plain/lido-images/2026/11/25/5ecab8d7-ed2b-407b-a716-08eb32d008b7.jpg"&gt;Das Berliner Schloss Bellevue wird saniert, Kaufmann Bausysteme errichtete das Ausweichquartier. Für die Fertigung nahe der Baustelle hat die Firma eine Fabrik zum Mitnehmen</description>
+      <pubDate>Thu, 26 Nov 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YQhOUA/rs:fill:150:0/plain/lido-images/2026/11/25/5ecab8d7-ed2b-407b-a716-08eb32d008b7.jpg" />
+        <media:content width="800" url="https://i.ds.at/2Vd3Sg/rs:fill:800:0/plain/lido-images/2026/11/25/5ecab8d7-ed2b-407b-a716-08eb32d008b7.jpg" />
+        <media:credit>Kaufmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YQhOUA/rs:fill:150:0/plain/lido-images/2026/11/25/5ecab8d7-ed2b-407b-a716-08eb32d008b7.jpg" />
+      <media:credit>Kaufmann</media:credit>
+    </item>
+  </channel>
+</rss>
