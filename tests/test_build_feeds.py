@@ -298,7 +298,7 @@ class PagesTest(unittest.TestCase):
 
     def test_index_groups_and_explains_catch_all(self) -> None:
         self.assertLess(self.index.index("<h2>W</h2>"), self.index.index("<h2>V</h2>"))
-        self.assertEqual(self.index.count("in keinem anderen Feed"), 1)
+        self.assertEqual(self.index.count("in keinem anderen W-Feed"), 1)
         self.assertIn('<a href="https://www.derstandard.at/rss/wissenschaft">', self.index)
 
     def test_index_escapes_config_values(self) -> None:

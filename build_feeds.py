@@ -365,13 +365,18 @@ def feed_url(site_url: str, feed: Feed) -> str:
     return f"{site_url}/{feed.slug}.xml"
 
 
-def render_index_row(feed: Feed, site_url: str) -> str:
+def render_index_row(feed: Feed, config: Config) -> str:
     esc = html.escape
-    url = esc(feed_url(site_url, feed))
+    url = esc(feed_url(config.site_url, feed))
     # Long URLs may wrap after a slash only, not at the hyphens inside a segment.
     scheme, rest = url.split("://", 1)
     shown = f"{scheme}://" + "/<wbr>".join(f"<span>{part}</span>" for part in rest.split("/"))
-    hint = " <small>alles, was in keinem anderen Feed landet</small>" if feed.other else ""
+    department = esc(config.departments[feed.department])
+    hint = (
+        f" <small>alles, was in keinem anderen {department}-Feed landet</small>"
+        if feed.other
+        else ""
+    )
     return (
         "    <li>\n"
         f'      <span class="name"><a href="{esc(feed.link)}">{esc(feed.name)}</a>{hint}</span>\n'
@@ -391,7 +396,7 @@ def render_index(config: Config, template: str) -> str:
     )
     sections = []
     for department, feeds in config.by_department().items():
-        rows = [render_index_row(feed, config.site_url) for feed in feeds]
+        rows = [render_index_row(feed, config) for feed in feeds]
         name = esc(config.departments[department])
         complete = "".join(
             f'\n  <p class="muted">Zusammen enthalten diese Feeds jeden Artikel des '
