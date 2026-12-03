@@ -118,26 +118,26 @@ $alternates
 <main>
   <h1>Rubrik-Feeds für derStandard.at</h1>
   <p>derStandard bietet RSS-Feeds nur für ganze Ressorts an. Hier gibt es Feeds für
-    einzelne Rubriken, damit im Feedreader nur ankommt, was interessiert.</p>
+    einzelne Rubriken, damit im Feedreader nur landet, was Sie interessiert.</p>
   <p class="muted">Inoffiziell, kein Angebot von derStandard.</p>
 
   <h2>Abonnieren</h2>
   <p>Feed-Adresse kopieren und im Feedreader (etwa Feedly, Inoreader, NetNewsWire oder
-    Thunderbird) als neues Abo einfügen. Mehrere Feeds auf einmal gehen mit einer
-    OPML-Datei, die fast jeder Feedreader importieren kann:</p>
+    Thunderbird) als neues Abo einfügen. Mehrere Feeds auf einmal lassen sich mit einer
+    OPML-Datei abonnieren, die fast jeder Feedreader importieren kann:</p>
   <p><a class="opml" href="$opml_href" download>Alle Feeds als OPML-Datei</a></p>
   <p data-js hidden>Oder unten nur die gewünschten Feeds ankreuzen und die Auswahl
     herunterladen.</p>
 $departments
   <div class="selection" id="selection" hidden>
     <span class="count" id="selection-count"></span>
-    <button type="button" id="selection-clear">Aufheben</button>
+    <button type="button" id="selection-clear">Auswahl aufheben</button>
     <button type="button" class="primary" id="selection-download" data-opml="$opml_href">Als OPML herunterladen</button>
   </div>
   <footer>
     <p>Die Feeds werden zweimal täglich aktualisiert.
-      Titel, Teaser und Bilder stammen aus dem öffentlichen RSS-Feed von derStandard
-      und gehören derStandard.</p>
+      Titel, Teaser und Bilder stammen aus den öffentlichen RSS-Feeds von derStandard,
+      die Rechte daran liegen bei derStandard.</p>
     <p>Quellcode, Fehler und Wünsche: <a href="$repo_url">GitHub</a></p>
     <p><strong>Offenlegung gemäß § 25 Mediengesetz</strong><br>
       Medieninhaber: Christopher Lepenik, Wien<br>
@@ -212,7 +212,7 @@ $departments
       link.click();
       setTimeout(() => URL.revokeObjectURL(link.href), 10000);
     } catch {
-      count.textContent = "Download fehlgeschlagen. Bitte die Datei mit allen Feeds nehmen.";
+      count.textContent = "Download fehlgeschlagen. Bitte stattdessen die Datei mit allen Feeds verwenden.";
     }
   });
 
