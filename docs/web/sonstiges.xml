@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:49:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352712/us-gericht-l228sst-klage-von-nachrichtenportalen-gegen-openai-wieder-zu?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352712/us-gericht-l228sst-klage-von-nachrichtenportalen-gegen-openai-wieder-zu?ref=rss</link>
+      <title>US-Gericht lässt Klage von Nachrichtenportalen gegen OpenAI wieder zu</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZcQfXg/rs:fill:150:0/plain/lido-images/2026/11/23/2594ba44-18c2-4f10-8cd5-0862a4f5ffc9.jpg"&gt;Raw Story und AlterNet werfen OpenAI vor, Urheberrechtsinformationen wie Autorennamen und Quellenangaben aus ihren Artikeln entfernt zu haben</description>
+      <pubDate>Fri, 04 Dec 2026 19:15:45 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZcQfXg/rs:fill:150:0/plain/lido-images/2026/11/23/2594ba44-18c2-4f10-8cd5-0862a4f5ffc9.jpg" />
+        <media:content width="800" url="https://i.ds.at/c4U2ww/rs:fill:800:0/plain/lido-images/2026/11/23/2594ba44-18c2-4f10-8cd5-0862a4f5ffc9.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZcQfXg/rs:fill:150:0/plain/lido-images/2026/11/23/2594ba44-18c2-4f10-8cd5-0862a4f5ffc9.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352700/bericht-nvidia-reicht-quartalsbericht-wohl-sp228ter-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352700/bericht-nvidia-reicht-quartalsbericht-wohl-sp228ter-ein?ref=rss</link>
+      <title>Nvidia-Aktien fielen vorbörslich um mehr als sechs Prozent</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DclZYA/rs:fill:150:0/plain/lido-images/2026/11/24/8d940d1b-ae37-411f-a9a1-be12a1fa14e3.jpg"&gt;Laut Berichten reicht das Unternehmen den Quartalsbericht wohl später ein, obwohl Finanzchefin Kress noch vor kurzem erklärt hatte, dass der Bericht fast fertig sei</description>
+      <pubDate>Fri, 04 Dec 2026 15:58:11 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DclZYA/rs:fill:150:0/plain/lido-images/2026/11/24/8d940d1b-ae37-411f-a9a1-be12a1fa14e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/LliiRQ/rs:fill:800:0/plain/lido-images/2026/11/24/8d940d1b-ae37-411f-a9a1-be12a1fa14e3.jpg" />
+        <media:credit>REUTERS/Carlos Barria</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DclZYA/rs:fill:150:0/plain/lido-images/2026/11/24/8d940d1b-ae37-411f-a9a1-be12a1fa14e3.jpg" />
+      <media:credit>REUTERS/Carlos Barria</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</link>

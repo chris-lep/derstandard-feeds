@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352679/wort-des-jahres?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352679/wort-des-jahres?ref=rss</link>
+      <title>Wort des Jahres</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0gbaYQ/rs:fill:150:0/plain/lido-images/2026/12/04/8405cb99-16dd-433a-945d-1f1da12f60ef.jpg"&gt;Wenn es nach Kickl geht, wird es "Remigration"</description>
+      <pubDate>Fri, 04 Dec 2026 14:47:01 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0gbaYQ/rs:fill:150:0/plain/lido-images/2026/12/04/8405cb99-16dd-433a-945d-1f1da12f60ef.jpg" />
+        <media:content width="800" url="https://i.ds.at/3060pg/rs:fill:800:0/plain/lido-images/2026/12/04/8405cb99-16dd-433a-945d-1f1da12f60ef.jpg" />
+        <media:credit>JupeOrchid - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0gbaYQ/rs:fill:150:0/plain/lido-images/2026/12/04/8405cb99-16dd-433a-945d-1f1da12f60ef.jpg" />
+      <media:credit>JupeOrchid - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352429/ein-schoener-potapolawatsch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352429/ein-schoener-potapolawatsch?ref=rss</link>

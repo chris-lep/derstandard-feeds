@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:49:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352588/wie-viel-ist-der-sessel-des-uno-generalsekretaers-wert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352588/wie-viel-ist-der-sessel-des-uno-generalsekretaers-wert?ref=rss</link>
+      <title>Wie viel ist der Sessel des Uno-Generalsekretärs wert?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Waxqqw/rs:fill:150:0/plain/lido-images/2026/12/04/aaa67ff3-8bb1-48e5-aa39-8edf7cc5e854.jpg"&gt;Die Vereinigten Arabischen Emirate sind nah am höchsten Uno-Job und scheinen dazu bereit, deswegen ihre Sudan-Politik zu ändern</description>
+      <pubDate>Fri, 04 Dec 2026 15:53:49 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Waxqqw/rs:fill:150:0/plain/lido-images/2026/12/04/aaa67ff3-8bb1-48e5-aa39-8edf7cc5e854.jpg" />
+        <media:content width="800" url="https://i.ds.at/5x1Ejw/rs:fill:800:0/plain/lido-images/2026/12/04/aaa67ff3-8bb1-48e5-aa39-8edf7cc5e854.jpg" />
+        <media:credit>REUTERS/David Dee Delgado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Waxqqw/rs:fill:150:0/plain/lido-images/2026/12/04/aaa67ff3-8bb1-48e5-aa39-8edf7cc5e854.jpg" />
+      <media:credit>REUTERS/David Dee Delgado</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352580/heikler-rueckzug-der-vae-bei-diplomatischen-bemuehungen-im-buergerkrieg-im-sudan?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352580/heikler-rueckzug-der-vae-bei-diplomatischen-bemuehungen-im-buergerkrieg-im-sudan?ref=rss</link>
+      <title>Heikler Rückzug der VAE bei diplomatischen Bemühungen im Bürgerkrieg im Sudan</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lplPQg/rs:fill:150:0/plain/lido-images/2026/12/04/58922bb1-efa4-4c6d-b976-b52459faa233.jpg"&gt;Die Emirate verlassen die sogenannte Quad-Gruppe, während ihre Kandidatin für die Nachfolge von UN-Generalsekretär Guterres aufgrund ihrer Rolle in diesem Konflikt in der Kritik steht</description>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lplPQg/rs:fill:150:0/plain/lido-images/2026/12/04/58922bb1-efa4-4c6d-b976-b52459faa233.jpg" />
+        <media:content width="800" url="https://i.ds.at/Wi_mcw/rs:fill:800:0/plain/lido-images/2026/12/04/58922bb1-efa4-4c6d-b976-b52459faa233.jpg" />
+        <media:credit>AFP/EBRAHIM HAMID</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lplPQg/rs:fill:150:0/plain/lido-images/2026/12/04/58922bb1-efa4-4c6d-b976-b52459faa233.jpg" />
+      <media:credit>AFP/EBRAHIM HAMID</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352591/214sterreich-bietet-220bernahme-von-osze-vorsitz-2028-oder-2029-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352591/214sterreich-bietet-220bernahme-von-osze-vorsitz-2028-oder-2029-an?ref=rss</link>

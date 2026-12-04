@@ -6,19 +6,19 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Cartoons.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/cartoons.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352075/cartoons-dezember?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352075/cartoons-dezember?ref=rss</link>
-      <title>Potapova-Tennis</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kIQD8A/rs:fill:150:0/plain/lido-images/2026/12/02/78934255-c068-4129-8fdf-bc96676b40e4.jpg"&gt;Die Galerie des Monats Dezember</description>
+      <title>Jensen Huang wird untersucht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Mja1Fg/rs:fill:150:0/plain/lido-images/2026/12/04/194c9ec1-e581-4bf2-8ee9-77e2684ad5d6.jpg"&gt;Die Galerie des Monats Dezember</description>
       <pubDate>Tue, 01 Dec 2026 16:17:16 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/kIQD8A/rs:fill:150:0/plain/lido-images/2026/12/02/78934255-c068-4129-8fdf-bc96676b40e4.jpg" />
-        <media:content width="800" url="https://i.ds.at/Dj0zJg/rs:fill:800:0/plain/lido-images/2026/12/02/78934255-c068-4129-8fdf-bc96676b40e4.jpg" />
+        <media:content width="150" url="https://i.ds.at/Mja1Fg/rs:fill:150:0/plain/lido-images/2026/12/04/194c9ec1-e581-4bf2-8ee9-77e2684ad5d6.jpg" />
+        <media:content width="800" url="https://i.ds.at/1dmvng/rs:fill:800:0/plain/lido-images/2026/12/04/194c9ec1-e581-4bf2-8ee9-77e2684ad5d6.jpg" />
         <media:credit>(c) DerStandard</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/kIQD8A/rs:fill:150:0/plain/lido-images/2026/12/02/78934255-c068-4129-8fdf-bc96676b40e4.jpg" />
+      <media:content width="150" url="https://i.ds.at/Mja1Fg/rs:fill:150:0/plain/lido-images/2026/12/04/194c9ec1-e581-4bf2-8ee9-77e2684ad5d6.jpg" />
       <media:credit>(c) DerStandard</media:credit>
     </item>
     <item>
@@ -52,16 +52,16 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000253356/finde-den-fehler?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000253356/finde-den-fehler?ref=rss</link>
-      <title>Reine Ablenkung!</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/A9YS5A/rs:fill:150:0/plain/lido-images/2026/11/20/c8201b44-4a9d-47c7-8ba6-a16d85afe8af.jpg"&gt;Cartoons von Rudi Klein</description>
+      <title>Die Wahrheit über Gott</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/urKbmA/rs:fill:150:0/plain/lido-images/2026/12/04/b8e9c9ef-13fa-4df5-9673-2c246317a051.jpg"&gt;Cartoons von Rudi Klein</description>
       <pubDate>Fri, 17 Jan 2025 13:15:21 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/A9YS5A/rs:fill:150:0/plain/lido-images/2026/11/20/c8201b44-4a9d-47c7-8ba6-a16d85afe8af.jpg" />
-        <media:content width="800" url="https://i.ds.at/BkoPLA/rs:fill:800:0/plain/lido-images/2026/11/20/c8201b44-4a9d-47c7-8ba6-a16d85afe8af.jpg" />
-        <media:credit>Rudi Klein Lochgott</media:credit>
+        <media:content width="150" url="https://i.ds.at/urKbmA/rs:fill:150:0/plain/lido-images/2026/12/04/b8e9c9ef-13fa-4df5-9673-2c246317a051.jpg" />
+        <media:content width="800" url="https://i.ds.at/U3x0zg/rs:fill:800:0/plain/lido-images/2026/12/04/b8e9c9ef-13fa-4df5-9673-2c246317a051.jpg" />
+        <media:credit>Rudi Klein</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/A9YS5A/rs:fill:150:0/plain/lido-images/2026/11/20/c8201b44-4a9d-47c7-8ba6-a16d85afe8af.jpg" />
-      <media:credit>Rudi Klein Lochgott</media:credit>
+      <media:content width="150" url="https://i.ds.at/urKbmA/rs:fill:150:0/plain/lido-images/2026/12/04/b8e9c9ef-13fa-4df5-9673-2c246317a051.jpg" />
+      <media:credit>Rudi Klein</media:credit>
     </item>
   </channel>
 </rss>
