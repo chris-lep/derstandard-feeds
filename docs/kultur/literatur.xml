@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352577/mit-bachmann-gewinnerin-helga-schubert-abschied-vom-lebensmenschen-nehmen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352577/mit-bachmann-gewinnerin-helga-schubert-abschied-vom-lebensmenschen-nehmen?ref=rss</link>
+      <title>Mit Bachmann-Gewinnerin Helga Schubert Abschied vom "Lebensmenschen" nehmen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tAu2FQ/rs:fill:150:0/plain/lido-images/2026/12/04/86ad7223-fd08-4fae-b63f-eb35dfbeb4a9.jpg"&gt;In weiteren Neuerscheinungen versammelt Zadie Smith Essays und breitet Andrea Wulf wieder eine historische Persönlichkeit aus</description>
+      <pubDate>Fri, 04 Dec 2026 11:05:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tAu2FQ/rs:fill:150:0/plain/lido-images/2026/12/04/86ad7223-fd08-4fae-b63f-eb35dfbeb4a9.jpg" />
+        <media:content width="800" url="https://i.ds.at/5h9GTQ/rs:fill:800:0/plain/lido-images/2026/12/04/86ad7223-fd08-4fae-b63f-eb35dfbeb4a9.jpg" />
+        <media:credit>dtv</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tAu2FQ/rs:fill:150:0/plain/lido-images/2026/12/04/86ad7223-fd08-4fae-b63f-eb35dfbeb4a9.jpg" />
+      <media:credit>dtv</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352436/franz246sischer-verlag-setzt-publikation-von-houellebecq-roman-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352436/franz246sischer-verlag-setzt-publikation-von-houellebecq-roman-aus?ref=rss</link>

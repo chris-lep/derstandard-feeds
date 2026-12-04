@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352483/je-besser-der-sex-desto-geringer-der-wunsch-nach-einer-beziehung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352483/je-besser-der-sex-desto-geringer-der-wunsch-nach-einer-beziehung?ref=rss</link>
+      <title>Je besser der Sex, desto geringer der Wunsch nach einer Beziehung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ERp7Cw/rs:fill:150:0/plain/lido-images/2026/12/03/f58d4df1-f49b-42d5-b4d3-ff0dfee973f4.jpg"&gt;Bei Singles hängt der Partnerwunsch nicht damit zusammen, wie oft sie Sex haben, sondern wie zufrieden sie damit sind. Zufriedene Singles schätzen vor allem ihre Freiheit</description>
+      <pubDate>Fri, 04 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ERp7Cw/rs:fill:150:0/plain/lido-images/2026/12/03/f58d4df1-f49b-42d5-b4d3-ff0dfee973f4.jpg" />
+        <media:content width="800" url="https://i.ds.at/L_VK5A/rs:fill:800:0/plain/lido-images/2026/12/03/f58d4df1-f49b-42d5-b4d3-ff0dfee973f4.jpg" />
+        <media:credit>IMAGO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ERp7Cw/rs:fill:150:0/plain/lido-images/2026/12/03/f58d4df1-f49b-42d5-b4d3-ff0dfee973f4.jpg" />
+      <media:credit>IMAGO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352510/rote-liste-oryxantilopen-erholt-asiatische-wildschweinarten-bedroht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352510/rote-liste-oryxantilopen-erholt-asiatische-wildschweinarten-bedroht?ref=rss</link>

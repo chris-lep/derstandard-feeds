@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352591/214sterreich-bietet-220bernahme-von-osze-vorsitz-2028-oder-2029-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352591/214sterreich-bietet-220bernahme-von-osze-vorsitz-2028-oder-2029-an?ref=rss</link>
+      <title>Österreich bietet Übernahme von OSZE-Vorsitz 2028 oder 2029 an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/uqGmUQ/rs:fill:150:0/plain/lido-images/2026/12/04/73d5c982-fc8b-4fcb-8da8-995855aa0574.jpg"&gt;"Wir sind bereit, Teil der Lösung zu sein", erklärte Außenministerin Meinl-Reisinger. Zu den Kandidaten gehören auch Armenien, Aserbaidschan, Norwegen, Georgien und Zypern</description>
+      <pubDate>Fri, 04 Dec 2026 08:15:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/uqGmUQ/rs:fill:150:0/plain/lido-images/2026/12/04/73d5c982-fc8b-4fcb-8da8-995855aa0574.jpg" />
+        <media:content width="800" url="https://i.ds.at/f9fEPA/rs:fill:800:0/plain/lido-images/2026/12/04/73d5c982-fc8b-4fcb-8da8-995855aa0574.jpg" />
+        <media:credit>IMAGO/Ahmet Serdar Eser</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/uqGmUQ/rs:fill:150:0/plain/lido-images/2026/12/04/73d5c982-fc8b-4fcb-8da8-995855aa0574.jpg" />
+      <media:credit>IMAGO/Ahmet Serdar Eser</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352355/fuer-zypern-oeffnen-sich-vor-naechstem-sommer-grenzen-zum-schengenraum?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352355/fuer-zypern-oeffnen-sich-vor-naechstem-sommer-grenzen-zum-schengenraum?ref=rss</link>
+      <title>Für Zypern öffnen sich vor nächstem Sommer Grenzen zum Schengenraum</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NKfCYw/rs:fill:150:0/plain/lido-images/2026/12/03/09b8e196-c143-4de9-96cd-0767bb3e53ab.jpg"&gt;EU-Kommission gibt grünes Licht. Die Insel hat rigide Maßnahmen gegen irreguläre Migration gesetzt, schaffte auch Kauf von "goldenen" Staatsbürgerschaften ab</description>
+      <pubDate>Fri, 04 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NKfCYw/rs:fill:150:0/plain/lido-images/2026/12/03/09b8e196-c143-4de9-96cd-0767bb3e53ab.jpg" />
+        <media:content width="800" url="https://i.ds.at/T8HVYQ/rs:fill:800:0/plain/lido-images/2026/12/03/09b8e196-c143-4de9-96cd-0767bb3e53ab.jpg" />
+        <media:credit>IMAGO/Dursun Aydemir</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NKfCYw/rs:fill:150:0/plain/lido-images/2026/12/03/09b8e196-c143-4de9-96cd-0767bb3e53ab.jpg" />
+      <media:credit>IMAGO/Dursun Aydemir</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352382/schweizer-osze-vorsitz-will-bis-zum-letzten-tag-um-nachfolgeregelung-ringen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352382/schweizer-osze-vorsitz-will-bis-zum-letzten-tag-um-nachfolgeregelung-ringen?ref=rss</link>

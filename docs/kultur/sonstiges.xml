@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350638/album-adventkalender-tuer-4-mit-ken-mogi-den-stoizismus-entdecken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350638/album-adventkalender-tuer-4-mit-ken-mogi-den-stoizismus-entdecken?ref=rss</link>
+      <title>ALBUM-Adventkalender, Tür 4: Mit Ken Mogi den Stoizismus entdecken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hlmMKA/rs:fill:150:0/plain/lido-images/2026/11/30/93fcee2e-b369-4094-b8a1-8d61b52bb685.jpg"&gt;Ken Mogi schlägt in seinem neuen Buch "Der alte Weg zu einem guten Leben" einen Bogen von Japan ins antike Griechenland</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hlmMKA/rs:fill:150:0/plain/lido-images/2026/11/30/93fcee2e-b369-4094-b8a1-8d61b52bb685.jpg" />
+        <media:content width="800" url="https://i.ds.at/olsxLw/rs:fill:800:0/plain/lido-images/2026/11/30/93fcee2e-b369-4094-b8a1-8d61b52bb685.jpg" />
+        <media:credit>Der Standard / Machado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hlmMKA/rs:fill:150:0/plain/lido-images/2026/11/30/93fcee2e-b369-4094-b8a1-8d61b52bb685.jpg" />
+      <media:credit>Der Standard / Machado</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352441/zeig-mir-dein-spotify-wrapped-und-ich-sag-dir-wer-du-bist?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352441/zeig-mir-dein-spotify-wrapped-und-ich-sag-dir-wer-du-bist?ref=rss</link>

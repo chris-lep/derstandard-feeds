@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350583/vom-tross-ins-lazarett-wie-aus-marketenderinnen-krankenschwestern-wurden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350583/vom-tross-ins-lazarett-wie-aus-marketenderinnen-krankenschwestern-wurden?ref=rss</link>
+      <title>Vom Tross ins Lazarett: Wie aus Marketenderinnen Krankenschwestern wurden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GUhsVw/rs:fill:150:0/plain/lido-images/2026/11/23/56bebfff-fbef-43ff-96d5-1058889cb2c1.jpg"&gt;Eine Geschichte der Krankenschwestern von den Schlachtfeldern des Dreißigjährigen Krieges bis zum Ersten Weltkrieg</description>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GUhsVw/rs:fill:150:0/plain/lido-images/2026/11/23/56bebfff-fbef-43ff-96d5-1058889cb2c1.jpg" />
+        <media:content width="800" url="https://i.ds.at/Jwa5XA/rs:fill:800:0/plain/lido-images/2026/11/23/56bebfff-fbef-43ff-96d5-1058889cb2c1.jpg" />
+        <media:credit>Bayerische Staatsgemäldesammlungen – Neue Pinakothek München (CC BY-SA 4.0)</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GUhsVw/rs:fill:150:0/plain/lido-images/2026/11/23/56bebfff-fbef-43ff-96d5-1058889cb2c1.jpg" />
+      <media:credit>Bayerische Staatsgemäldesammlungen – Neue Pinakothek München (CC BY-SA 4.0)</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351351/oesterreichischer-comicpreis-erstmals-an-drei-kuenstlerinnen-und-kuenstler-vergeben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351351/oesterreichischer-comicpreis-erstmals-an-drei-kuenstlerinnen-und-kuenstler-vergeben?ref=rss</link>

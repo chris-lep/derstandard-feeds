@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:33 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352673/justiz-schafft-durch-umschichtungen-richter-planstellen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352673/justiz-schafft-durch-umschichtungen-richter-planstellen?ref=rss</link>
+      <title>Justiz schafft durch Umschichtungen Richter-Planstellen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/o18w4A/rs:fill:150:0/plain/lido-images/2026/12/04/03772711-4f62-4a96-9da3-a279f39844f4.jpg"&gt;41 zusätzliche Posten für Richter und Staatsanwälte sollen geschaffen werden. Geplant ist die Umwandlung von Kanzlei- und Assistenzstellen. Kritik kommt von der Gewerkschaft</description>
+      <pubDate>Fri, 04 Dec 2026 12:48:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/o18w4A/rs:fill:150:0/plain/lido-images/2026/12/04/03772711-4f62-4a96-9da3-a279f39844f4.jpg" />
+        <media:content width="800" url="https://i.ds.at/uIICnw/rs:fill:800:0/plain/lido-images/2026/12/04/03772711-4f62-4a96-9da3-a279f39844f4.jpg" />
+        <media:credit>APA/ERWIN SCHERIAU</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/o18w4A/rs:fill:150:0/plain/lido-images/2026/12/04/03772711-4f62-4a96-9da3-a279f39844f4.jpg" />
+      <media:credit>APA/ERWIN SCHERIAU</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352671/eu-justizrat-sporrer-will-bei-haft-in-der-heimat-nachsch228rfen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352671/eu-justizrat-sporrer-will-bei-haft-in-der-heimat-nachsch228rfen?ref=rss</link>
+      <title>EU-Justizrat: Sporrer will bei "Haft in der Heimat" nachschärfen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/b0hTXA/rs:fill:150:0/plain/lido-images/2026/11/24/b9b6987e-1da1-4be4-8e82-2a716a9396d9.jpg"&gt;Die Justizministerin will damit die Gefängnisse entlasten. Die Minister beschäftigen sich auf mit der Freizügigkeit von Eltern in der EU und illegalem Waffenhandel</description>
+      <pubDate>Fri, 04 Dec 2026 12:40:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/b0hTXA/rs:fill:150:0/plain/lido-images/2026/11/24/b9b6987e-1da1-4be4-8e82-2a716a9396d9.jpg" />
+        <media:content width="800" url="https://i.ds.at/G3wYNg/rs:fill:800:0/plain/lido-images/2026/11/24/b9b6987e-1da1-4be4-8e82-2a716a9396d9.jpg" />
+        <media:credit>IMAGO/Michael Indra</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/b0hTXA/rs:fill:150:0/plain/lido-images/2026/11/24/b9b6987e-1da1-4be4-8e82-2a716a9396d9.jpg" />
+      <media:credit>IMAGO/Michael Indra</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352272/unterbringungsverfahren-gegen-33-jaehrigen-der-opfer-mit-gitarre-spitalsreif-pruegelte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352272/unterbringungsverfahren-gegen-33-jaehrigen-der-opfer-mit-gitarre-spitalsreif-pruegelte?ref=rss</link>

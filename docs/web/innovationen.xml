@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</link>
+      <title>Musk verspricht wieder was: Teslas sollen 2027 weltweit autonom fahren können</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg"&gt;Ob die Regulatoren da zustimmen, ist allerdings mehr als unsicher. Bisher beschränkt sich der Einsatz von Cyber-Taxis auf ein paar US-Städte.</description>
+      <pubDate>Fri, 04 Dec 2026 09:30:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
+        <media:content width="800" url="https://i.ds.at/qoC7TQ/rs:fill:800:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
+        <media:credit>REUTERS/Brendan McDermid</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
+      <media:credit>REUTERS/Brendan McDermid</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352244/schwimmende-raketenwerfer-rheinmetall-stellt-teilautonome-magazinschiffe-vor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352244/schwimmende-raketenwerfer-rheinmetall-stellt-teilautonome-magazinschiffe-vor?ref=rss</link>
+      <title>Schwimmende Raketenwerfer: Rheinmetall stellt teilautonome Magazinschiffe vor</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JsvfOw/rs:fill:150:0/plain/lido-images/2026/12/02/80b75032-f337-4868-ae5f-4a4fd46dff1e.jpg"&gt;Kleine Schwesterschiffe sollen Fregatten mehr Feuerkraft verleihen. Diese Aufgabe übernimmt ein 80 Meter langer Waffenträger mit 32 Startschächten. Die Produktion soll 2027 starten.</description>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JsvfOw/rs:fill:150:0/plain/lido-images/2026/12/02/80b75032-f337-4868-ae5f-4a4fd46dff1e.jpg" />
+        <media:content width="800" url="https://i.ds.at/DARKoA/rs:fill:800:0/plain/lido-images/2026/12/02/80b75032-f337-4868-ae5f-4a4fd46dff1e.jpg" />
+        <media:credit>Rheinmetall</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JsvfOw/rs:fill:150:0/plain/lido-images/2026/12/02/80b75032-f337-4868-ae5f-4a4fd46dff1e.jpg" />
+      <media:credit>Rheinmetall</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352209/mercedes-integriert-metas-smart-glasses-direkt-ins-bordsystem?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352209/mercedes-integriert-metas-smart-glasses-direkt-ins-bordsystem?ref=rss</link>

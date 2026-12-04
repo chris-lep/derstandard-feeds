@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352658/wien-modern-freut-sich-ueber-eine-verdreifachung-der-besucherzahlen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352658/wien-modern-freut-sich-ueber-eine-verdreifachung-der-besucherzahlen?ref=rss</link>
+      <title>Wien Modern freut sich über eine Verdreifachung der Besucherzahlen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/grMbnQ/rs:fill:150:0/plain/lido-images/2026/12/04/a19a2c33-7e90-476d-90c3-c05973f1f4f9.jpg"&gt;Neue Musik im Zenit: Die mittlerweile 39. Ausgabe des Festivals zog heuer 99.164 Besucherinnen und Besucher an</description>
+      <pubDate>Fri, 04 Dec 2026 12:10:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/grMbnQ/rs:fill:150:0/plain/lido-images/2026/12/04/a19a2c33-7e90-476d-90c3-c05973f1f4f9.jpg" />
+        <media:content width="800" url="https://i.ds.at/mQFuJg/rs:fill:800:0/plain/lido-images/2026/12/04/a19a2c33-7e90-476d-90c3-c05973f1f4f9.jpg" />
+        <media:credit>Thomas Grill</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/grMbnQ/rs:fill:150:0/plain/lido-images/2026/12/04/a19a2c33-7e90-476d-90c3-c05973f1f4f9.jpg" />
+      <media:credit>Thomas Grill</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352572/groenemeyer-veroeffentlicht-neue-single-familie?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352572/groenemeyer-veroeffentlicht-neue-single-familie?ref=rss</link>
+      <title>Grönemeyer veröffentlicht neue Single "Familie"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RwZCZA/rs:fill:150:0/plain/lido-images/2026/04/03/cd5dde05-065c-4af9-8e73-27d7b42dd3c1.jpg"&gt;2027 und 2028 geht er auf Tournee</description>
+      <pubDate>Fri, 04 Dec 2026 07:19:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RwZCZA/rs:fill:150:0/plain/lido-images/2026/04/03/cd5dde05-065c-4af9-8e73-27d7b42dd3c1.jpg" />
+        <media:content width="800" url="https://i.ds.at/UQCGKQ/rs:fill:800:0/plain/lido-images/2026/04/03/cd5dde05-065c-4af9-8e73-27d7b42dd3c1.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RwZCZA/rs:fill:150:0/plain/lido-images/2026/04/03/cd5dde05-065c-4af9-8e73-27d7b42dd3c1.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352522/trauer-um-bei-drohnenangriff-in-kyjiw-getoeteten-kontrabassisten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352522/trauer-um-bei-drohnenangriff-in-kyjiw-getoeteten-kontrabassisten?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352614/in-der-performance-another-wasteland-regiert-der-geist-der-parteinahme?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352614/in-der-performance-another-wasteland-regiert-der-geist-der-parteinahme?ref=rss</link>
+      <title>In der Performance "Another Wasteland" regiert der Geist der Parteinahme</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Wl8_nA/rs:fill:150:0/plain/lido-images/2026/12/04/a6f8c0a0-12a3-46a1-96a5-91a345230652.jpg"&gt;Das Tanzquartier Wien zeigt die neue Produktion von Regisseurin Claudia Bosse. In ihr wird das Geschäft der Analyse durch Feierlichkeit ersetzt</description>
+      <pubDate>Fri, 04 Dec 2026 13:05:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Wl8_nA/rs:fill:150:0/plain/lido-images/2026/12/04/a6f8c0a0-12a3-46a1-96a5-91a345230652.jpg" />
+        <media:content width="800" url="https://i.ds.at/VXYAwA/rs:fill:800:0/plain/lido-images/2026/12/04/a6f8c0a0-12a3-46a1-96a5-91a345230652.jpg" />
+        <media:credit>MarkusGradwohl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Wl8_nA/rs:fill:150:0/plain/lido-images/2026/12/04/a6f8c0a0-12a3-46a1-96a5-91a345230652.jpg" />
+      <media:credit>MarkusGradwohl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350071/volkstheater-bezirke-wenn-die-verlorene-schwester-als-ki-zurueckkehrt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350071/volkstheater-bezirke-wenn-die-verlorene-schwester-als-ki-zurueckkehrt?ref=rss</link>

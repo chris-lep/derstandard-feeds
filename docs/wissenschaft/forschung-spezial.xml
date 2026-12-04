@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350087/wie-menschen-mit-psychischer-erkrankung-in-ihrem-alltag-geholfen-werden-kann?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350087/wie-menschen-mit-psychischer-erkrankung-in-ihrem-alltag-geholfen-werden-kann?ref=rss</link>
+      <title>Wie Menschen mit psychischer Erkrankung in ihrem Alltag geholfen werden kann</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/a_IcgQ/rs:fill:150:0/plain/lido-images/2026/11/19/626e4dcd-a230-4015-8fc4-8be2512fd043.jpg"&gt;In Tirol begleiten Menschen mit eigener Psychiatrie-Erfahrung andere durch das Versorgungssystem – erstmals in einem eigenständigen Angebot. Für Österreich ist das Neuland</description>
+      <pubDate>Fri, 04 Dec 2026 08:02:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/a_IcgQ/rs:fill:150:0/plain/lido-images/2026/11/19/626e4dcd-a230-4015-8fc4-8be2512fd043.jpg" />
+        <media:content width="800" url="https://i.ds.at/8_3heQ/rs:fill:800:0/plain/lido-images/2026/11/19/626e4dcd-a230-4015-8fc4-8be2512fd043.jpg" />
+        <media:credit>Foto: Heribert Corn</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/a_IcgQ/rs:fill:150:0/plain/lido-images/2026/11/19/626e4dcd-a230-4015-8fc4-8be2512fd043.jpg" />
+      <media:credit>Foto: Heribert Corn</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000347589/das-chromosom-ist-nicht-so-symmetrisch-wie-gedacht?ref=rss</link>

@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352629/die-wankelmuetigkeit-des-jensen-huang-koennte-ihn-vor-gericht-bring?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352629/die-wankelmuetigkeit-des-jensen-huang-koennte-ihn-vor-gericht-bring?ref=rss</link>
+      <title>Die Wankelmütigkeit des Jensen Huang könnte ihn vor Gericht bringen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/TSt0kA/rs:fill:150:0/plain/lido-images/2026/12/04/3cd66495-4c7a-4ea2-a545-89021f6915c1.jpg"&gt;Selbst die republikanischen Senatoren zeigten sich bei der Anhörung am Donnerstag erbost und auch Donald Trump rückt vom Nvidia-CEO ab</description>
+      <pubDate>Fri, 04 Dec 2026 11:59:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/TSt0kA/rs:fill:150:0/plain/lido-images/2026/12/04/3cd66495-4c7a-4ea2-a545-89021f6915c1.jpg" />
+        <media:content width="800" url="https://i.ds.at/7m2LPQ/rs:fill:800:0/plain/lido-images/2026/12/04/3cd66495-4c7a-4ea2-a545-89021f6915c1.jpg" />
+        <media:credit>AFP/JONATHAN ERNST</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/TSt0kA/rs:fill:150:0/plain/lido-images/2026/12/04/3cd66495-4c7a-4ea2-a545-89021f6915c1.jpg" />
+      <media:credit>AFP/JONATHAN ERNST</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352361/terroristen-mit-chatgpt-abo-wie-die-boko-haram-ki-nutzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352361/terroristen-mit-chatgpt-abo-wie-die-boko-haram-ki-nutzt?ref=rss</link>
+      <title>Terroristen mit ChatGPT-Abo: Wie die Boko Haram KI nutzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg"&gt;Von Propaganda und Bombembau bis zur Einsatzplanung ist sie zum alltäglichen Werkzeug geworden – dabei werden auch bekannte Frontier-Modelle verwendet</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
+        <media:content width="800" url="https://i.ds.at/G-6Bmg/rs:fill:800:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
+        <media:credit>Pexels/Dan Galvani Sommavilla</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
+      <media:credit>Pexels/Dan Galvani Sommavilla</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss</link>
+      <title>Roche offenbar von Cyberattacke getroffen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg"&gt;Die Hacker behaupteten im Darknet, Daten von Patienten, Mitarbeitern und medizinischem Fachpersonal gestohlen zu haben</description>
+      <pubDate>Thu, 03 Dec 2026 22:16:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
+        <media:content width="800" url="https://i.ds.at/cAYdHQ/rs:fill:800:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
+        <media:credit>REUTERS/Arnd Wiegmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
+      <media:credit>REUTERS/Arnd Wiegmann</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352371/qr-code-auf-xerox-druckern-fuehrt-zu-chinesischer-porno-website?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352371/qr-code-auf-xerox-druckern-fuehrt-zu-chinesischer-porno-website?ref=rss</link>

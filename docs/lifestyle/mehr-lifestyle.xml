@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000344384/pro-kontra-ueberraschungsparty?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000344384/pro-kontra-ueberraschungsparty?ref=rss</link>
+      <title>Pro &amp; Kontra: Überraschungsparty</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/U6XWfA/rs:fill:150:0/plain/lido-images/2026/11/04/56ec3a7e-7e5d-4cdb-9340-8da9d615ff1b.jpg"&gt;Nach einem langen Tag den Partymodus wie einen Lichtschalter anknipsen?</description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/U6XWfA/rs:fill:150:0/plain/lido-images/2026/11/04/56ec3a7e-7e5d-4cdb-9340-8da9d615ff1b.jpg" />
+        <media:content width="800" url="https://i.ds.at/M72X7w/rs:fill:800:0/plain/lido-images/2026/11/04/56ec3a7e-7e5d-4cdb-9340-8da9d615ff1b.jpg" />
+        <media:credit>Di Studio - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/U6XWfA/rs:fill:150:0/plain/lido-images/2026/11/04/56ec3a7e-7e5d-4cdb-9340-8da9d615ff1b.jpg" />
+      <media:credit>Di Studio - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352163/es-sollte-erlaubt-sein-zu-sagen-ich-mag-keine-hunde?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352163/es-sollte-erlaubt-sein-zu-sagen-ich-mag-keine-hunde?ref=rss</link>
