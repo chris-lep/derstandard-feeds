@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352774/pr228sidententochter-in-usbekistan-bekommt-noch-mehr-macht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352774/pr228sidententochter-in-usbekistan-bekommt-noch-mehr-macht?ref=rss</link>
+      <title>Präsidententochter in Usbekistan bekommt noch mehr Macht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg"&gt;Saida Mirsijojewa übernimmt Vorsitz der Regierungspartei und festigt ihre Position als mögliche Nachfolgerin des Präsidenten</description>
+      <pubDate>Sat, 05 Dec 2026 15:23:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
+        <media:content width="800" url="https://i.ds.at/WmN_Mw/rs:fill:800:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
+        <media:credit>REUTERS/Eduardo Munoz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
+      <media:credit>REUTERS/Eduardo Munoz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352763/kroatien-weist-vorschlag-montenegros-im-grenzstreit-zur252ck?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352763/kroatien-weist-vorschlag-montenegros-im-grenzstreit-zur252ck?ref=rss</link>

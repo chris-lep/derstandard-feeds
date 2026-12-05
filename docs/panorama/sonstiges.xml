@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352772/frau-in-kaernten-tot-aufgefunden-partner-zeigte-sich-bei-einvernahme-nicht-gestaendig?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352772/frau-in-kaernten-tot-aufgefunden-partner-zeigte-sich-bei-einvernahme-nicht-gestaendig?ref=rss</link>
+      <title>Frau in Kärnten tot aufgefunden: Partner zeigte sich bei Einvernahme nicht geständig</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg"&gt;Im Vorjahr wurde bereits ein Betretungs- und Annäherungsgebot gegen den 65-Jährigen ausgesprochen</description>
+      <pubDate>Sat, 05 Dec 2026 15:03:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
+        <media:content width="800" url="https://i.ds.at/gt20wA/rs:fill:800:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
+        <media:credit>Foto: APA/HANS KLAUS TECHT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
+      <media:credit>Foto: APA/HANS KLAUS TECHT</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352764/salzburger-wirtschaftskammer-trommelt-fuer-strengere-kontrollen-bei-krankenstaenden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352764/salzburger-wirtschaftskammer-trommelt-fuer-strengere-kontrollen-bei-krankenstaenden?ref=rss</link>

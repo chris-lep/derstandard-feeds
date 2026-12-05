@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350815/was-macht-georg-aus-wien-30-jahre-nach-seinem-ikonischen-auftritt-bei-herzblatt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350815/was-macht-georg-aus-wien-30-jahre-nach-seinem-ikonischen-auftritt-bei-herzblatt?ref=rss</link>
+      <title>Was macht "Georg aus Wien" 30 Jahre nach seinem ikonischen Auftritt bei "Herzblatt"?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/paZI1A/rs:fill:150:0/plain/lido-images/2026/12/01/3dcaafe7-01c1-4336-b11a-71755d9063f5.jpg"&gt;1996 machte die Dating-Show "Herzblatt" Georg Dinhobl bekannt. Sein Auftritt ging später auf Youtube viral. Wir haben mit über jene zehn Minuten gesprochen, die vieles verändert haben</description>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/paZI1A/rs:fill:150:0/plain/lido-images/2026/12/01/3dcaafe7-01c1-4336-b11a-71755d9063f5.jpg" />
+        <media:content width="800" url="https://i.ds.at/iurwWA/rs:fill:800:0/plain/lido-images/2026/12/01/3dcaafe7-01c1-4336-b11a-71755d9063f5.jpg" />
+        <media:credit>Helena Lea Manhartsberger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/paZI1A/rs:fill:150:0/plain/lido-images/2026/12/01/3dcaafe7-01c1-4336-b11a-71755d9063f5.jpg" />
+      <media:credit>Helena Lea Manhartsberger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000348164/gut-gepolstert-produkte-die-wir-uns-goennen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000348164/gut-gepolstert-produkte-die-wir-uns-goennen?ref=rss</link>

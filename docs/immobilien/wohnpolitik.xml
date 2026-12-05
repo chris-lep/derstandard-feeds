@@ -1,11 +1,25 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Wohnpolitik · derStandard Immobilien (inoffiziell)</title>
     <link>https://www.derstandard.at/immobilien/wohnpolitik</link>
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Wohnpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/wohnpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352532/klimageraete-der-naechste-sommer-kommt-bestimmt-beim-wohnrecht-bestehen-zweifel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352532/klimageraete-der-naechste-sommer-kommt-bestimmt-beim-wohnrecht-bestehen-zweifel?ref=rss</link>
+      <title>Klimageräte: Der nächste Sommer kommt bestimmt, beim Wohnrecht bestehen Zweifel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5bKndA/rs:fill:150:0/plain/lido-images/2026/06/26/fb0baaf2-3ea0-48ba-a747-ed56c177da37.jpg"&gt;Die Regierung verhandelt weiter über Hitzeschutz und Dekarbonisierung im Wohnrecht, eine Einigung ist nicht in Sicht</description>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5bKndA/rs:fill:150:0/plain/lido-images/2026/06/26/fb0baaf2-3ea0-48ba-a747-ed56c177da37.jpg" />
+        <media:content width="800" url="https://i.ds.at/AqQDhg/rs:fill:800:0/plain/lido-images/2026/06/26/fb0baaf2-3ea0-48ba-a747-ed56c177da37.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5bKndA/rs:fill:150:0/plain/lido-images/2026/06/26/fb0baaf2-3ea0-48ba-a747-ed56c177da37.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
   </channel>
 </rss>

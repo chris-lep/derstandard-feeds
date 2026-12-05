@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:51 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352410/bambus-wuchs-zum-nachbarn-hoechstgericht-entschied-wer-entfernung-zahlen-muss?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352410/bambus-wuchs-zum-nachbarn-hoechstgericht-entschied-wer-entfernung-zahlen-muss?ref=rss</link>
+      <title>Bambus wuchs zum Nachbarn: Höchstgericht entschied, wer Entfernung zahlen muss</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qjBetg/rs:fill:150:0/plain/lido-images/2026/12/03/9193f091-5733-4ccd-b149-15a8a5d7f18f.jpg"&gt;Ein Bambus breitete sich über Jahre unterirdisch am Nachbargrundstück aus. Dessen Entfernung ist aufwendig – und teuer</description>
+      <pubDate>Sat, 05 Dec 2026 14:59:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qjBetg/rs:fill:150:0/plain/lido-images/2026/12/03/9193f091-5733-4ccd-b149-15a8a5d7f18f.jpg" />
+        <media:content width="800" url="https://i.ds.at/LpLqEg/rs:fill:800:0/plain/lido-images/2026/12/03/9193f091-5733-4ccd-b149-15a8a5d7f18f.jpg" />
+        <media:credit>AFP/LILLIAN SUWANRUMPHA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qjBetg/rs:fill:150:0/plain/lido-images/2026/12/03/9193f091-5733-4ccd-b149-15a8a5d7f18f.jpg" />
+      <media:credit>AFP/LILLIAN SUWANRUMPHA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352657/prozess-gegen-zwei-maenner-um-mordversuch-oder-selbstverletzung-im-rausch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352657/prozess-gegen-zwei-maenner-um-mordversuch-oder-selbstverletzung-im-rausch?ref=rss</link>

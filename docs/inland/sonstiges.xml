@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352234/psychotherapeut-ottomeyer-ueber-kickl-viele-in-oesterreich-leben-in-erwartung-eines-volkstribuns?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352234/psychotherapeut-ottomeyer-ueber-kickl-viele-in-oesterreich-leben-in-erwartung-eines-volkstribuns?ref=rss</link>
+      <title>Psychotherapeut Ottomeyer über Kickl: "Viele in Österreich leben in Erwartung eines Volkstribuns"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Aeiu_Q/rs:fill:150:0/plain/lido-images/2026/01/17/fc7754d4-8b13-4aa5-86f0-d1bf9da4fedb.jpg"&gt;Klaus Ottomeyer kritisiert die fatale Neigung österreichischer Wähler und Wählerinnen zu "Angebertypen". Die Verrohung sei weit gediehen</description>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Aeiu_Q/rs:fill:150:0/plain/lido-images/2026/01/17/fc7754d4-8b13-4aa5-86f0-d1bf9da4fedb.jpg" />
+        <media:content width="800" url="https://i.ds.at/5VLRLA/rs:fill:800:0/plain/lido-images/2026/01/17/fc7754d4-8b13-4aa5-86f0-d1bf9da4fedb.jpg" />
+        <media:credit>APA/WOLFGANG JANNACH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Aeiu_Q/rs:fill:150:0/plain/lido-images/2026/01/17/fc7754d4-8b13-4aa5-86f0-d1bf9da4fedb.jpg" />
+      <media:credit>APA/WOLFGANG JANNACH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352762/informationsfreiheit-fast-4700-anfragen-an-regierung-im-ersten-jahr?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352762/informationsfreiheit-fast-4700-anfragen-an-regierung-im-ersten-jahr?ref=rss</link>

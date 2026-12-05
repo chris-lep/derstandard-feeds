@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352472/was-sie-heute-streamen-koennen-so-schlecht-steht-es-um-gleichbehandlung-in-den-usa?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352472/was-sie-heute-streamen-koennen-so-schlecht-steht-es-um-gleichbehandlung-in-den-usa?ref=rss</link>
+      <title>Was Sie heute streamen können: So schlecht steht es um Gleichbehandlung in den USA</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/U8o86g/rs:fill:150:0/plain/lido-images/2026/11/24/b02e54b9-911f-46c6-a726-efca5597c3f4.jpg"&gt;Ava DuVernay untersucht in der Netflix-Doku "Der 14." den 14. Artikel der US-Verfassung</description>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/U8o86g/rs:fill:150:0/plain/lido-images/2026/11/24/b02e54b9-911f-46c6-a726-efca5597c3f4.jpg" />
+        <media:content width="800" url="https://i.ds.at/qSu0mQ/rs:fill:800:0/plain/lido-images/2026/11/24/b02e54b9-911f-46c6-a726-efca5597c3f4.jpg" />
+        <media:credit>Paul Garnes/Netflix</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/U8o86g/rs:fill:150:0/plain/lido-images/2026/11/24/b02e54b9-911f-46c6-a726-efca5597c3f4.jpg" />
+      <media:credit>Paul Garnes/Netflix</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350572/parshad-esmaeili-bei-wetten-dass-mein-job-ist-es-da-ordentlich-mitzumischen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350572/parshad-esmaeili-bei-wetten-dass-mein-job-ist-es-da-ordentlich-mitzumischen?ref=rss</link>

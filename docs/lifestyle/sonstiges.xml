@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Lifestyle, die in keinem anderen Lifestyle-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352797/timoth233e-chalamet-bei-amateurfu223ballspiel-in-berlin?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352797/timoth233e-chalamet-bei-amateurfu223ballspiel-in-berlin?ref=rss</link>
+      <title>Timothée Chalamet bei Amateurfußballspiel in Berlin</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/C9LnsQ/rs:fill:150:0/plain/lido-images/2026/12/05/a7cc552b-ae27-4083-a3da-5d6b64323a71.jpg"&gt;Bei der Deutschlandpremiere von „Dune: Part Three“ kamen Chalamet und Zendaya</description>
+      <pubDate>Sat, 05 Dec 2026 20:51:26 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/C9LnsQ/rs:fill:150:0/plain/lido-images/2026/12/05/a7cc552b-ae27-4083-a3da-5d6b64323a71.jpg" />
+        <media:content width="800" url="https://i.ds.at/rB292A/rs:fill:800:0/plain/lido-images/2026/12/05/a7cc552b-ae27-4083-a3da-5d6b64323a71.jpg" />
+        <media:credit>EPA/HANNIBAL HANSCHKE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/C9LnsQ/rs:fill:150:0/plain/lido-images/2026/12/05/a7cc552b-ae27-4083-a3da-5d6b64323a71.jpg" />
+      <media:credit>EPA/HANNIBAL HANSCHKE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351717/was-man-bei-einer-scheidung-von-business-deals-lernen-kann?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351717/was-man-bei-einer-scheidung-von-business-deals-lernen-kann?ref=rss</link>

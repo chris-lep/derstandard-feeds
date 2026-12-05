@@ -704,6 +704,11 @@
   "ressort": "Wissenschaft",
   "section": "Weltraum"
  },
+ "3000000350815": {
+  "last_seen": "2026-12-05",
+  "path": "lifestyle/mehrlifestyle",
+  "section": "Mehr Lifestyle"
+ },
  "3000000350853": {
   "last_seen": "2026-12-03",
   "path": "etat/tv/switchlist",
@@ -1069,6 +1074,11 @@
   "path": "web/telekom/android",
   "section": "Android"
  },
+ "3000000351423": {
+  "last_seen": "2026-12-05",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
+ },
  "3000000351428": {
   "last_seen": "2026-12-03",
   "path": "inland",
@@ -1195,6 +1205,16 @@
   "section": "Sudoku"
  },
  "3000000351592": {
+  "last_seen": "2026-12-05",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351593": {
+  "last_seen": "2026-12-05",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351594": {
   "last_seen": "2026-12-05",
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
@@ -1340,7 +1360,7 @@
   "section": "dieStandard"
  },
  "3000000351765": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "path": "web/webmix",
   "section": "Webmix"
  },
@@ -1634,6 +1654,11 @@
   "path": "gesundheit/gesundheitsforum",
   "section": "Mein Gesundheitsforum"
  },
+ "3000000351944": {
+  "last_seen": "2026-12-05",
+  "path": "kultur/literatur",
+  "section": "Literatur"
+ },
  "3000000351946": {
   "last_seen": "2026-12-05",
   "path": "kultur",
@@ -1643,6 +1668,11 @@
   "last_seen": "2026-12-03",
   "path": "diskurs/kommentare/wittstock",
   "section": "Birgit Wittstock"
+ },
+ "3000000351949": {
+  "last_seen": "2026-12-05",
+  "path": "kultur/literatur",
+  "section": "Literatur"
  },
  "3000000351953": {
   "last_seen": "2026-12-05",
@@ -1868,6 +1898,11 @@
   "last_seen": "2026-12-03",
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
+ },
+ "3000000352046": {
+  "last_seen": "2026-12-05",
+  "path": "kultur",
+  "section": "Kultur"
  },
  "3000000352047": {
   "last_seen": "2026-12-04",
@@ -2459,6 +2494,11 @@
   "path": "sport/fussball/deutscheliga",
   "section": "Deutsche Bundesliga"
  },
+ "3000000352234": {
+  "last_seen": "2026-12-05",
+  "path": "inland",
+  "section": "Inland"
+ },
  "3000000352236": {
   "last_seen": "2026-12-03",
   "path": "panorama",
@@ -2984,6 +3024,11 @@
   "path": "lifestyle/familie/erziehungsforum",
   "section": "Mein Leben mit Kind"
  },
+ "3000000352410": {
+  "last_seen": "2026-12-05",
+  "path": "recht",
+  "section": "Recht"
+ },
  "3000000352412": {
   "last_seen": "2026-12-05",
   "path": "diskurs/debatten/kommentare-der-anderen",
@@ -3030,7 +3075,7 @@
   "section": "Hans Rauscher"
  },
  "3000000352435": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "path": "karriere",
   "section": "Karriere"
  },
@@ -3148,6 +3193,11 @@
   "last_seen": "2026-12-04",
   "path": "international/nahost",
   "section": "Nahost"
+ },
+ "3000000352472": {
+  "last_seen": "2026-12-05",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000352473": {
   "last_seen": "2026-12-05",
@@ -3309,13 +3359,18 @@
   "path": "diestandard/geschlechterpolitik",
   "section": "Geschlechterpolitik"
  },
+ "3000000352532": {
+  "last_seen": "2026-12-05",
+  "path": "immobilien/wohnpolitik",
+  "section": "Wohnpolitik"
+ },
  "3000000352535": {
   "last_seen": "2026-12-05",
   "path": "sport",
   "section": "Sport"
  },
  "3000000352538": {
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "path": "lifestyle/reisen",
   "section": "Reisen"
  },
@@ -4019,6 +4074,11 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000352760": {
+  "last_seen": "2026-12-05",
+  "path": "sport/fussball/nationalteam",
+  "section": "Nationalteam"
+ },
  "3000000352761": {
   "last_seen": "2026-12-05",
   "path": "international/europa/spanien",
@@ -4048,5 +4108,125 @@
   "last_seen": "2026-12-05",
   "path": "web",
   "section": "Web"
+ },
+ "3000000352770": {
+  "last_seen": "2026-12-05",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000352771": {
+  "last_seen": "2026-12-05",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000352772": {
+  "last_seen": "2026-12-05",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000352773": {
+  "last_seen": "2026-12-05",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000352774": {
+  "last_seen": "2026-12-05",
+  "path": "international",
+  "section": "International"
+ },
+ "3000000352775": {
+  "last_seen": "2026-12-05",
+  "path": "sport/motorsport/formel1",
+  "section": "Formel 1"
+ },
+ "3000000352777": {
+  "last_seen": "2026-12-05",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000352778": {
+  "last_seen": "2026-12-05",
+  "path": "international/europa/deutschland",
+  "section": "Deutschland"
+ },
+ "3000000352779": {
+  "last_seen": "2026-12-05",
+  "path": "international/asien/pakistan",
+  "section": "Pakistan"
+ },
+ "3000000352783": {
+  "last_seen": "2026-12-05",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000352784": {
+  "last_seen": "2026-12-05",
+  "path": "sport/fussball/deutscheliga",
+  "section": "Deutsche Bundesliga"
+ },
+ "3000000352785": {
+  "last_seen": "2026-12-05",
+  "path": "sport/fussball/bundesliga",
+  "section": "Bundesliga"
+ },
+ "3000000352786": {
+  "last_seen": "2026-12-05",
+  "path": "sport/tennis",
+  "section": "Tennis"
+ },
+ "3000000352788": {
+  "last_seen": "2026-12-05",
+  "path": "lifestyle/designinterieur",
+  "section": "Design & Interieur"
+ },
+ "3000000352789": {
+  "last_seen": "2026-12-05",
+  "path": "international/europa/italien",
+  "section": "Italien"
+ },
+ "3000000352790": {
+  "last_seen": "2026-12-05",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000352791": {
+  "last_seen": "2026-12-05",
+  "path": "international/europa/deutschland",
+  "section": "Deutschland"
+ },
+ "3000000352792": {
+  "last_seen": "2026-12-05",
+  "path": "international/amerika/venezuela",
+  "section": "Venezuela"
+ },
+ "3000000352793": {
+  "last_seen": "2026-12-05",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000352794": {
+  "last_seen": "2026-12-05",
+  "path": "international/europa/italien",
+  "section": "Italien"
+ },
+ "3000000352795": {
+  "last_seen": "2026-12-05",
+  "path": "international/nahost/saudiarabien",
+  "section": "Saudi-Arabien"
+ },
+ "3000000352796": {
+  "last_seen": "2026-12-05",
+  "path": "sport/fussball/bundesliga",
+  "section": "Bundesliga"
+ },
+ "3000000352797": {
+  "last_seen": "2026-12-05",
+  "path": "lifestyle",
+  "section": "Lifestyle"
+ },
+ "3000000352798": {
+  "last_seen": "2026-12-05",
+  "path": "international/nahost/libanon",
+  "section": "Libanon"
  }
 }
