@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352245/power-to-grid-das-auto-als-umweltfreund?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352245/power-to-grid-das-auto-als-umweltfreund?ref=rss</link>
+      <title>Power to Grid: Das Auto als Umweltfreund</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fev_Jw/rs:fill:150:0/plain/lido-images/2026/12/02/356a9ca5-e49f-4768-9723-35a4354a218e.jpg"&gt;Elektroautos sollen das Stromnetz stabilisieren, während sie geladen werden. Diese Idee ist zwar realistisch, aber in der Umsetzung doch recht kompliziert</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fev_Jw/rs:fill:150:0/plain/lido-images/2026/12/02/356a9ca5-e49f-4768-9723-35a4354a218e.jpg" />
+        <media:content width="800" url="https://i.ds.at/-Am0uQ/rs:fill:800:0/plain/lido-images/2026/12/02/356a9ca5-e49f-4768-9723-35a4354a218e.jpg" />
+        <media:credit>Rudolf Skarics</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fev_Jw/rs:fill:150:0/plain/lido-images/2026/12/02/356a9ca5-e49f-4768-9723-35a4354a218e.jpg" />
+      <media:credit>Rudolf Skarics</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351573/der-striker-dacias-naechster-grosser-nach-dem-bigster?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351573/der-striker-dacias-naechster-grosser-nach-dem-bigster?ref=rss</link>

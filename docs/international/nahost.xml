@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Nahost.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/nahost.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352745/us-kampfjet-nahe-strasse-von-hormus-abgestuerzt-pilot-laut-trump-wohlauf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352745/us-kampfjet-nahe-strasse-von-hormus-abgestuerzt-pilot-laut-trump-wohlauf?ref=rss</link>
+      <title>US-Kampfjet nahe Straße von Hormus abgestürzt, Pilot laut Trump wohlauf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Nkj4jA/rs:fill:150:0/plain/lido-images/2026/12/05/20be257c-2452-4a24-9931-eff4b7cfc94f.jpg"&gt;Vor der Küste des Omans ist ein US-Kampfflugzeug vom Typ F-16 abgestürzt. Widersprüchliche iranische Berichte sprechen von einem Abschuss</description>
+      <pubDate>Sat, 05 Dec 2026 09:13:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Nkj4jA/rs:fill:150:0/plain/lido-images/2026/12/05/20be257c-2452-4a24-9931-eff4b7cfc94f.jpg" />
+        <media:content width="800" url="https://i.ds.at/mKd1Qw/rs:fill:800:0/plain/lido-images/2026/12/05/20be257c-2452-4a24-9931-eff4b7cfc94f.jpg" />
+        <media:credit>AFP/US AIR FORCE/SENIOR AIRMAN L</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Nkj4jA/rs:fill:150:0/plain/lido-images/2026/12/05/20be257c-2452-4a24-9931-eff4b7cfc94f.jpg" />
+      <media:credit>AFP/US AIR FORCE/SENIOR AIRMAN L</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352711/us-milit228r-angriff-auf-iranische-seedrohne-in-stra223e-von-hormuz?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352711/us-milit228r-angriff-auf-iranische-seedrohne-in-stra223e-von-hormuz?ref=rss</link>

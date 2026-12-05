@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352283/partnersuche-mit-handicap-die-leute-geben-dir-nicht-einmal-eine-chance?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352283/partnersuche-mit-handicap-die-leute-geben-dir-nicht-einmal-eine-chance?ref=rss</link>
+      <title>Partnersuche mit Handicap: "Die Leute geben dir nicht einmal eine Chance"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/un36eg/rs:fill:150:0/plain/lido-images/2026/12/03/03b5bcd7-7ff1-49ff-bee7-5121fde34669.jpg"&gt;Menschen mit einer Behinderung sind bei der Partnersuche oft mit Vorurteilen konfrontiert oder werden aussortiert. Auf der Dating-Plattform "Liebe mit Handicap" soll es anders gehen</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/un36eg/rs:fill:150:0/plain/lido-images/2026/12/03/03b5bcd7-7ff1-49ff-bee7-5121fde34669.jpg" />
+        <media:content width="800" url="https://i.ds.at/IiNCRA/rs:fill:800:0/plain/lido-images/2026/12/03/03b5bcd7-7ff1-49ff-bee7-5121fde34669.jpg" />
+        <media:credit>Seventyfour - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/un36eg/rs:fill:150:0/plain/lido-images/2026/12/03/03b5bcd7-7ff1-49ff-bee7-5121fde34669.jpg" />
+      <media:credit>Seventyfour - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351461/who-warnt-vor-m246glichem-wiederaufflammen-der-masern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351461/who-warnt-vor-m246glichem-wiederaufflammen-der-masern?ref=rss</link>

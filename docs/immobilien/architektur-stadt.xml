@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Architektur &amp; Stadt.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/architektur-stadt.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352607/der-parkplatz-vor-der-haustuer-bestimmt-mit-wie-oft-wir-uns-ins-auto-setzen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352607/der-parkplatz-vor-der-haustuer-bestimmt-mit-wie-oft-wir-uns-ins-auto-setzen?ref=rss</link>
+      <title>Der Parkplatz vor der Haustür bestimmt mit, wie oft wir uns ins Auto setzen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/87CqOw/rs:fill:150:0/plain/lido-images/2025/06/25/7f6272d6-d485-4eea-98fa-921ec681d9d9.jpeg"&gt;Haushalte am Land und im Umland geben jährlich fast 1300 Euro mehr für Mobilität aus als in Klein- und Mittelstädten. Der VCÖ lud zur Debatte über lebendige Ortskerne</description>
+      <pubDate>Sat, 05 Dec 2026 10:34:30 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/87CqOw/rs:fill:150:0/plain/lido-images/2025/06/25/7f6272d6-d485-4eea-98fa-921ec681d9d9.jpeg" />
+        <media:content width="800" url="https://i.ds.at/aVF7gg/rs:fill:800:0/plain/lido-images/2025/06/25/7f6272d6-d485-4eea-98fa-921ec681d9d9.jpeg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/87CqOw/rs:fill:150:0/plain/lido-images/2025/06/25/7f6272d6-d485-4eea-98fa-921ec681d9d9.jpeg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352334/oberes-hausfeld-ein-wohnviertel-muss-nicht-laenger-auf-den-lobautunnel-warten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352334/oberes-hausfeld-ein-wohnviertel-muss-nicht-laenger-auf-den-lobautunnel-warten?ref=rss</link>

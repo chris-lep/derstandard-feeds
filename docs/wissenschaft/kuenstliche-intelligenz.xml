@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 22:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352649/was-ist-post-quantum-kryptografie-und-warum-schickt-sie-bitcoin-auf-talfahrt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352649/was-ist-post-quantum-kryptografie-und-warum-schickt-sie-bitcoin-auf-talfahrt?ref=rss</link>
+      <title>Was ist Post-Quantum-Kryptografie und warum schickt sie Bitcoin auf Talfahrt?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JAG6SQ/rs:fill:150:0/plain/lido-images/2026/12/04/d7241491-9810-406b-a5b7-9eb892c55597.jpg"&gt;Hinter aktuellen Verschlüsselungsverfahren stecken mathematische Konzepte, deren Wirksamkeit durch KI-Ergebnisse zunehmend gefährdet ist. Lösungen gibt es aber bereits</description>
+      <pubDate>Sat, 05 Dec 2026 11:00:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JAG6SQ/rs:fill:150:0/plain/lido-images/2026/12/04/d7241491-9810-406b-a5b7-9eb892c55597.jpg" />
+        <media:content width="800" url="https://i.ds.at/uQBntQ/rs:fill:800:0/plain/lido-images/2026/12/04/d7241491-9810-406b-a5b7-9eb892c55597.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JAG6SQ/rs:fill:150:0/plain/lido-images/2026/12/04/d7241491-9810-406b-a5b7-9eb892c55597.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss</link>

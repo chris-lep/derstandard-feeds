@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352535/die-salzburgerin-sandra-flunger-trainiert-deutschlands-biathletinnen-man-muss-sich-als-frau-durchboxen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352535/die-salzburgerin-sandra-flunger-trainiert-deutschlands-biathletinnen-man-muss-sich-als-frau-durchboxen?ref=rss</link>
+      <title>Die Salzburgerin Sandra Flunger trainiert Deutschlands Biathletinnen: "Man muss sich als Frau durchboxen"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ImfcZQ/rs:fill:150:0/plain/lido-images/2026/12/03/f2d93ec5-f6ba-4932-9b66-36ffcf9ca605.jpg"&gt;Die 44-Jährige hat sich im von Männern dominierten Spitzensport durchgesetzt. Im Interview spricht sie über ihren Karriereweg und die Strahlkraft jeder Frau in einer solchen Position</description>
+      <pubDate>Sat, 05 Dec 2026 13:00:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ImfcZQ/rs:fill:150:0/plain/lido-images/2026/12/03/f2d93ec5-f6ba-4932-9b66-36ffcf9ca605.jpg" />
+        <media:content width="800" url="https://i.ds.at/NM_CkA/rs:fill:800:0/plain/lido-images/2026/12/03/f2d93ec5-f6ba-4932-9b66-36ffcf9ca605.jpg" />
+        <media:credit>IMAGO/Photographer: Nils Koepke</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ImfcZQ/rs:fill:150:0/plain/lido-images/2026/12/03/f2d93ec5-f6ba-4932-9b66-36ffcf9ca605.jpg" />
+      <media:credit>IMAGO/Photographer: Nils Koepke</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352747/es-war-eine-schwere-nacht-oesterreichs-handballerinnen-stehen-mit-dem-ruecken-zur-wand?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352747/es-war-eine-schwere-nacht-oesterreichs-handballerinnen-stehen-mit-dem-ruecken-zur-wand?ref=rss</link>
+      <title>"Es war eine schwere Nacht": Österreichs Handballerinnen stehen mit dem Rücken zur Wand</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9ttVuA/rs:fill:150:0/plain/lido-images/2026/12/05/f20cb274-1cef-4bfd-a152-4492d1abe8da.jpg"&gt;Nach der spätestmöglichen Niederlage gegen Kroatien warten die übermächtigen Niederländerinnen. Für Tor-Garantin Reichert "das leichteste Spiel"</description>
+      <pubDate>Sat, 05 Dec 2026 12:24:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9ttVuA/rs:fill:150:0/plain/lido-images/2026/12/05/f20cb274-1cef-4bfd-a152-4492d1abe8da.jpg" />
+        <media:content width="800" url="https://i.ds.at/PtdCKg/rs:fill:800:0/plain/lido-images/2026/12/05/f20cb274-1cef-4bfd-a152-4492d1abe8da.jpg" />
+        <media:credit>imago</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9ttVuA/rs:fill:150:0/plain/lido-images/2026/12/05/f20cb274-1cef-4bfd-a152-4492d1abe8da.jpg" />
+      <media:credit>imago</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352688/oesterreichs-handballerinnen-verlieren-nach-der-schlusssirene-gegen-kroatien?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352688/oesterreichs-handballerinnen-verlieren-nach-der-schlusssirene-gegen-kroatien?ref=rss</link>

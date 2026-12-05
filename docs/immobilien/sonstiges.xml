@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Immobilien, die in keinem anderen Immobilien-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352525/belebte-quartiere-ein-guter-mix-muss-moeglich-sein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352525/belebte-quartiere-ein-guter-mix-muss-moeglich-sein?ref=rss</link>
+      <title>Belebte Quartiere? "Ein guter Mix muss möglich sein"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lFlP0g/rs:fill:150:0/plain/lido-images/2026/12/03/b0c48552-36ee-4cc5-915f-b4a5bb95e530.jpg"&gt;Georg Niedermühlbichler, SPÖ, und Lorenz Mayer, ÖVP, debattierten über die richtige Mischkulanz aus Wohnen und Gewerbe, wo in Wien das schon gut funktioniert und wo es noch Potenzial gibt</description>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lFlP0g/rs:fill:150:0/plain/lido-images/2026/12/03/b0c48552-36ee-4cc5-915f-b4a5bb95e530.jpg" />
+        <media:content width="800" url="https://i.ds.at/hHe4tw/rs:fill:800:0/plain/lido-images/2026/12/03/b0c48552-36ee-4cc5-915f-b4a5bb95e530.jpg" />
+        <media:credit>Oreste Schaller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lFlP0g/rs:fill:150:0/plain/lido-images/2026/12/03/b0c48552-36ee-4cc5-915f-b4a5bb95e530.jpg" />
+      <media:credit>Oreste Schaller</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000346762/aus-dem-joergerbad-zur-feuerwehr-wohin-in-wien-alte-bauteile-wandern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000346762/aus-dem-joergerbad-zur-feuerwehr-wohin-in-wien-alte-bauteile-wandern?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352491/kodak-charmera-im-test-ist-es-retro-charme-oder-schrott?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352491/kodak-charmera-im-test-ist-es-retro-charme-oder-schrott?ref=rss</link>
+      <title>Kodak Charmera im Test: Ist es Retro-Charme oder Schrott?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/el57aQ/rs:fill:150:0/plain/lido-images/2026/12/03/257006b1-44e8-4f84-960e-9ea8ae08eb21.jpg"&gt;Das Jahr 2003 hat angerufen und möchte seine Webcam wieder haben</description>
+      <pubDate>Sat, 05 Dec 2026 13:44:37 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/el57aQ/rs:fill:150:0/plain/lido-images/2026/12/03/257006b1-44e8-4f84-960e-9ea8ae08eb21.jpg" />
+        <media:content width="800" url="https://i.ds.at/7g8o4g/rs:fill:800:0/plain/lido-images/2026/12/03/257006b1-44e8-4f84-960e-9ea8ae08eb21.jpg" />
+        <media:credit>DER STANDARD/Pichler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/el57aQ/rs:fill:150:0/plain/lido-images/2026/12/03/257006b1-44e8-4f84-960e-9ea8ae08eb21.jpg" />
+      <media:credit>DER STANDARD/Pichler</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352226/urevo-foldimix-5l-warum-dieser-artikel-beim-gehen-im-wohnzimmer-entstand?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352226/urevo-foldimix-5l-warum-dieser-artikel-beim-gehen-im-wohnzimmer-entstand?ref=rss</link>
+      <title>UREVO FoldiMix 5L: Warum dieser Artikel beim Gehen im Wohnzimmer entstand</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SlOYqQ/rs:fill:150:0/plain/lido-images/2026/12/02/7813c1c2-98f9-435b-9bb9-84a600e5718d.png"&gt;Bewegungsmangel im Home-Office lässt sich auch ohne sperriges Fitnessgerät im Wohnzimmer bekämpfen. Im Praxistest zeigt sich, wo das kompakte 2-in-1-Modell überzeugt</description>
+      <pubDate>Sat, 05 Dec 2026 11:00:21 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SlOYqQ/rs:fill:150:0/plain/lido-images/2026/12/02/7813c1c2-98f9-435b-9bb9-84a600e5718d.png" />
+        <media:content width="800" url="https://i.ds.at/uzl0Vw/rs:fill:800:0/plain/lido-images/2026/12/02/7813c1c2-98f9-435b-9bb9-84a600e5718d.png" />
+        <media:credit>Urevo</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SlOYqQ/rs:fill:150:0/plain/lido-images/2026/12/02/7813c1c2-98f9-435b-9bb9-84a600e5718d.png" />
+      <media:credit>Urevo</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</link>

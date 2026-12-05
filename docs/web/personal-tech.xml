@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Personal Tech.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/personal-tech.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352225/stoppt-den-bewertungs-spam?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352225/stoppt-den-bewertungs-spam?ref=rss</link>
+      <title>Stoppt den Bewertungs-Spam!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aZtv2w/rs:fill:150:0/plain/lido-images/2026/12/02/dcd9277b-4b8d-400a-b045-91e7ae34598a.jpg"&gt;Alle möglichen Apps und Webservices wollen Nutzern ohne guten Grund Zeit mit Umfragen und Bewertungen stehlen</description>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aZtv2w/rs:fill:150:0/plain/lido-images/2026/12/02/dcd9277b-4b8d-400a-b045-91e7ae34598a.jpg" />
+        <media:content width="800" url="https://i.ds.at/hekgPw/rs:fill:800:0/plain/lido-images/2026/12/02/dcd9277b-4b8d-400a-b045-91e7ae34598a.jpg" />
+        <media:credit>DER STANDARD/Pichler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aZtv2w/rs:fill:150:0/plain/lido-images/2026/12/02/dcd9277b-4b8d-400a-b045-91e7ae34598a.jpg" />
+      <media:credit>DER STANDARD/Pichler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351392/wie-ich-mich-an-meinem-hochzeitstag-selbst-geswattet-habe?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351392/wie-ich-mich-an-meinem-hochzeitstag-selbst-geswattet-habe?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351730/hallo-was-lesen-sie-eva-blimlinger?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351730/hallo-was-lesen-sie-eva-blimlinger?ref=rss</link>
+      <title>Hallo, was lesen Sie, Eva Blimlinger?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lTPWBA/rs:fill:150:0/plain/lido-images/2026/11/30/46d89980-ff68-4b94-835c-4c5c3cb1f1c2.jpg"&gt;Eva Blimlinger, 65, ist u.a. Historikerin, ehemalige Rektorin und Politikerin (Die Grünen)</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lTPWBA/rs:fill:150:0/plain/lido-images/2026/11/30/46d89980-ff68-4b94-835c-4c5c3cb1f1c2.jpg" />
+        <media:content width="800" url="https://i.ds.at/r6q6wg/rs:fill:800:0/plain/lido-images/2026/11/30/46d89980-ff68-4b94-835c-4c5c3cb1f1c2.jpg" />
+        <media:credit>Manfred Lang</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lTPWBA/rs:fill:150:0/plain/lido-images/2026/11/30/46d89980-ff68-4b94-835c-4c5c3cb1f1c2.jpg" />
+      <media:credit>Manfred Lang</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352340/antonio-fian-was-noch-zu-sagen-ist?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352340/antonio-fian-was-noch-zu-sagen-ist?ref=rss</link>
+      <title>Antonio Fian: Was noch zu sagen ist</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PfERfg/rs:fill:150:0/plain/lido-images/2026/12/03/7ed798eb-9ccf-4767-870f-711149436103.jpg"&gt;... oder: Die Zwetschken im Eisschrank</description>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PfERfg/rs:fill:150:0/plain/lido-images/2026/12/03/7ed798eb-9ccf-4767-870f-711149436103.jpg" />
+        <media:content width="800" url="https://i.ds.at/El99qg/rs:fill:800:0/plain/lido-images/2026/12/03/7ed798eb-9ccf-4767-870f-711149436103.jpg" />
+        <media:credit>Cherish - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PfERfg/rs:fill:150:0/plain/lido-images/2026/12/03/7ed798eb-9ccf-4767-870f-711149436103.jpg" />
+      <media:credit>Cherish - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352577/mit-bachmann-gewinnerin-helga-schubert-abschied-vom-lebensmenschen-nehmen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352577/mit-bachmann-gewinnerin-helga-schubert-abschied-vom-lebensmenschen-nehmen?ref=rss</link>
