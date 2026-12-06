@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Personal Tech.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/personal-tech.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352442/mit-yaml-und-vibecoding-eine-liebeserklaerung-an-home-assistant?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352442/mit-yaml-und-vibecoding-eine-liebeserklaerung-an-home-assistant?ref=rss</link>
+      <title>Mit Yaml und Vibecoding: Eine Liebeserklärung an Home Assistant</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hRztuA/rs:fill:150:0/plain/lido-images/2026/12/03/eed7d94c-6e16-4aec-9f63-8fca1b466bce.jpg"&gt;Eine lokale Schaltzentrale entfesselt die Haustechnik und macht sie unabhängig. Außerdem umgeht sie willkürliche Bezahlschranken und künstliche Hürden. Mit KI kann das jeder</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hRztuA/rs:fill:150:0/plain/lido-images/2026/12/03/eed7d94c-6e16-4aec-9f63-8fca1b466bce.jpg" />
+        <media:content width="800" url="https://i.ds.at/p9jb_w/rs:fill:800:0/plain/lido-images/2026/12/03/eed7d94c-6e16-4aec-9f63-8fca1b466bce.jpg" />
+        <media:credit>Zellinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hRztuA/rs:fill:150:0/plain/lido-images/2026/12/03/eed7d94c-6e16-4aec-9f63-8fca1b466bce.jpg" />
+      <media:credit>Zellinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352225/stoppt-den-bewertungs-spam?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352225/stoppt-den-bewertungs-spam?ref=rss</link>

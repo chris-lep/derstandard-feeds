@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352828/julia-mayer-verbessert-im-regen-von-valencia-oesterreichischen-marathon-rekord?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352828/julia-mayer-verbessert-im-regen-von-valencia-oesterreichischen-marathon-rekord?ref=rss</link>
+      <title>Mayer verbessert im Regen von Valencia österreichischen Marathon-Rekord: "Gibt mir viel Selbstvertrauen"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9rsIZw/rs:fill:150:0/plain/lido-images/2026/10/13/43517d10-5541-4ef3-a5a3-a15d10d6f0d7.jpg"&gt;Ein weiterer Meilenstein ihrer Karriere: Die 33-Jährige verbessert ihre eigene Bestmarke um mehr als eineinhalb Minuten</description>
+      <pubDate>Sun, 06 Dec 2026 11:00:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9rsIZw/rs:fill:150:0/plain/lido-images/2026/10/13/43517d10-5541-4ef3-a5a3-a15d10d6f0d7.jpg" />
+        <media:content width="800" url="https://i.ds.at/TPo5Zg/rs:fill:800:0/plain/lido-images/2026/10/13/43517d10-5541-4ef3-a5a3-a15d10d6f0d7.jpg" />
+        <media:credit>APA/ÖLV/@AMRI.PHOTO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9rsIZw/rs:fill:150:0/plain/lido-images/2026/10/13/43517d10-5541-4ef3-a5a3-a15d10d6f0d7.jpg" />
+      <media:credit>APA/ÖLV/@AMRI.PHOTO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352535/die-salzburgerin-sandra-flunger-trainiert-deutschlands-biathletinnen-man-muss-sich-als-frau-durchboxen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352535/die-salzburgerin-sandra-flunger-trainiert-deutschlands-biathletinnen-man-muss-sich-als-frau-durchboxen?ref=rss</link>

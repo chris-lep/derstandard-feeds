@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Architektur &amp; Stadt.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/architektur-stadt.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352606/neues-wiener-stadtquartier-ins-obere-hausfeld-zieht-leben-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352606/neues-wiener-stadtquartier-ins-obere-hausfeld-zieht-leben-ein?ref=rss</link>
+      <title>Neues Wiener Stadtquartier: Ins Obere Hausfeld zieht Leben ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6ekRPw/rs:fill:150:0/plain/lido-images/2026/12/04/034380c9-8d92-4a13-86ba-04006cd83748.jpg"&gt;Die ersten paar hundert Menschen wohnen schon im Viertel. Für die Belebung der Erdgeschoßzone gibt es zahlreiche Überlegungen</description>
+      <pubDate>Sun, 06 Dec 2026 13:02:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6ekRPw/rs:fill:150:0/plain/lido-images/2026/12/04/034380c9-8d92-4a13-86ba-04006cd83748.jpg" />
+        <media:content width="800" url="https://i.ds.at/OAwK6A/rs:fill:800:0/plain/lido-images/2026/12/04/034380c9-8d92-4a13-86ba-04006cd83748.jpg" />
+        <media:credit>Martin Putschögl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6ekRPw/rs:fill:150:0/plain/lido-images/2026/12/04/034380c9-8d92-4a13-86ba-04006cd83748.jpg" />
+      <media:credit>Martin Putschögl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352607/der-parkplatz-vor-der-haustuer-bestimmt-mit-wie-oft-wir-uns-ins-auto-setzen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352607/der-parkplatz-vor-der-haustuer-bestimmt-mit-wie-oft-wir-uns-ins-auto-setzen?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352826/66-j228hrige-bei-wohnungsbrand-in-wien-hernals-schwer-verletzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352826/66-j228hrige-bei-wohnungsbrand-in-wien-hernals-schwer-verletzt?ref=rss</link>
+      <title>66-Jährige bei Wohnungsbrand in Wien-Hernals schwer verletzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LGsMDQ/rs:fill:150:0/plain/lido-images/2026/12/06/6e719171-5473-4b70-8c4b-221a778deea2.jpg"&gt;Eine weitere Person musste im Krankenhaus behandelt werden. Mehrere Wohnungen sind vorerst nicht bewohnbar</description>
+      <pubDate>Sun, 06 Dec 2026 10:16:37 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LGsMDQ/rs:fill:150:0/plain/lido-images/2026/12/06/6e719171-5473-4b70-8c4b-221a778deea2.jpg" />
+        <media:content width="800" url="https://i.ds.at/4pMpOA/rs:fill:800:0/plain/lido-images/2026/12/06/6e719171-5473-4b70-8c4b-221a778deea2.jpg" />
+        <media:credit>APA/STADT WIEN | FEUERWEHR</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LGsMDQ/rs:fill:150:0/plain/lido-images/2026/12/06/6e719171-5473-4b70-8c4b-221a778deea2.jpg" />
+      <media:credit>APA/STADT WIEN | FEUERWEHR</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352803/k228ltebilanz-winternotquartiere-in-wien-252ber-95-prozent-ausgelastet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352803/k228ltebilanz-winternotquartiere-in-wien-252ber-95-prozent-ausgelastet?ref=rss</link>
+      <title>Kältebilanz: Winternotquartiere in Wien über 95 Prozent ausgelastet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/s_hCVA/rs:fill:150:0/plain/lido-images/2026/10/28/84d775dd-0df0-43de-8027-1fa764cdeee3.jpg"&gt;Von den derzeitigen Einsparungsmaßnahmen ist das Winterpaket nicht betroffen. Schlafplätze sind auch bei lang anhaltender Kälte gesichert</description>
+      <pubDate>Sun, 06 Dec 2026 06:42:40 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/s_hCVA/rs:fill:150:0/plain/lido-images/2026/10/28/84d775dd-0df0-43de-8027-1fa764cdeee3.jpg" />
+        <media:content width="800" url="https://i.ds.at/bx0iEg/rs:fill:800:0/plain/lido-images/2026/10/28/84d775dd-0df0-43de-8027-1fa764cdeee3.jpg" />
+        <media:credit>APA/TOBIAS STEINMAURER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/s_hCVA/rs:fill:150:0/plain/lido-images/2026/10/28/84d775dd-0df0-43de-8027-1fa764cdeee3.jpg" />
+      <media:credit>APA/TOBIAS STEINMAURER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352695/-21-verletzte-bei-kollision-von-lkw-und-stra223enbahn-in-wien?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352695/-21-verletzte-bei-kollision-von-lkw-und-stra223enbahn-in-wien?ref=rss</link>

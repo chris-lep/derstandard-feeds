@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352829/wahlaerzten-wird-sonder-kassenvertrag-angeboten-kritik-an-gesundheitsplaenen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352829/wahlaerzten-wird-sonder-kassenvertrag-angeboten-kritik-an-gesundheitsplaenen?ref=rss</link>
+      <title>Wahlärzten wird Sonder-Kassenvertrag angeboten, Kritik an Gesundheitsplänen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/UhC0OA/rs:fill:150:0/plain/lido-images/2026/12/06/9ab33280-cffb-4ebb-93e9-88c90b911f84.jpg"&gt;ÖVP-Landesrat sieht "Chaos", Ärztekammer vermisst Einbindung und kündigt für Montag einen Aktions- und Informationstag an</description>
+      <pubDate>Sun, 06 Dec 2026 13:35:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/UhC0OA/rs:fill:150:0/plain/lido-images/2026/12/06/9ab33280-cffb-4ebb-93e9-88c90b911f84.jpg" />
+        <media:content width="800" url="https://i.ds.at/BMTbyA/rs:fill:800:0/plain/lido-images/2026/12/06/9ab33280-cffb-4ebb-93e9-88c90b911f84.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/UhC0OA/rs:fill:150:0/plain/lido-images/2026/12/06/9ab33280-cffb-4ebb-93e9-88c90b911f84.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352804/reformpartnerschaft-wahl228rzten-wird-sonder-kassenvertrag-angeboten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352804/reformpartnerschaft-wahl228rzten-wird-sonder-kassenvertrag-angeboten?ref=rss</link>
+      <title>Reformpartnerschaft: Wahlärzten wird Sonder-Kassenvertrag angeboten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-1nmbA/rs:fill:150:0/plain/lido-images/2026/12/06/6a2db453-773e-49e8-aeea-377d59c452d2.jpg"&gt;Die Zwangsverpflichtung und Honorarobergrenze soll endgültig vom Tisch sein</description>
+      <pubDate>Sun, 06 Dec 2026 06:52:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-1nmbA/rs:fill:150:0/plain/lido-images/2026/12/06/6a2db453-773e-49e8-aeea-377d59c452d2.jpg" />
+        <media:content width="800" url="https://i.ds.at/PRYwtg/rs:fill:800:0/plain/lido-images/2026/12/06/6a2db453-773e-49e8-aeea-377d59c452d2.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-1nmbA/rs:fill:150:0/plain/lido-images/2026/12/06/6a2db453-773e-49e8-aeea-377d59c452d2.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352234/psychotherapeut-ottomeyer-ueber-kickl-viele-in-oesterreich-leben-in-erwartung-eines-volkstribuns?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352234/psychotherapeut-ottomeyer-ueber-kickl-viele-in-oesterreich-leben-in-erwartung-eines-volkstribuns?ref=rss</link>

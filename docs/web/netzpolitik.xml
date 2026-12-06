@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352815/nora-neuer-ki-chatbot-laesst-verschwoerungserzaehler-alex-jones-abblitzen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352815/nora-neuer-ki-chatbot-laesst-verschwoerungserzaehler-alex-jones-abblitzen?ref=rss</link>
+      <title>Nora: Neuer KI-Chatbot lässt Verschwörungserzähler Alex Jones abblitzen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg"&gt;Nach Wutrede: "Tut mir leid, aber ich muss unseren Call jetzt beenden". Die Avatare rufen allerdings auch Besorgnis aufgrund ihres Realismus hervor</description>
+      <pubDate>Sun, 06 Dec 2026 13:51:52 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
+        <media:content width="800" url="https://i.ds.at/NYrshA/rs:fill:800:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
+        <media:credit>Screenshot/Infowars</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
+      <media:credit>Screenshot/Infowars</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352836/youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352836/youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor?ref=rss</link>
+      <title>YouTube geht gegen KI-Klonstimmen und Musik-Spam vor</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg"&gt;Erkennungstool und keine Abo-Einnahmen mehr für reine KI-Songs</description>
+      <pubDate>Sun, 06 Dec 2026 11:59:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
+        <media:content width="800" url="https://i.ds.at/DH5Pzw/rs:fill:800:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
+        <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
+      <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung?ref=rss</link>

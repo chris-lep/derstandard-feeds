@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 23:49:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352683/oesterreichs-frauenfussball-verdient-mehr-aufmerksamkeit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352683/oesterreichs-frauenfussball-verdient-mehr-aufmerksamkeit?ref=rss</link>
+      <title>Österreichs Frauenfußball verdient mehr Aufmerksamkeit</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg"&gt;Das WM-Playoff zwischen Österreich und der Schweiz hatte fast alles, was ein gutes Fußballspiel ausmacht. Doch Kulisse und TV-Berichterstattung passten nicht ins Bild</description>
+      <pubDate>Sun, 06 Dec 2026 12:07:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
+        <media:content width="800" url="https://i.ds.at/MogTKw/rs:fill:800:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
+        <media:credit>IMAGO/Fröhlich Pascal</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
+      <media:credit>IMAGO/Fröhlich Pascal</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352687/wehrdienstreform-einigung-kleine-schritte-in-die-richtige-richtung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352687/wehrdienstreform-einigung-kleine-schritte-in-die-richtige-richtung?ref=rss</link>

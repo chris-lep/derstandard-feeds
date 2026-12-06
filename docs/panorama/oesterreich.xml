@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352838/wetter-wird-windiger-und-etwas-milder-im-flachland?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352838/wetter-wird-windiger-und-etwas-milder-im-flachland?ref=rss</link>
+      <title>Wetter wird windiger und etwas milder im Flachland</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0kgKXw/rs:fill:150:0/plain/lido-images/2026/12/06/4225b0d7-e27d-42c1-b67b-92644edca1a5.jpg"&gt;In höheren Lagen ist ab der Wochenmitte dank einer Störungszone mit Neuschneezuwachs zu rechnen</description>
+      <pubDate>Sun, 06 Dec 2026 12:19:30 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0kgKXw/rs:fill:150:0/plain/lido-images/2026/12/06/4225b0d7-e27d-42c1-b67b-92644edca1a5.jpg" />
+        <media:content width="800" url="https://i.ds.at/BRItqg/rs:fill:800:0/plain/lido-images/2026/12/06/4225b0d7-e27d-42c1-b67b-92644edca1a5.jpg" />
+        <media:credit>IMAGO/Nicklas Walther</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0kgKXw/rs:fill:150:0/plain/lido-images/2026/12/06/4225b0d7-e27d-42c1-b67b-92644edca1a5.jpg" />
+      <media:credit>IMAGO/Nicklas Walther</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352657/prozess-gegen-zwei-maenner-um-mordversuch-oder-selbstverletzung-im-rausch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352657/prozess-gegen-zwei-maenner-um-mordversuch-oder-selbstverletzung-im-rausch?ref=rss</link>

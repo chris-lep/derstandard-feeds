@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352812/meta-sperrte-in-australien-252ber-15-millionen-konten-von-teenagern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352812/meta-sperrte-in-australien-252ber-15-millionen-konten-von-teenagern?ref=rss</link>
+      <title>Meta sperrte in Australien über 1,5 Millionen Konten von Teenagern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg"&gt;Seit Dezember 2025 sei der Zugang zu 1.536.000 Konten von Nutzern unter 16 Jahren gesperrt worden</description>
+      <pubDate>Sun, 06 Dec 2026 08:25:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+        <media:content width="800" url="https://i.ds.at/L9eUhA/rs:fill:800:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352766/britische-geheimdienstchefin-warnt-vor-potenziell-katastrophalen-risiken-von-ki?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352766/britische-geheimdienstchefin-warnt-vor-potenziell-katastrophalen-risiken-von-ki?ref=rss</link>
