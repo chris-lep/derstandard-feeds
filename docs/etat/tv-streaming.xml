@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352477/froehliche-weihnachten-mit-den-fraggles?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352477/froehliche-weihnachten-mit-den-fraggles?ref=rss</link>
+      <title>Fröhliche Weihnachten mit den "Fraggles"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KIOo3Q/rs:fill:150:0/plain/lido-images/2026/12/03/a8169ae4-c085-4c6e-8493-2027404cbeb8.jpg"&gt;Was Sie heute streamen können: Jim Hensons Puppen feiern auf Apple TV ein chaotisches Weihnachtsfest</description>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KIOo3Q/rs:fill:150:0/plain/lido-images/2026/12/03/a8169ae4-c085-4c6e-8493-2027404cbeb8.jpg" />
+        <media:content width="800" url="https://i.ds.at/PEZQ0g/rs:fill:800:0/plain/lido-images/2026/12/03/a8169ae4-c085-4c6e-8493-2027404cbeb8.jpg" />
+        <media:credit>Apple TV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KIOo3Q/rs:fill:150:0/plain/lido-images/2026/12/03/a8169ae4-c085-4c6e-8493-2027404cbeb8.jpg" />
+      <media:credit>Apple TV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352850/wie-gefaellt-ihnen-der-stuttgarter-tatort-lucys-geburtstag?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352850/wie-gefaellt-ihnen-der-stuttgarter-tatort-lucys-geburtstag?ref=rss</link>

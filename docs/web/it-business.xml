@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:44:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352865/binance-startet-millionenprogramm-zum-schutz-vor-ki-risiken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352865/binance-startet-millionenprogramm-zum-schutz-vor-ki-risiken?ref=rss</link>
+      <title>Binance startet Millionenprogramm zum Schutz vor KI-Risiken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RWLbwQ/rs:fill:150:0/plain/lido-images/2026/12/06/4a2358e7-bcb6-414d-b09c-2b9319dcbec2.jpg"&gt;Rund zehn Millionen Dollar für Sicherheitsprogramm vorgesehen</description>
+      <pubDate>Sun, 06 Dec 2026 15:38:52 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RWLbwQ/rs:fill:150:0/plain/lido-images/2026/12/06/4a2358e7-bcb6-414d-b09c-2b9319dcbec2.jpg" />
+        <media:content width="800" url="https://i.ds.at/o65JQQ/rs:fill:800:0/plain/lido-images/2026/12/06/4a2358e7-bcb6-414d-b09c-2b9319dcbec2.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RWLbwQ/rs:fill:150:0/plain/lido-images/2026/12/06/4a2358e7-bcb6-414d-b09c-2b9319dcbec2.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352387/millionen-batterien-fehlen-uno-sehen-risiken-und-potenzial?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352387/millionen-batterien-fehlen-uno-sehen-risiken-und-potenzial?ref=rss</link>

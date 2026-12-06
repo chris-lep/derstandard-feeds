@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Lifestyle, die in keinem anderen Lifestyle-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352888/vater-von-elon-musk-verlie223-spital-in-rom-gegen-228rztlichen-rat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352888/vater-von-elon-musk-verlie223-spital-in-rom-gegen-228rztlichen-rat?ref=rss</link>
+      <title>Vater von Elon Musk verließ Spital in Rom gegen ärztlichen Rat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7jrjzA/rs:fill:150:0/plain/lido-images/2026/12/06/b95e4dc8-bacd-4428-b5d3-1f599d57f5f9.jpg"&gt;80-Jähriger war wegen Durchblutungsstörung des Gehirns in Klinik eingeliefert worden</description>
+      <pubDate>Sun, 06 Dec 2026 18:51:16 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7jrjzA/rs:fill:150:0/plain/lido-images/2026/12/06/b95e4dc8-bacd-4428-b5d3-1f599d57f5f9.jpg" />
+        <media:content width="800" url="https://i.ds.at/B5hm4w/rs:fill:800:0/plain/lido-images/2026/12/06/b95e4dc8-bacd-4428-b5d3-1f599d57f5f9.jpg" />
+        <media:credit>EPA/MAXIM SHIPENKOV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7jrjzA/rs:fill:150:0/plain/lido-images/2026/12/06/b95e4dc8-bacd-4428-b5d3-1f599d57f5f9.jpg" />
+      <media:credit>EPA/MAXIM SHIPENKOV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352797/timoth233e-chalamet-bei-amateurfu223ballspiel-in-berlin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352797/timoth233e-chalamet-bei-amateurfu223ballspiel-in-berlin?ref=rss</link>

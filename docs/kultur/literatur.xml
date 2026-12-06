@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 23:04:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351986/ursula-krechel-neues-buch-ueber-aepfel-blueten-traeume-und-das-schreiben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351986/ursula-krechel-neues-buch-ueber-aepfel-blueten-traeume-und-das-schreiben?ref=rss</link>
+      <title>Ursula Krechel neues Buch über Äpfel, Blüten, Träume – und das Schreiben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg"&gt;In ihrem neuen Buch besticht Ursula Krechel in vier Essays mit intensivem Schauen, Lust an Sprache, präziser Wahrnehmung und Reflexionen über den Apfel</description>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg" />
+        <media:content width="800" url="https://i.ds.at/Kw-yMQ/rs:fill:800:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg" />
+        <media:credit>IMAGO/Eberhard Thonfeld</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg" />
+      <media:credit>IMAGO/Eberhard Thonfeld</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351949/mircea-cartarescus-lyrik-erstmals-in-deutscher-uebersetzung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351949/mircea-cartarescus-lyrik-erstmals-in-deutscher-uebersetzung?ref=rss</link>

@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352181/ausgehungert-die-schriftstellerin-marlene-streeruwitz-zur-lage-der-kultur?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352181/ausgehungert-die-schriftstellerin-marlene-streeruwitz-zur-lage-der-kultur?ref=rss</link>
@@ -151,8 +151,15 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352713/komponist-ralph-siegel-im-alter-von-81-jahren-gestorben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352713/komponist-ralph-siegel-im-alter-von-81-jahren-gestorben?ref=rss</link>
       <title>Deutsche ESC-Legende Ralph Siegel im Alter von 81 Jahren gestorben</title>
-      <description>Er komponierte Schlager und trat mehrmals beim ESC an. Ralph Siegel starb in München</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-kBtfw/rs:fill:150:0/plain/lido-images/2026/12/06/c70de954-a087-490d-b4ab-0a28db2e0d81.jpg"&gt;Er komponierte Schlager und trat mehrmals beim ESC an. Ralph Siegel starb in München</description>
       <pubDate>Fri, 04 Dec 2026 19:44:10 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-kBtfw/rs:fill:150:0/plain/lido-images/2026/12/06/c70de954-a087-490d-b4ab-0a28db2e0d81.jpg" />
+        <media:content width="800" url="https://i.ds.at/bkF84A/rs:fill:800:0/plain/lido-images/2026/12/06/c70de954-a087-490d-b4ab-0a28db2e0d81.jpg" />
+        <media:credit>APA/dpa/Henning Kaiser</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-kBtfw/rs:fill:150:0/plain/lido-images/2026/12/06/c70de954-a087-490d-b4ab-0a28db2e0d81.jpg" />
+      <media:credit>APA/dpa/Henning Kaiser</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350638/album-adventkalender-tuer-4-mit-ken-mogi-den-stoizismus-entdecken?ref=rss</guid>

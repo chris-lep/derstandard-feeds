@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352867/600-croissants-in-tirol-gestohlen-grossteil-landete-auf-strasse?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352867/600-croissants-in-tirol-gestohlen-grossteil-landete-auf-strasse?ref=rss</link>
+      <title>600 Croissants in Tirol gestohlen, Großteil landete auf Straße</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dnB01A/rs:fill:150:0/plain/lido-images/2026/12/06/9e0a6cca-8809-4d61-ba13-c89f04f725d4.jpg"&gt;Zwei Männer sind verdächtig, in der Nacht auf Samstag in Ischgl aus einer Bäckerei 600 Croissants gestohlen zu haben. Die meisten der Croissants landeten verstreut auf den Straßen</description>
+      <pubDate>Sun, 06 Dec 2026 15:52:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dnB01A/rs:fill:150:0/plain/lido-images/2026/12/06/9e0a6cca-8809-4d61-ba13-c89f04f725d4.jpg" />
+        <media:content width="800" url="https://i.ds.at/cvmXxA/rs:fill:800:0/plain/lido-images/2026/12/06/9e0a6cca-8809-4d61-ba13-c89f04f725d4.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dnB01A/rs:fill:150:0/plain/lido-images/2026/12/06/9e0a6cca-8809-4d61-ba13-c89f04f725d4.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352848/frau-in-kaernten-tot-verdaechtigter-nach-obduktion-auf-freiem-fuss?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352848/frau-in-kaernten-tot-verdaechtigter-nach-obduktion-auf-freiem-fuss?ref=rss</link>

@@ -244,6 +244,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000348465": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000348466": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000348565": {
   "last_seen": "2026-11-29",
   "ressort": "Wissenschaft",
@@ -880,7 +890,7 @@
   "section": "Kommentare der anderen"
  },
  "3000000351091": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "path": "lifestyle/modebeauty",
   "section": "Mode & Kosmetik"
  },
@@ -1339,6 +1349,11 @@
   "path": "diskurs/kommentare/hoang",
   "section": "Kim Son Hoang"
  },
+ "3000000351727": {
+  "last_seen": "2026-12-06",
+  "path": "immobilien/architekturundstadt",
+  "section": "Architektur & Stadt"
+ },
  "3000000351728": {
   "last_seen": "2026-12-06",
   "path": "lifestyle/reisen/leserreise",
@@ -1458,6 +1473,11 @@
   "last_seen": "2026-12-03",
   "path": "lifestyle/essentrinken",
   "section": "Essen & Trinken"
+ },
+ "3000000351825": {
+  "last_seen": "2026-12-06",
+  "path": "kultur/musik",
+  "section": "Musik"
  },
  "3000000351826": {
   "last_seen": "2026-12-03",
@@ -1804,6 +1824,11 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000351986": {
+  "last_seen": "2026-12-06",
+  "path": "kultur/literatur",
+  "section": "Literatur"
+ },
  "3000000351988": {
   "last_seen": "2026-12-03",
   "path": "kultur/kunst",
@@ -1893,6 +1918,11 @@
   "last_seen": "2026-12-05",
   "path": "wissenschaft",
   "section": "Wissenschaft"
+ },
+ "3000000352024": {
+  "last_seen": "2026-12-06",
+  "path": "sport",
+  "section": "Sport"
  },
  "3000000352026": {
   "last_seen": "2026-12-04",
@@ -2574,6 +2604,11 @@
   "path": "inland",
   "section": "Inland"
  },
+ "3000000352235": {
+  "last_seen": "2026-12-06",
+  "path": "wissenschaft/mensch",
+  "section": "Mensch"
+ },
  "3000000352236": {
   "last_seen": "2026-12-03",
   "path": "panorama",
@@ -2605,7 +2640,7 @@
   "section": "Zeit"
  },
  "3000000352252": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "path": "lifestyle/familie/erziehungsforum",
   "section": "Mein Leben mit Kind"
  },
@@ -2649,6 +2684,11 @@
   "path": "etat/medien",
   "section": "Medien"
  },
+ "3000000352269": {
+  "last_seen": "2026-12-06",
+  "path": "kultur/film",
+  "section": "Film"
+ },
  "3000000352271": {
   "last_seen": "2026-12-05",
   "path": "kultur/film",
@@ -2678,6 +2718,11 @@
   "last_seen": "2026-12-06",
   "path": "wissenschaft/klima",
   "section": "Klima"
+ },
+ "3000000352281": {
+  "last_seen": "2026-12-06",
+  "path": "web",
+  "section": "Web"
  },
  "3000000352282": {
   "last_seen": "2026-12-05",
@@ -3119,6 +3164,11 @@
   "path": "lifestyle/mobilitaet/autos",
   "section": "Auto"
  },
+ "3000000352415": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle/raetsel-sudoku/kreuzwortraetsel",
+  "section": "Kreuzworträtsel"
+ },
  "3000000352422": {
   "last_seen": "2026-12-04",
   "path": "kultur/musik",
@@ -3150,7 +3200,7 @@
   "section": "Panorama"
  },
  "3000000352434": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "path": "diskurs/kolumnen/rauscher",
   "section": "Hans Rauscher"
  },
@@ -3225,7 +3275,7 @@
   "section": "meinForum"
  },
  "3000000352453": {
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "path": "inland",
   "section": "Inland"
  },
@@ -3303,6 +3353,11 @@
   "last_seen": "2026-12-05",
   "path": "kultur/musik",
   "section": "Musik"
+ },
+ "3000000352477": {
+  "last_seen": "2026-12-06",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000352482": {
   "last_seen": "2026-12-04",
@@ -3824,6 +3879,11 @@
   "path": "wissenschaft/kuenstlicheintelligenz",
   "section": "Künstliche Intelligenz"
  },
+ "3000000352650": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle/reisen/reiseaktuell",
+  "section": "Reisen aktuell"
+ },
  "3000000352651": {
   "last_seen": "2026-12-06",
   "path": "panorama",
@@ -3838,6 +3898,11 @@
   "last_seen": "2026-12-06",
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
+ },
+ "3000000352656": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle/essentrinken/grussausderkueche",
+  "section": "Gruß aus der Küche"
  },
  "3000000352657": {
   "last_seen": "2026-12-06",
@@ -3908,6 +3973,11 @@
   "last_seen": "2026-12-06",
   "path": "diskurs/kolumnen/rauscher",
   "section": "Hans Rauscher"
+ },
+ "3000000352680": {
+  "last_seen": "2026-12-06",
+  "path": "diskurs/kommentare/schubert",
+  "section": "Gerald Schubert"
  },
  "3000000352682": {
   "last_seen": "2026-12-06",
@@ -4534,6 +4604,11 @@
   "path": "international/nahost/iran",
   "section": "Iran"
  },
+ "3000000352845": {
+  "last_seen": "2026-12-06",
+  "path": "web",
+  "section": "Web"
+ },
  "3000000352846": {
   "last_seen": "2026-12-06",
   "path": "international/amerika/usa",
@@ -4559,6 +4634,11 @@
   "path": "sport/fussball",
   "section": "Fußball"
  },
+ "3000000352853": {
+  "last_seen": "2026-12-06",
+  "path": "diskurs/kommentare/bruckner",
+  "section": "Regina Bruckner"
+ },
  "3000000352854": {
   "last_seen": "2026-12-06",
   "path": "sport/wintersport",
@@ -4568,5 +4648,175 @@
   "last_seen": "2026-12-06",
   "path": "international/europa/deutschland",
   "section": "Deutschland"
+ },
+ "3000000352858": {
+  "last_seen": "2026-12-06",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000352859": {
+  "last_seen": "2026-12-06",
+  "path": "international/nahost",
+  "section": "Nahost"
+ },
+ "3000000352860": {
+  "last_seen": "2026-12-06",
+  "path": "sport/motorsport/formel1",
+  "section": "Formel 1"
+ },
+ "3000000352864": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/bundesliga",
+  "section": "Bundesliga"
+ },
+ "3000000352865": {
+  "last_seen": "2026-12-06",
+  "path": "web/itbusiness/bitcoin",
+  "section": "Bitcoin"
+ },
+ "3000000352866": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/bundesliga",
+  "section": "Bundesliga"
+ },
+ "3000000352867": {
+  "last_seen": "2026-12-06",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000352869": {
+  "last_seen": "2026-12-06",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000352870": {
+  "last_seen": "2026-12-06",
+  "path": "international/europa/spanien",
+  "section": "Spanien"
+ },
+ "3000000352874": {
+  "last_seen": "2026-12-06",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000352875": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/deutscheliga",
+  "section": "Deutsche Bundesliga"
+ },
+ "3000000352877": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/nationalteam",
+  "section": "Nationalteam"
+ },
+ "3000000352879": {
+  "last_seen": "2026-12-06",
+  "path": "international/europa/italien",
+  "section": "Italien"
+ },
+ "3000000352881": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/bundesliga",
+  "section": "Bundesliga"
+ },
+ "3000000352882": {
+  "last_seen": "2026-12-06",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000352884": {
+  "last_seen": "2026-12-06",
+  "path": "international/europa/frankreich",
+  "section": "Frankreich"
+ },
+ "3000000352886": {
+  "last_seen": "2026-12-06",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000352887": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000352888": {
+  "last_seen": "2026-12-06",
+  "path": "lifestyle",
+  "section": "Lifestyle"
+ },
+ "3000000352889": {
+  "last_seen": "2026-12-06",
+  "path": "international/amerika/mexiko",
+  "section": "Mexiko"
+ },
+ "3000000352890": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/seriea",
+  "section": "Serie A"
+ },
+ "3000000352891": {
+  "last_seen": "2026-12-06",
+  "path": "international/afrika",
+  "section": "Afrika"
+ },
+ "3000000352892": {
+  "last_seen": "2026-12-06",
+  "path": "sport/schach",
+  "section": "Schach"
+ },
+ "3000000352894": {
+  "last_seen": "2026-12-06",
+  "path": "web",
+  "section": "Web"
+ },
+ "3000000352895": {
+  "last_seen": "2026-12-06",
+  "path": "international/amerika/ecuador",
+  "section": "Ecuador"
+ },
+ "3000000352896": {
+  "last_seen": "2026-12-06",
+  "path": "international/europa/slowenien",
+  "section": "Slowenien"
+ },
+ "3000000352897": {
+  "last_seen": "2026-12-06",
+  "path": "sport",
+  "section": "Sport"
+ },
+ "3000000352898": {
+  "last_seen": "2026-12-06",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000352899": {
+  "last_seen": "2026-12-06",
+  "path": "web",
+  "section": "Web"
+ },
+ "3000000352900": {
+  "last_seen": "2026-12-06",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000352901": {
+  "last_seen": "2026-12-06",
+  "path": "international/europa/deutschland",
+  "section": "Deutschland"
+ },
+ "3000000352902": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball",
+  "section": "Fußball"
+ },
+ "3000000352903": {
+  "last_seen": "2026-12-06",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000352904": {
+  "last_seen": "2026-12-06",
+  "path": "sport/fussball/primeradivision",
+  "section": "Primera Division"
  }
 }

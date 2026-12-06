@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352869/tausende-gedenken-in-sydney-der-opfer-des-anschlags-von-bondi-beach?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352869/tausende-gedenken-in-sydney-der-opfer-des-anschlags-von-bondi-beach?ref=rss</link>
+      <title>Tausende gedenken in Sydney der Opfer des Anschlags von Bondi Beach</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/b5xpKg/rs:fill:150:0/plain/lido-images/2026/12/06/2ae41097-883d-4af9-84aa-ecbf017ba964.jpg"&gt;Beim Chanukka-Fest am 14. Dezember 2025 hatten zwei Angreifer 15 Menschen getötet und Dutzende verletzt. Beim Gedenkkonzert sprach auch Premier Albanese</description>
+      <pubDate>Sun, 06 Dec 2026 15:50:40 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/b5xpKg/rs:fill:150:0/plain/lido-images/2026/12/06/2ae41097-883d-4af9-84aa-ecbf017ba964.jpg" />
+        <media:content width="800" url="https://i.ds.at/lRuZZA/rs:fill:800:0/plain/lido-images/2026/12/06/2ae41097-883d-4af9-84aa-ecbf017ba964.jpg" />
+        <media:credit>IMAGO/Sarah Wilson</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/b5xpKg/rs:fill:150:0/plain/lido-images/2026/12/06/2ae41097-883d-4af9-84aa-ecbf017ba964.jpg" />
+      <media:credit>IMAGO/Sarah Wilson</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352833/suche-nach-seit-2014-verschwundenem-flug-mh370-fortgesetzt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352833/suche-nach-seit-2014-verschwundenem-flug-mh370-fortgesetzt?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352656/wie-man-in-oesterreich-enten-haelt-und-wie-das-den-geschmack-beeinflusst?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352656/wie-man-in-oesterreich-enten-haelt-und-wie-das-den-geschmack-beeinflusst?ref=rss</link>
+      <title>Wie man in Österreich Enten hält – und wie das den Geschmack beeinflusst</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3vVO-w/rs:fill:150:0/plain/lido-images/2026/12/04/4d18350c-5c6a-4901-b2e7-f3b44e110ed9.jpg"&gt;Welche Ente schmeckt besser: Peking- oder Barbarie-Ente? Plus ein Rezept für Risotto all'anatra</description>
+      <pubDate>Sun, 06 Dec 2026 19:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3vVO-w/rs:fill:150:0/plain/lido-images/2026/12/04/4d18350c-5c6a-4901-b2e7-f3b44e110ed9.jpg" />
+        <media:content width="800" url="https://i.ds.at/eJci_A/rs:fill:800:0/plain/lido-images/2026/12/04/4d18350c-5c6a-4901-b2e7-f3b44e110ed9.jpg" />
+        <media:credit>Tobias Müller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3vVO-w/rs:fill:150:0/plain/lido-images/2026/12/04/4d18350c-5c6a-4901-b2e7-f3b44e110ed9.jpg" />
+      <media:credit>Tobias Müller</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350252/steinpilzoel?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350252/steinpilzoel?ref=rss</link>
