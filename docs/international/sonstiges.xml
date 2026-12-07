@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss</link>
+      <title>EU-Kommission will größere Unternehmensfusionen erleichtern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hsRjBg/rs:fill:150:0/plain/lido-images/2026/12/07/5c744b11-8b9c-4fb7-a195-185309becf5b.jpg"&gt;Brüssel erleichtert Fusionen für europäische Konzerne – und will dabei auch Nachhaltigkeit prüfen</description>
+      <pubDate>Mon, 07 Dec 2026 15:45:33 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hsRjBg/rs:fill:150:0/plain/lido-images/2026/12/07/5c744b11-8b9c-4fb7-a195-185309becf5b.jpg" />
+        <media:content width="800" url="https://i.ds.at/gpZ5SQ/rs:fill:800:0/plain/lido-images/2026/12/07/5c744b11-8b9c-4fb7-a195-185309becf5b.jpg" />
+        <media:credit>EPA/ANNA SZILAGYI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hsRjBg/rs:fill:150:0/plain/lido-images/2026/12/07/5c744b11-8b9c-4fb7-a195-185309becf5b.jpg" />
+      <media:credit>EPA/ANNA SZILAGYI</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352910/wiedervereinigung-vertretende-opposition-gewann-wahl-in-nordzypern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352910/wiedervereinigung-vertretende-opposition-gewann-wahl-in-nordzypern?ref=rss</link>
+      <title>Wiedervereinigung vertretende Opposition gewinnt Wahl in Nordzypern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3d7yaw/rs:fill:150:0/plain/lido-images/2026/12/07/296bb4ce-1bab-4a52-aa64-cf4e98496a27.jpg"&gt;Die Insel ist seit Jahrzehnten geteilt, die Türkische Republik Nordzypern wird ausschließlich von der Türkei anerkannt</description>
+      <pubDate>Mon, 07 Dec 2026 05:47:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3d7yaw/rs:fill:150:0/plain/lido-images/2026/12/07/296bb4ce-1bab-4a52-aa64-cf4e98496a27.jpg" />
+        <media:content width="800" url="https://i.ds.at/bFJkzA/rs:fill:800:0/plain/lido-images/2026/12/07/296bb4ce-1bab-4a52-aa64-cf4e98496a27.jpg" />
+        <media:credit>AFP/BIROL BEBEK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3d7yaw/rs:fill:150:0/plain/lido-images/2026/12/07/296bb4ce-1bab-4a52-aa64-cf4e98496a27.jpg" />
+      <media:credit>AFP/BIROL BEBEK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352891/wahlkommission-gambias-pr228sident-barrow-im-amt-best228tigt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352891/wahlkommission-gambias-pr228sident-barrow-im-amt-best228tigt?ref=rss</link>

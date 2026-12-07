@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352604/nur-der-asteroid-der-die-dinosaurier-ausloeschte-zerstoerte-das-leben-auf-der-erde-schneller-als-der-mensch?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352604/nur-der-asteroid-der-die-dinosaurier-ausloeschte-zerstoerte-das-leben-auf-der-erde-schneller-als-der-mensch?ref=rss</link>
+      <title>Nur der Asteroid, der die Dinosaurier auslöschte, zerstörte das Leben auf der Erde schneller als der Mensch</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ncNBJA/rs:fill:150:0/plain/lido-images/2026/07/28/0fd01487-67eb-493d-8e6e-75b7e5a5e396.jpg"&gt;Anders als frühere Massensterben geht das aktuelle von einer Spezies aus. Nur der Mensch könnte die Zerstörung der Biosphäre noch umkehren</description>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ncNBJA/rs:fill:150:0/plain/lido-images/2026/07/28/0fd01487-67eb-493d-8e6e-75b7e5a5e396.jpg" />
+        <media:content width="800" url="https://i.ds.at/sXmBKw/rs:fill:800:0/plain/lido-images/2026/07/28/0fd01487-67eb-493d-8e6e-75b7e5a5e396.jpg" />
+        <media:credit>lassedesignen - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ncNBJA/rs:fill:150:0/plain/lido-images/2026/07/28/0fd01487-67eb-493d-8e6e-75b7e5a5e396.jpg" />
+      <media:credit>lassedesignen - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352473/duerrejahr-2026-gab-oesterreichs-boeden-einen-vorgeschmack-auf-2050?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352473/duerrejahr-2026-gab-oesterreichs-boeden-einen-vorgeschmack-auf-2050?ref=rss</link>

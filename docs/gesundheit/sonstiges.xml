@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353016/grippewelle-in-oesterreich-hat-begonnen-auch-viele-infektionen-mit-coronavirus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353016/grippewelle-in-oesterreich-hat-begonnen-auch-viele-infektionen-mit-coronavirus?ref=rss</link>
+      <title>Grippewelle in Österreich hat begonnen, auch viele Infektionen mit Coronavirus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7TnLIQ/rs:fill:150:0/plain/lido-images/2026/10/29/1a2cd334-ff9c-4725-ae62-44c9b81f9abc.jpg"&gt;In der vergangenen Woche wurde ein weiterer Anstieg der Influenzafälle verzeichnet und damit das epidemische Niveau erreicht</description>
+      <pubDate>Mon, 07 Dec 2026 12:40:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7TnLIQ/rs:fill:150:0/plain/lido-images/2026/10/29/1a2cd334-ff9c-4725-ae62-44c9b81f9abc.jpg" />
+        <media:content width="800" url="https://i.ds.at/1IaiQA/rs:fill:800:0/plain/lido-images/2026/10/29/1a2cd334-ff9c-4725-ae62-44c9b81f9abc.jpg" />
+        <media:credit>Jelena - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7TnLIQ/rs:fill:150:0/plain/lido-images/2026/10/29/1a2cd334-ff9c-4725-ae62-44c9b81f9abc.jpg" />
+      <media:credit>Jelena - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352466/besserer-sex-diese-drei-dinge-bringen-mehr-lust-und-erfuellung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352466/besserer-sex-diese-drei-dinge-bringen-mehr-lust-und-erfuellung?ref=rss</link>

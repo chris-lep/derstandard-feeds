@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352359/gesundheitspolitisches-monopoly?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352359/gesundheitspolitisches-monopoly?ref=rss</link>
+      <title>Gesundheitspolitisches Monopoly</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/UnHVyA/rs:fill:150:0/plain/lido-images/2026/11/12/36cbc441-8eac-4d89-a230-19e2d23755a0.jpg"&gt;Ein gerechtes Gesundheitssystem sollte nach transparenten Regeln funktionieren</description>
+      <pubDate>Mon, 07 Dec 2026 10:38:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/UnHVyA/rs:fill:150:0/plain/lido-images/2026/11/12/36cbc441-8eac-4d89-a230-19e2d23755a0.jpg" />
+        <media:content width="800" url="https://i.ds.at/Mzclsg/rs:fill:800:0/plain/lido-images/2026/11/12/36cbc441-8eac-4d89-a230-19e2d23755a0.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/UnHVyA/rs:fill:150:0/plain/lido-images/2026/11/12/36cbc441-8eac-4d89-a230-19e2d23755a0.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352707/dicks-picks?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352707/dicks-picks?ref=rss</link>
+      <title>Dicks &amp; Picks</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eDOoew/rs:fill:150:0/plain/lido-images/2026/12/06/17c9f2a7-3125-49dd-8b94-aecb061b5323.jpg"&gt;Es geht voran! Sehr langsam. Sieht man globale Nachrichten, wundert man sich trotzdem, warum die große Frauenrevolution noch nicht stattgefunden hat</description>
+      <pubDate>Mon, 07 Dec 2026 06:25:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eDOoew/rs:fill:150:0/plain/lido-images/2026/12/06/17c9f2a7-3125-49dd-8b94-aecb061b5323.jpg" />
+        <media:content width="800" url="https://i.ds.at/gizjVw/rs:fill:800:0/plain/lido-images/2026/12/06/17c9f2a7-3125-49dd-8b94-aecb061b5323.jpg" />
+        <media:credit>APA/FLORIAN WIESER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eDOoew/rs:fill:150:0/plain/lido-images/2026/12/06/17c9f2a7-3125-49dd-8b94-aecb061b5323.jpg" />
+      <media:credit>APA/FLORIAN WIESER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352545/zwei-opfer-ukraine-und-gaza?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352545/zwei-opfer-ukraine-und-gaza?ref=rss</link>

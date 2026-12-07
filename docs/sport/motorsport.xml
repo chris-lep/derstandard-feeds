@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Motorsport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/motorsport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352981/emotionale-hochschaubahn-verstappen-loeste-beim-dramatischen-finale-in-abu-dhabi-versprechen-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352981/emotionale-hochschaubahn-verstappen-loeste-beim-dramatischen-finale-in-abu-dhabi-versprechen-ein?ref=rss</link>
+      <title>Emotionale Hochschaubahn: Verstappen löste beim dramatischen Finale in Abu Dhabi Versprechen ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PKerxQ/rs:fill:150:0/plain/lido-images/2026/12/07/42985091-5e16-4895-8895-bdf02dd7ad67.jpg"&gt;Der Niederländer krönte sein starkes Saisonfinish mit dem fünften Erfolg in den letzten acht Grands Prix: "Es war ein verrücktes Rennen"</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PKerxQ/rs:fill:150:0/plain/lido-images/2026/12/07/42985091-5e16-4895-8895-bdf02dd7ad67.jpg" />
+        <media:content width="800" url="https://i.ds.at/IqWeRQ/rs:fill:800:0/plain/lido-images/2026/12/07/42985091-5e16-4895-8895-bdf02dd7ad67.jpg" />
+        <media:credit>IMAGO/Jun Da Tan/ABACA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PKerxQ/rs:fill:150:0/plain/lido-images/2026/12/07/42985091-5e16-4895-8895-bdf02dd7ad67.jpg" />
+      <media:credit>IMAGO/Jun Da Tan/ABACA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352860/ueberholmanoever-kurz-vor-schluss-verstappen-siegt-in-abu-dhabi?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352860/ueberholmanoever-kurz-vor-schluss-verstappen-siegt-in-abu-dhabi?ref=rss</link>

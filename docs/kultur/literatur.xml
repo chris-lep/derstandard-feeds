@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352611/hoerbuch-mit-plastikmuell-shelfie-die-nutzloseste-erfindung-seit-es-buecher-gibt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352611/hoerbuch-mit-plastikmuell-shelfie-die-nutzloseste-erfindung-seit-es-buecher-gibt?ref=rss</link>
+      <title>Hörbuch mit Plastikmüll: Shelfie – die nutzloseste Erfindung, seit es Bücher gibt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JrYnNw/rs:fill:150:0/plain/lido-images/2026/12/04/7f889d3c-2ac4-4f5e-95e3-f4420779a123.jpg"&gt;Diese Innovation des Jahres 2026 ist eine Tonie-Box für Erwachsene. Bücher zu Weihnachten schenken? Ja, aber nicht so</description>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JrYnNw/rs:fill:150:0/plain/lido-images/2026/12/04/7f889d3c-2ac4-4f5e-95e3-f4420779a123.jpg" />
+        <media:content width="800" url="https://i.ds.at/oRV3ew/rs:fill:800:0/plain/lido-images/2026/12/04/7f889d3c-2ac4-4f5e-95e3-f4420779a123.jpg" />
+        <media:credit>DER STANDARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JrYnNw/rs:fill:150:0/plain/lido-images/2026/12/04/7f889d3c-2ac4-4f5e-95e3-f4420779a123.jpg" />
+      <media:credit>DER STANDARD</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351986/ursula-krechel-neues-buch-ueber-aepfel-blueten-traeume-und-das-schreiben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351986/ursula-krechel-neues-buch-ueber-aepfel-blueten-traeume-und-das-schreiben?ref=rss</link>
-      <title>Ursula Krechel neues Buch über Äpfel, Blüten, Träume – und das Schreiben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg"&gt;In ihrem neuen Buch besticht Ursula Krechel in vier Essays mit intensivem Schauen, Lust an Sprache, präziser Wahrnehmung und Reflexionen über den Apfel</description>
+      <title>Ursula Krechels neues Buch über Äpfel, Blüten, Träume – und das Schreiben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg"&gt;In ihrem neuen Buch besticht Krechel in vier Essays mit intensivem Schauen, Lust an Sprache, präziser Wahrnehmung und Reflexionen über den Apfel</description>
       <pubDate>Sun, 06 Dec 2026 17:00:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/VvcvNQ/rs:fill:150:0/plain/lido-images/2026/12/01/bd84968b-e45d-42b6-b72f-d1e67e0a0ffb.jpg" />

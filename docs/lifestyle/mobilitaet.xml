@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352925/skoda-octavia-jetzt-auch-mit-vollhybrid?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352925/skoda-octavia-jetzt-auch-mit-vollhybrid?ref=rss</link>
+      <title>Škoda Octavia jetzt auch mit Vollhybrid</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fOtYLA/rs:fill:150:0/plain/lido-images/2026/12/07/d5bd9f07-4455-4c8b-bcaa-36b730dde7db.jpg"&gt;Beim Erfolgsmodell entfällt 2027 der Diesel, dafür werden die Hybridvarianten ausgebaut: Zu Mild- gesellt sich jetzt Vollhybrid, Plug-in folgt nächstes Jahr</description>
+      <pubDate>Mon, 07 Dec 2026 10:02:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fOtYLA/rs:fill:150:0/plain/lido-images/2026/12/07/d5bd9f07-4455-4c8b-bcaa-36b730dde7db.jpg" />
+        <media:content width="800" url="https://i.ds.at/6M2dOg/rs:fill:800:0/plain/lido-images/2026/12/07/d5bd9f07-4455-4c8b-bcaa-36b730dde7db.jpg" />
+        <media:credit>Škoda</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fOtYLA/rs:fill:150:0/plain/lido-images/2026/12/07/d5bd9f07-4455-4c8b-bcaa-36b730dde7db.jpg" />
+      <media:credit>Škoda</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352245/power-to-grid-das-auto-als-umweltfreund?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352245/power-to-grid-das-auto-als-umweltfreund?ref=rss</link>

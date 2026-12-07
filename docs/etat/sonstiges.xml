@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351821/wahl-der-waffen-alice-kulturmontag-tv-tipps-fuer-montag?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351821/wahl-der-waffen-alice-kulturmontag-tv-tipps-fuer-montag?ref=rss</link>
+      <title>"Wahl der Waffen", "Alice", "Kulturmontag": TV-Tipps für Montag</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NO69YQ/rs:fill:150:0/plain/lido-images/2026/11/30/bd72f79b-2064-49c5-afe4-dfa32f85c4ee.jpg"&gt;Außerdem eine Reportage über die Pommes-WM in Frankreich und eine Dokumentation über den Umgang mit dem nahen Tod</description>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NO69YQ/rs:fill:150:0/plain/lido-images/2026/11/30/bd72f79b-2064-49c5-afe4-dfa32f85c4ee.jpg" />
+        <media:content width="800" url="https://i.ds.at/58OimA/rs:fill:800:0/plain/lido-images/2026/11/30/bd72f79b-2064-49c5-afe4-dfa32f85c4ee.jpg" />
+        <media:credit>© Jean-Pierre Fizet</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NO69YQ/rs:fill:150:0/plain/lido-images/2026/11/30/bd72f79b-2064-49c5-afe4-dfa32f85c4ee.jpg" />
+      <media:credit>© Jean-Pierre Fizet</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351278/wetten-dass-ist-zurueck-aber-wollen-wir-das-ueberhaupt-noch-sehen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351278/wetten-dass-ist-zurueck-aber-wollen-wir-das-ueberhaupt-noch-sehen?ref=rss</link>

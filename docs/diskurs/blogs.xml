@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352156/die-autogerechte-stadt-ist-kein-naturgesetz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352156/die-autogerechte-stadt-ist-kein-naturgesetz?ref=rss</link>
+      <title>Die autogerechte Stadt ist kein Naturgesetz</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/T-Kdow/rs:fill:150:0/plain/lido-images/2026/12/02/0dbbd11c-39bc-42f3-b271-806bac139875.jpg"&gt;Sie ist politisch gewollt – und nicht gottgegeben!</description>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/T-Kdow/rs:fill:150:0/plain/lido-images/2026/12/02/0dbbd11c-39bc-42f3-b271-806bac139875.jpg" />
+        <media:content width="800" url="https://i.ds.at/xnzhlA/rs:fill:800:0/plain/lido-images/2026/12/02/0dbbd11c-39bc-42f3-b271-806bac139875.jpg" />
+        <media:credit>Elisabeth Sturm</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/T-Kdow/rs:fill:150:0/plain/lido-images/2026/12/02/0dbbd11c-39bc-42f3-b271-806bac139875.jpg" />
+      <media:credit>Elisabeth Sturm</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351542/wie-teuer-ist-die-angst-vor-dem-risiko?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351542/wie-teuer-ist-die-angst-vor-dem-risiko?ref=rss</link>
+      <title>Wie teuer ist die Angst vor dem Risiko?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/oPApxQ/rs:fill:150:0/plain/lido-images/2025/03/31/1a266efd-9cfa-4122-a304-72175d4344b2.jpeg"&gt;Wer sein Geld aus Angst vor Kursschwankungen auf dem Sparbuch lässt, riskiert, dass die Inflation seine Kaufkraft auffrisst</description>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/oPApxQ/rs:fill:150:0/plain/lido-images/2025/03/31/1a266efd-9cfa-4122-a304-72175d4344b2.jpeg" />
+        <media:content width="800" url="https://i.ds.at/0Y6WFw/rs:fill:800:0/plain/lido-images/2025/03/31/1a266efd-9cfa-4122-a304-72175d4344b2.jpeg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/oPApxQ/rs:fill:150:0/plain/lido-images/2025/03/31/1a266efd-9cfa-4122-a304-72175d4344b2.jpeg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352177/quiz-von-herrschern-und-fliesen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352177/quiz-von-herrschern-und-fliesen?ref=rss</link>

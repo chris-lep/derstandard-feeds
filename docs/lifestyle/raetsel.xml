@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Rätsel.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/raetsel.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352496/das-standard-schieberaetsel-vom-7-dezember?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352496/das-standard-schieberaetsel-vom-7-dezember?ref=rss</link>
+      <title>Das STANDARD Schieberätsel vom 7. Dezember</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg"&gt;Montag bis Freitag: Bringen Sie die Zahlen mit möglichst wenigen Zügen in die richtige Reihenfolge.</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
+        <media:content width="800" url="https://i.ds.at/HLRYSw/rs:fill:800:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
+        <media:credit>DER STANDARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
+      <media:credit>DER STANDARD</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352526/die-standard-wortsuche-vom-7-dezember?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352526/die-standard-wortsuche-vom-7-dezember?ref=rss</link>
+      <title>Die STANDARD Wortsuche vom 7. Dezember</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg"&gt;Montag bis Freitag: Begriffe aus einem aktuellen STANDARD Artikel verbergen sich horizontal, vertikal oder diagonal im Buchstabengitter</description>
+      <pubDate>Mon, 07 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
+        <media:content width="800" url="https://i.ds.at/evrUVw/rs:fill:800:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
+        <media:credit>DER STANDARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
+      <media:credit>DER STANDARD</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352415/standardraetsel-k-11462?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352415/standardraetsel-k-11462?ref=rss</link>

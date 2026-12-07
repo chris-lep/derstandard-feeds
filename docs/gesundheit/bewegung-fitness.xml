@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Bewegung &amp; Fitness.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/bewegung-fitness.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352006/ankommen-atmen-bewegen-auch-mit-60-plus-ist-yoga-eine-gute-idee?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352006/ankommen-atmen-bewegen-auch-mit-60-plus-ist-yoga-eine-gute-idee?ref=rss</link>
+      <title>Ankommen, atmen, bewegen: Auch mit 60 plus ist Yoga eine gute Idee</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1ri4wg/rs:fill:150:0/plain/lido-images/2026/12/01/3393bd5f-1f4f-4f71-9267-0c70126ccb29.jpg"&gt;Viele denken, sie seien zu unbeweglich für Yoga. Dabei kann man die Übungen für jede Altersgruppe anpassen – und so auch die Beweglichkeit verbessern, betont die Wiener Yogalehrerin Tanja Feldbacher</description>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1ri4wg/rs:fill:150:0/plain/lido-images/2026/12/01/3393bd5f-1f4f-4f71-9267-0c70126ccb29.jpg" />
+        <media:content width="800" url="https://i.ds.at/5SEycg/rs:fill:800:0/plain/lido-images/2026/12/01/3393bd5f-1f4f-4f71-9267-0c70126ccb29.jpg" />
+        <media:credit>Regine Hendrich</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1ri4wg/rs:fill:150:0/plain/lido-images/2026/12/01/3393bd5f-1f4f-4f71-9267-0c70126ccb29.jpg" />
+      <media:credit>Regine Hendrich</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351346/physiotherapeut-bewegungsarmut-ist-die-pandemie-der-gegenwart?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351346/physiotherapeut-bewegungsarmut-ist-die-pandemie-der-gegenwart?ref=rss</link>

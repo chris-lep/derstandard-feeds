@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Reisen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/reisen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352358/das-sind-europas-beliebteste-markthallen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352358/das-sind-europas-beliebteste-markthallen?ref=rss</link>
+      <title>Das sind Europas beliebteste Markthallen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8HDJlA/rs:fill:150:0/plain/lido-images/2026/12/03/69dd26c7-d945-4d93-939b-d1f985c7ba39.jpg"&gt;Von Barcelonas Boqueria bis zur futuristischen Markthal in Rotterdam: Diese Markthallen und Food-Märkte kommen bei Besuchern besonders gut an</description>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8HDJlA/rs:fill:150:0/plain/lido-images/2026/12/03/69dd26c7-d945-4d93-939b-d1f985c7ba39.jpg" />
+        <media:content width="800" url="https://i.ds.at/qojZ2A/rs:fill:800:0/plain/lido-images/2026/12/03/69dd26c7-d945-4d93-939b-d1f985c7ba39.jpg" />
+        <media:credit>AFP/HENRY NICHOLLS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8HDJlA/rs:fill:150:0/plain/lido-images/2026/12/03/69dd26c7-d945-4d93-939b-d1f985c7ba39.jpg" />
+      <media:credit>AFP/HENRY NICHOLLS</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352650/time-out-wien-ist-unter-europas-besten-shoppingstaedten-2026?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352650/time-out-wien-ist-unter-europas-besten-shoppingstaedten-2026?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353014/nach-rettungseinsatz-am-hochkoenig-strafverfahren-eingestellt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353014/nach-rettungseinsatz-am-hochkoenig-strafverfahren-eingestellt?ref=rss</link>
+      <title>Nach Rettungseinsatz am Hochkönig: Strafverfahren eingestellt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XKgMBg/rs:fill:150:0/plain/lido-images/2026/11/04/261e0edf-2e5b-42d6-9ce5-da79713d7b86.jpg"&gt;Das Zurücklassen eines 20-jährigen Deutschen auf dem Hochkönig bleibt für dessen zwei Berggefährten ohne strafrechtliche Konsequenzen. Laut Staatsanwaltschaft liegt kein strafrechtlicher Anfangsverdacht vor</description>
+      <pubDate>Mon, 07 Dec 2026 12:28:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XKgMBg/rs:fill:150:0/plain/lido-images/2026/11/04/261e0edf-2e5b-42d6-9ce5-da79713d7b86.jpg" />
+        <media:content width="800" url="https://i.ds.at/ujPXKg/rs:fill:800:0/plain/lido-images/2026/11/04/261e0edf-2e5b-42d6-9ce5-da79713d7b86.jpg" />
+        <media:credit>BERGRETTUNG MÜHLBACH UND DIENTEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XKgMBg/rs:fill:150:0/plain/lido-images/2026/11/04/261e0edf-2e5b-42d6-9ce5-da79713d7b86.jpg" />
+      <media:credit>BERGRETTUNG MÜHLBACH UND DIENTEN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351311/werdenigg-es-ging-nie-darum-den-skiverband-in-ein-schlechtes-licht-zu-ruecken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351311/werdenigg-es-ging-nie-darum-den-skiverband-in-ein-schlechtes-licht-zu-ruecken?ref=rss</link>
+      <title>Werdenigg: "Es ging nie darum, den Skiverband in ein schlechtes Licht zu rücken"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/WaDi-Q/rs:fill:150:0/plain/lido-images/2026/11/26/9bf67f2d-f68b-41ff-9b32-f760d77c7560.jpg"&gt;Neun Jahre nach ihren Enthüllungen im STANDARD über sexualisierte Gewalt im Skisport zieht Nicola Werdenigg Bilanz. Der Film "Persona non grata" feiert am 8. Dezember auf ORF 2 seine TV-Premiere</description>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/WaDi-Q/rs:fill:150:0/plain/lido-images/2026/11/26/9bf67f2d-f68b-41ff-9b32-f760d77c7560.jpg" />
+        <media:content width="800" url="https://i.ds.at/rWvtHw/rs:fill:800:0/plain/lido-images/2026/11/26/9bf67f2d-f68b-41ff-9b32-f760d77c7560.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/WaDi-Q/rs:fill:150:0/plain/lido-images/2026/11/26/9bf67f2d-f68b-41ff-9b32-f760d77c7560.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352897/oesterreichs-handballerinnen-feiern-bei-em-sensationellen-sieg-gegen-niederlande?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352897/oesterreichs-handballerinnen-feiern-bei-em-sensationellen-sieg-gegen-niederlande?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351194/die-verborgene-schoenheit-des-pollens?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351194/die-verborgene-schoenheit-des-pollens?ref=rss</link>
+      <title>Die verborgene Schönheit des Pollens</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9iNDGQ/rs:fill:150:0/plain/lido-images/2026/11/27/a38d277c-3b79-4705-a0b5-83f56f41e63f.png"&gt;Wenn Wissenschaft auf Kunst trifft</description>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9iNDGQ/rs:fill:150:0/plain/lido-images/2026/11/27/a38d277c-3b79-4705-a0b5-83f56f41e63f.png" />
+        <media:content width="800" url="https://i.ds.at/kLSGaA/rs:fill:800:0/plain/lido-images/2026/11/27/a38d277c-3b79-4705-a0b5-83f56f41e63f.png" />
+        <media:credit>@ H. Halbritter, KI-Bildbearbeitung: S. Ulrich / ChatGPT (OpenAI)</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9iNDGQ/rs:fill:150:0/plain/lido-images/2026/11/27/a38d277c-3b79-4705-a0b5-83f56f41e63f.png" />
+      <media:credit>@ H. Halbritter, KI-Bildbearbeitung: S. Ulrich / ChatGPT (OpenAI)</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000347945/drogen-trip-und-hirnschmalz-fuenf-comics-als-lichtblick-in-der-grauen-jahreszeit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000347945/drogen-trip-und-hirnschmalz-fuenf-comics-als-lichtblick-in-der-grauen-jahreszeit?ref=rss</link>

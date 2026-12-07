@@ -6,12 +6,82 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss</link>
+      <title>Mega-Deal scheitert: Tesla und SpaceX beenden Fusionsgespräche</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wRpe4w/rs:fill:150:0/plain/lido-images/2026/12/07/281f5683-3934-4461-873f-681a7d024472.jpg"&gt;Die Sonderausschüsse beider Unternehmen konnten sich nicht auf die Bedingungen einigen</description>
+      <pubDate>Mon, 07 Dec 2026 12:11:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wRpe4w/rs:fill:150:0/plain/lido-images/2026/12/07/281f5683-3934-4461-873f-681a7d024472.jpg" />
+        <media:content width="800" url="https://i.ds.at/6f2_zQ/rs:fill:800:0/plain/lido-images/2026/12/07/281f5683-3934-4461-873f-681a7d024472.jpg" />
+        <media:credit>REUTERS/Steve Nesius</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wRpe4w/rs:fill:150:0/plain/lido-images/2026/12/07/281f5683-3934-4461-873f-681a7d024472.jpg" />
+      <media:credit>REUTERS/Steve Nesius</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352918/bitcoin-erholt-sich-nach?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352918/bitcoin-erholt-sich-nach?ref=rss</link>
+      <title>Bitcoin erholt sich nach Dreijahrestief leicht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FyihoQ/rs:fill:150:0/plain/lido-images/2026/12/07/4e6829d3-8e99-479d-8ce0-3957a3aacd0b.jpg"&gt;Die Fortschritte bei der KI stellt die akute Frage der Verschlüsselungssicherheit. Seit Donnerstag hat die Kryptowährung rund 20 Prozent an Wert verloren</description>
+      <pubDate>Mon, 07 Dec 2026 07:31:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FyihoQ/rs:fill:150:0/plain/lido-images/2026/12/07/4e6829d3-8e99-479d-8ce0-3957a3aacd0b.jpg" />
+        <media:content width="800" url="https://i.ds.at/f4Sraw/rs:fill:800:0/plain/lido-images/2026/12/07/4e6829d3-8e99-479d-8ce0-3957a3aacd0b.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FyihoQ/rs:fill:150:0/plain/lido-images/2026/12/07/4e6829d3-8e99-479d-8ce0-3957a3aacd0b.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352868/kalifornien-fuehrt-recht-auf-menschlichen-kundenservice-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352868/kalifornien-fuehrt-recht-auf-menschlichen-kundenservice-ein?ref=rss</link>
+      <title>Kalifornien führt Recht auf menschlichen Kundenservice ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fHxCFA/rs:fill:150:0/plain/lido-images/2026/12/06/823d8aff-0773-492b-8fb4-9ceea3628a4b.jpg"&gt;Ab 1. Jänner können Nutzer verlangen, mit einer realen Person zu reden – die Regelung gilt allerdings nur für große Firmen</description>
+      <pubDate>Mon, 07 Dec 2026 07:21:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fHxCFA/rs:fill:150:0/plain/lido-images/2026/12/06/823d8aff-0773-492b-8fb4-9ceea3628a4b.jpg" />
+        <media:content width="800" url="https://i.ds.at/0ySIfA/rs:fill:800:0/plain/lido-images/2026/12/06/823d8aff-0773-492b-8fb4-9ceea3628a4b.jpg" />
+        <media:credit>Pexels/Tima Miroshnichenko</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fHxCFA/rs:fill:150:0/plain/lido-images/2026/12/06/823d8aff-0773-492b-8fb4-9ceea3628a4b.jpg" />
+      <media:credit>Pexels/Tima Miroshnichenko</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss</link>
+      <title>Causa Nvidia: FBI ermittelt wohl gegen mutmaßliche Spionin Alice Huang</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DMaPnA/rs:fill:150:0/plain/lido-images/2026/11/25/887d8b7c-2eca-4f07-8a4b-a502c62945d8.jpg"&gt;Berichten zufolge prüft das FBI, ob Huang es versäumt hat, ihre Tätigkeit für eine ausländische Regierung anzumelden</description>
+      <pubDate>Mon, 07 Dec 2026 05:13:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DMaPnA/rs:fill:150:0/plain/lido-images/2026/11/25/887d8b7c-2eca-4f07-8a4b-a502c62945d8.jpg" />
+        <media:content width="800" url="https://i.ds.at/1yODng/rs:fill:800:0/plain/lido-images/2026/11/25/887d8b7c-2eca-4f07-8a4b-a502c62945d8.jpg" />
+        <media:credit>AFP/CTI/AFPTV/-</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DMaPnA/rs:fill:150:0/plain/lido-images/2026/11/25/887d8b7c-2eca-4f07-8a4b-a502c62945d8.jpg" />
+      <media:credit>AFP/CTI/AFPTV/-</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion?ref=rss</link>
+      <title>Cyberangriff: LG nimmt Batterieproduktion schrittweise wieder auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5in3BA/rs:fill:150:0/plain/lido-images/2026/12/07/5cfaebae-8f99-42d3-93f1-5c8669c335df.jpg"&gt;Die Produktion wurde an sieben Standorten in den USA wieder aufgenommen</description>
+      <pubDate>Mon, 07 Dec 2026 04:53:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5in3BA/rs:fill:150:0/plain/lido-images/2026/12/07/5cfaebae-8f99-42d3-93f1-5c8669c335df.jpg" />
+        <media:content width="800" url="https://i.ds.at/DKGuPA/rs:fill:800:0/plain/lido-images/2026/12/07/5cfaebae-8f99-42d3-93f1-5c8669c335df.jpg" />
+        <media:credit>AFP/JUNG YEON-JE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5in3BA/rs:fill:150:0/plain/lido-images/2026/12/07/5cfaebae-8f99-42d3-93f1-5c8669c335df.jpg" />
+      <media:credit>AFP/JUNG YEON-JE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352899/insider-us-geheimdienst-nsa-erw228gt-strenge-ki-kryptografie-regeln?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352899/insider-us-geheimdienst-nsa-erw228gt-strenge-ki-kryptografie-regeln?ref=rss</link>
-      <title>Laut Berichten erwägt der US-Geheimdienst NSA strenge KI-Kryptografie-Regeln</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg"&gt;Forscher in der KI-Branche sollen für sensible Verschlüsselungsarbeiten künftig eine staatliche Sicherheitsfreigabe benötigen. Firmen kritisieren die Pläne scharf</description>
+      <title>NSA erwägt offenbar strenge KI-Kryptografie-Regeln</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg"&gt;Forscher in der KI-Branche sollen für sensible Verschlüsselungsarbeiten künftig eine staatliche Sicherheitsfreigabe benötigen. Firmen kritisieren die Pläne</description>
       <pubDate>Sun, 06 Dec 2026 21:15:57 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg" />
@@ -53,7 +123,7 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352845/von-martin-shkreli-verbreitetes-quantengeruecht-liess-bitcoin-kurs-crashen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352845/von-martin-shkreli-verbreitetes-quantengeruecht-liess-bitcoin-kurs-crashen?ref=rss</link>
       <title>Von Martin Shkreli verbreitetes Quantengerücht ließ Bitcoin-Kurs crashen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/VZBzgA/rs:fill:150:0/plain/lido-images/2026/12/06/e2d989d4-e0aa-4b67-b6f7-51173cc6c2b4.jpg"&gt;Der verurteilte Betrüger stellte einen bahnbrechenden Beweis in Kryptografie als erbracht dar, nach OpenAI-Dementi sackte die Kryptowährung massiv ab</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/VZBzgA/rs:fill:150:0/plain/lido-images/2026/12/06/e2d989d4-e0aa-4b67-b6f7-51173cc6c2b4.jpg"&gt;Der verurteilte Betrüger stellte einen bahnbrechenden Beweis in Kryptografie als erbracht dar, trotz OpenAI-Dementi sackte die Kryptowährung massiv ab</description>
       <pubDate>Sun, 06 Dec 2026 17:00:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/VZBzgA/rs:fill:150:0/plain/lido-images/2026/12/06/e2d989d4-e0aa-4b67-b6f7-51173cc6c2b4.jpg" />

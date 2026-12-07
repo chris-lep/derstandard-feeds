@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 23:14:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353005/kevin-godley-gewitzter-songschreiber-bei-10cc-mverstorben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353005/kevin-godley-gewitzter-songschreiber-bei-10cc-mverstorben?ref=rss</link>
+      <title>Kevin Godley, gewitzter Songschreiber bei 10cc, mit 81 Jahren verstorben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MLGoEg/rs:fill:150:0/plain/lido-images/2026/12/07/af7f179c-8225-4dad-9677-7a93353321f4.jpg"&gt;Der lockige Brite war später als Videomacher stark gefragt</description>
+      <pubDate>Mon, 07 Dec 2026 14:19:59 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MLGoEg/rs:fill:150:0/plain/lido-images/2026/12/07/af7f179c-8225-4dad-9677-7a93353321f4.jpg" />
+        <media:content width="800" url="https://i.ds.at/7O9JVg/rs:fill:800:0/plain/lido-images/2026/12/07/af7f179c-8225-4dad-9677-7a93353321f4.jpg" />
+        <media:credit>IMAGO/WENN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MLGoEg/rs:fill:150:0/plain/lido-images/2026/12/07/af7f179c-8225-4dad-9677-7a93353321f4.jpg" />
+      <media:credit>IMAGO/WENN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352979/carinthischer-sommer-2027-mit-beethoven-bernstein-und-viel-literatur?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352979/carinthischer-sommer-2027-mit-beethoven-bernstein-und-viel-literatur?ref=rss</link>
+      <title>Carinthischer Sommer 2027 mit Beethoven, Bernstein und viel Literatur</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mNyDtw/rs:fill:150:0/plain/lido-images/2026/12/07/fa702549-24e4-4789-8ddf-b55931585e15.jpg"&gt;Mit 96 Prozent Auslastung heuer geht Nadja Kayali 2027 unter dem Motto "rundherum und weiter" ins vierte Jahr ihrer Intendanz beim Carinthischen Sommer</description>
+      <pubDate>Mon, 07 Dec 2026 10:46:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mNyDtw/rs:fill:150:0/plain/lido-images/2026/12/07/fa702549-24e4-4789-8ddf-b55931585e15.jpg" />
+        <media:content width="800" url="https://i.ds.at/Od4bvw/rs:fill:800:0/plain/lido-images/2026/12/07/fa702549-24e4-4789-8ddf-b55931585e15.jpg" />
+        <media:credit>Wolfgang Wolak</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mNyDtw/rs:fill:150:0/plain/lido-images/2026/12/07/fa702549-24e4-4789-8ddf-b55931585e15.jpg" />
+      <media:credit>Wolfgang Wolak</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352938/kruder-dorfmeister-schicken-single-play-with-me-neuem-album-voraus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352938/kruder-dorfmeister-schicken-single-play-with-me-neuem-album-voraus?ref=rss</link>
+      <title>Kruder &amp; Dorfmeister schicken Single "Play With Me" neuem Album voraus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/q-5Y5Q/rs:fill:150:0/plain/lido-images/2024/10/21/89e717a0-4583-4971-82ea-a738812ccb08.jpeg"&gt;Das Wiener DJ-Duo veröffentlicht kommendes Jahr 14 neue Titel</description>
+      <pubDate>Mon, 07 Dec 2026 10:39:18 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/q-5Y5Q/rs:fill:150:0/plain/lido-images/2024/10/21/89e717a0-4583-4971-82ea-a738812ccb08.jpeg" />
+        <media:content width="800" url="https://i.ds.at/WpLzLw/rs:fill:800:0/plain/lido-images/2024/10/21/89e717a0-4583-4971-82ea-a738812ccb08.jpeg" />
+        <media:credit>Andreas H. Bitesnich</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/q-5Y5Q/rs:fill:150:0/plain/lido-images/2024/10/21/89e717a0-4583-4971-82ea-a738812ccb08.jpeg" />
+      <media:credit>Andreas H. Bitesnich</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351825/neue-alben-von-factory-floor-randie-peat-und-storefront-church?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351825/neue-alben-von-factory-floor-randie-peat-und-storefront-church?ref=rss</link>
@@ -25,7 +67,7 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352858/minimal-music-pionier-la-monte-young-gestorben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352858/minimal-music-pionier-la-monte-young-gestorben?ref=rss</link>
       <title>Minimal-Music-Pionier La Monte Young gestorben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/594xow/rs:fill:150:0/plain/lido-images/2026/12/06/b2a3c09e-7c1c-49a2-a626-1cff8c62b2e6.jpg"&gt;Der New Yorker Musiker wurde 91 Jahre alt. Seine Kompositionen beeinflussten Generationen weiterer Künstler</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/594xow/rs:fill:150:0/plain/lido-images/2026/12/06/b2a3c09e-7c1c-49a2-a626-1cff8c62b2e6.jpg"&gt;Der New Yorker wurde 91 Jahre alt. Seine Kompositionen beeinflussten Generationen weiterer Künstler</description>
       <pubDate>Sun, 06 Dec 2026 14:48:21 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/594xow/rs:fill:150:0/plain/lido-images/2026/12/06/b2a3c09e-7c1c-49a2-a626-1cff8c62b2e6.jpg" />
