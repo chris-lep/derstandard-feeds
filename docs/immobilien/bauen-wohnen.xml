@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:19 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352251/roots-hub-enercube-oesterreichisches-know-how-fuer-die-waermewende?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352251/roots-hub-enercube-oesterreichisches-know-how-fuer-die-waermewende?ref=rss</link>
+      <title>Roots Hub, EnerCube: Österreichisches Know-how für die Wärmewende</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jc-d6g/rs:fill:150:0/plain/lido-images/2026/12/04/c3a50325-12f8-457b-9616-dcbcd993723d.jpg"&gt;Zwei Firmen haben vielversprechende Lösungen für die Heizungsumstellung im mehrgeschoßigen Bereich entwickelt. Verkauft werden sie aber großteils in Deutschland</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jc-d6g/rs:fill:150:0/plain/lido-images/2026/12/04/c3a50325-12f8-457b-9616-dcbcd993723d.jpg" />
+        <media:content width="800" url="https://i.ds.at/zhk61Q/rs:fill:800:0/plain/lido-images/2026/12/04/c3a50325-12f8-457b-9616-dcbcd993723d.jpg" />
+        <media:credit>EnerCube</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jc-d6g/rs:fill:150:0/plain/lido-images/2026/12/04/c3a50325-12f8-457b-9616-dcbcd993723d.jpg" />
+      <media:credit>EnerCube</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352612/zurueck-aus-bruessel-wir-wollten-farbe-und-hatten-auch-den-mut-dazu?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352612/zurueck-aus-bruessel-wir-wollten-farbe-und-hatten-auch-den-mut-dazu?ref=rss</link>

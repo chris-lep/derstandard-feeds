@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352941/ex-darknet-pionier-warnt-ein-betrueger-braucht-15-minuten-um-ihr-unternehmen-zu-kopieren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352941/ex-darknet-pionier-warnt-ein-betrueger-braucht-15-minuten-um-ihr-unternehmen-zu-kopieren?ref=rss</link>
+      <title>Ex-Darknet-Pionier warnt: „Ein Betrüger braucht 15 Minuten, um Ihr Unternehmen zu kopieren“</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ue37XQ/rs:fill:150:0/plain/lido-images/2026/05/18/58324f18-eff4-42cb-961a-5f38752fbfae.jpg"&gt;KI hat uns darauf trainiert, sofort auf Nachrichten und Links zu reagieren. Genau das nutzen Kriminelle aus – von manipulierten Krypto-Gruppen bis zu täuschend echten Fake-Websites</description>
+      <pubDate>Tue, 08 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ue37XQ/rs:fill:150:0/plain/lido-images/2026/05/18/58324f18-eff4-42cb-961a-5f38752fbfae.jpg" />
+        <media:content width="800" url="https://i.ds.at/ykEy8w/rs:fill:800:0/plain/lido-images/2026/05/18/58324f18-eff4-42cb-961a-5f38752fbfae.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ue37XQ/rs:fill:150:0/plain/lido-images/2026/05/18/58324f18-eff4-42cb-961a-5f38752fbfae.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353007/mexikanische-drohnenkartelle-nehmen-gegner-vermehrt-mit-bewaffneten-drohnen-ins-visier?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353007/mexikanische-drohnenkartelle-nehmen-gegner-vermehrt-mit-bewaffneten-drohnen-ins-visier?ref=rss</link>
+      <title>Mexikanische Drogenkartelle nehmen Gegner vermehrt mit bewaffneten Drohnen ins Visier</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg"&gt;Bei einem Vorfall Ende November wurde ein Video des Angriffs aus der Perspektive der Drohne sichergestellt. Ziel war eine Protestgruppe um einen Priester</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
+        <media:content width="800" url="https://i.ds.at/3BQDqA/rs:fill:800:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
+        <media:credit>REUTERS/Stringer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
+      <media:credit>REUTERS/Stringer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353066/deutsche-finanzaufsicht-warnt-vor-risiken-durch-quantencomputer?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353066/deutsche-finanzaufsicht-warnt-vor-risiken-durch-quantencomputer?ref=rss</link>

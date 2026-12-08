@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</link>
+      <title>Gemischte Bilanz zwei Jahre nach dem Sturz des Assad-Regimes</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg"&gt;Interimspräsident Ahmed al-Sharaa hat das vom Bürgerkrieg zerstörte Land auf die internationale Bühne zurückgebracht. Aber im Inneren steigen Armut und Frustration</description>
+      <pubDate>Tue, 08 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
+        <media:content width="800" url="https://i.ds.at/kyo3xQ/rs:fill:800:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
+        <media:credit>AFP/MAHMUD HAMS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
+      <media:credit>AFP/MAHMUD HAMS</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353077/dreit228gige-uno-wasserkonferenz-in-abu-dhabi-startet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353077/dreit228gige-uno-wasserkonferenz-in-abu-dhabi-startet?ref=rss</link>
+      <title>Dreitägige Uno-Wasserkonferenz startet ab Dienstag in Abu Dhabi</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GsV3pQ/rs:fill:150:0/plain/lido-images/2026/11/16/d41800db-8b4e-44f1-96f1-39df834799cd.jpg"&gt;Fragen rund um den Zugang zu Trinkwasser und Sanitäranlagen im Mittelpunkt</description>
+      <pubDate>Mon, 07 Dec 2026 20:53:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GsV3pQ/rs:fill:150:0/plain/lido-images/2026/11/16/d41800db-8b4e-44f1-96f1-39df834799cd.jpg" />
+        <media:content width="800" url="https://i.ds.at/pJgjQg/rs:fill:800:0/plain/lido-images/2026/11/16/d41800db-8b4e-44f1-96f1-39df834799cd.jpg" />
+        <media:credit>AFP/FRANCK FIFE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GsV3pQ/rs:fill:150:0/plain/lido-images/2026/11/16/d41800db-8b4e-44f1-96f1-39df834799cd.jpg" />
+      <media:credit>AFP/FRANCK FIFE</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353076/sechs-wochen-ohne-neuen-fall-nigeria-f252r-ebola-frei-erkl228rt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353076/sechs-wochen-ohne-neuen-fall-nigeria-f252r-ebola-frei-erkl228rt?ref=rss</link>
+      <title>Sechs Wochen ohne neuen Fall: Nigeria für Ebola-frei erklärt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kvF7ZQ/rs:fill:150:0/plain/lido-images/2026/12/07/4612e9d9-418b-4427-8f0e-136dcc04d1a0.jpg"&gt;Nigeria hat nach sechs Wochen ohne neue Fälle den Ebola-Ausbruch erfolgreich eingedämmt</description>
+      <pubDate>Mon, 07 Dec 2026 20:40:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kvF7ZQ/rs:fill:150:0/plain/lido-images/2026/12/07/4612e9d9-418b-4427-8f0e-136dcc04d1a0.jpg" />
+        <media:content width="800" url="https://i.ds.at/cbhX4A/rs:fill:800:0/plain/lido-images/2026/12/07/4612e9d9-418b-4427-8f0e-136dcc04d1a0.jpg" />
+        <media:credit>REUTERS/Marvellous Durowaiye</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kvF7ZQ/rs:fill:150:0/plain/lido-images/2026/12/07/4612e9d9-418b-4427-8f0e-136dcc04d1a0.jpg" />
+      <media:credit>REUTERS/Marvellous Durowaiye</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss</link>

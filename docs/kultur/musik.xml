@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353071/michael-jacksons-thriller-jacke-um-zw246lf-millionen-euro-versteigert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353071/michael-jacksons-thriller-jacke-um-zw246lf-millionen-euro-versteigert?ref=rss</link>
+      <title>Michael Jacksons Thriller-Jacke um zwölf Millionen Euro versteigert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zpAB3Q/rs:fill:150:0/plain/lido-images/2026/12/07/7a260df3-6623-472a-bcf2-94971a0e9fdf.jpg"&gt;Bei der Auktion in den Vereinigten Arabischen Emiraten kamen zahlreiche Modestücke des Musikers unter den Hammer, darunter eine Werwolf-Maske und schwarze Lederslipper</description>
+      <pubDate>Mon, 07 Dec 2026 18:31:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zpAB3Q/rs:fill:150:0/plain/lido-images/2026/12/07/7a260df3-6623-472a-bcf2-94971a0e9fdf.jpg" />
+        <media:content width="800" url="https://i.ds.at/obY9aQ/rs:fill:800:0/plain/lido-images/2026/12/07/7a260df3-6623-472a-bcf2-94971a0e9fdf.jpg" />
+        <media:credit>REUTERS/Jeenah Moon</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zpAB3Q/rs:fill:150:0/plain/lido-images/2026/12/07/7a260df3-6623-472a-bcf2-94971a0e9fdf.jpg" />
+      <media:credit>REUTERS/Jeenah Moon</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353005/kevin-godley-gewitzter-songschreiber-bei-10cc-mverstorben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353005/kevin-godley-gewitzter-songschreiber-bei-10cc-mverstorben?ref=rss</link>

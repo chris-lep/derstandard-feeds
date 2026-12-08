@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss</link>
+      <title>Reformpartnerschaft: Bund-Länder-Einigung zu Eckpunkten steht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg"&gt;Nach langem Tauziehen präsentierten die Verhandler von Bund und Ländern spätnachts eine Einigung auf Eckpunkte. Bis zuletzt war noch um Details zu Gesundheit, Bildung, Energie und Verwaltung gerungen worden</description>
+      <pubDate>Mon, 07 Dec 2026 23:57:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
+        <media:content width="800" url="https://i.ds.at/Xyj7rg/rs:fill:800:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352958/justizministerin-und-neos-uneins-ueber-gesetz-zu-jungen-intensivtaetern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352958/justizministerin-und-neos-uneins-ueber-gesetz-zu-jungen-intensivtaetern?ref=rss</link>
@@ -24,7 +38,7 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352982/gesundheit-bildung-energie-verwaltung-bund-laender-und-gemeinden-suchen-den-strang-an-dem-sie-ziehen-sollen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352982/gesundheit-bildung-energie-verwaltung-bund-laender-und-gemeinden-suchen-den-strang-an-dem-sie-ziehen-sollen?ref=rss</link>
-      <title>Gesundheit, Bildung, Energie, Verwaltung: Bund, Länder und Gemeinden suchen den Strang, an dem sie ziehen sollen</title>
+      <title>Erste Einigungen im Bildungsbereich bei Reformpartnerschaft</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/ACK6Fw/rs:fill:150:0/plain/lido-images/2026/12/07/18e27629-1b37-42e4-b0a9-1cc5da095282.jpg"&gt;Die "Reformpartner" müssen Ergebnisse liefern: Bei Gesundheit, Bildung, Energie und Verwaltung soll vieles einfacher werden. IHS-Chef Bonin fehlen Antworten auf "die großen strukturellen Probleme"</description>
       <pubDate>Mon, 07 Dec 2026 12:56:27 Z</pubDate>
       <media:group>

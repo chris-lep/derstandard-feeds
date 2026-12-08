@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353068/andenken-an-michael-caine-neues-banksy-werk-in-london?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353068/andenken-an-michael-caine-neues-banksy-werk-in-london?ref=rss</link>
+      <title>Andenken an Michael Caine: Neues Banksy-Werk in London</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3244kQ/rs:fill:150:0/plain/lido-images/2026/12/07/edac9cbc-4556-488b-8518-b072a6f3b773.jpg"&gt;Der Street-Art-Künstler sprayte ein stilisiertes Gesicht mit Überwachungskameras als Augen auf eine Wand in Whitehall. Caine starb vergangene Woche im Alter von 93 Jahren</description>
+      <pubDate>Mon, 07 Dec 2026 17:48:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3244kQ/rs:fill:150:0/plain/lido-images/2026/12/07/edac9cbc-4556-488b-8518-b072a6f3b773.jpg" />
+        <media:content width="800" url="https://i.ds.at/-N4IKQ/rs:fill:800:0/plain/lido-images/2026/12/07/edac9cbc-4556-488b-8518-b072a6f3b773.jpg" />
+        <media:credit>REUTERS/Hannah McKay</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3244kQ/rs:fill:150:0/plain/lido-images/2026/12/07/edac9cbc-4556-488b-8518-b072a6f3b773.jpg" />
+      <media:credit>REUTERS/Hannah McKay</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353059/dutzende-festnahmen-in-der-elfenbeink252ste-wegen-online-erpressung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353059/dutzende-festnahmen-in-der-elfenbeink252ste-wegen-online-erpressung?ref=rss</link>
