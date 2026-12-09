@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352262/welche-folgen-eine-klimakatastrophe-vor-233-millionen-jahren-fuer-die-erde-hatte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352262/welche-folgen-eine-klimakatastrophe-vor-233-millionen-jahren-fuer-die-erde-hatte?ref=rss</link>
+      <title>Welche Folgen eine Klimakatastrophe vor 233 Millionen Jahren für die Erde hatte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/J43SoQ/rs:fill:150:0/plain/lido-images/2026/12/04/42dde446-ff84-4986-8a3c-c5065f56a368.jpg"&gt;Fossilien aus niederösterreichischen und steirischen Fundstätten gelten als besonders gut erhaltene Zeugen der Karnischen Krise. Eine neue Publikation führt Studien der vergangenen Jahre zusammen</description>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/J43SoQ/rs:fill:150:0/plain/lido-images/2026/12/04/42dde446-ff84-4986-8a3c-c5065f56a368.jpg" />
+        <media:content width="800" url="https://i.ds.at/YNlWbw/rs:fill:800:0/plain/lido-images/2026/12/04/42dde446-ff84-4986-8a3c-c5065f56a368.jpg" />
+        <media:credit>IMAGO/Zoonar.com/Detlef Voigt in</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/J43SoQ/rs:fill:150:0/plain/lido-images/2026/12/04/42dde446-ff84-4986-8a3c-c5065f56a368.jpg" />
+      <media:credit>IMAGO/Zoonar.com/Detlef Voigt in</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350046/regionale-alternativen-zu-amazon-und-bookingcom-gesucht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350046/regionale-alternativen-zu-amazon-und-bookingcom-gesucht?ref=rss</link>

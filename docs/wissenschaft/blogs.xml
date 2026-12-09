@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern?ref=rss</link>
+      <title>Was hilft wirklich gegen das Altern?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/w6Eycg/rs:fill:150:0/plain/lido-images/2026/02/12/b98d765e-5e66-43f4-8dde-f6b6c887c0e4.jpg"&gt;Wie sich das Altern in unseren Organen messen lässt, warum manche Menschen schneller altern als andere und welche Erkenntnisse die Longevity-Forschung liefert</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/w6Eycg/rs:fill:150:0/plain/lido-images/2026/02/12/b98d765e-5e66-43f4-8dde-f6b6c887c0e4.jpg" />
+        <media:content width="800" url="https://i.ds.at/Hgz6mA/rs:fill:800:0/plain/lido-images/2026/02/12/b98d765e-5e66-43f4-8dde-f6b6c887c0e4.jpg" />
+        <media:credit>IMAGO/photothek.de</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/w6Eycg/rs:fill:150:0/plain/lido-images/2026/02/12/b98d765e-5e66-43f4-8dde-f6b6c887c0e4.jpg" />
+      <media:credit>IMAGO/photothek.de</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351194/die-verborgene-schoenheit-des-pollens?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351194/die-verborgene-schoenheit-des-pollens?ref=rss</link>

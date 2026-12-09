@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss</link>
+      <title>Meta verliert vor EU-Gericht im Streit um Daten für Werbung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg"&gt;Meta darf weiterhin nicht ungefragt Daten für personalisierte Werbung nutzen. Entscheidung des Europäischen Datenschutzausschusses im Eilverfahren rechtens</description>
+      <pubDate>Wed, 09 Dec 2026 12:50:01 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+        <media:content width="800" url="https://i.ds.at/L9eUhA/rs:fill:800:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353199/microsoft-warnt-menschheit-verliert-die-kontrolle-ueber-ki?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353199/microsoft-warnt-menschheit-verliert-die-kontrolle-ueber-ki?ref=rss</link>
+      <title>Microsoft warnt: Menschheit verliert die Kontrolle über KI</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/arj-1Q/rs:fill:150:0/plain/lido-images/2026/12/09/9a9fd747-2144-49d2-b33b-64356e7cff23.jpg"&gt;Die KI entwickele eine eigene Sprache, die Menschen nicht entziffern können. Auch deshalb fordert das Unternehmen gesetzliche Regelungen</description>
+      <pubDate>Wed, 09 Dec 2026 11:29:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/arj-1Q/rs:fill:150:0/plain/lido-images/2026/12/09/9a9fd747-2144-49d2-b33b-64356e7cff23.jpg" />
+        <media:content width="800" url="https://i.ds.at/xrFdAg/rs:fill:800:0/plain/lido-images/2026/12/09/9a9fd747-2144-49d2-b33b-64356e7cff23.jpg" />
+        <media:credit>AFP/OLIVER CONTRERAS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/arj-1Q/rs:fill:150:0/plain/lido-images/2026/12/09/9a9fd747-2144-49d2-b33b-64356e7cff23.jpg" />
+      <media:credit>AFP/OLIVER CONTRERAS</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353180/australien-feiert-verdopplung-von-strafen-gegen-social-media-konzerne-als-erfolg?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353180/australien-feiert-verdopplung-von-strafen-gegen-social-media-konzerne-als-erfolg?ref=rss</link>
+      <title>Australien feiert Verdopplung von Strafen gegen Social-Media-Konzerne als Erfolg</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg"&gt;99 Millionen Dollar an Bußgeld schrecken sogar Facebook und Co. ab. Laut australischer Regierung setzen Netzwerke das Verbot für Kinder und Jugendliche konsequenter um, seit die Strafen schärfer sind</description>
+      <pubDate>Wed, 09 Dec 2026 04:47:59 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+        <media:content width="800" url="https://i.ds.at/UIImGg/rs:fill:800:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+        <media:credit>REUTERS/Hollie Adams</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+      <media:credit>REUTERS/Hollie Adams</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</link>

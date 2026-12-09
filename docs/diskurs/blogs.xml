@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353211/ein-quiz-ueber-ethnische-minderheiten-und-griechische-goetter?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353211/ein-quiz-ueber-ethnische-minderheiten-und-griechische-goetter?ref=rss</link>
+      <title>Ein Quiz über ethnische Minderheiten und griechische Götter</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/G1LRfA/rs:fill:150:0/plain/lido-images/2026/01/14/bbfafe76-5d83-4e66-93e3-87c3007887f9.jpg"&gt;Testen Sie Ihr Wissen über Politik, Mythologie und Psychologie</description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/G1LRfA/rs:fill:150:0/plain/lido-images/2026/01/14/bbfafe76-5d83-4e66-93e3-87c3007887f9.jpg" />
+        <media:content width="800" url="https://i.ds.at/P8rKBA/rs:fill:800:0/plain/lido-images/2026/01/14/bbfafe76-5d83-4e66-93e3-87c3007887f9.jpg" />
+        <media:credit>REUTERS/Charles Platiau</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/G1LRfA/rs:fill:150:0/plain/lido-images/2026/01/14/bbfafe76-5d83-4e66-93e3-87c3007887f9.jpg" />
+      <media:credit>REUTERS/Charles Platiau</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353221/afd-regierung-der-erste-muss-der-letzte-sein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353221/afd-regierung-der-erste-muss-der-letzte-sein?ref=rss</link>
+      <title>AfD-Regierung: Der Erste muss der Letzte sein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KHLqzQ/rs:fill:150:0/plain/lido-images/2026/12/09/084fe4a7-4f13-46ba-b593-b1bcfd764f22.jpg"&gt;Der Aufstieg der AfD ist auch eine Folge konservativer Politik, die rechten Positionen nachgegeben und sie damit salonfähig gemacht hat</description>
+      <pubDate>Wed, 09 Dec 2026 09:28:16 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KHLqzQ/rs:fill:150:0/plain/lido-images/2026/12/09/084fe4a7-4f13-46ba-b593-b1bcfd764f22.jpg" />
+        <media:content width="800" url="https://i.ds.at/ph0vgg/rs:fill:800:0/plain/lido-images/2026/12/09/084fe4a7-4f13-46ba-b593-b1bcfd764f22.jpg" />
+        <media:credit>IMAGO/Mouafak Mahmalji</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KHLqzQ/rs:fill:150:0/plain/lido-images/2026/12/09/084fe4a7-4f13-46ba-b593-b1bcfd764f22.jpg" />
+      <media:credit>IMAGO/Mouafak Mahmalji</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352212/quiz-was-wissen-sie-ueber-enzyme?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352212/quiz-was-wissen-sie-ueber-enzyme?ref=rss</link>

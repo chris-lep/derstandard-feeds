@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353374/16-j228hriger-fl252chtete-vor-wiener-polizei-zwei-schrecksch252sse?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353374/16-j228hriger-fl252chtete-vor-wiener-polizei-zwei-schrecksch252sse?ref=rss</link>
+      <title>16-Jähriger flüchtete in Wien mit Auto vor Polizei und ließ sich von Schüssen nicht aufhalten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/J6Sp9Q/rs:fill:150:0/plain/lido-images/2026/04/27/e14bfdc6-888f-4f59-adee-9f250e97ff3c.jpg"&gt;Der Jugendliche raste aus einer Polizeikontrolle davon, fuhr den Wagen mit gestohlenen Kennzeichen zu Schrott und verletzte bei der Festnahme einen Beamten</description>
+      <pubDate>Wed, 09 Dec 2026 15:26:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/J6Sp9Q/rs:fill:150:0/plain/lido-images/2026/04/27/e14bfdc6-888f-4f59-adee-9f250e97ff3c.jpg" />
+        <media:content width="800" url="https://i.ds.at/7tfXDg/rs:fill:800:0/plain/lido-images/2026/04/27/e14bfdc6-888f-4f59-adee-9f250e97ff3c.jpg" />
+        <media:credit>IMAGO/Silas Stein</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/J6Sp9Q/rs:fill:150:0/plain/lido-images/2026/04/27/e14bfdc6-888f-4f59-adee-9f250e97ff3c.jpg" />
+      <media:credit>IMAGO/Silas Stein</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353109/haus-auf-wiener-214bb-areal-stand-in-vollbrand?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353109/haus-auf-wiener-214bb-areal-stand-in-vollbrand?ref=rss</link>

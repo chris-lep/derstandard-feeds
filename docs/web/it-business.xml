@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351987/hp-oesterreich-chef-wer-hals-ueber-kopf-aus-der-us-cloud-fluechtet-tauscht-ein-risiko-gegen-ein-anderes?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351987/hp-oesterreich-chef-wer-hals-ueber-kopf-aus-der-us-cloud-fluechtet-tauscht-ein-risiko-gegen-ein-anderes?ref=rss</link>
+      <title>HP-Österreich-Chef: "Wer Hals über Kopf aus der US-Cloud flüchtet, tauscht ein Risiko gegen ein anderes"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/yjTJTQ/rs:fill:150:0/plain/lido-images/2026/12/07/87bc3658-4192-4f1f-b97a-631be86176d1.jpg"&gt;Michael Smetana erklärt, warum digitale Souveränität für heimische Firmen Wahlfreiheit statt Abschottung bedeutet – und welche sensiblen Dokumente direkt auf dem Laptop bleiben sollten</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/yjTJTQ/rs:fill:150:0/plain/lido-images/2026/12/07/87bc3658-4192-4f1f-b97a-631be86176d1.jpg" />
+        <media:content width="800" url="https://i.ds.at/aVFXTA/rs:fill:800:0/plain/lido-images/2026/12/07/87bc3658-4192-4f1f-b97a-631be86176d1.jpg" />
+        <media:credit>Michèle Pauty</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/yjTJTQ/rs:fill:150:0/plain/lido-images/2026/12/07/87bc3658-4192-4f1f-b97a-631be86176d1.jpg" />
+      <media:credit>Michèle Pauty</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss</link>

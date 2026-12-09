@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353081/wie-ein-wiener-die-philippinen-ins-rollen-brachte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353081/wie-ein-wiener-die-philippinen-ins-rollen-brachte?ref=rss</link>
+      <title>Wie ein Wiener die Philippinen ins Rollen brachte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg"&gt;Ex-Shorttrack-Staatsmeister Matthias Stelzmüller versorgt die lokale Skate-Community mit Sportausrüstung. Aus seiner Initiative ging im Inselstaat sogar ein eigener Marathon hervor</description>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
+        <media:content width="800" url="https://i.ds.at/68qyAQ/rs:fill:800:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
+        <media:credit>Skate the World</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
+      <media:credit>Skate the World</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353153/oesterreichs-handballerinnen-verlieren-bei-em-gegen-tschechien-und-verpassen-hauptrunde?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353153/oesterreichs-handballerinnen-verlieren-bei-em-gegen-tschechien-und-verpassen-hauptrunde?ref=rss</link>

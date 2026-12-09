@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:50:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353291/konservative-ueberlaeufer?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353291/konservative-ueberlaeufer?ref=rss</link>
+      <title>Konservative Überläufer</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xkQCcA/rs:fill:150:0/plain/lido-images/2026/12/09/4a6fc5c7-282f-455d-96e4-bd06d15315ba.jpg"&gt;Wieder glauben Nationalkonservative, den Rechtsextremismus "einbinden" zu können</description>
+      <pubDate>Wed, 09 Dec 2026 17:34:19 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xkQCcA/rs:fill:150:0/plain/lido-images/2026/12/09/4a6fc5c7-282f-455d-96e4-bd06d15315ba.jpg" />
+        <media:content width="800" url="https://i.ds.at/wXNpCA/rs:fill:800:0/plain/lido-images/2026/12/09/4a6fc5c7-282f-455d-96e4-bd06d15315ba.jpg" />
+        <media:credit>via REUTERS/Markus Schreiber</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xkQCcA/rs:fill:150:0/plain/lido-images/2026/12/09/4a6fc5c7-282f-455d-96e4-bd06d15315ba.jpg" />
+      <media:credit>via REUTERS/Markus Schreiber</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352855/bablers-abgang-und-die-sozialdemokratie?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352855/bablers-abgang-und-die-sozialdemokratie?ref=rss</link>
+      <title>Bablers Abgang und die Sozialdemokratie</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/P3VWDA/rs:fill:150:0/plain/lido-images/2026/12/07/24b3d086-e57e-451b-95a4-a23f6d6026e0.jpg"&gt;Er verkörperte die Ratlosigkeit der Partei; vielleicht ist jetzt  ein breiter Diskussionsprozess notwendig</description>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/P3VWDA/rs:fill:150:0/plain/lido-images/2026/12/07/24b3d086-e57e-451b-95a4-a23f6d6026e0.jpg" />
+        <media:content width="800" url="https://i.ds.at/LA4zzQ/rs:fill:800:0/plain/lido-images/2026/12/07/24b3d086-e57e-451b-95a4-a23f6d6026e0.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/P3VWDA/rs:fill:150:0/plain/lido-images/2026/12/07/24b3d086-e57e-451b-95a4-a23f6d6026e0.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352359/gesundheitspolitisches-monopoly?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352359/gesundheitspolitisches-monopoly?ref=rss</link>
