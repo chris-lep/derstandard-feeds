@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Immobilien, die in keinem anderen Immobilien-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351363/otto-wagner-areal-was-es-war-was-es-ist-und-was-daraus-werden-soll?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351363/otto-wagner-areal-was-es-war-was-es-ist-und-was-daraus-werden-soll?ref=rss</link>
+      <title>Otto-Wagner-Areal: Was es war, was es ist und was daraus werden soll</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kd9V6g/rs:fill:150:0/plain/lido-images/2026/12/04/cfd94364-70ba-46bc-990a-0885ceced44d.jpg"&gt;Bedeutende Architektur, aber auch NS-Verbrechen prägen die Geschichte des einstigen Spitals. Bis der geplante Uni-Campus entsteht, beleben Zwischennutzungen die Pavillons</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kd9V6g/rs:fill:150:0/plain/lido-images/2026/12/04/cfd94364-70ba-46bc-990a-0885ceced44d.jpg" />
+        <media:content width="800" url="https://i.ds.at/oSmBOA/rs:fill:800:0/plain/lido-images/2026/12/04/cfd94364-70ba-46bc-990a-0885ceced44d.jpg" />
+        <media:credit>Oreste Schaller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kd9V6g/rs:fill:150:0/plain/lido-images/2026/12/04/cfd94364-70ba-46bc-990a-0885ceced44d.jpg" />
+      <media:credit>Oreste Schaller</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350827/verborgener-gips-schatz-warum-eine-sisi-im-hofburgkeller-sitzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350827/verborgener-gips-schatz-warum-eine-sisi-im-hofburgkeller-sitzt?ref=rss</link>
+      <title>Verborgener Gips-Schatz: Warum eine Sisi im Hofburgkeller sitzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kxOajQ/rs:fill:150:0/plain/lido-images/2026/11/24/610becec-f76a-4ffc-8a1e-dc12c0530b99.jpg"&gt;Im ersten von mehreren Untergeschoßen lagern mehr als 2000 Gipsmodelle von Statuen und Denkmälern. Wenn es geht, werden sie auch verliehen</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kxOajQ/rs:fill:150:0/plain/lido-images/2026/11/24/610becec-f76a-4ffc-8a1e-dc12c0530b99.jpg" />
+        <media:content width="800" url="https://i.ds.at/VJhdig/rs:fill:800:0/plain/lido-images/2026/11/24/610becec-f76a-4ffc-8a1e-dc12c0530b99.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kxOajQ/rs:fill:150:0/plain/lido-images/2026/11/24/610becec-f76a-4ffc-8a1e-dc12c0530b99.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352525/belebte-quartiere-ein-guter-mix-muss-moeglich-sein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352525/belebte-quartiere-ein-guter-mix-muss-moeglich-sein?ref=rss</link>

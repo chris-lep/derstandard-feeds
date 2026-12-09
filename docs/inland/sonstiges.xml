@@ -6,20 +6,62 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss</link>
+      <title>Nationalrat beschließt Wehrpflicht-Reform</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/z5vf-A/rs:fill:150:0/plain/lido-images/2026/12/08/a6fe7ce9-28f4-4eaf-9c1d-f22fdb046dca.jpg"&gt;Des Weiteren wird das Online-Glücksspiel liberalisiert</description>
+      <pubDate>Tue, 08 Dec 2026 20:39:59 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/z5vf-A/rs:fill:150:0/plain/lido-images/2026/12/08/a6fe7ce9-28f4-4eaf-9c1d-f22fdb046dca.jpg" />
+        <media:content width="800" url="https://i.ds.at/SSautg/rs:fill:800:0/plain/lido-images/2026/12/08/a6fe7ce9-28f4-4eaf-9c1d-f22fdb046dca.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/z5vf-A/rs:fill:150:0/plain/lido-images/2026/12/08/a6fe7ce9-28f4-4eaf-9c1d-f22fdb046dca.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352987/die-ungewoehnlichen-verbuendeten-der-karin-kneissl?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352987/die-ungewoehnlichen-verbuendeten-der-karin-kneissl?ref=rss</link>
+      <title>Die ungewöhnlichen Verbündeten der Karin Kneissl</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/g5xT9Q/rs:fill:150:0/plain/lido-images/2026/12/07/fa0c687f-ea07-4d53-97ce-186b23a44067.jpg"&gt;Ihr Amt verdankte Kneissl einst der FPÖ. Heute mobilisieren "linke" Aktivisten und Aktivistinnen gegen die Ausbürgerung der Kreml-nahen Ex-Außenministerin. Wer steckt hinter dem Schulterschluss?</description>
+      <pubDate>Tue, 08 Dec 2026 15:49:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/g5xT9Q/rs:fill:150:0/plain/lido-images/2026/12/07/fa0c687f-ea07-4d53-97ce-186b23a44067.jpg" />
+        <media:content width="800" url="https://i.ds.at/akgiwg/rs:fill:800:0/plain/lido-images/2026/12/07/fa0c687f-ea07-4d53-97ce-186b23a44067.jpg" />
+        <media:credit>Markus Sulzbacher</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/g5xT9Q/rs:fill:150:0/plain/lido-images/2026/12/07/fa0c687f-ea07-4d53-97ce-186b23a44067.jpg" />
+      <media:credit>Markus Sulzbacher</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss</link>
+      <title>"Großer Wurf" oder "Fleckerlteppich"? Worauf sich die Reformpartner verständigt haben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5wKzSw/rs:fill:150:0/plain/lido-images/2026/12/08/65cea89c-5a69-4d73-bf32-445ebd75b7b1.jpg"&gt;Bis zuletzt wurde in Verhandlungen zu Gesundheit, Bildung, Energie und Verwaltung um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Beides soll kommen.</description>
+      <pubDate>Tue, 08 Dec 2026 14:04:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5wKzSw/rs:fill:150:0/plain/lido-images/2026/12/08/65cea89c-5a69-4d73-bf32-445ebd75b7b1.jpg" />
+        <media:content width="800" url="https://i.ds.at/CyFHRQ/rs:fill:800:0/plain/lido-images/2026/12/08/65cea89c-5a69-4d73-bf32-445ebd75b7b1.jpg" />
+        <media:credit>APA/MAX SLOVENCIK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5wKzSw/rs:fill:150:0/plain/lido-images/2026/12/08/65cea89c-5a69-4d73-bf32-445ebd75b7b1.jpg" />
+      <media:credit>APA/MAX SLOVENCIK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss</link>
-      <title>Reformpartnerschaft: Bund-Länder-Einigung zu Eckpunkten steht</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg"&gt;Nach langem Tauziehen präsentierten die Verhandler von Bund und Ländern spätnachts eine Einigung auf Eckpunkte. Bis zuletzt war noch um Details zu Gesundheit, Bildung, Energie und Verwaltung gerungen worden</description>
+      <title>Reformpartnerschaft: Bund-Länder-Einigung für Bundeskanzler Stocker "großer Wurf"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/w1eHUA/rs:fill:150:0/plain/lido-images/2026/12/08/15de3039-1de8-4aa3-95c3-a4caa5eb82a2.jpg"&gt;Nach langem Tauziehen präsentierten die Verhandler von Bund und Ländern spätnachts eine Einigung auf Eckpunkte. Bis zuletzt war noch um Details zu Gesundheit, Bildung, Energie und Verwaltung gerungen worden</description>
       <pubDate>Mon, 07 Dec 2026 23:57:09 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
-        <media:content width="800" url="https://i.ds.at/Xyj7rg/rs:fill:800:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
-        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+        <media:content width="150" url="https://i.ds.at/w1eHUA/rs:fill:150:0/plain/lido-images/2026/12/08/15de3039-1de8-4aa3-95c3-a4caa5eb82a2.jpg" />
+        <media:content width="800" url="https://i.ds.at/BJ8ZgQ/rs:fill:800:0/plain/lido-images/2026/12/08/15de3039-1de8-4aa3-95c3-a4caa5eb82a2.jpg" />
+        <media:credit>APA/MAX SLOVENCIK</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/pNXFEQ/rs:fill:150:0/plain/lido-images/2026/12/07/eb3ef87d-841d-4a08-ac89-a4c22ca14bfb.jpg" />
-      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      <media:content width="150" url="https://i.ds.at/w1eHUA/rs:fill:150:0/plain/lido-images/2026/12/08/15de3039-1de8-4aa3-95c3-a4caa5eb82a2.jpg" />
+      <media:credit>APA/MAX SLOVENCIK</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352958/justizministerin-und-neos-uneins-ueber-gesetz-zu-jungen-intensivtaetern?ref=rss</guid>

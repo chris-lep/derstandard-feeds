@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:28 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352995/prozess-um-hundeauseinandersetzung-samt-blutiger-lippe-und-joghurtbecherwurf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352995/prozess-um-hundeauseinandersetzung-samt-blutiger-lippe-und-joghurtbecherwurf?ref=rss</link>
+      <title>Prozess um Hundeauseinandersetzung samt blutiger Lippe und Joghurtbecherwurf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DoHL8Q/rs:fill:150:0/plain/lido-images/2026/01/07/7e00f104-9b35-4655-ab18-13ea1a08e56d.jpg"&gt;Ein unbescholtener 29-Jähriger soll einen anderen Hundebesitzer geschlagen und getreten haben, nachdem erst die Tiere und dann die Menschen aneinandergerieten</description>
+      <pubDate>Tue, 08 Dec 2026 11:53:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DoHL8Q/rs:fill:150:0/plain/lido-images/2026/01/07/7e00f104-9b35-4655-ab18-13ea1a08e56d.jpg" />
+        <media:content width="800" url="https://i.ds.at/i3kV5g/rs:fill:800:0/plain/lido-images/2026/01/07/7e00f104-9b35-4655-ab18-13ea1a08e56d.jpg" />
+        <media:credit>DER STANDARD / moe</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DoHL8Q/rs:fill:150:0/plain/lido-images/2026/01/07/7e00f104-9b35-4655-ab18-13ea1a08e56d.jpg" />
+      <media:credit>DER STANDARD / moe</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352974/diebstahlsprozess-gegen-zwei-von-neun-geschwistern-um-falsche-wimpern-und-puderzucker?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352974/diebstahlsprozess-gegen-zwei-von-neun-geschwistern-um-falsche-wimpern-und-puderzucker?ref=rss</link>

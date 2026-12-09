@@ -6,7 +6,77 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</link>
+      <title>US-Ermittler: Megaspeed "ermöglichte" Chip-Schmuggel nach China</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg"&gt;Ein chinesischer Manager soll Server mit Nvidia-Chips in Umgehung von US-Verboten nach China umgeleitet haben</description>
+      <pubDate>Tue, 08 Dec 2026 20:46:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
+        <media:content width="800" url="https://i.ds.at/VTKGJg/rs:fill:800:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
+        <media:credit>IMAGO/AdMedia</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
+      <media:credit>IMAGO/AdMedia</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss</link>
+      <title>Anthropic verbietet Claude-Einsatz zum Knacken von Verschlüsselung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lpelng/rs:fill:150:0/plain/lido-images/2026/12/08/02961205-ad0a-4bc4-abff-7755d3622ac9.jpg"&gt;Die Schutzvorkehrungen im Cyberbereich werden ausgeweitet, als Reaktion auf zunehmende mathematische Fähigkeiten der KI-Modelle</description>
+      <pubDate>Tue, 08 Dec 2026 19:51:33 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lpelng/rs:fill:150:0/plain/lido-images/2026/12/08/02961205-ad0a-4bc4-abff-7755d3622ac9.jpg" />
+        <media:content width="800" url="https://i.ds.at/-eIohA/rs:fill:800:0/plain/lido-images/2026/12/08/02961205-ad0a-4bc4-abff-7755d3622ac9.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/MICHA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lpelng/rs:fill:150:0/plain/lido-images/2026/12/08/02961205-ad0a-4bc4-abff-7755d3622ac9.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/MICHA</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352188/von-shadowban-bis-sperre-wenn-social-media-plattformen-politische-arbeit-im-netz-beeinflussen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352188/von-shadowban-bis-sperre-wenn-social-media-plattformen-politische-arbeit-im-netz-beeinflussen?ref=rss</link>
+      <title>Von Shadowban bis Sperre: Wenn Social-Media-Plattformen politische Arbeit im Netz beeinflussen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg"&gt;Besonders bei bestimmten Themen und Buzzwords werden Inhalte von Plattformen zurückgehalten</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+        <media:content width="800" url="https://i.ds.at/UIImGg/rs:fill:800:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+        <media:credit>REUTERS/Hollie Adams</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
+      <media:credit>REUTERS/Hollie Adams</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353123/hacker-angriff-nestl233-spricht-von-cybersicherheitsvorfall?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353123/hacker-angriff-nestl233-spricht-von-cybersicherheitsvorfall?ref=rss</link>
+      <title>Cybersicherheitsvorfall bei Nestlé</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kjBSYw/rs:fill:150:0/plain/lido-images/2026/09/17/5854de06-f54b-4970-a870-751786ad94a0.jpg"&gt;Der Geschäftsbetrieb laufe normal, es seien bisher keine Auswirkungen festgestellt worden</description>
+      <pubDate>Tue, 08 Dec 2026 11:50:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kjBSYw/rs:fill:150:0/plain/lido-images/2026/09/17/5854de06-f54b-4970-a870-751786ad94a0.jpg" />
+        <media:content width="800" url="https://i.ds.at/DJVdBQ/rs:fill:800:0/plain/lido-images/2026/09/17/5854de06-f54b-4970-a870-751786ad94a0.jpg" />
+        <media:credit>AFP/FABRICE COFFRINI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kjBSYw/rs:fill:150:0/plain/lido-images/2026/09/17/5854de06-f54b-4970-a870-751786ad94a0.jpg" />
+      <media:credit>AFP/FABRICE COFFRINI</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen?ref=rss</link>
+      <title>Kundendaten bei Hackerangriff auf Salzburger Rockhouse gestohlen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bbX-bg/rs:fill:150:0/plain/lido-images/2026/10/23/ec1f325a-4769-4004-86a1-61b81b20626b.jpg"&gt;Mehrere unbefugte Zugriffe wurden seit Mai 2024 festgestellt. Die aktuelle Website und das angebundenes Ticketing-System des Veranstalters sind nicht betroffen</description>
+      <pubDate>Tue, 08 Dec 2026 08:21:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bbX-bg/rs:fill:150:0/plain/lido-images/2026/10/23/ec1f325a-4769-4004-86a1-61b81b20626b.jpg" />
+        <media:content width="800" url="https://i.ds.at/fiyGjQ/rs:fill:800:0/plain/lido-images/2026/10/23/ec1f325a-4769-4004-86a1-61b81b20626b.jpg" />
+        <media:credit>REUTERS/Kacper Pempel</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bbX-bg/rs:fill:150:0/plain/lido-images/2026/10/23/ec1f325a-4769-4004-86a1-61b81b20626b.jpg" />
+      <media:credit>REUTERS/Kacper Pempel</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352941/ex-darknet-pionier-warnt-ein-betrueger-braucht-15-minuten-um-ihr-unternehmen-zu-kopieren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352941/ex-darknet-pionier-warnt-ein-betrueger-braucht-15-minuten-um-ihr-unternehmen-zu-kopieren?ref=rss</link>

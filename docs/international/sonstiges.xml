@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353156/gericht-in-kenia-gesundheitsabkommen-mit-usa-ist-verfassungswidrig?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353156/gericht-in-kenia-gesundheitsabkommen-mit-usa-ist-verfassungswidrig?ref=rss</link>
+      <title>Gericht in Kenia: Gesundheitsabkommen mit USA ist verfassungswidrig</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg"&gt;Das Abkommen entspricht laut einem Urteil nicht den kenianischen Datenschutzbestimmungen</description>
+      <pubDate>Tue, 08 Dec 2026 17:07:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
+        <media:content width="800" url="https://i.ds.at/ztmO0A/rs:fill:800:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
+        <media:credit>REUTERS/Monicah Mwangi</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
+      <media:credit>REUTERS/Monicah Mwangi</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353100/fast-100-tote-bei-heftigen-k228mpfen-im-s252dwesten-somalias?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353100/fast-100-tote-bei-heftigen-k228mpfen-im-s252dwesten-somalias?ref=rss</link>
+      <title>Fast 100 Tote bei heftigen Kämpfen im Südwesten Somalias</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg"&gt;Bis zu 15 Zivilisten sollen unter den Getöteten sein. Laut einem Arzt sei die Stadt Baidoa "zur Hölle auf Erden geworden"</description>
+      <pubDate>Tue, 08 Dec 2026 09:27:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
+        <media:content width="800" url="https://i.ds.at/TELpkw/rs:fill:800:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
+        <media:credit>REUTERS/Stringer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
+      <media:credit>REUTERS/Stringer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</link>
@@ -412,6 +440,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/6PqiMg/rs:fill:150:0/plain/lido-images/2026/11/24/f5baf500-6112-4792-bec3-f7bd4f9e7752.jpg" />
       <media:credit>Hosseinronaghi/CC0 1.0</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/2000132967790/europa-im-diskurs?ref=rss</guid>
+      <link>https://www.derstandard.at/story/2000132967790/europa-im-diskurs?ref=rss</link>
+      <title>Die Folgen der US-Zwischenwahlen und die Zukunft von MAGA</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xKSGHA/rs:fill:150:0/plain/lido-images/2025/10/23/491990bd-ba61-4f94-acd2-f86651dc43d5.jpeg"&gt;Was bedeutet der Sieg der Demokraten für die US-Politik und internationale Entwicklungen?</description>
+      <pubDate>Mon, 31 Jan 2022 09:06:37 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xKSGHA/rs:fill:150:0/plain/lido-images/2025/10/23/491990bd-ba61-4f94-acd2-f86651dc43d5.jpeg" />
+        <media:content width="800" url="https://i.ds.at/6w07tA/rs:fill:800:0/plain/lido-images/2025/10/23/491990bd-ba61-4f94-acd2-f86651dc43d5.jpeg" />
+        <media:credit>DER STANDARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xKSGHA/rs:fill:150:0/plain/lido-images/2025/10/23/491990bd-ba61-4f94-acd2-f86651dc43d5.jpeg" />
+      <media:credit>DER STANDARD</media:credit>
     </item>
   </channel>
 </rss>

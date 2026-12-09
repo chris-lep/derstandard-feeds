@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 05:38:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352971/chinesische-sonde-buerstet-probe-von-einem-quasimond-der-erde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352971/chinesische-sonde-buerstet-probe-von-einem-quasimond-der-erde?ref=rss</link>
+      <title>Chinesische Sonde bürstet Probe von einem Quasimond der Erde</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_TFetQ/rs:fill:150:0/plain/lido-images/2026/12/07/853dbec2-157f-4051-9657-7bc17b8d7e1b.jpg"&gt;Die Sonde Tianwen-2 hat auf dem nur 20 bis 30 Meter großen Kamo'oalewa Material eingesammelt. Ob der Erdbegleiter ein Splitter des Mondes ist, soll das Labor klären</description>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_TFetQ/rs:fill:150:0/plain/lido-images/2026/12/07/853dbec2-157f-4051-9657-7bc17b8d7e1b.jpg" />
+        <media:content width="800" url="https://i.ds.at/kVNp8Q/rs:fill:800:0/plain/lido-images/2026/12/07/853dbec2-157f-4051-9657-7bc17b8d7e1b.jpg" />
+        <media:credit>CNSA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_TFetQ/rs:fill:150:0/plain/lido-images/2026/12/07/853dbec2-157f-4051-9657-7bc17b8d7e1b.jpg" />
+      <media:credit>CNSA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss</link>

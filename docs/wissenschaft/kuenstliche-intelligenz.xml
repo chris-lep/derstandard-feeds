@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 14:13:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353128/anthropic-mathematiker-will-nun-auch-die-legendaere-abc-vermutung-geloest-haben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353128/anthropic-mathematiker-will-nun-auch-die-legendaere-abc-vermutung-geloest-haben?ref=rss</link>
+      <title>Anthropic-Mathematiker will nun auch die legendäre abc-Vermutung gelöst haben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/C-SxJw/rs:fill:150:0/plain/lido-images/2026/09/25/8b8e268d-764e-4084-9ceb-78d7b803b873.jpg"&gt;Levent Alpöge verkündet die nächste Sensation, ohne noch den Beweis zu veröffentlichen. Und OpenAI hat anscheinend eine wichtige Version der Poincaré-Vermutung widerlegt</description>
+      <pubDate>Tue, 08 Dec 2026 14:56:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/C-SxJw/rs:fill:150:0/plain/lido-images/2026/09/25/8b8e268d-764e-4084-9ceb-78d7b803b873.jpg" />
+        <media:content width="800" url="https://i.ds.at/viXJEA/rs:fill:800:0/plain/lido-images/2026/09/25/8b8e268d-764e-4084-9ceb-78d7b803b873.jpg" />
+        <media:credit>Ruf, Marlene, Creative Commons</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/C-SxJw/rs:fill:150:0/plain/lido-images/2026/09/25/8b8e268d-764e-4084-9ceb-78d7b803b873.jpg" />
+      <media:credit>Ruf, Marlene, Creative Commons</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352649/was-ist-post-quantum-kryptografie-und-warum-schickt-sie-bitcoin-auf-talfahrt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352649/was-ist-post-quantum-kryptografie-und-warum-schickt-sie-bitcoin-auf-talfahrt?ref=rss</link>

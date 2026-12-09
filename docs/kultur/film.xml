@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353147/david-fincher-der-duestere-meisterfilmer-aus-colorado?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353147/david-fincher-der-duestere-meisterfilmer-aus-colorado?ref=rss</link>
+      <title>David Fincher, der düstere Meisterfilmer aus Colorado</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XRspig/rs:fill:150:0/plain/lido-images/2026/12/08/56022820-2c03-4728-903b-2496024fb822.jpg"&gt;Als "Gun-for-Hire"-Spezialist hat Fincher einen Quentin-Tarantino-Stoff mit Brad Pitt weiterverarbeitet. Beim Drehen benützt er jetzt Künstliche Intelligenz</description>
+      <pubDate>Tue, 08 Dec 2026 15:40:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XRspig/rs:fill:150:0/plain/lido-images/2026/12/08/56022820-2c03-4728-903b-2496024fb822.jpg" />
+        <media:content width="800" url="https://i.ds.at/c3z_XA/rs:fill:800:0/plain/lido-images/2026/12/08/56022820-2c03-4728-903b-2496024fb822.jpg" />
+        <media:credit>REUTERS/Sarah Meyssonnier</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XRspig/rs:fill:150:0/plain/lido-images/2026/12/08/56022820-2c03-4728-903b-2496024fb822.jpg" />
+      <media:credit>REUTERS/Sarah Meyssonnier</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353034/golden-globes-nominierungen-f252r-seydoux-und-h252ller-in-austro-filmen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353034/golden-globes-nominierungen-f252r-seydoux-und-h252ller-in-austro-filmen?ref=rss</link>

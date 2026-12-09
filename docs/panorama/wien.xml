@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353109/haus-auf-wiener-214bb-areal-stand-in-vollbrand?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353109/haus-auf-wiener-214bb-areal-stand-in-vollbrand?ref=rss</link>
+      <title>Haus auf Wiener ÖBB-Areal stand in Vollbrand</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg"&gt;Das Gebäude war momentan ungenutzt, es gibt keine Verletzten</description>
+      <pubDate>Tue, 08 Dec 2026 09:58:49 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
+        <media:content width="800" url="https://i.ds.at/Ua97aA/rs:fill:800:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
+        <media:credit>Alexander - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
+      <media:credit>Alexander - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352826/66-j228hrige-bei-wohnungsbrand-in-wien-hernals-schwer-verletzt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352826/66-j228hrige-bei-wohnungsbrand-in-wien-hernals-schwer-verletzt?ref=rss</link>

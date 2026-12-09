@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Forschung.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/forschung.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352973/mehr-gewicht-mehr-beschwerden-welche-rolle-der-bmi-bei-der-perimenopause-spielt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352973/mehr-gewicht-mehr-beschwerden-welche-rolle-der-bmi-bei-der-perimenopause-spielt?ref=rss</link>
+      <title>Mehr Gewicht, mehr Beschwerden? Welche Rolle der BMI bei der Perimenopause spielt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/onA7gw/rs:fill:150:0/plain/lido-images/2026/12/07/a060ea78-0c9f-4a25-895d-242ed63e5a96.jpg"&gt;Ein höherer Body-Mass-Index geht in der Perimenopause mit stärkeren körperlichen Beschwerden einher. Aber auch psychische und soziale Faktoren spielen eine zentrale Rolle</description>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/onA7gw/rs:fill:150:0/plain/lido-images/2026/12/07/a060ea78-0c9f-4a25-895d-242ed63e5a96.jpg" />
+        <media:content width="800" url="https://i.ds.at/CsxwmA/rs:fill:800:0/plain/lido-images/2026/12/07/a060ea78-0c9f-4a25-895d-242ed63e5a96.jpg" />
+        <media:credit>Seventyfour - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/onA7gw/rs:fill:150:0/plain/lido-images/2026/12/07/a060ea78-0c9f-4a25-895d-242ed63e5a96.jpg" />
+      <media:credit>Seventyfour - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351835/sauna-oder-eisbad-was-ist-nach-dem-training-sinnvoller?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351835/sauna-oder-eisbad-was-ist-nach-dem-training-sinnvoller?ref=rss</link>
