@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353631/nvidia-chef-sagt-us-kongress-sch228rfere-ausfuhr-kontrollen-zu?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353631/nvidia-chef-sagt-us-kongress-sch228rfere-ausfuhr-kontrollen-zu?ref=rss</link>
+      <title>Nvidia-Chef Huang sagt US-Kongress künftig schärfere Ausfuhr-Kontrollen zu</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gidmrg/rs:fill:150:0/plain/lido-images/2026/12/10/12a160e8-cdb0-4f45-91b8-ddca2764f965.jpg"&gt;Das Unternehmen werde Inspektionen vornehmen und von Cloud-Anbietern verlangen, ihre Kunden offenzulegen, teilte der kurzfristig abgesetzte und dann zurückgekehrte Nvidia-Chef mit</description>
+      <pubDate>Thu, 10 Dec 2026 20:34:59 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gidmrg/rs:fill:150:0/plain/lido-images/2026/12/10/12a160e8-cdb0-4f45-91b8-ddca2764f965.jpg" />
+        <media:content width="800" url="https://i.ds.at/-sBidw/rs:fill:800:0/plain/lido-images/2026/12/10/12a160e8-cdb0-4f45-91b8-ddca2764f965.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/FINN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gidmrg/rs:fill:150:0/plain/lido-images/2026/12/10/12a160e8-cdb0-4f45-91b8-ddca2764f965.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/FINN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353117/nach-hackerangriff-munich-re-und-ergo-fahren-systeme-schrittweise-hoch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353117/nach-hackerangriff-munich-re-und-ergo-fahren-systeme-schrittweise-hoch?ref=rss</link>

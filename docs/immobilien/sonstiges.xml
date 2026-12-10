@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Immobilien, die in keinem anderen Immobilien-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353309/ein-standard-haus-als-raum-fuer-eine-fake-news-ausstellung-in-gallneukirchen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353309/ein-standard-haus-als-raum-fuer-eine-fake-news-ausstellung-in-gallneukirchen?ref=rss</link>
+      <title>Ein STANDARD-Haus als Raum für eine Fake-News-Ausstellung in Gallneukirchen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/BC0zhA/rs:fill:150:0/plain/lido-images/2026/12/09/953d7e70-1b9e-480f-8d1d-f3a1c2483dfe.jpg"&gt;Der Künstler und Malermeister Leopold Hackl-Lehner hat ein Abbruchhaus im Stadtkern vollflächig mit dem STANDARD beklebt</description>
+      <pubDate>Thu, 10 Dec 2026 09:10:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/BC0zhA/rs:fill:150:0/plain/lido-images/2026/12/09/953d7e70-1b9e-480f-8d1d-f3a1c2483dfe.jpg" />
+        <media:content width="800" url="https://i.ds.at/MDv5gg/rs:fill:800:0/plain/lido-images/2026/12/09/953d7e70-1b9e-480f-8d1d-f3a1c2483dfe.jpg" />
+        <media:credit>Peter Oberbichler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/BC0zhA/rs:fill:150:0/plain/lido-images/2026/12/09/953d7e70-1b9e-480f-8d1d-f3a1c2483dfe.jpg" />
+      <media:credit>Peter Oberbichler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351363/otto-wagner-areal-was-es-war-was-es-ist-und-was-daraus-werden-soll?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351363/otto-wagner-areal-was-es-war-was-es-ist-und-was-daraus-werden-soll?ref=rss</link>

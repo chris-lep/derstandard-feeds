@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss</link>
+      <title>Weltweit mehr als zwei Grad wärmer: November brach alle Rekorde</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/UKuL9A/rs:fill:150:0/plain/lido-images/2026/08/22/94c8b1d4-526f-4e56-91af-69f65fba5f6e.jpg"&gt;Das Jahr 2026 ist laut dem EU-Klimawandeldienst Copernicus auf dem Weg, das wärmste jemals gemessene Jahr zu werden</description>
+      <pubDate>Thu, 10 Dec 2026 04:38:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/UKuL9A/rs:fill:150:0/plain/lido-images/2026/08/22/94c8b1d4-526f-4e56-91af-69f65fba5f6e.jpg" />
+        <media:content width="800" url="https://i.ds.at/WYFZgw/rs:fill:800:0/plain/lido-images/2026/08/22/94c8b1d4-526f-4e56-91af-69f65fba5f6e.jpg" />
+        <media:credit>AFP/RALF HIRSCHBERGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/UKuL9A/rs:fill:150:0/plain/lido-images/2026/08/22/94c8b1d4-526f-4e56-91af-69f65fba5f6e.jpg" />
+      <media:credit>AFP/RALF HIRSCHBERGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352483/je-besser-der-sex-desto-geringer-der-wunsch-nach-einer-beziehung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352483/je-besser-der-sex-desto-geringer-der-wunsch-nach-einer-beziehung?ref=rss</link>

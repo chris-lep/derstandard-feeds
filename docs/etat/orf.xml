@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 18:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353614/richter-am-arbeitsgericht-erklaerte-sich-in-causa-weissmann-fuer-befangen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353614/richter-am-arbeitsgericht-erklaerte-sich-in-causa-weissmann-fuer-befangen?ref=rss</link>
+      <title>Richter am Arbeitsgericht erklärte sich in Causa Weißmann für befangen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SfRxNw/rs:fill:150:0/plain/lido-images/2026/08/11/86445d7d-df59-4d37-aac8-f4269a868406.jpg"&gt;Er kennt jene Publikumsratsvorsitzende seit Jahren, die als Zeugin aussagen sollte</description>
+      <pubDate>Thu, 10 Dec 2026 17:48:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SfRxNw/rs:fill:150:0/plain/lido-images/2026/08/11/86445d7d-df59-4d37-aac8-f4269a868406.jpg" />
+        <media:content width="800" url="https://i.ds.at/QJYnIA/rs:fill:800:0/plain/lido-images/2026/08/11/86445d7d-df59-4d37-aac8-f4269a868406.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SfRxNw/rs:fill:150:0/plain/lido-images/2026/08/11/86445d7d-df59-4d37-aac8-f4269a868406.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353256/zwischen-einkaufserlebnis-alkohol-und-vorurteilen-unterwegs-mit-ed-moschitz-im-shopping-center?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353256/zwischen-einkaufserlebnis-alkohol-und-vorurteilen-unterwegs-mit-ed-moschitz-im-shopping-center?ref=rss</link>
+      <title>Zwischen Einkaufserlebnis, Alkohol und Vorurteilen: Unterwegs mit Ed Moschitz im Shopping-Center</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8855_g/rs:fill:150:0/plain/lido-images/2026/12/10/9b6e07a6-e9d9-401e-ab60-7a081b1c9c3e.jpg"&gt;ORF-"Schauplatz" über den Alltag in der künstlichen Welt der Konsumtempel – Donnerstag, 21.05 Uhr in ORF 2</description>
+      <pubDate>Thu, 10 Dec 2026 13:44:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8855_g/rs:fill:150:0/plain/lido-images/2026/12/10/9b6e07a6-e9d9-401e-ab60-7a081b1c9c3e.jpg" />
+        <media:content width="800" url="https://i.ds.at/ynxpIg/rs:fill:800:0/plain/lido-images/2026/12/10/9b6e07a6-e9d9-401e-ab60-7a081b1c9c3e.jpg" />
+        <media:credit>ORF</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8855_g/rs:fill:150:0/plain/lido-images/2026/12/10/9b6e07a6-e9d9-401e-ab60-7a081b1c9c3e.jpg" />
+      <media:credit>ORF</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352527/orf-wahl-kommaustria-weist-westenthaler-beschwerde-gegen-pig-kuer-ab?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352527/orf-wahl-kommaustria-weist-westenthaler-beschwerde-gegen-pig-kuer-ab?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Webmix.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/webmix.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353414/willkommen-im-1-dollar-club-wie-wenig-selbstlos-jensen-huangs-symbolisches-gehalt-ist-ein-schrei-nach-liebe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353414/willkommen-im-1-dollar-club-wie-wenig-selbstlos-jensen-huangs-symbolisches-gehalt-ist-ein-schrei-nach-liebe?ref=rss</link>
+      <title>Willkommen im 1-Dollar-Club: Wie selbstgerecht das symbolische Gehalt von Jensen Huang wirklich ist</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jb0rEg/rs:fill:150:0/plain/lido-images/2026/12/10/0afdfc94-672d-49fa-a67a-d7d8aefdc0ce.jpg"&gt;Mit dem Verzicht auf sein reguläres Gehalt macht es Nvidia-CEO Jensen Huang Vorbildern wie Steve Jobs, Elon Musk oder Mark Zuckerberg gleich. Eine altbewährte Marketing-Strategie</description>
+      <pubDate>Thu, 10 Dec 2026 11:16:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jb0rEg/rs:fill:150:0/plain/lido-images/2026/12/10/0afdfc94-672d-49fa-a67a-d7d8aefdc0ce.jpg" />
+        <media:content width="800" url="https://i.ds.at/TFs-7A/rs:fill:800:0/plain/lido-images/2026/12/10/0afdfc94-672d-49fa-a67a-d7d8aefdc0ce.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/CHIP</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jb0rEg/rs:fill:150:0/plain/lido-images/2026/12/10/0afdfc94-672d-49fa-a67a-d7d8aefdc0ce.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/CHIP</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353417/analoges-comeback-darum-bringt-kodak-den-mikrofilm-zurueck?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353417/analoges-comeback-darum-bringt-kodak-den-mikrofilm-zurueck?ref=rss</link>
+      <title>Analoges Comeback: Darum bringt Kodak den Mikrofilm zurück</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pBAeLw/rs:fill:150:0/plain/lido-images/2026/12/10/c6d1942b-ab05-439c-a729-84d8dec8a4f9.jpg"&gt;Angesichts wachsender Sorgen vor Cyberattacken und KI-Fälschungen belebt der US-Konzern ein fast vergessenes Speichermedium des 20. Jahrhunderts wieder</description>
+      <pubDate>Thu, 10 Dec 2026 08:52:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pBAeLw/rs:fill:150:0/plain/lido-images/2026/12/10/c6d1942b-ab05-439c-a729-84d8dec8a4f9.jpg" />
+        <media:content width="800" url="https://i.ds.at/n92RIQ/rs:fill:800:0/plain/lido-images/2026/12/10/c6d1942b-ab05-439c-a729-84d8dec8a4f9.jpg" />
+        <media:credit>Kodak</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pBAeLw/rs:fill:150:0/plain/lido-images/2026/12/10/c6d1942b-ab05-439c-a729-84d8dec8a4f9.jpg" />
+      <media:credit>Kodak</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353025/nachfrage-nach-luxusbunkern-fuer-den-doomsday-steigt-rapide?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353025/nachfrage-nach-luxusbunkern-fuer-den-doomsday-steigt-rapide?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 05:38:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351969/sparstift-wird-auch-bei-wiener-neubaufoerderung-angesetzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351969/sparstift-wird-auch-bei-wiener-neubaufoerderung-angesetzt?ref=rss</link>
+      <title>Sparstift wird auch bei Wiener Neubauförderung angesetzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nTKd7g/rs:fill:150:0/plain/lido-images/2026/02/26/4d7bba38-b432-43e3-a4d0-fa665726632c.jpg"&gt;Kritik an Verkaufsplänen der Arwag, die die SPÖ derzeit aber noch kleinredet</description>
+      <pubDate>Thu, 10 Dec 2026 16:09:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nTKd7g/rs:fill:150:0/plain/lido-images/2026/02/26/4d7bba38-b432-43e3-a4d0-fa665726632c.jpg" />
+        <media:content width="800" url="https://i.ds.at/U5tv4A/rs:fill:800:0/plain/lido-images/2026/02/26/4d7bba38-b432-43e3-a4d0-fa665726632c.jpg" />
+        <media:credit>Martin Putschögl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nTKd7g/rs:fill:150:0/plain/lido-images/2026/02/26/4d7bba38-b432-43e3-a4d0-fa665726632c.jpg" />
+      <media:credit>Martin Putschögl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352251/roots-hub-enercube-oesterreichisches-know-how-fuer-die-waermewende?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352251/roots-hub-enercube-oesterreichisches-know-how-fuer-die-waermewende?ref=rss</link>

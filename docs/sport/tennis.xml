@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Tennis.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/tennis.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 02:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353589/anastasia-potapova-wird-nicht-mehr-in-russland-oder-in-belarus-antreten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353589/anastasia-potapova-wird-nicht-mehr-in-russland-oder-in-belarus-antreten?ref=rss</link>
+      <title>Anastasia Potapova wird "nicht mehr in Russland oder in Belarus antreten"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9Jc3tQ/rs:fill:150:0/plain/lido-images/2026/12/10/75434f4b-7311-48a5-ab53-9abb24e3b31c.jpg"&gt;ÖTV-Präsident Richard Grasl ist nach Videocall mit der austro-russischen Tennisspielerin besänftigt. "Sie steht zu uns, und wir stehen zu ihr"</description>
+      <pubDate>Thu, 10 Dec 2026 14:59:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9Jc3tQ/rs:fill:150:0/plain/lido-images/2026/12/10/75434f4b-7311-48a5-ab53-9abb24e3b31c.jpg" />
+        <media:content width="800" url="https://i.ds.at/A_q5Cg/rs:fill:800:0/plain/lido-images/2026/12/10/75434f4b-7311-48a5-ab53-9abb24e3b31c.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/SARAH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9Jc3tQ/rs:fill:150:0/plain/lido-images/2026/12/10/75434f4b-7311-48a5-ab53-9abb24e3b31c.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/SARAH</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353395/tennis-schw228rzler-verlor-next-gen-auftakt-gegen-landaluce-glatt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353395/tennis-schw228rzler-verlor-next-gen-auftakt-gegen-landaluce-glatt?ref=rss</link>
+      <title>Schwärzler verliert Next-Gen-Auftakt in Reggio Calabria glatt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tpW6RA/rs:fill:150:0/plain/lido-images/2026/12/09/3656cf45-7d16-434d-bddb-176d1625e143.jpg"&gt;Der Vorarlberger unterlag dem topgesetzten Spanier Martin Landaluce in drei verkürzten Sätzen</description>
+      <pubDate>Wed, 09 Dec 2026 22:49:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tpW6RA/rs:fill:150:0/plain/lido-images/2026/12/09/3656cf45-7d16-434d-bddb-176d1625e143.jpg" />
+        <media:content width="800" url="https://i.ds.at/6fLfFg/rs:fill:800:0/plain/lido-images/2026/12/09/3656cf45-7d16-434d-bddb-176d1625e143.jpg" />
+        <media:credit>EPA/CARMELO IMBESI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tpW6RA/rs:fill:150:0/plain/lido-images/2026/12/09/3656cf45-7d16-434d-bddb-176d1625e143.jpg" />
+      <media:credit>EPA/CARMELO IMBESI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353157/tennistalent-schwaerzler-tritt-als-erster-oesterreicher-bei-next-gen-finals-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353157/tennistalent-schwaerzler-tritt-als-erster-oesterreicher-bei-next-gen-finals-an?ref=rss</link>

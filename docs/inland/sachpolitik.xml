@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Sachpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sachpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353302/sozialhilfe-vor-beschluss-regierung-erhoert-ruf-nach-linderung-fast-nicht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353302/sozialhilfe-vor-beschluss-regierung-erhoert-ruf-nach-linderung-fast-nicht?ref=rss</link>
+      <title>Sozialhilfe vor Beschluss – Regierung erhört Ruf nach Linderung (fast) nicht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xuIzwA/rs:fill:150:0/plain/lido-images/2026/11/19/6ad129c8-4fe9-490c-a540-c0e8c8151041.jpg"&gt;ÖVP, SPÖ und Neos wollen das umstrittene Grundsatzgesetz am Donnerstag fixieren. In letzter Minute soll noch eine Verbesserung für Menschen mit Behinderung kommen – wenn die Länder mitziehen</description>
+      <pubDate>Thu, 10 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xuIzwA/rs:fill:150:0/plain/lido-images/2026/11/19/6ad129c8-4fe9-490c-a540-c0e8c8151041.jpg" />
+        <media:content width="800" url="https://i.ds.at/DzoeFg/rs:fill:800:0/plain/lido-images/2026/11/19/6ad129c8-4fe9-490c-a540-c0e8c8151041.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xuIzwA/rs:fill:150:0/plain/lido-images/2026/11/19/6ad129c8-4fe9-490c-a540-c0e8c8151041.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353179/2460-euro-jaehrlich-pflegebonus-wird-gesetzlich-abgesichert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353179/2460-euro-jaehrlich-pflegebonus-wird-gesetzlich-abgesichert?ref=rss</link>

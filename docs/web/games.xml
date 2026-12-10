@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Games.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/games.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353515/boerse-feiert-chinesische-finanzspritze-fuer-spiele-entwickler-ubisoft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353515/boerse-feiert-chinesische-finanzspritze-fuer-spiele-entwickler-ubisoft?ref=rss</link>
+      <title>Börse feiert chinesische Finanzspritze für Spiele-Entwickler Ubisoft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KkTtEg/rs:fill:150:0/plain/lido-images/2026/07/07/33bc16be-0497-4288-87bf-e9db71c2ae88.jpg"&gt;Ubisoft erhält 448 Millionen Euro von seinem chinesischem Großaktionär Tencent</description>
+      <pubDate>Thu, 10 Dec 2026 11:21:06 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KkTtEg/rs:fill:150:0/plain/lido-images/2026/07/07/33bc16be-0497-4288-87bf-e9db71c2ae88.jpg" />
+        <media:content width="800" url="https://i.ds.at/ZGOsRw/rs:fill:800:0/plain/lido-images/2026/07/07/33bc16be-0497-4288-87bf-e9db71c2ae88.jpg" />
+        <media:credit>Ubisoft</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KkTtEg/rs:fill:150:0/plain/lido-images/2026/07/07/33bc16be-0497-4288-87bf-e9db71c2ae88.jpg" />
+      <media:credit>Ubisoft</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351912/2-advent-gewinnspiel-mit-recall-das-schicksal-einer-zivilisation-bestimmen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351912/2-advent-gewinnspiel-mit-recall-das-schicksal-einer-zivilisation-bestimmen?ref=rss</link>

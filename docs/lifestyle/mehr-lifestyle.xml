@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 14:20:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000349482/pro-kontra-luxus-adventkalender?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000349482/pro-kontra-luxus-adventkalender?ref=rss</link>
+      <title>Pro &amp; Kontra: Luxus-Adventkalender</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/46OxgA/rs:fill:150:0/plain/lido-images/2026/12/09/27ee00e8-a325-47f3-9ef4-77081447abea.jpg"&gt;Glamour oder Klimbim?</description>
+      <pubDate>Thu, 10 Dec 2026 17:54:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/46OxgA/rs:fill:150:0/plain/lido-images/2026/12/09/27ee00e8-a325-47f3-9ef4-77081447abea.jpg" />
+        <media:content width="800" url="https://i.ds.at/yhzlUw/rs:fill:800:0/plain/lido-images/2026/12/09/27ee00e8-a325-47f3-9ef4-77081447abea.jpg" />
+        <media:credit>New Africa - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/46OxgA/rs:fill:150:0/plain/lido-images/2026/12/09/27ee00e8-a325-47f3-9ef4-77081447abea.jpg" />
+      <media:credit>New Africa - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351278/wetten-dass-ist-zurueck-aber-wollen-wir-das-ueberhaupt-noch-sehen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351278/wetten-dass-ist-zurueck-aber-wollen-wir-das-ueberhaupt-noch-sehen?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kunst.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kunst.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353558/dorotheum-verzeichnet-bestes-jahresergebnis-in-seiner-geschichte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353558/dorotheum-verzeichnet-bestes-jahresergebnis-in-seiner-geschichte?ref=rss</link>
+      <title>Dorotheum verzeichnet bestes Jahresergebnis in seiner Geschichte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qOCEFg/rs:fill:150:0/plain/lido-images/2026/11/06/b08dc580-f2b6-4f71-88a2-b57d0611fbbe.jpg"&gt;Verkaufsquoten gegenüber Rekordjahr 2025 nochmals um fünf Prozent gestiegen – Starke Online-Präsenz und sieben Auslandsstandorte mitverantwortlich für Erfolg</description>
+      <pubDate>Thu, 10 Dec 2026 13:40:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qOCEFg/rs:fill:150:0/plain/lido-images/2026/11/06/b08dc580-f2b6-4f71-88a2-b57d0611fbbe.jpg" />
+        <media:content width="800" url="https://i.ds.at/k7B-8A/rs:fill:800:0/plain/lido-images/2026/11/06/b08dc580-f2b6-4f71-88a2-b57d0611fbbe.jpg" />
+        <media:credit>Dorotheum</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qOCEFg/rs:fill:150:0/plain/lido-images/2026/11/06/b08dc580-f2b6-4f71-88a2-b57d0611fbbe.jpg" />
+      <media:credit>Dorotheum</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353465/rodins-denker-erzielt-in-genf-72-millionen-euro?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353465/rodins-denker-erzielt-in-genf-72-millionen-euro?ref=rss</link>
+      <title>Rodins "Denker" erzielt in Genf 7,2 Millionen Euro</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/u35IyA/rs:fill:150:0/plain/lido-images/2026/12/10/604a9282-d365-4749-b5af-0d2688dfb84c.png"&gt;Eine der rund 40 "Denker"-Bronzestatuen des französischen Bildhauers kam in der Schweiz unter den Hammer</description>
+      <pubDate>Thu, 10 Dec 2026 10:06:57 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/u35IyA/rs:fill:150:0/plain/lido-images/2026/12/10/604a9282-d365-4749-b5af-0d2688dfb84c.png" />
+        <media:content width="800" url="https://i.ds.at/Axa7IQ/rs:fill:800:0/plain/lido-images/2026/12/10/604a9282-d365-4749-b5af-0d2688dfb84c.png" />
+        <media:credit>AFP/Coffrini</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/u35IyA/rs:fill:150:0/plain/lido-images/2026/12/10/604a9282-d365-4749-b5af-0d2688dfb84c.png" />
+      <media:credit>AFP/Coffrini</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353360/29-bewerbungen-fuer-die-wirtschaftliche-geschaeftsfuehrung-des-khm?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353360/29-bewerbungen-fuer-die-wirtschaftliche-geschaeftsfuehrung-des-khm?ref=rss</link>

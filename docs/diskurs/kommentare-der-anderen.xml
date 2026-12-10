@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353207/causa-huang-was-bleibt-wenn-einer-geht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353207/causa-huang-was-bleibt-wenn-einer-geht?ref=rss</link>
+      <title>Causa Huang: Was bleibt, wenn einer geht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lXwa2g/rs:fill:150:0/plain/lido-images/2026/11/28/e062a0b5-ed3c-49c1-b959-f812c7a69262.jpg"&gt;Der Fall Jensen Huang ist nur ein prominentes Beispiel: Unersetzbar ist kein Kompliment. Viele Betriebe finden keine Nachfolge. Schuld ist oft nicht die nächste Generation, sondern die jetzige</description>
+      <pubDate>Thu, 10 Dec 2026 09:29:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lXwa2g/rs:fill:150:0/plain/lido-images/2026/11/28/e062a0b5-ed3c-49c1-b959-f812c7a69262.jpg" />
+        <media:content width="800" url="https://i.ds.at/u8hAiw/rs:fill:800:0/plain/lido-images/2026/11/28/e062a0b5-ed3c-49c1-b959-f812c7a69262.jpg" />
+        <media:credit>Zhengzhong Tu via REUTERS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lXwa2g/rs:fill:150:0/plain/lido-images/2026/11/28/e062a0b5-ed3c-49c1-b959-f812c7a69262.jpg" />
+      <media:credit>Zhengzhong Tu via REUTERS</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352360/geordnete-zuwanderung-forcieren-asylsuche-erschweren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352360/geordnete-zuwanderung-forcieren-asylsuche-erschweren?ref=rss</link>

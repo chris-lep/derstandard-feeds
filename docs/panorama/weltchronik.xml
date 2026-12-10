@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353405/andrew-tate-wegen-missbrauch-einer-15-jaehrigen-angeklagt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353405/andrew-tate-wegen-missbrauch-einer-15-jaehrigen-angeklagt?ref=rss</link>
+      <title>Andrew Tate wegen Missbrauch einer 15-Jährigen angeklagt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/42ltuQ/rs:fill:150:0/plain/lido-images/2026/12/10/55bc6921-7c18-4276-90f3-755e049afb96.jpg"&gt;Die zentrale Anklagebehörde in London hat neue Vorwürfe gegen den frauenfeindlichen Influencer erhoben. Es geht um sexuelle Handlungen mit einer Minderjährigen</description>
+      <pubDate>Thu, 10 Dec 2026 06:09:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/42ltuQ/rs:fill:150:0/plain/lido-images/2026/12/10/55bc6921-7c18-4276-90f3-755e049afb96.jpg" />
+        <media:content width="800" url="https://i.ds.at/ndGVbg/rs:fill:800:0/plain/lido-images/2026/12/10/55bc6921-7c18-4276-90f3-755e049afb96.jpg" />
+        <media:credit>AFP/DANIEL MIHAILESCU</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/42ltuQ/rs:fill:150:0/plain/lido-images/2026/12/10/55bc6921-7c18-4276-90f3-755e049afb96.jpg" />
+      <media:credit>AFP/DANIEL MIHAILESCU</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353319/zwei-m228dchen-nahe-us-schule-von-frau-erschossen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353319/zwei-m228dchen-nahe-us-schule-von-frau-erschossen?ref=rss</link>

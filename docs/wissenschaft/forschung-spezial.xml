@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000346802/plastikfressenden-pilzen-auf-der-spur?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000346802/plastikfressenden-pilzen-auf-der-spur?ref=rss</link>
+      <title>Plastikfressenden Pilzen auf der Spur</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1YsSUQ/rs:fill:150:0/plain/lido-images/2026/10/30/7d806f7c-5082-403b-b423-75a639436ffc.jpg"&gt;Denise Lehner und Nikola Jelinek schauten bei ihrer HTL-Diplomarbeit Pilzen beim Abbau von Kunststoff zu</description>
+      <pubDate>Thu, 10 Dec 2026 14:03:35 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1YsSUQ/rs:fill:150:0/plain/lido-images/2026/10/30/7d806f7c-5082-403b-b423-75a639436ffc.jpg" />
+        <media:content width="800" url="https://i.ds.at/hlI-Iw/rs:fill:800:0/plain/lido-images/2026/10/30/7d806f7c-5082-403b-b423-75a639436ffc.jpg" />
+        <media:credit>GFKT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1YsSUQ/rs:fill:150:0/plain/lido-images/2026/10/30/7d806f7c-5082-403b-b423-75a639436ffc.jpg" />
+      <media:credit>GFKT</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352266/warum-an-schulen-mit-ki-geschichten-geschrieben-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352266/warum-an-schulen-mit-ki-geschichten-geschrieben-werden?ref=rss</link>
+      <title>Warum an Schulen mit KI Geschichten geschrieben werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CbIcaw/rs:fill:150:0/plain/lido-images/2026/12/04/7c51e6d4-2c8d-488b-839e-4fe4e3a0dcac.jpg"&gt;KI durchdringt auch den Alltag von Kindern und Jugendlichen. Das Projekt „GrimmKI“ will ihnen den richtigen Umgang mit KI vermitteln, indem damit Geschichten erzählt werden</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CbIcaw/rs:fill:150:0/plain/lido-images/2026/12/04/7c51e6d4-2c8d-488b-839e-4fe4e3a0dcac.jpg" />
+        <media:content width="800" url="https://i.ds.at/3xItFQ/rs:fill:800:0/plain/lido-images/2026/12/04/7c51e6d4-2c8d-488b-839e-4fe4e3a0dcac.jpg" />
+        <media:credit>AFP/MATTHIEU RONDEL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CbIcaw/rs:fill:150:0/plain/lido-images/2026/12/04/7c51e6d4-2c8d-488b-839e-4fe4e3a0dcac.jpg" />
+      <media:credit>AFP/MATTHIEU RONDEL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352262/welche-folgen-eine-klimakatastrophe-vor-233-millionen-jahren-fuer-die-erde-hatte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352262/welche-folgen-eine-klimakatastrophe-vor-233-millionen-jahren-fuer-die-erde-hatte?ref=rss</link>

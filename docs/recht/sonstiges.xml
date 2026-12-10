@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</link>
+      <title>Prozess gegen 42-Jährigen, der Nacktbild der Ex samt Telefonnummer postete</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg"&gt;Ein unbescholtener Angestellter war über den Abgang seiner Partnerin so erbost, dass er sich betrank, sie öffentlich demütigte und bedrohte</description>
+      <pubDate>Thu, 10 Dec 2026 16:44:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
+        <media:content width="800" url="https://i.ds.at/Sjbgsw/rs:fill:800:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352631/kreditkunden-gegen-banken-zwischenstand-62?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352631/kreditkunden-gegen-banken-zwischenstand-62?ref=rss</link>
+      <title>Kreditkunden gegen Banken: Zwischenstand 6:2</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MzSc7w/rs:fill:150:0/plain/lido-images/2026/05/07/b9d43b8b-4b4c-4f77-9524-8e81ec14f0fe.jpg"&gt;Der OGH hat die Kreditbearbeitungsgebühren mehrerer Banken für unzulässig erklärt. Aber auch Banken konnten sich vor Gericht durchsetzen</description>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MzSc7w/rs:fill:150:0/plain/lido-images/2026/05/07/b9d43b8b-4b4c-4f77-9524-8e81ec14f0fe.jpg" />
+        <media:content width="800" url="https://i.ds.at/veJ7Kg/rs:fill:800:0/plain/lido-images/2026/05/07/b9d43b8b-4b4c-4f77-9524-8e81ec14f0fe.jpg" />
+        <media:credit>imago stock&amp;people via www.imago</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MzSc7w/rs:fill:150:0/plain/lido-images/2026/05/07/b9d43b8b-4b4c-4f77-9524-8e81ec14f0fe.jpg" />
+      <media:credit>imago stock&amp;people via www.imago</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353330/widerstandsprozess-gegen-familienvater-den-acht-polizisten-baendigen-mussten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353330/widerstandsprozess-gegen-familienvater-den-acht-polizisten-baendigen-mussten?ref=rss</link>

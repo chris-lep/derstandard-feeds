@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353525/mit-zeekr-startet-eine-weitere-china-marke-in-oesterreich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353525/mit-zeekr-startet-eine-weitere-china-marke-in-oesterreich?ref=rss</link>
+      <title>Mit Zeekr startet eine weitere China-Marke in Österreich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/d-gDwA/rs:fill:150:0/plain/lido-images/2026/12/10/37cd6e9d-dcb7-49fa-ad9e-b62eb11704c1.jpg"&gt;Zugehörigkeit zum Branchenriesen Geely soll „Gigantenstärke“ für Angriff auf Europas Premiumfestung verleihen. Der Auftakt erfolgt mit vier Elektrofahrzeugen</description>
+      <pubDate>Thu, 10 Dec 2026 13:05:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/d-gDwA/rs:fill:150:0/plain/lido-images/2026/12/10/37cd6e9d-dcb7-49fa-ad9e-b62eb11704c1.jpg" />
+        <media:content width="800" url="https://i.ds.at/Y6pTzg/rs:fill:800:0/plain/lido-images/2026/12/10/37cd6e9d-dcb7-49fa-ad9e-b62eb11704c1.jpg" />
+        <media:credit>Zeekr</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/d-gDwA/rs:fill:150:0/plain/lido-images/2026/12/10/37cd6e9d-dcb7-49fa-ad9e-b62eb11704c1.jpg" />
+      <media:credit>Zeekr</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352925/skoda-octavia-jetzt-auch-mit-vollhybrid?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352925/skoda-octavia-jetzt-auch-mit-vollhybrid?ref=rss</link>

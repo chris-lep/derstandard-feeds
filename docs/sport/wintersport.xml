@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Wintersport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/wintersport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353492/ski-alpin-rudi-sailer-verstorben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353492/ski-alpin-rudi-sailer-verstorben?ref=rss</link>
+      <title>Ski alpin: Rudolf "Rudi" Sailer verstorben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8koqKQ/rs:fill:150:0/plain/lido-images/2026/12/10/512d942c-f667-48f8-946b-a274d9afc9cb.jpg"&gt;Der jüngere Bruder des dreifachen Olympiasiegers Toni Sailer wurde 82 Jahre alt</description>
+      <pubDate>Thu, 10 Dec 2026 10:31:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8koqKQ/rs:fill:150:0/plain/lido-images/2026/12/10/512d942c-f667-48f8-946b-a274d9afc9cb.jpg" />
+        <media:content width="800" url="https://i.ds.at/NPFAZg/rs:fill:800:0/plain/lido-images/2026/12/10/512d942c-f667-48f8-946b-a274d9afc9cb.jpg" />
+        <media:credit>Peter Hartenfelser</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8koqKQ/rs:fill:150:0/plain/lido-images/2026/12/10/512d942c-f667-48f8-946b-a274d9afc9cb.jpg" />
+      <media:credit>Peter Hartenfelser</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353312/bobpilotin-beierl-soll-ich-mich-nach-dem-schlaganfall-eingraben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353312/bobpilotin-beierl-soll-ich-mich-nach-dem-schlaganfall-eingraben?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353336/perimenopause-die-ersten-symptome-kommen-oft-deutlich-frueher-als-gedacht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353336/perimenopause-die-ersten-symptome-kommen-oft-deutlich-frueher-als-gedacht?ref=rss</link>
+      <title>Perimenopause: Die ersten Symptome kommen oft deutlich früher als gedacht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ApzO5Q/rs:fill:150:0/plain/lido-images/2026/10/12/7b877b23-149a-4a8e-ba5f-47185061ab11.jpg"&gt;Hitzewallungen, Schlafprobleme, Stimmungsschwankungen sind typische Begleiter der Wechseljahre. Doch solche Symptome können bereits auftreten, wenn die Menstruation noch völlig regelmäßig ist, zeigt eine aktuelle Studie</description>
+      <pubDate>Thu, 10 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ApzO5Q/rs:fill:150:0/plain/lido-images/2026/10/12/7b877b23-149a-4a8e-ba5f-47185061ab11.jpg" />
+        <media:content width="800" url="https://i.ds.at/JxcsOw/rs:fill:800:0/plain/lido-images/2026/10/12/7b877b23-149a-4a8e-ba5f-47185061ab11.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ApzO5Q/rs:fill:150:0/plain/lido-images/2026/10/12/7b877b23-149a-4a8e-ba5f-47185061ab11.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353016/grippewelle-in-oesterreich-hat-begonnen-auch-viele-infektionen-mit-coronavirus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353016/grippewelle-in-oesterreich-hat-begonnen-auch-viele-infektionen-mit-coronavirus?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353265/was-die-archaeologie-ueber-die-lange-geschichte-der-berge-verraet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353265/was-die-archaeologie-ueber-die-lange-geschichte-der-berge-verraet?ref=rss</link>
+      <title>Was die Archäologie über die lange Geschichte der Berge verrät</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ss7DYQ/rs:fill:150:0/plain/lido-images/2026/12/09/dbc7f220-8f11-4c22-a92f-be2af2073b3d.jpg"&gt;Zum "Welttag der Berge" zeigen archäologische Forschungen, wie Menschen alpine Landschaften seit Jahrtausenden nutzen, bewirtschaften und verändern</description>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ss7DYQ/rs:fill:150:0/plain/lido-images/2026/12/09/dbc7f220-8f11-4c22-a92f-be2af2073b3d.jpg" />
+        <media:content width="800" url="https://i.ds.at/PCQeGQ/rs:fill:800:0/plain/lido-images/2026/12/09/dbc7f220-8f11-4c22-a92f-be2af2073b3d.jpg" />
+        <media:credit>N. Gail und J. Wurzer/ÖAI-ÖAW</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ss7DYQ/rs:fill:150:0/plain/lido-images/2026/12/09/dbc7f220-8f11-4c22-a92f-be2af2073b3d.jpg" />
+      <media:credit>N. Gail und J. Wurzer/ÖAI-ÖAW</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352350/was-hilft-wirklich-gegen-das-altern?ref=rss</link>

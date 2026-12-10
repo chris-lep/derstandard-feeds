@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Technik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/technik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353214/warum-akkus-mit-der-zeit-schlapp-machen-und-wie-sich-das-verhindern-liesse?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353214/warum-akkus-mit-der-zeit-schlapp-machen-und-wie-sich-das-verhindern-liesse?ref=rss</link>
+      <title>Warum Akkus mit der Zeit schlapp machen – und wie sich das verhindern ließe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CMnhRw/rs:fill:150:0/plain/lido-images/2026/08/11/6de6acbe-f68f-445f-a37b-1c91600e2a3b.jpg"&gt;Ein Akku, der sich unendlich oft aufladen lässt und nicht altert, scheint ein unerfüllbarer Traum zu sein. Doch es dürfte eine Methode geben, diesem Ziel näherzukommen</description>
+      <pubDate>Thu, 10 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CMnhRw/rs:fill:150:0/plain/lido-images/2026/08/11/6de6acbe-f68f-445f-a37b-1c91600e2a3b.jpg" />
+        <media:content width="800" url="https://i.ds.at/1R5KQw/rs:fill:800:0/plain/lido-images/2026/08/11/6de6acbe-f68f-445f-a37b-1c91600e2a3b.jpg" />
+        <media:credit>IMAGO/Bernd Feil/M.i.S.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CMnhRw/rs:fill:150:0/plain/lido-images/2026/08/11/6de6acbe-f68f-445f-a37b-1c91600e2a3b.jpg" />
+      <media:credit>IMAGO/Bernd Feil/M.i.S.</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352937/neue-quanten-uhren-sind-zur-richtigen-zeit-gezwungen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352937/neue-quanten-uhren-sind-zur-richtigen-zeit-gezwungen?ref=rss</link>
