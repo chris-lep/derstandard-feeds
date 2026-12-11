@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik dieStandard › Alltag.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diestandard/alltag.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353598/studie-autorinnen-im-oesterreichischen-literaturbetrieb-systematisch-benachteiligt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353598/studie-autorinnen-im-oesterreichischen-literaturbetrieb-systematisch-benachteiligt?ref=rss</link>
+      <title>Studie: Autorinnen im österreichischen Literaturbetrieb systematisch benachteiligt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/d7-MBQ/rs:fill:150:0/plain/lido-images/2026/12/10/e19a2450-03d8-420e-a7a5-172241f04436.jpg"&gt;Heimische Autorinnen berichten von geringen Einkünften und sexueller Belästigung. Bei der Höhe der Beträge der gewonnenen Literaturpreise gibt es eine klaren Gender Gap. Die IGfem fordert politische Konsequenzen</description>
+      <pubDate>Fri, 11 Dec 2026 12:54:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/d7-MBQ/rs:fill:150:0/plain/lido-images/2026/12/10/e19a2450-03d8-420e-a7a5-172241f04436.jpg" />
+        <media:content width="800" url="https://i.ds.at/S9-IQg/rs:fill:800:0/plain/lido-images/2026/12/10/e19a2450-03d8-420e-a7a5-172241f04436.jpg" />
+        <media:credit>IMAGO/Florian Gaul</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/d7-MBQ/rs:fill:150:0/plain/lido-images/2026/12/10/e19a2450-03d8-420e-a7a5-172241f04436.jpg" />
+      <media:credit>IMAGO/Florian Gaul</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000349090/bild-vergleiche-50-sein-war-schon-mal-gemuetlicher?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000349090/bild-vergleiche-50-sein-war-schon-mal-gemuetlicher?ref=rss</link>

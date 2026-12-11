@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353692/nach-felssturz-pitztalstra223e-in-tirol-vorerst-gesperrt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353692/nach-felssturz-pitztalstra223e-in-tirol-vorerst-gesperrt?ref=rss</link>
+      <title>Pitztalstraße in Tirol nach Felssturz wieder offen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pGVg-w/rs:fill:150:0/plain/lido-images/2026/12/11/9b07edc4-a17f-4042-8bf6-2ae43ba1c3b3.jpg"&gt;Mehrere tonnenschwere Felsbrocken sind nach Regenfällen auf die Straße gestürzt. Die Straße war kurzzeitig zwischen dem Recyclinghof Wenns und dem Sägewerk Jerzens gesperrt</description>
+      <pubDate>Fri, 11 Dec 2026 08:59:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pGVg-w/rs:fill:150:0/plain/lido-images/2026/12/11/9b07edc4-a17f-4042-8bf6-2ae43ba1c3b3.jpg" />
+        <media:content width="800" url="https://i.ds.at/a0kb4A/rs:fill:800:0/plain/lido-images/2026/12/11/9b07edc4-a17f-4042-8bf6-2ae43ba1c3b3.jpg" />
+        <media:credit>APA/LAND TIROL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pGVg-w/rs:fill:150:0/plain/lido-images/2026/12/11/9b07edc4-a17f-4042-8bf6-2ae43ba1c3b3.jpg" />
+      <media:credit>APA/LAND TIROL</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353668/zu-wenig-wasser-gemeinde-will-wasserrutsche-am-zicksee-im-burgenland-verkaufen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353668/zu-wenig-wasser-gemeinde-will-wasserrutsche-am-zicksee-im-burgenland-verkaufen?ref=rss</link>
+      <title>Pegel nur 20 Zentimeter hoch: Wasserrutsche am Zicksee im Burgenland wird verkauft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XKTfOA/rs:fill:150:0/plain/lido-images/2026/06/23/d1973f93-6325-4db7-811f-6f165c3244eb.jpg"&gt;Die Anlage wird auf Facebook angeboten. Interessierte können sich bis zum 15. Jänner melden. Abbau und Abtransport zahlt der Käufer</description>
+      <pubDate>Fri, 11 Dec 2026 07:48:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XKTfOA/rs:fill:150:0/plain/lido-images/2026/06/23/d1973f93-6325-4db7-811f-6f165c3244eb.jpg" />
+        <media:content width="800" url="https://i.ds.at/be6yYQ/rs:fill:800:0/plain/lido-images/2026/06/23/d1973f93-6325-4db7-811f-6f165c3244eb.jpg" />
+        <media:credit>horst jürgen schunk - stock.adob</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XKTfOA/rs:fill:150:0/plain/lido-images/2026/06/23/d1973f93-6325-4db7-811f-6f165c3244eb.jpg" />
+      <media:credit>horst jürgen schunk - stock.adob</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353544/rechtsextreme-stoerten-event-der-neos-jugend-in-baden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353544/rechtsextreme-stoerten-event-der-neos-jugend-in-baden?ref=rss</link>

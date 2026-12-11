@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353282/dominik-wendl-von-der-band-please-madame-ueber-das-weltbeste-schnitzel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353282/dominik-wendl-von-der-band-please-madame-ueber-das-weltbeste-schnitzel?ref=rss</link>
+      <title>Dominik Wendl von der Band  Please Madame über das weltbeste Schnitzel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hO5ICA/rs:fill:150:0/plain/lido-images/2026/12/09/85313cc3-ca39-442a-9ab7-54a80ca236ef.jpg"&gt;Bekannte Menschen erzählen von der Speise ihres Lebens</description>
+      <pubDate>Fri, 11 Dec 2026 09:09:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hO5ICA/rs:fill:150:0/plain/lido-images/2026/12/09/85313cc3-ca39-442a-9ab7-54a80ca236ef.jpg" />
+        <media:content width="800" url="https://i.ds.at/iATYxA/rs:fill:800:0/plain/lido-images/2026/12/09/85313cc3-ca39-442a-9ab7-54a80ca236ef.jpg" />
+        <media:credit>Stefan Fürtbauer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hO5ICA/rs:fill:150:0/plain/lido-images/2026/12/09/85313cc3-ca39-442a-9ab7-54a80ca236ef.jpg" />
+      <media:credit>Stefan Fürtbauer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353251/was-ist-der-grausigste-punsch-den-wiener-weihnachtsmaerkte-2026-bieten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353251/was-ist-der-grausigste-punsch-den-wiener-weihnachtsmaerkte-2026-bieten?ref=rss</link>

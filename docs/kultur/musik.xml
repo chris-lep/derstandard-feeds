@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353701/kein-sterbender-schwan-die-wiener-symphoniker-im-musikverein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353701/kein-sterbender-schwan-die-wiener-symphoniker-im-musikverein?ref=rss</link>
+      <title>Kein sterbender Schwan: Die Wiener Symphoniker im Musikverein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2kI7hg/rs:fill:150:0/plain/lido-images/2026/12/11/f0bb97a3-6770-44ef-ab22-7df222123965.jpg"&gt;Unter der Leitung von Elim Chan musizierte das Orchester vital, Leif Ove Andsnes war sowieso großartig</description>
+      <pubDate>Fri, 11 Dec 2026 11:32:15 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2kI7hg/rs:fill:150:0/plain/lido-images/2026/12/11/f0bb97a3-6770-44ef-ab22-7df222123965.jpg" />
+        <media:content width="800" url="https://i.ds.at/5bIlTQ/rs:fill:800:0/plain/lido-images/2026/12/11/f0bb97a3-6770-44ef-ab22-7df222123965.jpg" />
+        <media:credit>Julia Wesely / Musikverein Wien</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2kI7hg/rs:fill:150:0/plain/lido-images/2026/12/11/f0bb97a3-6770-44ef-ab22-7df222123965.jpg" />
+      <media:credit>Julia Wesely / Musikverein Wien</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353672/guns-n-roses-gitarrist-slash-versteigert-instrumente-f252r-guten-zweck?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353672/guns-n-roses-gitarrist-slash-versteigert-instrumente-f252r-guten-zweck?ref=rss</link>
+      <title>Guns-N'-Roses-Gitarrist Slash versteigert Instrumente für guten Zweck</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zc3Pgg/rs:fill:150:0/plain/lido-images/2026/12/11/4f9f23e6-a98a-4f49-b79e-662934761131.jpg"&gt;Der Erlös kommt Institutionen zugute, die sich dem Kampf gegen psychische Erkrankungen verschrieben haben</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zc3Pgg/rs:fill:150:0/plain/lido-images/2026/12/11/4f9f23e6-a98a-4f49-b79e-662934761131.jpg" />
+        <media:content width="800" url="https://i.ds.at/EmcuVQ/rs:fill:800:0/plain/lido-images/2026/12/11/4f9f23e6-a98a-4f49-b79e-662934761131.jpg" />
+        <media:credit>IMAGO/K.C. Alfred</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zc3Pgg/rs:fill:150:0/plain/lido-images/2026/12/11/4f9f23e6-a98a-4f49-b79e-662934761131.jpg" />
+      <media:credit>IMAGO/K.C. Alfred</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353530/die-eav-hat-jetzt-eine-frau-wer-ist-die-neue-saengerin-ankathie-koi?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353530/die-eav-hat-jetzt-eine-frau-wer-ist-die-neue-saengerin-ankathie-koi?ref=rss</link>

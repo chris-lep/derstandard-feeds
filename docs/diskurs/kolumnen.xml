@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353697/leben-mit-overtourismus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353697/leben-mit-overtourismus?ref=rss</link>
+      <title>Leben mit Overtourismus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/WLgSyA/rs:fill:150:0/plain/lido-images/2026/12/11/23729db8-fbdf-4999-8159-21337e2eeafb.jpg"&gt;Das Café Central sperrt wieder auf – die Touri-Massen können kommen</description>
+      <pubDate>Fri, 11 Dec 2026 14:08:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/WLgSyA/rs:fill:150:0/plain/lido-images/2026/12/11/23729db8-fbdf-4999-8159-21337e2eeafb.jpg" />
+        <media:content width="800" url="https://i.ds.at/DxqyuQ/rs:fill:800:0/plain/lido-images/2026/12/11/23729db8-fbdf-4999-8159-21337e2eeafb.jpg" />
+        <media:credit>AFP/TOBIAS STEINMAURER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/WLgSyA/rs:fill:150:0/plain/lido-images/2026/12/11/23729db8-fbdf-4999-8159-21337e2eeafb.jpg" />
+      <media:credit>AFP/TOBIAS STEINMAURER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353449/das-deutsche-wunder-hatte-viele-muetter?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353449/das-deutsche-wunder-hatte-viele-muetter?ref=rss</link>
+      <title>Das deutsche Wunder hatte viele Mütter</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/f_QqjQ/rs:fill:150:0/plain/lido-images/2026/12/10/a65dbb5e-ef77-4836-939c-e85be18170b3.jpg"&gt;Wie junge jugoslawische Frauen am deutschen Wirtschaftswunder mitbauten: im Akkord, für weniger Lohn als ihre Kollegen und fern der Heimat</description>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/f_QqjQ/rs:fill:150:0/plain/lido-images/2026/12/10/a65dbb5e-ef77-4836-939c-e85be18170b3.jpg" />
+        <media:content width="800" url="https://i.ds.at/Dtf_rw/rs:fill:800:0/plain/lido-images/2026/12/10/a65dbb5e-ef77-4836-939c-e85be18170b3.jpg" />
+        <media:credit>Bundesarchiv, B 145 Bild-F038498-0027 / Wienke, Ulrich / CC BY-SA 3.0</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/f_QqjQ/rs:fill:150:0/plain/lido-images/2026/12/10/a65dbb5e-ef77-4836-939c-e85be18170b3.jpg" />
+      <media:credit>Bundesarchiv, B 145 Bild-F038498-0027 / Wienke, Ulrich / CC BY-SA 3.0</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353429/den-anfaengen-nicht-genug-gewehrt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353429/den-anfaengen-nicht-genug-gewehrt?ref=rss</link>

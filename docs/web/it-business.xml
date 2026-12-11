@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353711/21-sekunden-fuer-21-millionen-forscher-hacken-bitcoin-mit-quantencomputern-zumindest-hypothetisch?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353711/21-sekunden-fuer-21-millionen-forscher-hacken-bitcoin-mit-quantencomputern-zumindest-hypothetisch?ref=rss</link>
+      <title>21 Sekunden für 21 Millionen: Forscher hacken Bitcoin mit Quantencomputern – zumindest hypothetisch</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KWjwuA/rs:fill:150:0/plain/lido-images/2026/12/11/5bd4efce-3558-487a-a7b5-504b8865980f.jpg"&gt;Theoretisch lässt sich die Bitcoin-Blockchain mit einem vernetzten Set an Quantencomputern in kurzer Zeit hacken. Praktisch fehlt dazu die Hardware – und das wird noch lange so bleiben</description>
+      <pubDate>Fri, 11 Dec 2026 14:05:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KWjwuA/rs:fill:150:0/plain/lido-images/2026/12/11/5bd4efce-3558-487a-a7b5-504b8865980f.jpg" />
+        <media:content width="800" url="https://i.ds.at/CgbuBQ/rs:fill:800:0/plain/lido-images/2026/12/11/5bd4efce-3558-487a-a7b5-504b8865980f.jpg" />
+        <media:credit>AFP/SEBASTIEN BOZON</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KWjwuA/rs:fill:150:0/plain/lido-images/2026/12/11/5bd4efce-3558-487a-a7b5-504b8865980f.jpg" />
+      <media:credit>AFP/SEBASTIEN BOZON</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353488/unbezahlte-motoren-chinesischer-waffenhaendler-fordert-millionen-von-russland?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353488/unbezahlte-motoren-chinesischer-waffenhaendler-fordert-millionen-von-russland?ref=rss</link>
+      <title>Unbezahlte Motoren: Chinesischer Waffenhändler fordert Millionen von Russland</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xUFSdQ/rs:fill:150:0/plain/lido-images/2025/03/28/0aa3ed20-458b-4614-9b17-3cf277e352d9.jpeg"&gt;Weil Moskau offenbar eine Rechnung über 1.600 Motoren nicht beglichen hat, platzt einem chinesischen Waffenhändler auf X der Kragen</description>
+      <pubDate>Fri, 11 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xUFSdQ/rs:fill:150:0/plain/lido-images/2025/03/28/0aa3ed20-458b-4614-9b17-3cf277e352d9.jpeg" />
+        <media:content width="800" url="https://i.ds.at/7ly-Qg/rs:fill:800:0/plain/lido-images/2025/03/28/0aa3ed20-458b-4614-9b17-3cf277e352d9.jpeg" />
+        <media:credit>AFP</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xUFSdQ/rs:fill:150:0/plain/lido-images/2025/03/28/0aa3ed20-458b-4614-9b17-3cf277e352d9.jpeg" />
+      <media:credit>AFP</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351987/hp-oesterreich-chef-wer-hals-ueber-kopf-aus-der-us-cloud-fluechtet-tauscht-ein-risiko-gegen-ein-anderes?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351987/hp-oesterreich-chef-wer-hals-ueber-kopf-aus-der-us-cloud-fluechtet-tauscht-ein-risiko-gegen-ein-anderes?ref=rss</link>

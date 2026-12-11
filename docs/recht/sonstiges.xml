@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353561/verleumdungsprozess-gegen-58-jaehrige-pensionistin-die-vergewaltigung-erfand?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353561/verleumdungsprozess-gegen-58-jaehrige-pensionistin-die-vergewaltigung-erfand?ref=rss</link>
+      <title>Verleumdungsprozess gegen 58-jährige Pensionistin, die Vergewaltigung erfand</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ndF-YQ/rs:fill:150:0/plain/lido-images/2025/03/24/19cdb156-d2e4-4d1d-b0a3-bf557d66c140.jpeg"&gt;Eine unbescholtene Frau hat ihre Affäre der Vergewaltigung bezichtigt, nachdem die beiden von ihrem Lebensgefährten in flagranti erwischt worden sind</description>
+      <pubDate>Fri, 11 Dec 2026 12:11:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ndF-YQ/rs:fill:150:0/plain/lido-images/2025/03/24/19cdb156-d2e4-4d1d-b0a3-bf557d66c140.jpeg" />
+        <media:content width="800" url="https://i.ds.at/VONXnw/rs:fill:800:0/plain/lido-images/2025/03/24/19cdb156-d2e4-4d1d-b0a3-bf557d66c140.jpeg" />
+        <media:credit>DER STANDARD / moe</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ndF-YQ/rs:fill:150:0/plain/lido-images/2025/03/24/19cdb156-d2e4-4d1d-b0a3-bf557d66c140.jpeg" />
+      <media:credit>DER STANDARD / moe</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</link>

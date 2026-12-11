@@ -6,20 +6,34 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Schach.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/schach.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353754/javohir-sindarov-vom-zocker-zum-schachkoenig?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353754/javohir-sindarov-vom-zocker-zum-schachkoenig?ref=rss</link>
+      <title>Javohir Sindarov: Vom Zocker zum Schachkönig</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_DqL6g/rs:fill:150:0/plain/lido-images/2026/12/11/5a62e42c-b9fa-4fc1-8b9a-6570fbeaac84.jpg"&gt;Mit zwölf war der Usbeke Javohir Sindarov Großmeister, mit 21 ist er Weltmeister. Auch eine Phase als leidenschaftlicher Gamer half ihm auf seinem Weg an die Weltspitze</description>
+      <pubDate>Fri, 11 Dec 2026 13:35:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_DqL6g/rs:fill:150:0/plain/lido-images/2026/12/11/5a62e42c-b9fa-4fc1-8b9a-6570fbeaac84.jpg" />
+        <media:content width="800" url="https://i.ds.at/IIzLIw/rs:fill:800:0/plain/lido-images/2026/12/11/5a62e42c-b9fa-4fc1-8b9a-6570fbeaac84.jpg" />
+        <media:credit>AFP/FABRICE COFFRINI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_DqL6g/rs:fill:150:0/plain/lido-images/2026/12/11/5a62e42c-b9fa-4fc1-8b9a-6570fbeaac84.jpg" />
+      <media:credit>AFP/FABRICE COFFRINI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353620/javohir-sindarov-nutzt-ersten-matchballneuer-schachweltmeister?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353620/javohir-sindarov-nutzt-ersten-matchballneuer-schachweltmeister?ref=rss</link>
       <title>Javohir Sindarov nutzt ersten Matchball und avanciert zum Schachweltmeister</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/XrdtLA/rs:fill:150:0/plain/lido-images/2026/12/10/395287d1-5adb-4fb3-a1f3-0656a9f06132.jpg"&gt;Der Usbeke fixiert mit einem Remis in Partie 13 den Titel und entthront den Inder Gukesh Dommaraju</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/vVxqwA/rs:fill:150:0/plain/lido-images/2026/12/10/8dc5dfcf-1c5a-4b3a-b390-60d1cdf84b27.jpg"&gt;Der Usbeke rettet mit Weiß ein extrem schwieriges Endspiel und entthront Gukesh Dommaraju durch einen 7,5:5,5-Matchsieg</description>
       <pubDate>Thu, 10 Dec 2026 19:28:50 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/XrdtLA/rs:fill:150:0/plain/lido-images/2026/12/10/395287d1-5adb-4fb3-a1f3-0656a9f06132.jpg" />
-        <media:content width="800" url="https://i.ds.at/3DagkQ/rs:fill:800:0/plain/lido-images/2026/12/10/395287d1-5adb-4fb3-a1f3-0656a9f06132.jpg" />
-        <media:credit>EPA/SALVATORE DI NOLFI</media:credit>
+        <media:content width="150" url="https://i.ds.at/vVxqwA/rs:fill:150:0/plain/lido-images/2026/12/10/8dc5dfcf-1c5a-4b3a-b390-60d1cdf84b27.jpg" />
+        <media:content width="800" url="https://i.ds.at/e3IaWA/rs:fill:800:0/plain/lido-images/2026/12/10/8dc5dfcf-1c5a-4b3a-b390-60d1cdf84b27.jpg" />
+        <media:credit>EPA/MARTIAL TREZZINI</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/XrdtLA/rs:fill:150:0/plain/lido-images/2026/12/10/395287d1-5adb-4fb3-a1f3-0656a9f06132.jpg" />
-      <media:credit>EPA/SALVATORE DI NOLFI</media:credit>
+      <media:content width="150" url="https://i.ds.at/vVxqwA/rs:fill:150:0/plain/lido-images/2026/12/10/8dc5dfcf-1c5a-4b3a-b390-60d1cdf84b27.jpg" />
+      <media:credit>EPA/MARTIAL TREZZINI</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353269/warum-diese-schach-wm-so-viel-spass-macht?ref=rss</guid>

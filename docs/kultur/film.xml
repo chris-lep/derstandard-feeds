@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353706/israels-system-des-toetens-und-die-jungen-jahre-des-kochs-anthony-bourdain?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353706/israels-system-des-toetens-und-die-jungen-jahre-des-kochs-anthony-bourdain?ref=rss</link>
+      <title>Israels "System des Tötens" und die jungen Jahre des Kochs Anthony Bourdain</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/g_41rg/rs:fill:150:0/plain/lido-images/2026/10/08/d65bcd2b-3741-43fe-9c23-81a48df16376.jpg"&gt;Die Doku "NAZA" ist auf der Website des "Guardian" frei verfügbar. Im Kino sind außerdem der chinesische Klassiker "Lebewohl, meine Konkubine" und "Tony" zu sehen</description>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/g_41rg/rs:fill:150:0/plain/lido-images/2026/10/08/d65bcd2b-3741-43fe-9c23-81a48df16376.jpg" />
+        <media:content width="800" url="https://i.ds.at/SJ5ZOg/rs:fill:800:0/plain/lido-images/2026/10/08/d65bcd2b-3741-43fe-9c23-81a48df16376.jpg" />
+        <media:credit>Polyfilm</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/g_41rg/rs:fill:150:0/plain/lido-images/2026/10/08/d65bcd2b-3741-43fe-9c23-81a48df16376.jpg" />
+      <media:credit>Polyfilm</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353680/heated-rivalry-film-f252r-weihnachten-2027-angek252ndigt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353680/heated-rivalry-film-f252r-weihnachten-2027-angek252ndigt?ref=rss</link>
+      <title>"Heated Rivalry"-Film für Weihnachten 2027 angekündigt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FdpUBw/rs:fill:150:0/plain/lido-images/2026/02/05/8124bf23-9c91-425d-ac06-6fb29f8eb222.jpg"&gt;Die "sexy, herzerwärmende Weihnachtsromanze" befindet sich bereits in Produktion – mit den Hauptdarstellern François Arnaud und Robbie G.K.</description>
+      <pubDate>Fri, 11 Dec 2026 08:40:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FdpUBw/rs:fill:150:0/plain/lido-images/2026/02/05/8124bf23-9c91-425d-ac06-6fb29f8eb222.jpg" />
+        <media:content width="800" url="https://i.ds.at/HZORBg/rs:fill:800:0/plain/lido-images/2026/02/05/8124bf23-9c91-425d-ac06-6fb29f8eb222.jpg" />
+        <media:credit>HBO Max</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FdpUBw/rs:fill:150:0/plain/lido-images/2026/02/05/8124bf23-9c91-425d-ac06-6fb29f8eb222.jpg" />
+      <media:credit>HBO Max</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353301/frank-louis-ueber-zwei-maenner-hinter-gittern-in-den-usa?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353301/frank-louis-ueber-zwei-maenner-hinter-gittern-in-den-usa?ref=rss</link>

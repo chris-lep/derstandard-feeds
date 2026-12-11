@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353686/hotspot-wiener-hauptbahnhof-wie-die-betonwueste-kuehler-werden-soll?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353686/hotspot-wiener-hauptbahnhof-wie-die-betonwueste-kuehler-werden-soll?ref=rss</link>
+      <title>Hotspot Wiener Hauptbahnhof: Wie die Betonwüste kühler werden soll</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/awI7Bw/rs:fill:150:0/plain/lido-images/2026/12/11/a1a0067b-c4ce-4802-ab61-4cf947a170b3.jpg"&gt;Der Platz hinter dem Bahnhof wird ab sofort bis Mai umgestaltet, geplant sind Stauden, Sträucher und vier neue Bäume. Der gepflasterte Platz davor soll im Sommer 2027 folgen</description>
+      <pubDate>Fri, 11 Dec 2026 14:39:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/awI7Bw/rs:fill:150:0/plain/lido-images/2026/12/11/a1a0067b-c4ce-4802-ab61-4cf947a170b3.jpg" />
+        <media:content width="800" url="https://i.ds.at/URJA7g/rs:fill:800:0/plain/lido-images/2026/12/11/a1a0067b-c4ce-4802-ab61-4cf947a170b3.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/awI7Bw/rs:fill:150:0/plain/lido-images/2026/12/11/a1a0067b-c4ce-4802-ab61-4cf947a170b3.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353606/b246llerverbot-alle-parteien-im-wiener-gemeinderat-daf252r?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353606/b246llerverbot-alle-parteien-im-wiener-gemeinderat-daf252r?ref=rss</link>

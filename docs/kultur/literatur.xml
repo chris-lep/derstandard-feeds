@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353690/wie-autorin-anne-carson-beim-nobelpreis-die-liebe-mit-dem-flohmarkt-verglich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353690/wie-autorin-anne-carson-beim-nobelpreis-die-liebe-mit-dem-flohmarkt-verglich?ref=rss</link>
+      <title>Wie Autorin Anne Carson beim Nobelpreis die Liebe mit dem Flohmarkt verglich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iU8bmw/rs:fill:150:0/plain/lido-images/2026/12/11/6dbe3a90-7a31-425c-8376-055c67fc45f6.jpg"&gt;Die heuer für Literatur geehrte kanadische Autorin nahm den Preis am Donnerstag in roten Cowboystiefeln und mit einem "interaktiven Gedicht" entgegen</description>
+      <pubDate>Fri, 11 Dec 2026 10:31:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iU8bmw/rs:fill:150:0/plain/lido-images/2026/12/11/6dbe3a90-7a31-425c-8376-055c67fc45f6.jpg" />
+        <media:content width="800" url="https://i.ds.at/_qFTPA/rs:fill:800:0/plain/lido-images/2026/12/11/6dbe3a90-7a31-425c-8376-055c67fc45f6.jpg" />
+        <media:credit>EPA/JONAS EKSTROMER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iU8bmw/rs:fill:150:0/plain/lido-images/2026/12/11/6dbe3a90-7a31-425c-8376-055c67fc45f6.jpg" />
+      <media:credit>EPA/JONAS EKSTROMER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353232/buecher-mit-hohem-risiko-russland-zwingt-verlage-und-autoren-zu-selbstzensur?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353232/buecher-mit-hohem-risiko-russland-zwingt-verlage-und-autoren-zu-selbstzensur?ref=rss</link>

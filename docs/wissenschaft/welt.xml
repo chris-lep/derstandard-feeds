@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Welt.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/welt.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353728/oesterreichischer-spitzenmathematiker-wolfgang-schmidt-gestorben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353728/oesterreichischer-spitzenmathematiker-wolfgang-schmidt-gestorben?ref=rss</link>
+      <title>Österreichischer Spitzenmathematiker Wolfgang Schmidt gestorben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dDUxiQ/rs:fill:150:0/plain/lido-images/2026/12/11/ab56a2cd-3446-4b2a-b036-21106e9b515d.jpg"&gt;Der bedeutende Zahlentheoretiker, der in den USA forschte und als "Riese" seines Gebiets galt, starb im Alter von 93 Jahren in Boulder, Colorado</description>
+      <pubDate>Fri, 11 Dec 2026 17:04:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dDUxiQ/rs:fill:150:0/plain/lido-images/2026/12/11/ab56a2cd-3446-4b2a-b036-21106e9b515d.jpg" />
+        <media:content width="800" url="https://i.ds.at/SuioFw/rs:fill:800:0/plain/lido-images/2026/12/11/ab56a2cd-3446-4b2a-b036-21106e9b515d.jpg" />
+        <media:credit>APA/CHRISTIAN MUELLER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dDUxiQ/rs:fill:150:0/plain/lido-images/2026/12/11/ab56a2cd-3446-4b2a-b036-21106e9b515d.jpg" />
+      <media:credit>APA/CHRISTIAN MUELLER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353616/nobelpreise-in-stockholm-bei-feierlicher-zeremonie-verliehen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353616/nobelpreise-in-stockholm-bei-feierlicher-zeremonie-verliehen?ref=rss</link>

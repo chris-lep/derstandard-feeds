@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Gesundheitsforum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/gesundheitsforum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353581/hattet-ihr-schon-einmal-eine-abtreibung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353581/hattet-ihr-schon-einmal-eine-abtreibung?ref=rss</link>
+      <title>Hattet ihr schon einmal eine Abtreibung?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/TGPjzw/rs:fill:150:0/plain/lido-images/2026/09/27/cdeb09de-363c-4989-9e0e-d896421ef7dc.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/TGPjzw/rs:fill:150:0/plain/lido-images/2026/09/27/cdeb09de-363c-4989-9e0e-d896421ef7dc.jpg" />
+        <media:content width="800" url="https://i.ds.at/U_rvuw/rs:fill:800:0/plain/lido-images/2026/09/27/cdeb09de-363c-4989-9e0e-d896421ef7dc.jpg" />
+        <media:credit>UwexErnst</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/TGPjzw/rs:fill:150:0/plain/lido-images/2026/09/27/cdeb09de-363c-4989-9e0e-d896421ef7dc.jpg" />
+      <media:credit>UwexErnst</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353699/testet-ihr-euch-noch-auf-corona?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353699/testet-ihr-euch-noch-auf-corona?ref=rss</link>
+      <title>Testet ihr euch noch auf Corona?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XegBVQ/rs:fill:150:0/plain/lido-images/2025/10/28/21e24fe7-2ca4-42cb-80e1-18247611a6ef.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XegBVQ/rs:fill:150:0/plain/lido-images/2025/10/28/21e24fe7-2ca4-42cb-80e1-18247611a6ef.jpeg" />
+        <media:content width="800" url="https://i.ds.at/NeXT3A/rs:fill:800:0/plain/lido-images/2025/10/28/21e24fe7-2ca4-42cb-80e1-18247611a6ef.jpeg" />
+        <media:credit>AFP/ROBYN BECK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XegBVQ/rs:fill:150:0/plain/lido-images/2025/10/28/21e24fe7-2ca4-42cb-80e1-18247611a6ef.jpeg" />
+      <media:credit>AFP/ROBYN BECK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353289/welche-irrationalen-phobien-habt-ihr?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353289/welche-irrationalen-phobien-habt-ihr?ref=rss</link>

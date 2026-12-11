@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353326/quiz-von-kuenstlern-und-woertern-des-jahres?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353326/quiz-von-kuenstlern-und-woertern-des-jahres?ref=rss</link>
+      <title>Quiz: Von Künstlern und Wörtern des Jahres</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KvEwng/rs:fill:150:0/plain/lido-images/2026/12/09/da85b71e-1525-4eae-b687-ad11495d65cf.jpg"&gt;Testen Sie Ihr Wissen über Kunst, Tourismus und Medien</description>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KvEwng/rs:fill:150:0/plain/lido-images/2026/12/09/da85b71e-1525-4eae-b687-ad11495d65cf.jpg" />
+        <media:content width="800" url="https://i.ds.at/kZDzwg/rs:fill:800:0/plain/lido-images/2026/12/09/da85b71e-1525-4eae-b687-ad11495d65cf.jpg" />
+        <media:credit>IMAGO/Marc John</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KvEwng/rs:fill:150:0/plain/lido-images/2026/12/09/da85b71e-1525-4eae-b687-ad11495d65cf.jpg" />
+      <media:credit>IMAGO/Marc John</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352750/wer-feiert-mit-wem-was-weihnachten-ueber-ihre-beziehung-verraet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352750/wer-feiert-mit-wem-was-weihnachten-ueber-ihre-beziehung-verraet?ref=rss</link>
+      <title>Wer feiert mit wem? Was Weihnachten über Ihre Beziehung verrät</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mnTUoQ/rs:fill:150:0/plain/lido-images/2026/12/07/d73925af-5c33-4d1b-b25a-23ab6acc9900.jpg"&gt;Wie Paare und Polyküle zwischen eigenen Wünschen, familiären Erwartungen und unterschiedlichen Bedürfnissen vermitteln</description>
+      <pubDate>Fri, 11 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mnTUoQ/rs:fill:150:0/plain/lido-images/2026/12/07/d73925af-5c33-4d1b-b25a-23ab6acc9900.jpg" />
+        <media:content width="800" url="https://i.ds.at/gR-sSQ/rs:fill:800:0/plain/lido-images/2026/12/07/d73925af-5c33-4d1b-b25a-23ab6acc9900.jpg" />
+        <media:credit>Gorodenkoff - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mnTUoQ/rs:fill:150:0/plain/lido-images/2026/12/07/d73925af-5c33-4d1b-b25a-23ab6acc9900.jpg" />
+      <media:credit>Gorodenkoff - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352924/volksgruppenhaus-oberwart-ein-zeichen-fuer-vielfalt-das-foerderung-braucht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352924/volksgruppenhaus-oberwart-ein-zeichen-fuer-vielfalt-das-foerderung-braucht?ref=rss</link>

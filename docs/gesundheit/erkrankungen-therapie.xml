@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Erkrankungen &amp; Therapie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/erkrankungen-therapie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353829/shamonda-nachweis-durch-blutanalyse-bei-f252nf-personen-in-bayern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353829/shamonda-nachweis-durch-blutanalyse-bei-f252nf-personen-in-bayern?ref=rss</link>
+      <title>Shamonda-Virus durch Blutanalyse bei fünf Personen in Bayern nachgewiesen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_j_K-g/rs:fill:150:0/plain/lido-images/2026/08/24/e612e38f-8990-4afc-9740-d11e9e6c628b.jpg"&gt;Antikörper gegen das Virus wurden bei fünf Blutspenderinnen und Blutspendern gefunden. In Österreich wurde das Virus bisher nur bei Nutztieren nachgewiesen</description>
+      <pubDate>Fri, 11 Dec 2026 18:05:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_j_K-g/rs:fill:150:0/plain/lido-images/2026/08/24/e612e38f-8990-4afc-9740-d11e9e6c628b.jpg" />
+        <media:content width="800" url="https://i.ds.at/J-QSCA/rs:fill:800:0/plain/lido-images/2026/08/24/e612e38f-8990-4afc-9740-d11e9e6c628b.jpg" />
+        <media:credit>APA/dpa/Patrick Pleul</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_j_K-g/rs:fill:150:0/plain/lido-images/2026/08/24/e612e38f-8990-4afc-9740-d11e9e6c628b.jpg" />
+      <media:credit>APA/dpa/Patrick Pleul</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353384/warum-adhs-nicht-einfach-verschwindet-und-was-betroffenen-hilft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353384/warum-adhs-nicht-einfach-verschwindet-und-was-betroffenen-hilft?ref=rss</link>
+      <title>Warum ADHS nicht einfach verschwindet – und was Betroffenen hilft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/L_1EZA/rs:fill:150:0/plain/lido-images/2026/10/23/4ac5c4a2-9f8c-4104-b0c9-c70eed3f07ec.jpg"&gt;Die Netzwerkstörung im Gehirn verschwindet nicht mit dem Älterwerden, aber die Symptome zeigen sich anders. Bleibt ADHS unbehandelt, kann das zahlreiche Auswirkungen haben – bis hin zu einer kürzeren Lebenserwartung</description>
+      <pubDate>Fri, 11 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/L_1EZA/rs:fill:150:0/plain/lido-images/2026/10/23/4ac5c4a2-9f8c-4104-b0c9-c70eed3f07ec.jpg" />
+        <media:content width="800" url="https://i.ds.at/dsKj6Q/rs:fill:800:0/plain/lido-images/2026/10/23/4ac5c4a2-9f8c-4104-b0c9-c70eed3f07ec.jpg" />
+        <media:credit>Collage: Der Standard/Köstinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/L_1EZA/rs:fill:150:0/plain/lido-images/2026/10/23/4ac5c4a2-9f8c-4104-b0c9-c70eed3f07ec.jpg" />
+      <media:credit>Collage: Der Standard/Köstinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352205/erstmals-kombi-impfstoff-gegen-grippe-und-covid-verabreicht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352205/erstmals-kombi-impfstoff-gegen-grippe-und-covid-verabreicht?ref=rss</link>
