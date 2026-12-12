@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353885/22-jaehriger-in-wien-floridsdorf-von-polizei-angeschossen-und-getoetet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353885/22-jaehriger-in-wien-floridsdorf-von-polizei-angeschossen-und-getoetet?ref=rss</link>
+      <title>Passanten attackiert: Polizei erschießt 22-Jährigen in Wien-Floridsdorf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Der Mann soll Passanten angegriffen und drei Personen verletzt haben. Bei einer Anhaltung machte ein Beamter von seiner Schusswaffe Gebrauch</description>
+      <pubDate>Sat, 12 Dec 2026 15:17:53 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353686/hotspot-wiener-hauptbahnhof-wie-die-betonwueste-kuehler-werden-soll?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353686/hotspot-wiener-hauptbahnhof-wie-die-betonwueste-kuehler-werden-soll?ref=rss</link>

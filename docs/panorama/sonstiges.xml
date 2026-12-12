@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353866/14-j228hriger-wiener-starb-beim-trainsurfen-in-nieder246sterreich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353866/14-j228hriger-wiener-starb-beim-trainsurfen-in-nieder246sterreich?ref=rss</link>
+      <title>14-jähriger Wiener starb beim "Trainsurfen" in Niederösterreich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg"&gt;Am Freitagabend fanden Einsatzkräfte einen reglosen Jugendlichen zwischen Bahngleisen beim Bahnhof Perchtoldsdorf. Die Polizei sucht die beiden Begleiter des 14-Jährigen</description>
+      <pubDate>Sat, 12 Dec 2026 10:08:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+        <media:content width="800" url="https://i.ds.at/W-O-Sw/rs:fill:800:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+        <media:credit>IMAGO/Sven Simon</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+      <media:credit>IMAGO/Sven Simon</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352927/geistige-resilienz-und-neue-app-was-bei-der-zivilen-landesverteidigung-weitergeht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352927/geistige-resilienz-und-neue-app-was-bei-der-zivilen-landesverteidigung-weitergeht?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Vl7cdA/rs:fill:150:0/plain/lido-images/2026/11/15/19257df1-0621-4c14-a8a6-56b7125e2523.jpg" />
       <media:credit>APA/GRUPPE SOFORTMASSNAHMEN</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352548/falscher-tiroler-bankmitarbeiter-betrog-mann-um-f252nfstelligen-betrag?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352548/falscher-tiroler-bankmitarbeiter-betrog-mann-um-f252nfstelligen-betrag?ref=rss</link>
-      <title>Falscher Tiroler Bankmitarbeiter betrog Mann um fünfstelligen Betrag</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/26l6YQ/rs:fill:150:0/plain/lido-images/2026/05/07/00b5d68b-9f4d-40c9-89d4-25fae56a4321.jpg"&gt;Der Verdächtige gab sich telefonisch als Sicherheitstechniker aus und brachte das 67-jährige Opfer dazu, vier Überweisungen auf Auslandskonten freizugeben</description>
-      <pubDate>Thu, 03 Dec 2026 18:40:50 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/26l6YQ/rs:fill:150:0/plain/lido-images/2026/05/07/00b5d68b-9f4d-40c9-89d4-25fae56a4321.jpg" />
-        <media:content width="800" url="https://i.ds.at/eMuzuQ/rs:fill:800:0/plain/lido-images/2026/05/07/00b5d68b-9f4d-40c9-89d4-25fae56a4321.jpg" />
-        <media:credit>dikushin - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/26l6YQ/rs:fill:150:0/plain/lido-images/2026/05/07/00b5d68b-9f4d-40c9-89d4-25fae56a4321.jpg" />
-      <media:credit>dikushin - stock.adobe.com</media:credit>
     </item>
   </channel>
 </rss>

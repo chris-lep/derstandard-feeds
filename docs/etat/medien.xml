@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353770/was-die-stadt-steyr-zahlt-damit-sich-dort-das-oe3-weihnachtswunder-ereignet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353770/was-die-stadt-steyr-zahlt-damit-sich-dort-das-oe3-weihnachtswunder-ereignet?ref=rss</link>
+      <title>Was die Stadt Steyr zahlt, damit sich dort das Ö3-Weihnachtswunder ereignet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg"&gt;Oberösterreichische Gemeinde steuert mehr als 100.000 Euro bei, dazu komme ein sechsstelliger Betrag von Sponsoren</description>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+        <media:content width="800" url="https://i.ds.at/ti72Rg/rs:fill:800:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+        <media:credit>ORF/Ö3/Mila Zytka</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+      <media:credit>ORF/Ö3/Mila Zytka</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353753/nur-keine-salami-taktik-babler-und-marterbauer-im-blattsalat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353753/nur-keine-salami-taktik-babler-und-marterbauer-im-blattsalat?ref=rss</link>
+      <title>Nur keine Salami-Taktik: Babler und Marterbauer im "Blattsalat"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QqSxrA/rs:fill:150:0/plain/lido-images/2026/11/18/53c2c147-23dc-43db-892b-161ca3dd72d5.jpg"&gt;Über innerparteiliche Reformpartnerschaften und Herkulesaufgaben</description>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QqSxrA/rs:fill:150:0/plain/lido-images/2026/11/18/53c2c147-23dc-43db-892b-161ca3dd72d5.jpg" />
+        <media:content width="800" url="https://i.ds.at/ht4wVQ/rs:fill:800:0/plain/lido-images/2026/11/18/53c2c147-23dc-43db-892b-161ca3dd72d5.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QqSxrA/rs:fill:150:0/plain/lido-images/2026/11/18/53c2c147-23dc-43db-892b-161ca3dd72d5.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353752/beschlossen-missbraeuchliche-abmahnwellen-und-slapp-klagen-werden-erschwert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353752/beschlossen-missbraeuchliche-abmahnwellen-und-slapp-klagen-werden-erschwert?ref=rss</link>

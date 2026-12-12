@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Motorsport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/motorsport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353868/formel-1-fia-weist-mclaren-einspruch-im-millionen-streit-ab?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353868/formel-1-fia-weist-mclaren-einspruch-im-millionen-streit-ab?ref=rss</link>
+      <title>Formel 1: FIA weist McLaren-Einspruch im Millionen-Streit ab</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/BlilGA/rs:fill:150:0/plain/lido-images/2026/12/12/aadf87b4-ddf9-4288-85bb-a7eb3d2c654f.jpg"&gt;Zeitstrafe von Norris bleibt bestehen. Red Bull beendete die Saison damit in der Konstrukteurswertung vor McLaren – und mit rund zehn Millionen US-Dollar mehr Preisgeld</description>
+      <pubDate>Sat, 12 Dec 2026 11:00:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/BlilGA/rs:fill:150:0/plain/lido-images/2026/12/12/aadf87b4-ddf9-4288-85bb-a7eb3d2c654f.jpg" />
+        <media:content width="800" url="https://i.ds.at/M-ojZg/rs:fill:800:0/plain/lido-images/2026/12/12/aadf87b4-ddf9-4288-85bb-a7eb3d2c654f.jpg" />
+        <media:credit>IMAGO/Jakub Porzycki</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/BlilGA/rs:fill:150:0/plain/lido-images/2026/12/12/aadf87b4-ddf9-4288-85bb-a7eb3d2c654f.jpg" />
+      <media:credit>IMAGO/Jakub Porzycki</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353624/ex-audi-teamchef-wheatley-ab-2027-bei-aston-martin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353624/ex-audi-teamchef-wheatley-ab-2027-bei-aston-martin?ref=rss</link>
