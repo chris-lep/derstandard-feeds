@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353912/leichtes-erdbeben-in-tiroler-bezirk-reutte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353912/leichtes-erdbeben-in-tiroler-bezirk-reutte?ref=rss</link>
+      <title>Leichtes Erdbeben in Tiroler Bezirk Reutte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2SbdyA/rs:fill:150:0/plain/lido-images/2026/08/11/25a15026-1515-40e7-816d-668984db5a9d.jpg"&gt;Bisher sind keine Schäden bekannt. Das Beben hatte eine Magnitude von 2,1</description>
+      <pubDate>Sun, 13 Dec 2026 08:07:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2SbdyA/rs:fill:150:0/plain/lido-images/2026/08/11/25a15026-1515-40e7-816d-668984db5a9d.jpg" />
+        <media:content width="800" url="https://i.ds.at/TnYNLg/rs:fill:800:0/plain/lido-images/2026/08/11/25a15026-1515-40e7-816d-668984db5a9d.jpg" />
+        <media:credit>laurin-visuals.de - Jannis Treß</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2SbdyA/rs:fill:150:0/plain/lido-images/2026/08/11/25a15026-1515-40e7-816d-668984db5a9d.jpg" />
+      <media:credit>laurin-visuals.de - Jannis Treß</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353692/nach-felssturz-pitztalstra223e-in-tirol-vorerst-gesperrt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353692/nach-felssturz-pitztalstra223e-in-tirol-vorerst-gesperrt?ref=rss</link>

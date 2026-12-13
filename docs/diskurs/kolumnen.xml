@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353928/musk-schleimspur-mit-u-turn?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353928/musk-schleimspur-mit-u-turn?ref=rss</link>
+      <title>Musk: Schleimspur mit U-Turn</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kLUzBA/rs:fill:150:0/plain/lido-images/2026/12/13/45088133-150e-4464-82fb-30e02ca2ca71.jpg"&gt;Ein Tech Lord mit einer rekordverdächtigen Scham- und Charakterlosigkeit</description>
+      <pubDate>Sun, 13 Dec 2026 10:27:18 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kLUzBA/rs:fill:150:0/plain/lido-images/2026/12/13/45088133-150e-4464-82fb-30e02ca2ca71.jpg" />
+        <media:content width="800" url="https://i.ds.at/iG7Usw/rs:fill:800:0/plain/lido-images/2026/12/13/45088133-150e-4464-82fb-30e02ca2ca71.jpg" />
+        <media:credit>AFP/KENT NISHIMURA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kLUzBA/rs:fill:150:0/plain/lido-images/2026/12/13/45088133-150e-4464-82fb-30e02ca2ca71.jpg" />
+      <media:credit>AFP/KENT NISHIMURA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353476/nie-wieder-oder-schon-wieder?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353476/nie-wieder-oder-schon-wieder?ref=rss</link>

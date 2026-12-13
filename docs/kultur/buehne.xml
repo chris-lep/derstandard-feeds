@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353946/haensel-und-gretel-an-der-volksoper-gnade-fuer-diese-hexe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353946/haensel-und-gretel-an-der-volksoper-gnade-fuer-diese-hexe?ref=rss</link>
+      <title>"Hänsel und Gretel" an der Volksoper: Gnade für diese Hexe!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/rgmviw/rs:fill:150:0/plain/lido-images/2026/12/13/dae2cd74-242b-4e9c-91e6-35c018dc58d0.jpg"&gt;Die Märchenoper ist am Währinger Gürtel zurück. 120 herzerwärmende Minuten für Groß und Klein</description>
+      <pubDate>Sun, 13 Dec 2026 12:39:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/rgmviw/rs:fill:150:0/plain/lido-images/2026/12/13/dae2cd74-242b-4e9c-91e6-35c018dc58d0.jpg" />
+        <media:content width="800" url="https://i.ds.at/Uc7Quw/rs:fill:800:0/plain/lido-images/2026/12/13/dae2cd74-242b-4e9c-91e6-35c018dc58d0.jpg" />
+        <media:credit>Barbara Pálffy/Volksoper Wien</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/rgmviw/rs:fill:150:0/plain/lido-images/2026/12/13/dae2cd74-242b-4e9c-91e6-35c018dc58d0.jpg" />
+      <media:credit>Barbara Pálffy/Volksoper Wien</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351047/wie-der-untergang-der-titanic-am-volkstheater-zur-butterfahrt-missraet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351047/wie-der-untergang-der-titanic-am-volkstheater-zur-butterfahrt-missraet?ref=rss</link>
+      <title>Wie „Der Untergang der Titanic“ am Volkstheater zur Butterfahrt missrät</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/HFcgbg/rs:fill:150:0/plain/lido-images/2026/12/13/fb55c260-240f-42a6-946e-b560bcd45254.jpg"&gt;Die Inszenierung vom Hans Magnus Enzenbergers "Komödie" am kürzungsgeplagten Haus am Arthur-Schnitzler-Platz wirkt mutlos. Dabei wäre das Epos ein Text der Stunde</description>
+      <pubDate>Sun, 13 Dec 2026 10:51:45 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/HFcgbg/rs:fill:150:0/plain/lido-images/2026/12/13/fb55c260-240f-42a6-946e-b560bcd45254.jpg" />
+        <media:content width="800" url="https://i.ds.at/PAC-Tw/rs:fill:800:0/plain/lido-images/2026/12/13/fb55c260-240f-42a6-946e-b560bcd45254.jpg" />
+        <media:credit>Antonia Mayer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/HFcgbg/rs:fill:150:0/plain/lido-images/2026/12/13/fb55c260-240f-42a6-946e-b560bcd45254.jpg" />
+      <media:credit>Antonia Mayer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351712/verdaechtige-und-echte-schoenheiten-am-landestheater-niederoesterreich?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351712/verdaechtige-und-echte-schoenheiten-am-landestheater-niederoesterreich?ref=rss</link>

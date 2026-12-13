@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000339078/plastikmuell-im-meer-tiere-fuehlen-sich-satt-verhungern-aber-gleichzeitig?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000339078/plastikmuell-im-meer-tiere-fuehlen-sich-satt-verhungern-aber-gleichzeitig?ref=rss</link>
+      <title>Plastikmüll im Meer: "Tiere fühlen sich satt, verhungern aber gleichzeitig"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FhfJSg/rs:fill:150:0/plain/lido-images/2026/09/10/6299a3f1-2fb9-4f92-9ad4-a3a7da7100a0.jpg"&gt;Meeresökologin Tammy Russell forscht zu Plastikverschmutzung in Ozeanen. Die tödlichen Folgen für Seevögel erlebt sie teils hautnah mit</description>
+      <pubDate>Sun, 13 Dec 2026 15:09:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FhfJSg/rs:fill:150:0/plain/lido-images/2026/09/10/6299a3f1-2fb9-4f92-9ad4-a3a7da7100a0.jpg" />
+        <media:content width="800" url="https://i.ds.at/WH6XCw/rs:fill:800:0/plain/lido-images/2026/09/10/6299a3f1-2fb9-4f92-9ad4-a3a7da7100a0.jpg" />
+        <media:credit>APA-Images / Science Photo Libra</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FhfJSg/rs:fill:150:0/plain/lido-images/2026/09/10/6299a3f1-2fb9-4f92-9ad4-a3a7da7100a0.jpg" />
+      <media:credit>APA-Images / Science Photo Libra</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353295/was-brettspiele-ueber-die-schattenseiten-der-wissenschaft-verraten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353295/was-brettspiele-ueber-die-schattenseiten-der-wissenschaft-verraten?ref=rss</link>
+      <title>Was Brettspiele über die Schattenseiten der Wissenschaft verraten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Jnd0gA/rs:fill:150:0/plain/lido-images/2026/12/09/ecb98744-890f-45a3-a9da-9c01f97911cd.jpg"&gt;Konkurrenz, Karrieredruck und Selbstvermarktung: Zwei österreichische Forscher zeigen, welches Bild Brettspiele vom Wissenschaftsbetrieb zeichnen</description>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Jnd0gA/rs:fill:150:0/plain/lido-images/2026/12/09/ecb98744-890f-45a3-a9da-9c01f97911cd.jpg" />
+        <media:content width="800" url="https://i.ds.at/RnIKaw/rs:fill:800:0/plain/lido-images/2026/12/09/ecb98744-890f-45a3-a9da-9c01f97911cd.jpg" />
+        <media:credit>IMAGO/Anke Waelischmiller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Jnd0gA/rs:fill:150:0/plain/lido-images/2026/12/09/ecb98744-890f-45a3-a9da-9c01f97911cd.jpg" />
+      <media:credit>IMAGO/Anke Waelischmiller</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000347490/wenn-ki-selbststaendig-aus-millionen-von-herztoenen-lernt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000347490/wenn-ki-selbststaendig-aus-millionen-von-herztoenen-lernt?ref=rss</link>

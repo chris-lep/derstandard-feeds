@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kunst.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kunst.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353960/rekorderloes-fuer-das-beruehmte-bild-die-grosse-welle-von-katanga?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353960/rekorderloes-fuer-das-beruehmte-bild-die-grosse-welle-von-katanga?ref=rss</link>
+      <title>Rekorderlös für das berühmte Bild "Die große Welle von Katanga"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fzcXEQ/rs:fill:150:0/plain/lido-images/2026/12/13/24eee32a-6276-40ef-917c-e7111b788bce.jpg"&gt;Ein früher Abzug des berühmten Holzschnitts ist nun in Paris für 2,7 Millionen Euro versteigert worden</description>
+      <pubDate>Sun, 13 Dec 2026 14:38:01 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fzcXEQ/rs:fill:150:0/plain/lido-images/2026/12/13/24eee32a-6276-40ef-917c-e7111b788bce.jpg" />
+        <media:content width="800" url="https://i.ds.at/BO7rzg/rs:fill:800:0/plain/lido-images/2026/12/13/24eee32a-6276-40ef-917c-e7111b788bce.jpg" />
+        <media:credit>Google Art Project</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fzcXEQ/rs:fill:150:0/plain/lido-images/2026/12/13/24eee32a-6276-40ef-917c-e7111b788bce.jpg" />
+      <media:credit>Google Art Project</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353750/das-mumok-praesentiert-2027-eine-autobahn-windeln-und-junge-maenner?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353750/das-mumok-praesentiert-2027-eine-autobahn-windeln-und-junge-maenner?ref=rss</link>

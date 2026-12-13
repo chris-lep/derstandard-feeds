@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Reisen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/reisen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353689/das-sind-die-zehn-besten-saunen-und-thermalbaeder-der-welt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353689/das-sind-die-zehn-besten-saunen-und-thermalbaeder-der-welt?ref=rss</link>
+      <title>Das sind die zehn besten Saunen und Thermalbäder der Welt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bwRw8g/rs:fill:150:0/plain/lido-images/2026/12/11/8981531c-3fb3-4579-8592-ff2538c1125e.jpg"&gt;Baden im isländischen Fjord, schwitzen in Brünn oder im warmen Vulkanwasser der Steiermark: Ein neues Ranking kürt weltweit 100 außergewöhnliche Orte für Sauna- und Thermenfans</description>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bwRw8g/rs:fill:150:0/plain/lido-images/2026/12/11/8981531c-3fb3-4579-8592-ff2538c1125e.jpg" />
+        <media:content width="800" url="https://i.ds.at/pJ-d6Q/rs:fill:800:0/plain/lido-images/2026/12/11/8981531c-3fb3-4579-8592-ff2538c1125e.jpg" />
+        <media:credit>oldmn - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bwRw8g/rs:fill:150:0/plain/lido-images/2026/12/11/8981531c-3fb3-4579-8592-ff2538c1125e.jpg" />
+      <media:credit>oldmn - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353362/die-schoensten-urlaubsfotos-unserer-userinnen-und-user-der-woche?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353362/die-schoensten-urlaubsfotos-unserer-userinnen-und-user-der-woche?ref=rss</link>

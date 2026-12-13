@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353127/ki-rechenzentren-der-verbrenner-gilt-als-unverzichtbar?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353127/ki-rechenzentren-der-verbrenner-gilt-als-unverzichtbar?ref=rss</link>
+      <title>KI-Rechenzentren: Der Verbrenner gilt als unverzichtbar</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dDciRw/rs:fill:150:0/plain/lido-images/2026/11/06/b771bdf6-e440-4d01-9cd7-ad0e3c038b91.jpg"&gt;Während der Verbrennungsmotor im Auto durch den E-Antrieb ersetzt wird, verwenden neu gebaute Rechenzentren zunehmend Gasmotoren zur Spitzenlastabdeckung</description>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dDciRw/rs:fill:150:0/plain/lido-images/2026/11/06/b771bdf6-e440-4d01-9cd7-ad0e3c038b91.jpg" />
+        <media:content width="800" url="https://i.ds.at/mVK_EQ/rs:fill:800:0/plain/lido-images/2026/11/06/b771bdf6-e440-4d01-9cd7-ad0e3c038b91.jpg" />
+        <media:credit>IMAGO/Christoph Hardt</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dDciRw/rs:fill:150:0/plain/lido-images/2026/11/06/b771bdf6-e440-4d01-9cd7-ad0e3c038b91.jpg" />
+      <media:credit>IMAGO/Christoph Hardt</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353120/die-ki-hat-einen-auspuff-energiefresser-serverfarmen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353120/die-ki-hat-einen-auspuff-energiefresser-serverfarmen?ref=rss</link>

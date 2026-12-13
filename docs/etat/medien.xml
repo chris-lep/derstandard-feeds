@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353954/nach-kritik-zdf-verteidigt-interview-mit-rechtsextremisten-martin-sellner?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353954/nach-kritik-zdf-verteidigt-interview-mit-rechtsextremisten-martin-sellner?ref=rss</link>
+      <title>Nach Kritik: ZDF verteidigt Interview mit Rechtsextremisten Martin Sellner</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3U5tfg/rs:fill:150:0/plain/lido-images/2026/12/13/d96c1095-4399-4cb4-8c3f-6c0e051fb29d.jpg"&gt;Die Aussagen seien im Sprechertext und durch einen Populismusforscher eingeordnet worden, so das ZDF. Kritiker sehen Normalisierung von Extremisten und Bühne für Inszenierung</description>
+      <pubDate>Sun, 13 Dec 2026 15:25:06 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3U5tfg/rs:fill:150:0/plain/lido-images/2026/12/13/d96c1095-4399-4cb4-8c3f-6c0e051fb29d.jpg" />
+        <media:content width="800" url="https://i.ds.at/cMwv8w/rs:fill:800:0/plain/lido-images/2026/12/13/d96c1095-4399-4cb4-8c3f-6c0e051fb29d.jpg" />
+        <media:credit>Screenshot/ZDF heute</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3U5tfg/rs:fill:150:0/plain/lido-images/2026/12/13/d96c1095-4399-4cb4-8c3f-6c0e051fb29d.jpg" />
+      <media:credit>Screenshot/ZDF heute</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353929/netflix-kauft-fussball-wm-rechte-fuer-amerika-rtlsky-verabschiedet-sich-aus-formel-1?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353929/netflix-kauft-fussball-wm-rechte-fuer-amerika-rtlsky-verabschiedet-sich-aus-formel-1?ref=rss</link>
+      <title>Netflix kauft Fußball-WM-Rechte für Amerika, RTL/Sky verabschiedet sich aus Formel 1</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aK-JPQ/rs:fill:150:0/plain/lido-images/2026/07/20/7e358200-635b-43ce-bb1b-5a9491f7cb6d.jpg"&gt;"Sportrechte müssen für RTL auch wirtschaftlich Sinn ergeben", erklärt RTL-Programmmanagerin Inga Leschek den Rückzug</description>
+      <pubDate>Sun, 13 Dec 2026 09:45:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aK-JPQ/rs:fill:150:0/plain/lido-images/2026/07/20/7e358200-635b-43ce-bb1b-5a9491f7cb6d.jpg" />
+        <media:content width="800" url="https://i.ds.at/Suv3yQ/rs:fill:800:0/plain/lido-images/2026/07/20/7e358200-635b-43ce-bb1b-5a9491f7cb6d.jpg" />
+        <media:credit>AFP/MAURO PIMENTEL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aK-JPQ/rs:fill:150:0/plain/lido-images/2026/07/20/7e358200-635b-43ce-bb1b-5a9491f7cb6d.jpg" />
+      <media:credit>AFP/MAURO PIMENTEL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353770/was-die-stadt-steyr-zahlt-damit-sich-dort-das-oe3-weihnachtswunder-ereignet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353770/was-die-stadt-steyr-zahlt-damit-sich-dort-das-oe3-weihnachtswunder-ereignet?ref=rss</link>

@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353761/politologin-knaus-in-europa-hoeren-wir-auf-die-grossen-fragen-zu-stellen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353761/politologin-knaus-in-europa-hoeren-wir-auf-die-grossen-fragen-zu-stellen?ref=rss</link>
+      <title>Politologin Knaus: "In Europa hören wir auf, die großen Fragen zu stellen"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QtEgzg/rs:fill:150:0/plain/lido-images/2026/12/11/bd37b1dc-965c-408c-bc71-9ff3c1873c5a.jpg"&gt;Die österreichische Wissenschafterin und Autorin Francesca Knaus vermisst in der politischen Debatte den Mut zu Erzählungen und Emotionen</description>
+      <pubDate>Sun, 13 Dec 2026 15:29:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QtEgzg/rs:fill:150:0/plain/lido-images/2026/12/11/bd37b1dc-965c-408c-bc71-9ff3c1873c5a.jpg" />
+        <media:content width="800" url="https://i.ds.at/Phd4Bw/rs:fill:800:0/plain/lido-images/2026/12/11/bd37b1dc-965c-408c-bc71-9ff3c1873c5a.jpg" />
+        <media:credit>AFP/ARMEND NIMANI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QtEgzg/rs:fill:150:0/plain/lido-images/2026/12/11/bd37b1dc-965c-408c-bc71-9ff3c1873c5a.jpg" />
+      <media:credit>AFP/ARMEND NIMANI</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353609/why-a-president-marine-le-pen-could-cripple-the-eu?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353609/why-a-president-marine-le-pen-could-cripple-the-eu?ref=rss</link>
+      <title>Why a President Marine Le Pen could cripple the EU</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/85sjDQ/rs:fill:150:0/plain/lido-images/2026/12/10/fe509c28-6d87-46b5-9891-56ae209d47ce.jpg"&gt;The leader of France’s populist right thinks Europe is a tool of Germany</description>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/85sjDQ/rs:fill:150:0/plain/lido-images/2026/12/10/fe509c28-6d87-46b5-9891-56ae209d47ce.jpg" />
+        <media:content width="800" url="https://i.ds.at/GugQcA/rs:fill:800:0/plain/lido-images/2026/12/10/fe509c28-6d87-46b5-9891-56ae209d47ce.jpg" />
+        <media:credit>IMAGO/Blondet Eliot/ABACA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/85sjDQ/rs:fill:150:0/plain/lido-images/2026/12/10/fe509c28-6d87-46b5-9891-56ae209d47ce.jpg" />
+      <media:credit>IMAGO/Blondet Eliot/ABACA</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353943/papst-leo-ernennt-erstmals-kardin228le-7-neue-amtstr228ger-angek252ndigt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353943/papst-leo-ernennt-erstmals-kardin228le-7-neue-amtstr228ger-angek252ndigt?ref=rss</link>
+      <title>Papst Leo ernennt erstmals Kardinäle, sieben neue Amtsträger angekündigt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jVUFrA/rs:fill:150:0/plain/lido-images/2026/12/13/b72698ed-acf9-45ff-829b-5fb7be4f8559.jpg"&gt;Das dritte außerordentliche Konsistorium unter Leo XIV. soll im Februar stattfinden. Für den 22. Februar sind die ersten Kardinalserhebungen geplant</description>
+      <pubDate>Sun, 13 Dec 2026 12:16:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jVUFrA/rs:fill:150:0/plain/lido-images/2026/12/13/b72698ed-acf9-45ff-829b-5fb7be4f8559.jpg" />
+        <media:content width="800" url="https://i.ds.at/PC97ng/rs:fill:800:0/plain/lido-images/2026/12/13/b72698ed-acf9-45ff-829b-5fb7be4f8559.jpg" />
+        <media:credit>EPA/MASSIMO PERCOSSI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jVUFrA/rs:fill:150:0/plain/lido-images/2026/12/13/b72698ed-acf9-45ff-829b-5fb7be4f8559.jpg" />
+      <media:credit>EPA/MASSIMO PERCOSSI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353563/russia-is-responding-to-a-souring-economy-with-greater-repression?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353563/russia-is-responding-to-a-souring-economy-with-greater-repression?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/hX4uKQ/rs:fill:150:0/plain/lido-images/2026/12/02/295ab5c7-d538-4286-803f-db7205ae0443.jpg" />
       <media:credit>GETTY IMAGES NORTH AMERICA/ANNA</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352118/doch-kein-neuer-staat-papua-neuguineas-parlament-verwehrt-bougainville-die-unabhaengigkeit?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352118/doch-kein-neuer-staat-papua-neuguineas-parlament-verwehrt-bougainville-die-unabhaengigkeit?ref=rss</link>
-      <title>Doch kein neuer Staat? Papua-Neuguineas Parlament verwehrt Bougainville die Unabhängigkeit</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3V0kiQ/rs:fill:150:0/plain/lido-images/2026/12/02/404b2eaa-2174-4dcc-86bc-1cbd13d41d4c.jpg"&gt;Das eindeutige Referendum kann dadurch nicht umgesetzt werden und bringt den Friedensprozess unter Druck. Folgt nun die einseitige Unabhängigkeitserklärung?</description>
-      <pubDate>Wed, 02 Dec 2026 08:13:28 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3V0kiQ/rs:fill:150:0/plain/lido-images/2026/12/02/404b2eaa-2174-4dcc-86bc-1cbd13d41d4c.jpg" />
-        <media:content width="800" url="https://i.ds.at/iX3Yqg/rs:fill:800:0/plain/lido-images/2026/12/02/404b2eaa-2174-4dcc-86bc-1cbd13d41d4c.jpg" />
-        <media:credit>AFP/ANDREW KUTAN</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3V0kiQ/rs:fill:150:0/plain/lido-images/2026/12/02/404b2eaa-2174-4dcc-86bc-1cbd13d41d4c.jpg" />
-      <media:credit>AFP/ANDREW KUTAN</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352112/espinosa-zieht-kandidatur-f252r-guterres-nachfolge-zur252ck?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352112/espinosa-zieht-kandidatur-f252r-guterres-nachfolge-zur252ck?ref=rss</link>
-      <title>Espinosa zieht Kandidatur für Guterres-Nachfolge zurück</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3lCPng/rs:fill:150:0/plain/lido-images/2026/12/02/ee1d900b-2c78-404d-b31a-8770aea2204f.jpg"&gt;Die frühere Außenministerin Ecuadors, María Fernanda Espinoa, will damit eine Einigung erleichtern. Auch die zehnte Abstimmungsrunde war zuvor ohne Ergebnis geblieben</description>
-      <pubDate>Wed, 02 Dec 2026 05:47:12 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3lCPng/rs:fill:150:0/plain/lido-images/2026/12/02/ee1d900b-2c78-404d-b31a-8770aea2204f.jpg" />
-        <media:content width="800" url="https://i.ds.at/TcrXRg/rs:fill:800:0/plain/lido-images/2026/12/02/ee1d900b-2c78-404d-b31a-8770aea2204f.jpg" />
-        <media:credit>AFP/SANTIAGO MAZZAROVICH</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3lCPng/rs:fill:150:0/plain/lido-images/2026/12/02/ee1d900b-2c78-404d-b31a-8770aea2204f.jpg" />
-      <media:credit>AFP/SANTIAGO MAZZAROVICH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351072/irakische-kurden-fuerchten-um-ihre-autonomie-bagdad-droht-mit-einmarsch?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351072/irakische-kurden-fuerchten-um-ihre-autonomie-bagdad-droht-mit-einmarsch?ref=rss</link>
-      <title>Irakische Kurden fürchten um ihre Autonomie, Bagdad droht mit Einmarsch</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/G3WUMg/rs:fill:150:0/plain/lido-images/2026/11/26/252e8ae0-baff-44f4-b750-9a98a2e609d5.jpg"&gt;Iraks Regierung will die Kontrolle über Grenzen und Ölfelder in Kurdistan herstellen, um den Schmuggel abzustellen. Es droht eine militärische Konfrontation</description>
-      <pubDate>Fri, 27 Nov 2026 07:09:35 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/G3WUMg/rs:fill:150:0/plain/lido-images/2026/11/26/252e8ae0-baff-44f4-b750-9a98a2e609d5.jpg" />
-        <media:content width="800" url="https://i.ds.at/o8jOig/rs:fill:800:0/plain/lido-images/2026/11/26/252e8ae0-baff-44f4-b750-9a98a2e609d5.jpg" />
-        <media:credit>AFP/SAFIN HAMID</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/G3WUMg/rs:fill:150:0/plain/lido-images/2026/11/26/252e8ae0-baff-44f4-b750-9a98a2e609d5.jpg" />
-      <media:credit>AFP/SAFIN HAMID</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353463/wer-will-schon-zu-weihnachten-von-einer-ki-beschenkt-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353463/wer-will-schon-zu-weihnachten-von-einer-ki-beschenkt-werden?ref=rss</link>
+      <title>Wer will schon zu Weihnachten von einer KI beschenkt werden?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2z5XpQ/rs:fill:150:0/plain/lido-images/2025/12/02/0fb8403c-39e4-4953-94dd-c4d38fa76e56.jpeg"&gt;Die kurze Antwort lautet: So gut wie niemand. Generell wächst die Skepsis gegenüber der Künstlichen Intelligenz</description>
+      <pubDate>Sun, 13 Dec 2026 14:15:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2z5XpQ/rs:fill:150:0/plain/lido-images/2025/12/02/0fb8403c-39e4-4953-94dd-c4d38fa76e56.jpeg" />
+        <media:content width="800" url="https://i.ds.at/Wnj_Iw/rs:fill:800:0/plain/lido-images/2025/12/02/0fb8403c-39e4-4953-94dd-c4d38fa76e56.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2z5XpQ/rs:fill:150:0/plain/lido-images/2025/12/02/0fb8403c-39e4-4953-94dd-c4d38fa76e56.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353698/frankreich-laesst-mirage-jets-mit-kuenstlicher-intelligenz-fliegen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353698/frankreich-laesst-mirage-jets-mit-kuenstlicher-intelligenz-fliegen?ref=rss</link>

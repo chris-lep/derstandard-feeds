@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353818/fluch-oder-segen-die-crux-mit-den-zweitwohnsitzlern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353818/fluch-oder-segen-die-crux-mit-den-zweitwohnsitzlern?ref=rss</link>
+      <title>Fluch oder Segen? Die Crux mit den Zweitwohnsitzlern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aEY1qw/rs:fill:150:0/plain/lido-images/2026/12/11/31747b59-0b7d-436f-8ca2-abb23907349c.jpg"&gt;Sie sind in vielen Gemeinden zahlreich vorhanden, doch mancherorts ist der Unmut groß über Nebenwohnsitze, die einer Gemeinde wenig bringen</description>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aEY1qw/rs:fill:150:0/plain/lido-images/2026/12/11/31747b59-0b7d-436f-8ca2-abb23907349c.jpg" />
+        <media:content width="800" url="https://i.ds.at/AnX7Mw/rs:fill:800:0/plain/lido-images/2026/12/11/31747b59-0b7d-436f-8ca2-abb23907349c.jpg" />
+        <media:credit>Aurélien PAPA - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aEY1qw/rs:fill:150:0/plain/lido-images/2026/12/11/31747b59-0b7d-436f-8ca2-abb23907349c.jpg" />
+      <media:credit>Aurélien PAPA - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353779/fast-drei-milliarden-an-eib-geldern-flossen-bereits-in-den-heimischen-wohnbau?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353779/fast-drei-milliarden-an-eib-geldern-flossen-bereits-in-den-heimischen-wohnbau?ref=rss</link>

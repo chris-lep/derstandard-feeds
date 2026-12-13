@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353267/sophie-mary-mark-oder-victor-der-schrifsteller-hans-platzgumer-ist-umgarnt-von-ki-agenten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353267/sophie-mary-mark-oder-victor-der-schrifsteller-hans-platzgumer-ist-umgarnt-von-ki-agenten?ref=rss</link>
+      <title>Sophie, Mary, Mark oder Victor: Der Schrifsteller Hans Platzgumer ist umgarnt von KI-Agenten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6HJUfQ/rs:fill:150:0/plain/lido-images/2026/12/09/def7fd30-3cf2-48e8-94d6-685aa0f5b83b.jpg"&gt;Hilfe? Oder Hilfe! Der Musiker und Schriftsteller erzählt uns im folgenden Text wie KI-Agenten zunehmend in sein Leben eindringen – und wie sich das anfühlt. Die KI hat leider nichts zu verlieren</description>
+      <pubDate>Sun, 13 Dec 2026 15:03:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6HJUfQ/rs:fill:150:0/plain/lido-images/2026/12/09/def7fd30-3cf2-48e8-94d6-685aa0f5b83b.jpg" />
+        <media:content width="800" url="https://i.ds.at/nusBCg/rs:fill:800:0/plain/lido-images/2026/12/09/def7fd30-3cf2-48e8-94d6-685aa0f5b83b.jpg" />
+        <media:credit>IMAGO/Alexander Limbach</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6HJUfQ/rs:fill:150:0/plain/lido-images/2026/12/09/def7fd30-3cf2-48e8-94d6-685aa0f5b83b.jpg" />
+      <media:credit>IMAGO/Alexander Limbach</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353060/eine-braut-botox-und-brasilien-eine-reisereportage-von-konstantin-milena-vlasich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353060/eine-braut-botox-und-brasilien-eine-reisereportage-von-konstantin-milena-vlasich?ref=rss</link>
+      <title>Eine Braut, Botox und Brasilien. Eine Reisereportage von Konstantin Milena Vlasich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nqe9MA/rs:fill:150:0/plain/lido-images/2026/12/08/7073f849-3954-4a22-806d-76bf88b9e03b.jpg"&gt;Der Autor Konstantin Milena Vlasich war zu einer Hochzeit in Brasilien eingeladen. Eine Reisereportage über Lula-Hochburgen, Gated Communitys, Korruption und einen Priester im Nagelstudio</description>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nqe9MA/rs:fill:150:0/plain/lido-images/2026/12/08/7073f849-3954-4a22-806d-76bf88b9e03b.jpg" />
+        <media:content width="800" url="https://i.ds.at/6Bf1jw/rs:fill:800:0/plain/lido-images/2026/12/08/7073f849-3954-4a22-806d-76bf88b9e03b.jpg" />
+        <media:credit>Konstantin Vlasich</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nqe9MA/rs:fill:150:0/plain/lido-images/2026/12/08/7073f849-3954-4a22-806d-76bf88b9e03b.jpg" />
+      <media:credit>Konstantin Vlasich</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350782/album-adventkalender-tuer-13-die-wildnis-in-und-um-uns?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350782/album-adventkalender-tuer-13-die-wildnis-in-und-um-uns?ref=rss</link>
+      <title>ALBUM-Adventkalender, Tür 13: Die Wildnis in und um uns</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nnqXlQ/rs:fill:150:0/plain/lido-images/2026/11/30/9c2a3283-1e54-4148-bbe3-95e74b100dc5.jpg"&gt;Katharina Köllers Roman "Wild wuchern" ist eine wahrlich wilde Auszeit von der Großstadt – eine Naturgewalt</description>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nnqXlQ/rs:fill:150:0/plain/lido-images/2026/11/30/9c2a3283-1e54-4148-bbe3-95e74b100dc5.jpg" />
+        <media:content width="800" url="https://i.ds.at/gWmAZg/rs:fill:800:0/plain/lido-images/2026/11/30/9c2a3283-1e54-4148-bbe3-95e74b100dc5.jpg" />
+        <media:credit>Der Standard / Machado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nnqXlQ/rs:fill:150:0/plain/lido-images/2026/11/30/9c2a3283-1e54-4148-bbe3-95e74b100dc5.jpg" />
+      <media:credit>Der Standard / Machado</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353725/wie-weihnachtsmaerkte-mit-ihrem-troedel-unser-aller-elend-kompensieren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353725/wie-weihnachtsmaerkte-mit-ihrem-troedel-unser-aller-elend-kompensieren?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/xe3NFQ/rs:fill:150:0/plain/lido-images/2026/11/30/36699194-fe43-4c2d-93b1-10b88f82c3d0.jpg" />
       <media:credit>Der Standard / Machado</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352077/st246raktion-bei-salzburger-festspielen-2025-aktivistinnen-verurteilt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352077/st246raktion-bei-salzburger-festspielen-2025-aktivistinnen-verurteilt?ref=rss</link>
-      <title>Störaktion bei Salzburger Festspielen 2025: Aktivistinnen verurteilt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Y-rXWQ/rs:fill:150:0/plain/lido-images/2025/07/29/21b9dbc6-4888-47fd-aed7-f1620cbc1433.jpeg"&gt;Die zwei Pro-Palästina-Aktivistinnen müssen 480 Euro Geldstrafe und die Verfahrenskosten zahlen. Das Urteil ist nicht rechtskräftig</description>
-      <pubDate>Tue, 01 Dec 2026 16:27:55 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Y-rXWQ/rs:fill:150:0/plain/lido-images/2025/07/29/21b9dbc6-4888-47fd-aed7-f1620cbc1433.jpeg" />
-        <media:content width="800" url="https://i.ds.at/Oj3tXQ/rs:fill:800:0/plain/lido-images/2025/07/29/21b9dbc6-4888-47fd-aed7-f1620cbc1433.jpeg" />
-        <media:credit>APA/FRANZ NEUMAYR</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Y-rXWQ/rs:fill:150:0/plain/lido-images/2025/07/29/21b9dbc6-4888-47fd-aed7-f1620cbc1433.jpeg" />
-      <media:credit>APA/FRANZ NEUMAYR</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350750/kulturtipps-der-woche-puppen-macbeth-und-tschechische-literatur?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350750/kulturtipps-der-woche-puppen-macbeth-und-tschechische-literatur?ref=rss</link>
-      <title>Kulturtipps der Woche: Puppen-Macbeth und tschechische Literatur</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/329Bew/rs:fill:150:0/plain/lido-images/2026/11/25/514e1a5a-1f7c-4af0-b80c-385f8d7df8aa.jpg"&gt;In Salzburg hört man jetzt "Tschitti Tschitti Bäng Bäng" und in Linz bestaunt man Gmundner Keramik</description>
-      <pubDate>Tue, 01 Dec 2026 11:48:39 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/329Bew/rs:fill:150:0/plain/lido-images/2026/11/25/514e1a5a-1f7c-4af0-b80c-385f8d7df8aa.jpg" />
-        <media:content width="800" url="https://i.ds.at/LC5ffw/rs:fill:800:0/plain/lido-images/2026/11/25/514e1a5a-1f7c-4af0-b80c-385f8d7df8aa.jpg" />
-        <media:credit>Julia Braunegger</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/329Bew/rs:fill:150:0/plain/lido-images/2026/11/25/514e1a5a-1f7c-4af0-b80c-385f8d7df8aa.jpg" />
-      <media:credit>Julia Braunegger</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352010/vorwurf-der-252blen-nachrede-stadt-leipzig-zeigt-bill-kaulitz-an?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352010/vorwurf-der-252blen-nachrede-stadt-leipzig-zeigt-bill-kaulitz-an?ref=rss</link>
-      <title>Vorwurf der üblen Nachrede: Stadt Leipzig zeigt Bill Kaulitz an</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg"&gt;Der Sänger hatte bei einem Auftritt Mitte November einen Sachbearbeiter des Ordnungsamts namentlich genannt. Zuvor war bei einem Konzert die Pyrotechnik teilweise untersagt worden</description>
-      <pubDate>Tue, 01 Dec 2026 11:42:10 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
-        <media:content width="800" url="https://i.ds.at/BUtzMA/rs:fill:800:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
-        <media:credit>IMAGO/Peter Hartenfelser</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/PRP0FQ/rs:fill:150:0/plain/lido-images/2026/10/23/e7daf343-aed9-4188-9c3c-cae4dc773259.jpg" />
-      <media:credit>IMAGO/Peter Hartenfelser</media:credit>
     </item>
   </channel>
 </rss>

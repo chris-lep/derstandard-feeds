@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Werbung.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/werbung.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353323/so-werben-hofer-billa-lidl-spar-und-gurkerl-bei-google-und-meta?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353323/so-werben-hofer-billa-lidl-spar-und-gurkerl-bei-google-und-meta?ref=rss</link>
+      <title>So werben Hofer, Billa, Lidl, Spar und Gurkerl bei Google und Meta</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eaVC2w/rs:fill:150:0/plain/lido-images/2026/12/09/db8f212f-e49b-430e-9042-0260c720f913.png"&gt;Hofer und Billa vor allem auf Google präsent, Lidl und Spar auf Meta</description>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eaVC2w/rs:fill:150:0/plain/lido-images/2026/12/09/db8f212f-e49b-430e-9042-0260c720f913.png" />
+        <media:content width="800" url="https://i.ds.at/059Ltg/rs:fill:800:0/plain/lido-images/2026/12/09/db8f212f-e49b-430e-9042-0260c720f913.png" />
+        <media:credit>Collage erstellt mit Microsoft Copilot</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eaVC2w/rs:fill:150:0/plain/lido-images/2026/12/09/db8f212f-e49b-430e-9042-0260c720f913.png" />
+      <media:credit>Collage erstellt mit Microsoft Copilot</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353543/1300-milliarden-euro-sollen-2027-fuer-werbung-ausgegeben-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353543/1300-milliarden-euro-sollen-2027-fuer-werbung-ausgegeben-werden?ref=rss</link>
