@@ -6,12 +6,40 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Webmix.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/webmix.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354026/laermschutz-spacex-baut-20-meter-hohe-mauer-rund-um-gaskraftwerk?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354026/laermschutz-spacex-baut-20-meter-hohe-mauer-rund-um-gaskraftwerk?ref=rss</link>
+      <title>Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/W8ZSMw/rs:fill:150:0/plain/lido-images/2026/12/14/6a048b4e-73bc-470a-9456-0a345181b68f.jpg"&gt;Die Anlage dient der Versorgung des "Colossus 2"-Rechenzentrums. Zuvor hatte man versucht, die Anrainer abzuwimmeln</description>
+      <pubDate>Mon, 14 Dec 2026 18:58:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/W8ZSMw/rs:fill:150:0/plain/lido-images/2026/12/14/6a048b4e-73bc-470a-9456-0a345181b68f.jpg" />
+        <media:content width="800" url="https://i.ds.at/_9c5Iw/rs:fill:800:0/plain/lido-images/2026/12/14/6a048b4e-73bc-470a-9456-0a345181b68f.jpg" />
+        <media:credit>AFP/BRANDON DILL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/W8ZSMw/rs:fill:150:0/plain/lido-images/2026/12/14/6a048b4e-73bc-470a-9456-0a345181b68f.jpg" />
+      <media:credit>AFP/BRANDON DILL</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354061/eklat-in-italien-richterin-verfasste-urteile-mit-chatgpt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354061/eklat-in-italien-richterin-verfasste-urteile-mit-chatgpt?ref=rss</link>
+      <title>Eklat in Italien: Richterin verfasste Urteile mit ChatGPT</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/v2-55Q/rs:fill:150:0/plain/lido-images/2026/12/14/d9710865-00b8-435a-a9cf-b8b986d04cda.jpg"&gt;Vor der Disziplinarkammer des Obersten Gerichtsrats läuft ein einmaliges Disziplinarverfahren - 27 Urteile mit Hilfe von KI erstellt</description>
+      <pubDate>Mon, 14 Dec 2026 09:51:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/v2-55Q/rs:fill:150:0/plain/lido-images/2026/12/14/d9710865-00b8-435a-a9cf-b8b986d04cda.jpg" />
+        <media:content width="800" url="https://i.ds.at/eAWuwQ/rs:fill:800:0/plain/lido-images/2026/12/14/d9710865-00b8-435a-a9cf-b8b986d04cda.jpg" />
+        <media:credit>IMAGO/ Matthieu Mirville</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/v2-55Q/rs:fill:150:0/plain/lido-images/2026/12/14/d9710865-00b8-435a-a9cf-b8b986d04cda.jpg" />
+      <media:credit>IMAGO/ Matthieu Mirville</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353923/10-jahre-nach-der-blamage-zwei-oesterreicher-bringen-das-fyre-festival-zurueck?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353923/10-jahre-nach-der-blamage-zwei-oesterreicher-bringen-das-fyre-festival-zurueck?ref=rss</link>
-      <title>10 Jahre nach der Blamage: Zwei Österreicher bringen das Fyre-Festival zurück</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/g0ks4g/rs:fill:150:0/plain/lido-images/2026/12/13/bbcdd253-618a-4d39-bad8-72ce807ab75d.jpg"&gt;Katastrophen-Zelte und leere Versprechen machten das Fyre Festival 2017 zum Sinnbild für Influencer-Betrug. Jetzt wagen neue Veranstalter mit österreichischen Lizenzgebern einen Neuanfang</description>
+      <title>Zehn Jahre nach der Blamage: Zwei Österreicher bringen das Fyre-Festival zurück</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/g0ks4g/rs:fill:150:0/plain/lido-images/2026/12/13/bbcdd253-618a-4d39-bad8-72ce807ab75d.jpg"&gt;Katastrophenzelte und leere Versprechen machten das Fyre Festival 2017 zum Sinnbild für Influencer-Betrug. Jetzt wagen neue Veranstalter mit österreichischen Lizenzgebern einen Neuanfang</description>
       <pubDate>Sun, 13 Dec 2026 17:00:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/g0ks4g/rs:fill:150:0/plain/lido-images/2026/12/13/bbcdd253-618a-4d39-bad8-72ce807ab75d.jpg" />

@@ -6,11 +6,25 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kunst.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kunst.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354137/martin-fritz-wird-rektor-der-akademie-der-bildenden-kuenste-wien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354137/martin-fritz-wird-rektor-der-akademie-der-bildenden-kuenste-wien?ref=rss</link>
+      <title>Martin Fritz wird Rektor der Akademie der bildenden Künste Wien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/v_iT9g/rs:fill:150:0/plain/lido-images/2026/12/14/357533c2-e6ac-4478-860a-fb6ae1744115.jpg"&gt;Der Kulturmanager, Kurator und Publizist übernimmt das Amt am 1. Oktober 2027 von Johan Hartle</description>
+      <pubDate>Mon, 14 Dec 2026 14:12:19 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/v_iT9g/rs:fill:150:0/plain/lido-images/2026/12/14/357533c2-e6ac-4478-860a-fb6ae1744115.jpg" />
+        <media:content width="800" url="https://i.ds.at/6s14Ag/rs:fill:800:0/plain/lido-images/2026/12/14/357533c2-e6ac-4478-860a-fb6ae1744115.jpg" />
+        <media:credit>OTS / Luiza Puiu</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/v_iT9g/rs:fill:150:0/plain/lido-images/2026/12/14/357533c2-e6ac-4478-860a-fb6ae1744115.jpg" />
+      <media:credit>OTS / Luiza Puiu</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353960/rekorderloes-fuer-das-beruehmte-bild-die-grosse-welle-von-katanga?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353960/rekorderloes-fuer-das-beruehmte-bild-die-grosse-welle-von-katanga?ref=rss</link>
-      <title>Rekorderlös für das berühmte Bild "Die große Welle von Katanga"</title>
+      <title>Rekorderlös für das berühmte Bild "Die große Welle von Kanagawa"</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/fzcXEQ/rs:fill:150:0/plain/lido-images/2026/12/13/24eee32a-6276-40ef-917c-e7111b788bce.jpg"&gt;Ein früher Abzug des berühmten Holzschnitts ist nun in Paris für 2,7 Millionen Euro versteigert worden</description>
       <pubDate>Sun, 13 Dec 2026 14:38:01 Z</pubDate>
       <media:group>

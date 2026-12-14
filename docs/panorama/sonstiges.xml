@@ -6,7 +6,77 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354179/zwei-tote-bei-forstunf228llen-in-der-steiermark?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354179/zwei-tote-bei-forstunf228llen-in-der-steiermark?ref=rss</link>
+      <title>Zwei Tote bei Forstunfällen in der Steiermark</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qup2ww/rs:fill:150:0/plain/lido-images/2026/08/06/cfe5d9b5-6766-4ea9-98d6-9249d623be0b.jpg"&gt;Ein 69-Jähriger starb im Bezirk Deutschlandsberg, ein 70-Jähriger im Bezirk Hartberg-Fürstenfeld</description>
+      <pubDate>Mon, 14 Dec 2026 19:36:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qup2ww/rs:fill:150:0/plain/lido-images/2026/08/06/cfe5d9b5-6766-4ea9-98d6-9249d623be0b.jpg" />
+        <media:content width="800" url="https://i.ds.at/6qrX-g/rs:fill:800:0/plain/lido-images/2026/08/06/cfe5d9b5-6766-4ea9-98d6-9249d623be0b.jpg" />
+        <media:credit>EKH-Pictures - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qup2ww/rs:fill:150:0/plain/lido-images/2026/08/06/cfe5d9b5-6766-4ea9-98d6-9249d623be0b.jpg" />
+      <media:credit>EKH-Pictures - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354163/geretteter-snowboarder-252berlebte-in-tirol-30-minuten-unter-lawine?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354163/geretteter-snowboarder-252berlebte-in-tirol-30-minuten-unter-lawine?ref=rss</link>
+      <title>Geretteter Snowboarder überlebte 30 Minuten unter Lawine</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg"&gt;Der Alpinist war nicht mit einem Lawinenverschüttetensuchgerät ausgestattet. Ein Suchhund der Bergrettung Ischgl ortete den Verschütteten</description>
+      <pubDate>Mon, 14 Dec 2026 16:12:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+        <media:content width="800" url="https://i.ds.at/Q05FzQ/rs:fill:800:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+        <media:credit>IMAGO/Jan Eifert</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+      <media:credit>IMAGO/Jan Eifert</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354131/nach-toedlichem-unfall-oebb-warnen-eindringlich-vor-trainsurfing?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354131/nach-toedlichem-unfall-oebb-warnen-eindringlich-vor-trainsurfing?ref=rss</link>
+      <title>Nach tödlichem Unfall: ÖBB warnen eindringlich vor "Trainsurfing"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NGWQSA/rs:fill:150:0/plain/lido-images/2026/09/11/f62bc580-8f5c-4ffc-8e52-3b6c616726d7.jpg"&gt;Die von der Polizei ausgeforschten 13-Jährigen Begleiter waren nicht jene Jugendlichen, die den Vater des Verstorbenen verständigten</description>
+      <pubDate>Mon, 14 Dec 2026 13:51:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NGWQSA/rs:fill:150:0/plain/lido-images/2026/09/11/f62bc580-8f5c-4ffc-8e52-3b6c616726d7.jpg" />
+        <media:content width="800" url="https://i.ds.at/S1_VZg/rs:fill:800:0/plain/lido-images/2026/09/11/f62bc580-8f5c-4ffc-8e52-3b6c616726d7.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NGWQSA/rs:fill:150:0/plain/lido-images/2026/09/11/f62bc580-8f5c-4ffc-8e52-3b6c616726d7.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351023/strafverteidigerin-ueber-kriminalitaet-oesterreich-ist-langfristig-definitiv-sicherer-geworden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351023/strafverteidigerin-ueber-kriminalitaet-oesterreich-ist-langfristig-definitiv-sicherer-geworden?ref=rss</link>
+      <title>Strafverteidigerin über Kriminalität: "Österreich ist langfristig definitiv sicherer geworden"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bPYe9Q/rs:fill:150:0/plain/lido-images/2026/12/09/640537e5-ba1d-43fe-add2-74f9a974417d.jpg"&gt;Die Exekutive warnt vor immer mehr Gewalt im Land, Rechtsanwältin Andrea Concin sagt hingegen: "Es gibt im Bereich der Kriminalität nichts, was mich groß nervös werden lässt"</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bPYe9Q/rs:fill:150:0/plain/lido-images/2026/12/09/640537e5-ba1d-43fe-add2-74f9a974417d.jpg" />
+        <media:content width="800" url="https://i.ds.at/z-O6xg/rs:fill:800:0/plain/lido-images/2026/12/09/640537e5-ba1d-43fe-add2-74f9a974417d.jpg" />
+        <media:credit>Foto: Heribert Corn</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bPYe9Q/rs:fill:150:0/plain/lido-images/2026/12/09/640537e5-ba1d-43fe-add2-74f9a974417d.jpg" />
+      <media:credit>Foto: Heribert Corn</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353998/wwf-studie-deckt-illegale-praktiken-bei-kaviarhandel-auf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353998/wwf-studie-deckt-illegale-praktiken-bei-kaviarhandel-auf?ref=rss</link>
+      <title>WWF-Studie deckt illegale Praktiken bei Kaviarhandel auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/vJNg7g/rs:fill:150:0/plain/lido-images/2026/02/03/b3ccd62a-201d-4105-9942-f9afed16049a.jpg"&gt;Über die Hälfte der rund 160 Proben verstieß gegen Artenschutz- oder Verbraucherschutzbestimmungen. Manche Produkte enthielten nicht einmal tierische DNA</description>
+      <pubDate>Mon, 14 Dec 2026 05:34:26 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/vJNg7g/rs:fill:150:0/plain/lido-images/2026/02/03/b3ccd62a-201d-4105-9942-f9afed16049a.jpg" />
+        <media:content width="800" url="https://i.ds.at/Budn-w/rs:fill:800:0/plain/lido-images/2026/02/03/b3ccd62a-201d-4105-9942-f9afed16049a.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/vJNg7g/rs:fill:150:0/plain/lido-images/2026/02/03/b3ccd62a-201d-4105-9942-f9afed16049a.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353712/optimismus-ist-eine-form-der-demokratischen-selbstverteidigung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353712/optimismus-ist-eine-form-der-demokratischen-selbstverteidigung?ref=rss</link>
@@ -636,76 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
       <media:credit>Foto: APA/HANS KLAUS TECHT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352764/salzburger-wirtschaftskammer-trommelt-fuer-strengere-kontrollen-bei-krankenstaenden?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352764/salzburger-wirtschaftskammer-trommelt-fuer-strengere-kontrollen-bei-krankenstaenden?ref=rss</link>
-      <title>Salzburger Wirtschaftskammer trommelt für strengere Kontrollen bei Krankenständen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/2bb9kA/rs:fill:150:0/plain/lido-images/2026/08/27/16bd6bad-1ead-48d8-9da5-8864dc80a456.jpg"&gt;Jeder siebte Befragte würde gelegentlich gesund in den Krankenstand gehen. Die Arbeiterkammer kritisiert das scharf: Zwei Drittel der Beschäftigten würden krank weiter arbeiten</description>
-      <pubDate>Sat, 05 Dec 2026 12:58:15 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/2bb9kA/rs:fill:150:0/plain/lido-images/2026/08/27/16bd6bad-1ead-48d8-9da5-8864dc80a456.jpg" />
-        <media:content width="800" url="https://i.ds.at/AkCkvg/rs:fill:800:0/plain/lido-images/2026/08/27/16bd6bad-1ead-48d8-9da5-8864dc80a456.jpg" />
-        <media:credit>imago stock&amp;people via www</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/2bb9kA/rs:fill:150:0/plain/lido-images/2026/08/27/16bd6bad-1ead-48d8-9da5-8864dc80a456.jpg" />
-      <media:credit>imago stock&amp;people via www</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352756/duo-auf-e-scooter-stahl-in-wien-donaustadt-handtaschen-und-rucksaecke?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352756/duo-auf-e-scooter-stahl-in-wien-donaustadt-handtaschen-und-rucksaecke?ref=rss</link>
-      <title>Duo auf E-Scooter stahl in Wien-Donaustadt Handtaschen und Rucksäcke</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/PproHQ/rs:fill:150:0/plain/lido-images/2026/05/27/b4831a41-29db-4b04-807d-ef5112c5db1c.jpg"&gt;Eine Serie von Taschenrauben in der Wiener Donaustadt ist teilweise geklärt. Ein 15-Jähriger gestand mehrere Taten, ein Komplize ist noch flüchtig</description>
-      <pubDate>Sat, 05 Dec 2026 11:36:22 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/PproHQ/rs:fill:150:0/plain/lido-images/2026/05/27/b4831a41-29db-4b04-807d-ef5112c5db1c.jpg" />
-        <media:content width="800" url="https://i.ds.at/gwTZvQ/rs:fill:800:0/plain/lido-images/2026/05/27/b4831a41-29db-4b04-807d-ef5112c5db1c.jpg" />
-        <media:credit>APA/dpa/Jens Büttner</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/PproHQ/rs:fill:150:0/plain/lido-images/2026/05/27/b4831a41-29db-4b04-807d-ef5112c5db1c.jpg" />
-      <media:credit>APA/dpa/Jens Büttner</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352752/64-fuehrerschein-abnahmen-wegen-alkohol-am-steuer-in-oberoesterreich-und-der-steiermark?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352752/64-fuehrerschein-abnahmen-wegen-alkohol-am-steuer-in-oberoesterreich-und-der-steiermark?ref=rss</link>
-      <title>64 Führerschein-Abnahmen wegen Alkohol am Steuer in Oberösterreich und der Steiermark</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Bei einer Verkehrsschwerpunktaktion in der Nacht auf Samstag kontrollierte die Polizei mehr als 6000 Fahrzeuge</description>
-      <pubDate>Sat, 05 Dec 2026 10:39:45 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:credit>Christian Fischer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-      <media:credit>Christian Fischer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352741/krampusnacht-in-tirol-brachte-brandunfall-und-pr252gelei?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352741/krampusnacht-in-tirol-brachte-brandunfall-und-pr252gelei?ref=rss</link>
-      <title>Flasche Benzin in Feuer geworfen: Krampus in Tirol schwer verletzt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ck_GFA/rs:fill:150:0/plain/lido-images/2026/12/05/a5551911-74a9-42df-8ac2-d5e1705e3aca.jpg"&gt;Ein 19-Jähriger in Achenkirch trug Verbrennungen im Kopfbereich davon, in Sölden wurde ein 18-Jähriger durch einen Faustschlag verletzt</description>
-      <pubDate>Sat, 05 Dec 2026 09:01:03 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ck_GFA/rs:fill:150:0/plain/lido-images/2026/12/05/a5551911-74a9-42df-8ac2-d5e1705e3aca.jpg" />
-        <media:content width="800" url="https://i.ds.at/md_fhA/rs:fill:800:0/plain/lido-images/2026/12/05/a5551911-74a9-42df-8ac2-d5e1705e3aca.jpg" />
-        <media:credit>IMAGO/Michael Cabal</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ck_GFA/rs:fill:150:0/plain/lido-images/2026/12/05/a5551911-74a9-42df-8ac2-d5e1705e3aca.jpg" />
-      <media:credit>IMAGO/Michael Cabal</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352730/alkolenker-fuhr-15-j228hrige-steirerin-nieder-tot?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352730/alkolenker-fuhr-15-j228hrige-steirerin-nieder-tot?ref=rss</link>
-      <title>15-jährige Steirerin bei Unfall durch alkoholisierten Autofahrer getötet</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Die Grazerin war in Eggersdorf aus dem Bus ausgestiegen und wollte eine Straße überqueren, als sie vom Auto erfasst wurde</description>
-      <pubDate>Sat, 05 Dec 2026 07:39:29 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:credit>Christian Fischer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-      <media:credit>Christian Fischer</media:credit>
     </item>
   </channel>
 </rss>

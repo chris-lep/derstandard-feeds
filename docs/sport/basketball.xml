@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Basketball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/basketball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 20:38:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354027/toronto-raptors-verpassen-in-oklahoma-city-den-dritten-sieg-in-folge?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354027/toronto-raptors-verpassen-in-oklahoma-city-den-dritten-sieg-in-folge?ref=rss</link>
+      <title>Toronto Raptors verpassen in Oklahoma City den dritten Sieg in Folge</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/oeQJGQ/rs:fill:150:0/plain/lido-images/2026/12/14/42e1e9e7-89cf-4b87-8028-62b6872af5e3.jpg"&gt;Der Wiener Center steuerte 14 Punkte und 13 Rebounds bei. Die Boston Celtics gewannen ihr erstes Spiel als frisch gebackene NBA-Cup-Sieger bei den Brooklyn Nets</description>
+      <pubDate>Mon, 14 Dec 2026 08:40:52 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/oeQJGQ/rs:fill:150:0/plain/lido-images/2026/12/14/42e1e9e7-89cf-4b87-8028-62b6872af5e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/laLc4g/rs:fill:800:0/plain/lido-images/2026/12/14/42e1e9e7-89cf-4b87-8028-62b6872af5e3.jpg" />
+        <media:credit>IMAGN IMAGES via Reuters Connect/Alonzo Adams</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/oeQJGQ/rs:fill:150:0/plain/lido-images/2026/12/14/42e1e9e7-89cf-4b87-8028-62b6872af5e3.jpg" />
+      <media:credit>IMAGN IMAGES via Reuters Connect/Alonzo Adams</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353852/boston-celtics-triumphieren-erstmals-im-nba-cup?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353852/boston-celtics-triumphieren-erstmals-im-nba-cup?ref=rss</link>

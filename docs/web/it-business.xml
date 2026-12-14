@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354177/deutsches-start-up-vay-bringt-ferngesteuerte-mietwagen-auch-nach-texas?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354177/deutsches-start-up-vay-bringt-ferngesteuerte-mietwagen-auch-nach-texas?ref=rss</link>
+      <title>Deutsches Start-up Vay bringt ferngesteuerte Mietwagen auch nach Texas</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9LE6hg/rs:fill:150:0/plain/lido-images/2026/12/14/21d96aae-acb4-4f20-99a8-d8d83c83d906.jpg"&gt;Austin wird nach Las Vegas in Nevada zweite Stadt mit futuristisch anmutendem Angebot, bei dem man am Ende doch selber am Steuer sitzt</description>
+      <pubDate>Mon, 14 Dec 2026 17:30:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9LE6hg/rs:fill:150:0/plain/lido-images/2026/12/14/21d96aae-acb4-4f20-99a8-d8d83c83d906.jpg" />
+        <media:content width="800" url="https://i.ds.at/E1JQFw/rs:fill:800:0/plain/lido-images/2026/12/14/21d96aae-acb4-4f20-99a8-d8d83c83d906.jpg" />
+        <media:credit>Vay</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9LE6hg/rs:fill:150:0/plain/lido-images/2026/12/14/21d96aae-acb4-4f20-99a8-d8d83c83d906.jpg" />
+      <media:credit>Vay</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354146/openai-am-scheideweg-neues-ki-modell-soll-frischen-schwung-in-schwaechelnde-geschaefte-bringen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354146/openai-am-scheideweg-neues-ki-modell-soll-frischen-schwung-in-schwaechelnde-geschaefte-bringen?ref=rss</link>
+      <title>OpenAI am Scheideweg: Neues KI-Modell soll frischen Schwung in schwächelnde Geschäfte bringen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0DnK_w/rs:fill:150:0/plain/lido-images/2026/12/14/eaf0fc1b-f8ff-4f6e-b7ed-3165240ccf46.jpg"&gt;Das Unternehmen kämpft derzeit an allen Fronten mit schwachem Umsatz und explodierenden Kosten. GPT 6.3 soll nun das vierte Quartal retten</description>
+      <pubDate>Mon, 14 Dec 2026 17:03:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0DnK_w/rs:fill:150:0/plain/lido-images/2026/12/14/eaf0fc1b-f8ff-4f6e-b7ed-3165240ccf46.jpg" />
+        <media:content width="800" url="https://i.ds.at/bDObfg/rs:fill:800:0/plain/lido-images/2026/12/14/eaf0fc1b-f8ff-4f6e-b7ed-3165240ccf46.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/SPENC</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0DnK_w/rs:fill:150:0/plain/lido-images/2026/12/14/eaf0fc1b-f8ff-4f6e-b7ed-3165240ccf46.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/SPENC</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353711/21-sekunden-fuer-21-millionen-forscher-hacken-bitcoin-mit-quantencomputern-zumindest-hypothetisch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353711/21-sekunden-fuer-21-millionen-forscher-hacken-bitcoin-mit-quantencomputern-zumindest-hypothetisch?ref=rss</link>

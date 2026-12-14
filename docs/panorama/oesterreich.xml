@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</link>
+      <title>Vergewaltigungsprozess gegen Mann, der Frau mit Messer bedroht haben soll</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg"&gt;Ein eifersüchtiger 46-Jähriger soll seine Ex-Partnerin bedroht, erniedrigt und versucht haben, sie zum Oralsex zu zwingen, was an seiner erektilen Dysfunktion scheiterte</description>
+      <pubDate>Mon, 14 Dec 2026 15:31:30 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
+        <media:content width="800" url="https://i.ds.at/TlQ--w/rs:fill:800:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
+        <media:credit>DER STANDARD / moe</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
+      <media:credit>DER STANDARD / moe</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354150/senior-landete-bei-graz-mit-pkw-in-pool-gestorben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354150/senior-landete-bei-graz-mit-pkw-in-pool-gestorben?ref=rss</link>
+      <title>86-Jähriger in Graz nach Sturz mit Pkw in Pool gestorben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AYry2w/rs:fill:150:0/plain/lido-images/2026/09/18/8cb3b84b-194c-40ff-b11e-e7be1def52ca.jpg"&gt;Der angegurtete Lenker versank im eiskalten Wasser. Der 40-jährige Besitzer des Pools sprang nach und zog ihn heraus, der Lenker verstarb jedoch im Spital</description>
+      <pubDate>Mon, 14 Dec 2026 15:03:41 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AYry2w/rs:fill:150:0/plain/lido-images/2026/09/18/8cb3b84b-194c-40ff-b11e-e7be1def52ca.jpg" />
+        <media:content width="800" url="https://i.ds.at/QmGqDw/rs:fill:800:0/plain/lido-images/2026/09/18/8cb3b84b-194c-40ff-b11e-e7be1def52ca.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AYry2w/rs:fill:150:0/plain/lido-images/2026/09/18/8cb3b84b-194c-40ff-b11e-e7be1def52ca.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353979/29-j228hriger-snowboarder-in-tirol-tot-geborgen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353979/29-j228hriger-snowboarder-in-tirol-tot-geborgen?ref=rss</link>

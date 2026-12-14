@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Design &amp; Interieur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/design-interieur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353043/tipps-vom-fachmann-fuer-nachhaltigere-festtagsdeko-der-weihnachtsstern-ist-problematisch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353043/tipps-vom-fachmann-fuer-nachhaltigere-festtagsdeko-der-weihnachtsstern-ist-problematisch?ref=rss</link>
@@ -48,6 +48,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/F3yHnA/rs:fill:150:0/plain/lido-images/2026/11/30/84e00383-45a6-411d-a3b9-89fd7a2d4b9a.png" />
       <media:credit>Screenshot eines im Artikel vorkommenden Tiktok Videos, tiktok @jessfussell</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000339695/was-gutes-banknoten-design-ausmacht-urteil-ueber-die-neue-euro-entwuerfe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000339695/was-gutes-banknoten-design-ausmacht-urteil-ueber-die-neue-euro-entwuerfe?ref=rss</link>
+      <title>Was gutes Banknoten-Design ausmacht: Urteil über die neuen Euro-Entwürfe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PLWz3g/rs:fill:150:0/plain/lido-images/2026/09/14/ae35cf61-160c-4c46-9835-9896943e791d.jpg"&gt;Am Montagabend werden die neuen Euro-Banknoten präsentiert. Grafikdesigner Erwin Bauer erklärt, welche Entwürfe besonders gelungen sind</description>
+      <pubDate>Sun, 20 Sep 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PLWz3g/rs:fill:150:0/plain/lido-images/2026/09/14/ae35cf61-160c-4c46-9835-9896943e791d.jpg" />
+        <media:content width="800" url="https://i.ds.at/cubmEA/rs:fill:800:0/plain/lido-images/2026/09/14/ae35cf61-160c-4c46-9835-9896943e791d.jpg" />
+        <media:credit>ECB/ Neue Gestaltung GmbH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PLWz3g/rs:fill:150:0/plain/lido-images/2026/09/14/ae35cf61-160c-4c46-9835-9896943e791d.jpg" />
+      <media:credit>ECB/ Neue Gestaltung GmbH</media:credit>
     </item>
   </channel>
 </rss>
