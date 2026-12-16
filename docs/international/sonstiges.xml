@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354661/uno-sicherheitsrat-uneinig-252ber-guterres-nachfolge?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354661/uno-sicherheitsrat-uneinig-252ber-guterres-nachfolge?ref=rss</link>
+      <title>Uno-Sicherheitsrat uneinig über Guterres-Nachfolge</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bNeLDA/rs:fill:150:0/plain/lido-images/2026/12/16/4107ce49-2c73-4d75-9059-576b1dbed6a7.jpg"&gt;Zwei Wochen vor dem regulären Amtsende des Generalsekretärs steht seine Nachfolge weiterhin nicht fest. Bei einer weiteren Probeabstimmung reichte es für keinen Kandidaten</description>
+      <pubDate>Wed, 16 Dec 2026 21:33:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bNeLDA/rs:fill:150:0/plain/lido-images/2026/12/16/4107ce49-2c73-4d75-9059-576b1dbed6a7.jpg" />
+        <media:content width="800" url="https://i.ds.at/_C5dHw/rs:fill:800:0/plain/lido-images/2026/12/16/4107ce49-2c73-4d75-9059-576b1dbed6a7.jpg" />
+        <media:credit>IMAGO/William Volcov</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bNeLDA/rs:fill:150:0/plain/lido-images/2026/12/16/4107ce49-2c73-4d75-9059-576b1dbed6a7.jpg" />
+      <media:credit>IMAGO/William Volcov</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss</link>
@@ -24,16 +38,16 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354492/weitere-hilfskredite-der-eu-fuer-die-ukraine-haengen-in-der-luft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354492/weitere-hilfskredite-der-eu-fuer-die-ukraine-haengen-in-der-luft?ref=rss</link>
-      <title>Weitere Hilfskredite der EU für die Ukraine hängen in der Luft</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/L-RROg/rs:fill:150:0/plain/lido-images/2026/12/16/cc71097f-d922-457e-a93b-66521cfe6fa2.jpg"&gt;Sanchez sorgte mit Verschiebung der EU-Budgetverhandlungen für Sand im Getriebe. Wichtiges Abkommen mit Indien und Wahl der EZB-Spitze erledigt</description>
+      <title>Merz will alle EU-Partner zu mehr Hilfskrediten für die Ukraine zwingen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wquuvw/rs:fill:150:0/plain/lido-images/2026/12/16/d744475e-b15c-4d73-b64a-b379cffeb922.jpg"&gt;Sanchez sorgte mit Verschiebung der EU-Budgetverhandlungen für Sand im Getriebe. Wichtiges Abkommen mit Indien und Wahl der EZB-Spitze erledigt</description>
       <pubDate>Wed, 16 Dec 2026 14:55:00 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/L-RROg/rs:fill:150:0/plain/lido-images/2026/12/16/cc71097f-d922-457e-a93b-66521cfe6fa2.jpg" />
-        <media:content width="800" url="https://i.ds.at/PbNJPw/rs:fill:800:0/plain/lido-images/2026/12/16/cc71097f-d922-457e-a93b-66521cfe6fa2.jpg" />
-        <media:credit>IMAGO/ERIC LALMAND</media:credit>
+        <media:content width="150" url="https://i.ds.at/wquuvw/rs:fill:150:0/plain/lido-images/2026/12/16/d744475e-b15c-4d73-b64a-b379cffeb922.jpg" />
+        <media:content width="800" url="https://i.ds.at/bmDE7w/rs:fill:800:0/plain/lido-images/2026/12/16/d744475e-b15c-4d73-b64a-b379cffeb922.jpg" />
+        <media:credit>AFP/NICOLAS TUCAT</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/L-RROg/rs:fill:150:0/plain/lido-images/2026/12/16/cc71097f-d922-457e-a93b-66521cfe6fa2.jpg" />
-      <media:credit>IMAGO/ERIC LALMAND</media:credit>
+      <media:content width="150" url="https://i.ds.at/wquuvw/rs:fill:150:0/plain/lido-images/2026/12/16/d744475e-b15c-4d73-b64a-b379cffeb922.jpg" />
+      <media:credit>AFP/NICOLAS TUCAT</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354463/was-von-donald-trumps-g20-show-bleibt?ref=rss</guid>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/NKfCYw/rs:fill:150:0/plain/lido-images/2026/12/03/09b8e196-c143-4de9-96cd-0767bb3e53ab.jpg" />
       <media:credit>IMAGO/Dursun Aydemir</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352382/schweizer-osze-vorsitz-will-bis-zum-letzten-tag-um-nachfolgeregelung-ringen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352382/schweizer-osze-vorsitz-will-bis-zum-letzten-tag-um-nachfolgeregelung-ringen?ref=rss</link>
-      <title>Schweizer OSZE-Vorsitz will "bis zum letzten Tag" um Nachfolgeregelung ringen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/T7vYSw/rs:fill:150:0/plain/lido-images/2026/12/03/889b195b-ad86-4c49-814d-91517648552e.jpg"&gt;Die Organisation für Sicherheit und Zusammenarbeit in Europa hat sich beim Außenministerrat in Lugano vorerst nicht auf ein Vorsitzland für 2027 geeinigt</description>
-      <pubDate>Thu, 03 Dec 2026 18:40:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/T7vYSw/rs:fill:150:0/plain/lido-images/2026/12/03/889b195b-ad86-4c49-814d-91517648552e.jpg" />
-        <media:content width="800" url="https://i.ds.at/wxH6_A/rs:fill:800:0/plain/lido-images/2026/12/03/889b195b-ad86-4c49-814d-91517648552e.jpg" />
-        <media:credit>EPA/MICHAEL BUHOLZER / POOL</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/T7vYSw/rs:fill:150:0/plain/lido-images/2026/12/03/889b195b-ad86-4c49-814d-91517648552e.jpg" />
-      <media:credit>EPA/MICHAEL BUHOLZER / POOL</media:credit>
     </item>
   </channel>
 </rss>

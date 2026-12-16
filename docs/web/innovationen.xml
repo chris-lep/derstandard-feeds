@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354259/it-abteilungen-sind-nahe-am-burnout-cyberangriffe-bringen-unternehmen-an-ihre-grenzen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354259/it-abteilungen-sind-nahe-am-burnout-cyberangriffe-bringen-unternehmen-an-ihre-grenzen?ref=rss</link>
+      <title>"IT-Abteilungen sind nahe am Burnout": Cyberangriffe bringen Unternehmen an ihre Grenzen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zpLGcw/rs:fill:150:0/plain/lido-images/2025/08/05/1ebe4f01-d4fe-49ee-8f38-0d3dd4bedaac.jpeg"&gt;Ein Blick in die weltweite, aber auch die österreichische Cyberabwehr in Unternehmen zeigt, dass ein Aufrüsten in diesem Bereich unvermeidlich scheint</description>
+      <pubDate>Wed, 16 Dec 2026 16:50:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zpLGcw/rs:fill:150:0/plain/lido-images/2025/08/05/1ebe4f01-d4fe-49ee-8f38-0d3dd4bedaac.jpeg" />
+        <media:content width="800" url="https://i.ds.at/3F2d1g/rs:fill:800:0/plain/lido-images/2025/08/05/1ebe4f01-d4fe-49ee-8f38-0d3dd4bedaac.jpeg" />
+        <media:credit>DER STANDARD/Pichler/Midjourney</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zpLGcw/rs:fill:150:0/plain/lido-images/2025/08/05/1ebe4f01-d4fe-49ee-8f38-0d3dd4bedaac.jpeg" />
+      <media:credit>DER STANDARD/Pichler/Midjourney</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354122/zurueck-in-die-zukunft-bastler-fliegt-mit-hoverboard-ueber-den-jangtse?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354122/zurueck-in-die-zukunft-bastler-fliegt-mit-hoverboard-ueber-den-jangtse?ref=rss</link>

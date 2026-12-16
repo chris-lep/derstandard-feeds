@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354654/erwin-pr246ll-wird-80-festgottesdienst-im-stift-melk?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354654/erwin-pr246ll-wird-80-festgottesdienst-im-stift-melk?ref=rss</link>
+      <title>Erwin Pröll wird 80: Festgottesdienst im Stift Melk</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-UiKTg/rs:fill:150:0/plain/lido-images/2026/04/30/1fc07550-f572-4651-9050-0b5e9ab61141.jpg"&gt;Pröll ist mit fast einem Vierteljahrhundert der längstdienende Landeschef Niederösterreichs. Er habe "das Bundesland geprägt", betonte Bundeskanzler Stocker (ÖVP)</description>
+      <pubDate>Wed, 16 Dec 2026 18:05:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-UiKTg/rs:fill:150:0/plain/lido-images/2026/04/30/1fc07550-f572-4651-9050-0b5e9ab61141.jpg" />
+        <media:content width="800" url="https://i.ds.at/aTaluQ/rs:fill:800:0/plain/lido-images/2026/04/30/1fc07550-f572-4651-9050-0b5e9ab61141.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-UiKTg/rs:fill:150:0/plain/lido-images/2026/04/30/1fc07550-f572-4651-9050-0b5e9ab61141.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354480/hoehere-strafen-nach-aushoehlung-eines-hauses-in-salzburger-altstadt-gefordert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354480/hoehere-strafen-nach-aushoehlung-eines-hauses-in-salzburger-altstadt-gefordert?ref=rss</link>
@@ -24,8 +38,8 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354583/tiroler-regierung-setzt-preiserh246hung-bei-214ffi-tickets-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354583/tiroler-regierung-setzt-preiserh246hung-bei-214ffi-tickets-aus?ref=rss</link>
-      <title>Tiroler Regierung setzt Preiserhöhung bei Öffi-Tickets aus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/LuZVbA/rs:fill:150:0/plain/lido-images/2026/12/16/80b158e9-3f79-4a41-8d8d-bb85101b401c.jpg"&gt;Vom Einzelfahrschein bis zum Klimaticket Tirol gelten bis 31. März 2028 die derzeitigen Preise, gab die ÖVP und SPÖ-Regierung bekannt</description>
+      <title>Tirol setzt Preiserhöhung bei Öffi-Tickets aus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LuZVbA/rs:fill:150:0/plain/lido-images/2026/12/16/80b158e9-3f79-4a41-8d8d-bb85101b401c.jpg"&gt;Vom Einzelfahrschein bis zum Klimaticket Tirol gelten bis 31. März 2028 die derzeitigen Preise, gab die Landesregierung bekannt</description>
       <pubDate>Wed, 16 Dec 2026 13:16:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/LuZVbA/rs:fill:150:0/plain/lido-images/2026/12/16/80b158e9-3f79-4a41-8d8d-bb85101b401c.jpg" />

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss</link>
+      <title>Nvidia-Skandal: Nach Kalifornien ermittelt auch New York</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/cksKtw/rs:fill:150:0/plain/lido-images/2026/12/16/621e8393-48c2-4d53-a7ff-3771af0a1815.jpg"&gt;Dabei geht es um Aufschluss darüber, was das Management über die Affäre von Konzernchef Jensen Huang wusste</description>
+      <pubDate>Wed, 16 Dec 2026 20:19:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/cksKtw/rs:fill:150:0/plain/lido-images/2026/12/16/621e8393-48c2-4d53-a7ff-3771af0a1815.jpg" />
+        <media:content width="800" url="https://i.ds.at/aV2NXg/rs:fill:800:0/plain/lido-images/2026/12/16/621e8393-48c2-4d53-a7ff-3771af0a1815.jpg" />
+        <media:credit>REUTERS/Ann Wang</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/cksKtw/rs:fill:150:0/plain/lido-images/2026/12/16/621e8393-48c2-4d53-a7ff-3771af0a1815.jpg" />
+      <media:credit>REUTERS/Ann Wang</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354247/wanderer-muessen-gerettet-werden-weil-sie-sich-auf-chatgpt-und-co-verlassen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354247/wanderer-muessen-gerettet-werden-weil-sie-sich-auf-chatgpt-und-co-verlassen?ref=rss</link>

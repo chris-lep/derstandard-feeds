@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Erkrankungen &amp; Therapie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/erkrankungen-therapie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354605/prostatakrebs-neues-screening-soll-die-richtigen-maenner-erreichen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354605/prostatakrebs-neues-screening-soll-die-richtigen-maenner-erreichen?ref=rss</link>
+      <title>Prostatakrebs: Neues Screening soll die richtigen Männer erreichen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Yg3Xkg/rs:fill:150:0/plain/lido-images/2025/11/03/28e367f5-349d-462b-8227-4d3b206be68c.jpeg"&gt;In Österreich soll die Früherkennung von Prostatakrebs neu organisiert werden. Männer zwischen 50 und 70 Jahren sollen künftig aktiv zum PSA-Test eingeladen werden. Die Tastuntersuchung wird dadurch unnötig</description>
+      <pubDate>Wed, 16 Dec 2026 18:01:08 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Yg3Xkg/rs:fill:150:0/plain/lido-images/2025/11/03/28e367f5-349d-462b-8227-4d3b206be68c.jpeg" />
+        <media:content width="800" url="https://i.ds.at/zL9uBw/rs:fill:800:0/plain/lido-images/2025/11/03/28e367f5-349d-462b-8227-4d3b206be68c.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Yg3Xkg/rs:fill:150:0/plain/lido-images/2025/11/03/28e367f5-349d-462b-8227-4d3b206be68c.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354145/ungewoehnliche-doppelwelle-corona-und-grippe-steigen-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354145/ungewoehnliche-doppelwelle-corona-und-grippe-steigen-an?ref=rss</link>

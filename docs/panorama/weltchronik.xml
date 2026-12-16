@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354648/20-jahre-haft-in-gro223britannien-mann-wollte-royals-enthaupten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354648/20-jahre-haft-in-gro223britannien-mann-wollte-royals-enthaupten?ref=rss</link>
+      <title>20 Jahre Haft in Großbritannien: Mann wollte Royals enthaupten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LgFIdw/rs:fill:150:0/plain/lido-images/2026/12/16/11b9958b-1626-4f3e-b292-01bdeedafb95.jpg"&gt;"Ich werde die königliche Familie enthaupten und die Flagge des Islam über dem Buckingham Palace hissen", schrieb der 22-Jährige in einer Notiz</description>
+      <pubDate>Wed, 16 Dec 2026 17:15:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LgFIdw/rs:fill:150:0/plain/lido-images/2026/12/16/11b9958b-1626-4f3e-b292-01bdeedafb95.jpg" />
+        <media:content width="800" url="https://i.ds.at/nJuzfQ/rs:fill:800:0/plain/lido-images/2026/12/16/11b9958b-1626-4f3e-b292-01bdeedafb95.jpg" />
+        <media:credit>EPA/TOLGA AKMEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LgFIdw/rs:fill:150:0/plain/lido-images/2026/12/16/11b9958b-1626-4f3e-b292-01bdeedafb95.jpg" />
+      <media:credit>EPA/TOLGA AKMEN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354557/kein-hochwasser-mehr-venedigs-rattenpopulation-waechst-zunehmend?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354557/kein-hochwasser-mehr-venedigs-rattenpopulation-waechst-zunehmend?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/CM0PSQ/rs:fill:150:0/plain/lido-images/2026/12/04/1c9457a7-90a0-4948-9b8f-3a236c01c172.jpg" />
       <media:credit>AFP/AMSI RIO PONGLIKU</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352562/rad-f252r-mondfahrzeug-gestohlen-und-im-internet-angeboten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352562/rad-f252r-mondfahrzeug-gestohlen-und-im-internet-angeboten?ref=rss</link>
-      <title>Rad für Mondfahrzeug gestohlen und im Internet angeboten</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/1M6wiQ/rs:fill:150:0/plain/lido-images/2026/12/04/eb3e1916-687c-412b-8697-4872f66b11f8.jpg"&gt;Ein externer Nasa-Mitarbeiter gestand den Diebstahl. Das Rad war über 40.000 Dollar wert, wurde aber nur für 2000 Dollar inseriert</description>
-      <pubDate>Fri, 04 Dec 2026 05:15:22 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/1M6wiQ/rs:fill:150:0/plain/lido-images/2026/12/04/eb3e1916-687c-412b-8697-4872f66b11f8.jpg" />
-        <media:content width="800" url="https://i.ds.at/MIG3Eg/rs:fill:800:0/plain/lido-images/2026/12/04/eb3e1916-687c-412b-8697-4872f66b11f8.jpg" />
-        <media:credit>REUTERS/Antranik Tavitian</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/1M6wiQ/rs:fill:150:0/plain/lido-images/2026/12/04/eb3e1916-687c-412b-8697-4872f66b11f8.jpg" />
-      <media:credit>REUTERS/Antranik Tavitian</media:credit>
     </item>
   </channel>
 </rss>

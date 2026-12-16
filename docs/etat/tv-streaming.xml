@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354241/was-sie-heute-streamen-koennen-lissy-tom-und-ellen-lunies?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354241/was-sie-heute-streamen-koennen-lissy-tom-und-ellen-lunies?ref=rss</link>
+      <title>Was Sie heute streamen können: "Lissy, Tom und Ellen Lunies"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NmkDzg/rs:fill:150:0/plain/lido-images/2026/12/15/75fdda09-04e2-4044-8312-bb62ff8a6026.jpg"&gt;Drei Menschen vor allem damit beschäftigt sind, mit ihrem eigenen Leben nicht total gegen die Wand zu crashen</description>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NmkDzg/rs:fill:150:0/plain/lido-images/2026/12/15/75fdda09-04e2-4044-8312-bb62ff8a6026.jpg" />
+        <media:content width="800" url="https://i.ds.at/xWMkzg/rs:fill:800:0/plain/lido-images/2026/12/15/75fdda09-04e2-4044-8312-bb62ff8a6026.jpg" />
+        <media:credit>ZDF und Jakub Bejnarowicz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NmkDzg/rs:fill:150:0/plain/lido-images/2026/12/15/75fdda09-04e2-4044-8312-bb62ff8a6026.jpg" />
+      <media:credit>ZDF und Jakub Bejnarowicz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353795/babylon-berlin-geht-ins-finale-der-anfang-vom-ende?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353795/babylon-berlin-geht-ins-finale-der-anfang-vom-ende?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7i6PNA/rs:fill:150:0/plain/lido-images/2026/12/03/1e87a6e6-29ba-4f51-b78c-f94c52396fc0.jpg" />
       <media:credit>Disney+</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352214/mobland-staffel-2-eine-familie-in-der-todesspirale?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352214/mobland-staffel-2-eine-familie-in-der-todesspirale?ref=rss</link>
-      <title>"Mobland" – Staffel 2: Eine Familie in der Todesspirale</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/iokQ6g/rs:fill:150:0/plain/lido-images/2026/12/07/47a13b1a-38cd-42c3-9f8c-fd9962a7512e.jpg"&gt;Viele, viele, viele Liter Blut fließen im Gangsterepos auf Paramount+. Pierce Brosnan, Helen Mirren und Tom Hardy geben uns Einblicke ins durchaus stressige Leben von Mafiabossen im Norden Londons</description>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/iokQ6g/rs:fill:150:0/plain/lido-images/2026/12/07/47a13b1a-38cd-42c3-9f8c-fd9962a7512e.jpg" />
-        <media:content width="800" url="https://i.ds.at/nbpG5A/rs:fill:800:0/plain/lido-images/2026/12/07/47a13b1a-38cd-42c3-9f8c-fd9962a7512e.jpg" />
-        <media:credit>Luke Varley/Paramount+</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/iokQ6g/rs:fill:150:0/plain/lido-images/2026/12/07/47a13b1a-38cd-42c3-9f8c-fd9962a7512e.jpg" />
-      <media:credit>Luke Varley/Paramount+</media:credit>
     </item>
   </channel>
 </rss>

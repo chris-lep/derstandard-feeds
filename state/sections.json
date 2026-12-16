@@ -379,6 +379,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000348484": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000348485": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000348565": {
   "last_seen": "2026-11-29",
   "ressort": "Wissenschaft",
@@ -1644,6 +1654,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000351615": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351616": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000351681": {
   "last_seen": "2026-12-03",
   "path": "inland/sachpolitik/gesundheitspolitik",
@@ -1783,6 +1803,11 @@
   "last_seen": "2026-12-05",
   "path": "web/netzpolitik/itueberwachung",
   "section": "Überwachung"
+ },
+ "3000000351752": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/essentrinken",
+  "section": "Essen & Trinken"
  },
  "3000000351756": {
   "last_seen": "2026-12-03",
@@ -8044,6 +8069,11 @@
   "path": "lifestyle/raetsel-sudoku/kreuzwortraetsel",
   "section": "Kreuzworträtsel"
  },
+ "3000000353537": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/raetsel-sudoku/kreuzwortraetsel",
+  "section": "Kreuzworträtsel"
+ },
  "3000000353540": {
   "last_seen": "2026-12-11",
   "path": "international/europa/deutschland",
@@ -10484,6 +10514,11 @@
   "path": "inland",
   "section": "Inland"
  },
+ "3000000354241": {
+  "last_seen": "2026-12-16",
+  "path": "etat/tv/serien",
+  "section": "Serien"
+ },
  "3000000354244": {
   "last_seen": "2026-12-16",
   "path": "kultur/film",
@@ -10503,6 +10538,11 @@
   "last_seen": "2026-12-16",
   "path": "diskurs/kommentare/thomasmayer",
   "section": "Thomas Mayer"
+ },
+ "3000000354259": {
+  "last_seen": "2026-12-16",
+  "path": "web/innovationen/ki",
+  "section": "KI"
  },
  "3000000354261": {
   "last_seen": "2026-12-16",
@@ -10914,6 +10954,11 @@
   "path": "international/amerika/usa",
   "section": "USA"
  },
+ "3000000354445": {
+  "last_seen": "2026-12-16",
+  "path": "sport/radsport",
+  "section": "Radsport"
+ },
  "3000000354446": {
   "last_seen": "2026-12-16",
   "path": "international/amerika/usa",
@@ -10994,15 +11039,30 @@
   "path": "kultur/film",
   "section": "Film"
  },
+ "3000000354468": {
+  "last_seen": "2026-12-16",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000354469": {
   "last_seen": "2026-12-16",
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000354471": {
+  "last_seen": "2026-12-16",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000354472": {
   "last_seen": "2026-12-16",
   "path": "lifestyle/reisen/reiseaktuell",
   "section": "Reisen aktuell"
+ },
+ "3000000354473": {
+  "last_seen": "2026-12-16",
+  "path": "inland",
+  "section": "Inland"
  },
  "3000000354474": {
   "last_seen": "2026-12-16",
@@ -11053,6 +11113,11 @@
   "last_seen": "2026-12-16",
   "path": "international/eu",
   "section": "EU"
+ },
+ "3000000354495": {
+  "last_seen": "2026-12-16",
+  "path": "wissenschaft/materie",
+  "section": "Materie"
  },
  "3000000354500": {
   "last_seen": "2026-12-16",
@@ -11119,6 +11184,11 @@
   "path": "etat/tv",
   "section": "Streaming & TV"
  },
+ "3000000354556": {
+  "last_seen": "2026-12-16",
+  "path": "wissenschaft/natur",
+  "section": "Natur"
+ },
  "3000000354557": {
   "last_seen": "2026-12-16",
   "path": "panorama/weltchronik",
@@ -11149,6 +11219,11 @@
   "path": "web/netzpolitik",
   "section": "Netzpolitik"
  },
+ "3000000354568": {
+  "last_seen": "2026-12-16",
+  "path": "lifestyle/reisen",
+  "section": "Reisen"
+ },
  "3000000354571": {
   "last_seen": "2026-12-16",
   "path": "panorama/wien",
@@ -11158,6 +11233,11 @@
   "last_seen": "2026-12-16",
   "path": "sport/wintersport/ski",
   "section": "Skisport"
+ },
+ "3000000354574": {
+  "last_seen": "2026-12-16",
+  "path": "diskurs/kommentare/schubert",
+  "section": "Gerald Schubert"
  },
  "3000000354576": {
   "last_seen": "2026-12-16",
@@ -11204,10 +11284,25 @@
   "path": "web/itbusiness/webhandel",
   "section": "Online-Handel"
  },
+ "3000000354601": {
+  "last_seen": "2026-12-16",
+  "path": "inland",
+  "section": "Inland"
+ },
  "3000000354602": {
   "last_seen": "2026-12-16",
   "path": "inland",
   "section": "Inland"
+ },
+ "3000000354604": {
+  "last_seen": "2026-12-16",
+  "path": "diskurs/kommentare",
+  "section": "Kommentare"
+ },
+ "3000000354605": {
+  "last_seen": "2026-12-16",
+  "path": "gesundheit/erkrankungentherapie",
+  "section": "Erkrankungen & Therapie"
  },
  "3000000354606": {
   "last_seen": "2026-12-16",
@@ -11219,10 +11314,20 @@
   "path": "panorama/oesterreich",
   "section": "Österreich"
  },
+ "3000000354608": {
+  "last_seen": "2026-12-16",
+  "path": "kultur/kulturpolitik",
+  "section": "Kulturpolitik"
+ },
  "3000000354609": {
   "last_seen": "2026-12-16",
   "path": "etat/medien",
   "section": "Medien"
+ },
+ "3000000354614": {
+  "last_seen": "2026-12-16",
+  "path": "international/europa/grossbritannien",
+  "section": "Großbritannien"
  },
  "3000000354615": {
   "last_seen": "2026-12-16",
@@ -11254,6 +11359,11 @@
   "path": "panorama/wien",
   "section": "Wien"
  },
+ "3000000354624": {
+  "last_seen": "2026-12-16",
+  "path": "international/europa/deutschland",
+  "section": "Deutschland"
+ },
  "3000000354625": {
   "last_seen": "2026-12-16",
   "path": "international/eu",
@@ -11273,5 +11383,75 @@
   "last_seen": "2026-12-16",
   "path": "sport",
   "section": "Sport"
+ },
+ "3000000354636": {
+  "last_seen": "2026-12-16",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000354641": {
+  "last_seen": "2026-12-16",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000354642": {
+  "last_seen": "2026-12-16",
+  "path": "international/nahost",
+  "section": "Nahost"
+ },
+ "3000000354648": {
+  "last_seen": "2026-12-16",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000354649": {
+  "last_seen": "2026-12-16",
+  "path": "gesundheit",
+  "section": "Gesundheit"
+ },
+ "3000000354650": {
+  "last_seen": "2026-12-16",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000354653": {
+  "last_seen": "2026-12-16",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000354654": {
+  "last_seen": "2026-12-16",
+  "path": "inland/bundeslaender/niederoesterreich",
+  "section": "Niederösterreich"
+ },
+ "3000000354657": {
+  "last_seen": "2026-12-16",
+  "path": "web",
+  "section": "Web"
+ },
+ "3000000354658": {
+  "last_seen": "2026-12-16",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000354661": {
+  "last_seen": "2026-12-16",
+  "path": "international",
+  "section": "International"
+ },
+ "3000000354662": {
+  "last_seen": "2026-12-16",
+  "path": "international/nahost",
+  "section": "Nahost"
+ },
+ "3000000354663": {
+  "last_seen": "2026-12-16",
+  "path": "sport/fussball",
+  "section": "Fußball"
+ },
+ "3000000354664": {
+  "last_seen": "2026-12-16",
+  "path": "sport/fussball",
+  "section": "Fußball"
  }
 }

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354641/frauenleiche-an-der-ager-verd228chtiger-aus-spanien-ausgeliefert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354641/frauenleiche-an-der-ager-verd228chtiger-aus-spanien-ausgeliefert?ref=rss</link>
+      <title>Frauenleiche an der Ager: Verdächtiger aus Spanien ausgeliefert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg"&gt;De Rumäne soll im Spätsommer eine Frau erstochen haben. Der 58-Jährige zeigte sich geständig, über ihn wurde die U-Haft verhängt</description>
+      <pubDate>Wed, 16 Dec 2026 16:28:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+        <media:content width="800" url="https://i.ds.at/W-O-Sw/rs:fill:800:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354559/k228rntner-wachdienst-schloss-versehentlich-drei-m228nner-in-wc-ein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354559/k228rntner-wachdienst-schloss-versehentlich-drei-m228nner-in-wc-ein?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
       <media:credit>Christian Fischer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351404/wie-schafe-den-bauern-bei-der-christbaumzucht-helfen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351404/wie-schafe-den-bauern-bei-der-christbaumzucht-helfen?ref=rss</link>
-      <title>Wie Schafe den Bauern bei der Christbaumzucht helfen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/vxCrpA/rs:fill:150:0/plain/lido-images/2026/12/04/a4c1d553-e17e-459c-8895-722b33b15a28.jpg"&gt;Shropshire-Schafe mähen die Wiese in der Nordmanntannen-Kultur, lassen die Wipfel aber links liegen. Die Trockenheit hat den jungen Christbäumen zugesetzt</description>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/vxCrpA/rs:fill:150:0/plain/lido-images/2026/12/04/a4c1d553-e17e-459c-8895-722b33b15a28.jpg" />
-        <media:content width="800" url="https://i.ds.at/5Eu0Zg/rs:fill:800:0/plain/lido-images/2026/12/04/a4c1d553-e17e-459c-8895-722b33b15a28.jpg" />
-        <media:credit>Stefanie Ruep</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/vxCrpA/rs:fill:150:0/plain/lido-images/2026/12/04/a4c1d553-e17e-459c-8895-722b33b15a28.jpg" />
-      <media:credit>Stefanie Ruep</media:credit>
     </item>
   </channel>
 </rss>

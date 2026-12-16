@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Materie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/materie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354495/kleinster-christbaum-aus-wenigen-atomen-gebaut?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354495/kleinster-christbaum-aus-wenigen-atomen-gebaut?ref=rss</link>
+      <title>Kleinster Christbaum aus wenigen Atomen gebaut</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ybP6Xw/rs:fill:150:0/plain/lido-images/2026/12/16/d79d42df-3a8c-4c38-b37c-f2a8d0bdad03.jpg"&gt;Forschende erschufen einen 1,3 Nanometer großen Weihnachtsbaum, der aus einem einzigen Molekül besteht. Er veranschaulicht die Fortschritte der Nano- und Quantenforschung</description>
+      <pubDate>Wed, 16 Dec 2026 16:50:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ybP6Xw/rs:fill:150:0/plain/lido-images/2026/12/16/d79d42df-3a8c-4c38-b37c-f2a8d0bdad03.jpg" />
+        <media:content width="800" url="https://i.ds.at/_6C2Xg/rs:fill:800:0/plain/lido-images/2026/12/16/d79d42df-3a8c-4c38-b37c-f2a8d0bdad03.jpg" />
+        <media:credit>Empa</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ybP6Xw/rs:fill:150:0/plain/lido-images/2026/12/16/d79d42df-3a8c-4c38-b37c-f2a8d0bdad03.jpg" />
+      <media:credit>Empa</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352137/widerspruch-zu-einstein-die-schwerkraft-koennte-doch-abstossend-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352137/widerspruch-zu-einstein-die-schwerkraft-koennte-doch-abstossend-werden?ref=rss</link>

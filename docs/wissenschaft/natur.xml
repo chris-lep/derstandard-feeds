@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354556/rabiates-hoernchen-sorgt-fuer-das-siegerfoto-des-jahres?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354556/rabiates-hoernchen-sorgt-fuer-das-siegerfoto-des-jahres?ref=rss</link>
+      <title>Rabiates Hörnchen sorgt für das Siegerfoto des Jahres</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/HMDaOw/rs:fill:150:0/plain/lido-images/2026/12/16/9b8746f5-a698-40a3-9d9b-bf72f689d98b.jpg"&gt;Mehr als 10.000 Bilder aus 112 Ländern waren bei den Comedy Wildlife Awards im Rennen. Auch Walrosse mit Gangsterattitüde und ein grantiger Vogel wurden prämiert</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/HMDaOw/rs:fill:150:0/plain/lido-images/2026/12/16/9b8746f5-a698-40a3-9d9b-bf72f689d98b.jpg" />
+        <media:content width="800" url="https://i.ds.at/e9zsOg/rs:fill:800:0/plain/lido-images/2026/12/16/9b8746f5-a698-40a3-9d9b-bf72f689d98b.jpg" />
+        <media:credit>Kevin Lohman / Nikon Comedy Wildlife Awards</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/HMDaOw/rs:fill:150:0/plain/lido-images/2026/12/16/9b8746f5-a698-40a3-9d9b-bf72f689d98b.jpg" />
+      <media:credit>Kevin Lohman / Nikon Comedy Wildlife Awards</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354380/bienenfresser-besiegt-beethoven-wissenswertes-ueber-die-sechs-euro-voegel?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354380/bienenfresser-besiegt-beethoven-wissenswertes-ueber-die-sechs-euro-voegel?ref=rss</link>
