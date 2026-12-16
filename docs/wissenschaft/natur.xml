@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354380/bienenfresser-besiegt-beethoven-wissenswertes-ueber-die-sechs-euro-voegel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354380/bienenfresser-besiegt-beethoven-wissenswertes-ueber-die-sechs-euro-voegel?ref=rss</link>
+      <title>Bienenfresser besiegt Beethoven: Wissenswertes über die sechs Euro-Vögel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0KQJTw/rs:fill:150:0/plain/lido-images/2026/12/15/4d915e04-9346-4863-979e-7b5a8a35e3c7.jpg"&gt;Die neuen Geldscheine werden erst in ein paar Jahren aus dem Bankomaten flattern, fünf der sechs neuen Euro-Motive gibt es in natura auch hierzulande zu beobachten</description>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0KQJTw/rs:fill:150:0/plain/lido-images/2026/12/15/4d915e04-9346-4863-979e-7b5a8a35e3c7.jpg" />
+        <media:content width="800" url="https://i.ds.at/_QxjOw/rs:fill:800:0/plain/lido-images/2026/12/15/4d915e04-9346-4863-979e-7b5a8a35e3c7.jpg" />
+        <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0KQJTw/rs:fill:150:0/plain/lido-images/2026/12/15/4d915e04-9346-4863-979e-7b5a8a35e3c7.jpg" />
+      <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354082/wisdom-der-aelteste-bekannte-wildvogel-ist-zurueck-und-hat-einen-neuen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354082/wisdom-der-aelteste-bekannte-wildvogel-ist-zurueck-und-hat-einen-neuen?ref=rss</link>

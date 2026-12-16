@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354300/verleumdungsprozess-gegen-27-jaehrige-die-60-jaehrigen-faelschlich-der-vergewaltigung-bezichtigte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354300/verleumdungsprozess-gegen-27-jaehrige-die-60-jaehrigen-faelschlich-der-vergewaltigung-bezichtigte?ref=rss</link>
+      <title>Verleumdungsprozess gegen 27-Jährige, die 60-Jährigen fälschlich der Vergewaltigung bezichtigte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/y5SObA/rs:fill:150:0/plain/lido-images/2026/12/15/2719ee08-65e6-44b9-a4de-b25ff314e5bb.jpg"&gt;Eine unbescholtene junge Frau soll ihren 60 Jahre alten Ex-Freund "aus Angst" fälschlich angezeigt haben, da sie fürchtete, er könnte ihre Hochzeit platzen lassen</description>
+      <pubDate>Tue, 15 Dec 2026 12:11:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/y5SObA/rs:fill:150:0/plain/lido-images/2026/12/15/2719ee08-65e6-44b9-a4de-b25ff314e5bb.jpg" />
+        <media:content width="800" url="https://i.ds.at/k-KiZQ/rs:fill:800:0/plain/lido-images/2026/12/15/2719ee08-65e6-44b9-a4de-b25ff314e5bb.jpg" />
+        <media:credit>IMAGO/Matias Basualdo</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/y5SObA/rs:fill:150:0/plain/lido-images/2026/12/15/2719ee08-65e6-44b9-a4de-b25ff314e5bb.jpg" />
+      <media:credit>IMAGO/Matias Basualdo</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</link>

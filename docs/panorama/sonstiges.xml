@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354408/mutma223licher-mafioso-in-wiener-neustadt-zu-14-jahren-haft-verurteilt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354408/mutma223licher-mafioso-in-wiener-neustadt-zu-14-jahren-haft-verurteilt?ref=rss</link>
+      <title>Mutmaßliches Mafia-Mitglied in Wiener Neustadt zu 14 Jahren Haft verurteilt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg"&gt;Der 28-Jährige wurde wegen Drogenhandels und Schlepperei schuldig gesprochen. Von der ebenfalls inkriminierten Luftpiraterie wurde der Mann freigesprochen. Das Urteil ist nicht rechtskräftig</description>
+      <pubDate>Tue, 15 Dec 2026 15:12:16 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/GgsVXQ/rs:fill:800:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353930/in-salzburg-steht-oesterreichs-erstes-gastarbeiterdenkmal?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353930/in-salzburg-steht-oesterreichs-erstes-gastarbeiterdenkmal?ref=rss</link>
+      <title>In Salzburg steht Österreichs erstes "Gastarbeiterdenkmal"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg"&gt;Sitzbänke und Koffer am Julius-Raab-Platz symbolisieren die Geschichte der Arbeitsmigration</description>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
+        <media:content width="800" url="https://i.ds.at/d0bPXw/rs:fill:800:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
+        <media:credit>Thomas Neuhold</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
+      <media:credit>Thomas Neuhold</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354179/zwei-tote-bei-forstunf228llen-in-der-steiermark?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354179/zwei-tote-bei-forstunf228llen-in-der-steiermark?ref=rss</link>
@@ -24,8 +52,8 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354163/geretteter-snowboarder-252berlebte-in-tirol-30-minuten-unter-lawine?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354163/geretteter-snowboarder-252berlebte-in-tirol-30-minuten-unter-lawine?ref=rss</link>
-      <title>Geretteter Snowboarder überlebte 30 Minuten unter Lawine</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg"&gt;Der Alpinist war nicht mit einem Lawinenverschüttetensuchgerät ausgestattet. Ein Suchhund der Bergrettung Ischgl ortete den Verschütteten</description>
+      <title>Snowboarder überlebte in Tirol 30 Minuten unter Lawine</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg"&gt;Der Mann war nicht mit einem Lawinenverschüttetensuchgerät ausgestattet. Ein Suchhund der Bergrettung Ischgl ortete ihn</description>
       <pubDate>Mon, 14 Dec 2026 16:12:29 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/YPVDfg/rs:fill:150:0/plain/lido-images/2026/12/06/9e5ebc4d-94c8-462f-a37c-5839de42f65e.jpg" />
       <media:credit>APA/AIR ZERMATT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352806/roboter-sp252rhunde-trainieren-f252r-feuerwehreins228tze?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352806/roboter-sp252rhunde-trainieren-f252r-feuerwehreins228tze?ref=rss</link>
-      <title>Roboter-"Spürhunde" trainieren für Feuerwehreinsätze</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/-zCf6A/rs:fill:150:0/plain/lido-images/2026/12/06/0f3975e5-450a-4ae3-b575-a5f4a854775b.jpg"&gt;Ein Projekt der FH Oberösterreich und der Feuerwehr testet den Robotereinsatz in Gefahrensituationen</description>
-      <pubDate>Sun, 06 Dec 2026 07:13:47 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/-zCf6A/rs:fill:150:0/plain/lido-images/2026/12/06/0f3975e5-450a-4ae3-b575-a5f4a854775b.jpg" />
-        <media:content width="800" url="https://i.ds.at/YHdzUw/rs:fill:800:0/plain/lido-images/2026/12/06/0f3975e5-450a-4ae3-b575-a5f4a854775b.jpg" />
-        <media:credit>APA/VERENA LEISS</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/-zCf6A/rs:fill:150:0/plain/lido-images/2026/12/06/0f3975e5-450a-4ae3-b575-a5f4a854775b.jpg" />
-      <media:credit>APA/VERENA LEISS</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352772/frau-in-kaernten-tot-aufgefunden-partner-zeigte-sich-bei-einvernahme-nicht-gestaendig?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352772/frau-in-kaernten-tot-aufgefunden-partner-zeigte-sich-bei-einvernahme-nicht-gestaendig?ref=rss</link>
-      <title>Frau in Kärnten tot aufgefunden: Partner zeigte sich bei Einvernahme nicht geständig</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg"&gt;Im Vorjahr wurde bereits ein Betretungs- und Annäherungsgebot gegen den 65-Jährigen ausgesprochen</description>
-      <pubDate>Sat, 05 Dec 2026 15:03:39 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
-        <media:content width="800" url="https://i.ds.at/gt20wA/rs:fill:800:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
-        <media:credit>Foto: APA/HANS KLAUS TECHT</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/-ibQ4A/rs:fill:150:0/plain/lido-images/2025/02/26/47da7e78-cabe-4f58-86a0-6a3c6f134a33.jpeg" />
-      <media:credit>Foto: APA/HANS KLAUS TECHT</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353594/people-prefer-films-that-mirror-their-personalities?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353594/people-prefer-films-that-mirror-their-personalities?ref=rss</link>
+      <title>People prefer films that mirror their personalities</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bLq9Sw/rs:fill:150:0/plain/lido-images/2026/12/10/7533b90f-dda5-45eb-9ed8-d090a14b81ea.jpg"&gt;Romcom fans come out well</description>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bLq9Sw/rs:fill:150:0/plain/lido-images/2026/12/10/7533b90f-dda5-45eb-9ed8-d090a14b81ea.jpg" />
+        <media:content width="800" url="https://i.ds.at/_ePjlw/rs:fill:800:0/plain/lido-images/2026/12/10/7533b90f-dda5-45eb-9ed8-d090a14b81ea.jpg" />
+        <media:credit>ER Creative Services - stock.ado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bLq9Sw/rs:fill:150:0/plain/lido-images/2026/12/10/7533b90f-dda5-45eb-9ed8-d090a14b81ea.jpg" />
+      <media:credit>ER Creative Services - stock.ado</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353490/quiz-10-fragen-aus-10-jahren-semesterfrage?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353490/quiz-10-fragen-aus-10-jahren-semesterfrage?ref=rss</link>
+      <title>Quiz: 10 Fragen aus 10 Jahren Semesterfrage</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RhW3dQ/rs:fill:150:0/plain/lido-images/2026/01/30/064d1ce4-de29-4ff8-bb88-27b5201bd956.jpg"&gt;Zehn Jahre Semesterfrage: Welche Fragen uns bis heute beschäftigen und warum wir sie immer wieder neu stellen müssen.</description>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RhW3dQ/rs:fill:150:0/plain/lido-images/2026/01/30/064d1ce4-de29-4ff8-bb88-27b5201bd956.jpg" />
+        <media:content width="800" url="https://i.ds.at/N7IFFg/rs:fill:800:0/plain/lido-images/2026/01/30/064d1ce4-de29-4ff8-bb88-27b5201bd956.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RhW3dQ/rs:fill:150:0/plain/lido-images/2026/01/30/064d1ce4-de29-4ff8-bb88-27b5201bd956.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353200/wann-ist-egoismus-die-beste-strategie?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353200/wann-ist-egoismus-die-beste-strategie?ref=rss</link>

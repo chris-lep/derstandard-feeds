@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354310/eu-greift-in-den-sport-ein-ioc-kaempft-gegen-neue-russland-sanktionen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354310/eu-greift-in-den-sport-ein-ioc-kaempft-gegen-neue-russland-sanktionen?ref=rss</link>
+      <title>IOC kämpft gegen Russland-Sanktionen, Putin erkennt "Prozess zur Entpolitisierung des Weltsports"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg"&gt;Mit einem Sanktionspaket will die EU russische Symbolik bei Sportwettbewerben unterbinden. IOC-Präsidentin Kirsty Coventry stemmt sich gegen die Maßnahmen</description>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
+        <media:content width="800" url="https://i.ds.at/FVMV4w/rs:fill:800:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
+        <media:credit>IMAGO/Anton Basanayev</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
+      <media:credit>IMAGO/Anton Basanayev</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354274/liegest252tze-mit-98-jahren-rekord-f252r-britischen-mann?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354274/liegest252tze-mit-98-jahren-rekord-f252r-britischen-mann?ref=rss</link>
+      <title>98 Jahre alter Brite stellt Weltrekord mit Liegestützen auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KMxa6Q/rs:fill:150:0/plain/lido-images/2026/12/15/e36f6893-fdc8-4bb7-8a29-07b67a0c9f4d.jpg"&gt;Bill Kober schaffte 25 Ausführungen am Stück und sagt: "Das klingt ein bisschen eingebildet, aber ich fand es leicht"</description>
+      <pubDate>Tue, 15 Dec 2026 10:15:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KMxa6Q/rs:fill:150:0/plain/lido-images/2026/12/15/e36f6893-fdc8-4bb7-8a29-07b67a0c9f4d.jpg" />
+        <media:content width="800" url="https://i.ds.at/5vTK9A/rs:fill:800:0/plain/lido-images/2026/12/15/e36f6893-fdc8-4bb7-8a29-07b67a0c9f4d.jpg" />
+        <media:credit>IMAGO/Felix Schlikis</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KMxa6Q/rs:fill:150:0/plain/lido-images/2026/12/15/e36f6893-fdc8-4bb7-8a29-07b67a0c9f4d.jpg" />
+      <media:credit>IMAGO/Felix Schlikis</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354161/eu-au223enminister-beschlie223en-sport-sanktionen-gegen-russland?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354161/eu-au223enminister-beschlie223en-sport-sanktionen-gegen-russland?ref=rss</link>

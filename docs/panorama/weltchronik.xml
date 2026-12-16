@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354261/politikerin-fl246223te-rentier-guinness-ein-emp246rung-in-australien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354261/politikerin-fl246223te-rentier-guinness-ein-emp246rung-in-australien?ref=rss</link>
+      <title>Australische Parteichefin flößte Rentier bei Pressetermin Guinness ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg"&gt;Die Tierschutzorganisation Peta sieht eine "Missachtung für das Wohlergehen des Tieres"</description>
+      <pubDate>Tue, 15 Dec 2026 09:31:40 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
+        <media:content width="800" url="https://i.ds.at/MwdL3w/rs:fill:800:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
+        <media:credit>via REUTERS/JASON O'BRIEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
+      <media:credit>via REUTERS/JASON O'BRIEN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354199/zwei-flugzeuge-auf-rollfeld-des-jfk-flughafens-in-new-york-zusammengestossen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354199/zwei-flugzeuge-auf-rollfeld-des-jfk-flughafens-in-new-york-zusammengestossen?ref=rss</link>
+      <title>Zwei Flugzeuge auf Rollfeld des JFK-Flughafens in New York zusammengestoßen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fKJCzQ/rs:fill:150:0/plain/lido-images/2026/12/15/3bbdda7d-57f6-463d-9eed-4be102064cab.jpg"&gt;Drei Personen sollen leicht verletzt worden sein, die Kollision führte zu einem Großeinsatz</description>
+      <pubDate>Tue, 15 Dec 2026 07:27:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fKJCzQ/rs:fill:150:0/plain/lido-images/2026/12/15/3bbdda7d-57f6-463d-9eed-4be102064cab.jpg" />
+        <media:content width="800" url="https://i.ds.at/n288dg/rs:fill:800:0/plain/lido-images/2026/12/15/3bbdda7d-57f6-463d-9eed-4be102064cab.jpg" />
+        <media:credit>AFP/ANGELA WEISS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fKJCzQ/rs:fill:150:0/plain/lido-images/2026/12/15/3bbdda7d-57f6-463d-9eed-4be102064cab.jpg" />
+      <media:credit>AFP/ANGELA WEISS</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354187/peru-ruft-wegen-dengue-ausbruch-gesundheitsnotstand-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354187/peru-ruft-wegen-dengue-ausbruch-gesundheitsnotstand-aus?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/VKYoBw/rs:fill:150:0/plain/lido-images/2026/12/03/1c11c27a-ab2c-4fca-b4d3-717e331d6af2.jpg" />
       <media:credit>IMAGO/Selcuk Acar</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352315/ein-toter-und-sieben-verletzte-bei-klinikbrand-in-bremen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352315/ein-toter-und-sieben-verletzte-bei-klinikbrand-in-bremen?ref=rss</link>
-      <title>Ein Toter und sieben Verletzte bei Klinikbrand in Bremen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/N5aVbw/rs:fill:150:0/plain/lido-images/2026/02/09/81a4e5f0-9ccb-43d9-9cbe-535cf8a8722e.jpg"&gt;Das Feuer brauch in einem Patientenzimmer auf der kardiologisch-herzchirurgischen Station im fünften Stock aus</description>
-      <pubDate>Thu, 03 Dec 2026 05:49:27 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/N5aVbw/rs:fill:150:0/plain/lido-images/2026/02/09/81a4e5f0-9ccb-43d9-9cbe-535cf8a8722e.jpg" />
-        <media:content width="800" url="https://i.ds.at/1RCDoQ/rs:fill:800:0/plain/lido-images/2026/02/09/81a4e5f0-9ccb-43d9-9cbe-535cf8a8722e.jpg" />
-        <media:credit>APA/HARALD SCHNEIDER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/N5aVbw/rs:fill:150:0/plain/lido-images/2026/02/09/81a4e5f0-9ccb-43d9-9cbe-535cf8a8722e.jpg" />
-      <media:credit>APA/HARALD SCHNEIDER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352286/mindestens-224-tote-bei-bootsungl252ck-in-westafrika-bef252rchtet?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352286/mindestens-224-tote-bei-bootsungl252ck-in-westafrika-bef252rchtet?ref=rss</link>
-      <title>Mindestens 224 Tote bei Bootsunglück in Westafrika befürchtet</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/eqYV0w/rs:fill:150:0/plain/lido-images/2026/12/02/924212b1-a4b3-47c2-a03a-e7690e6eb6e4.jpg"&gt;Rund 400 Menschen waren an Bord des gesunkenen Fischerboots. Es ist der jüngste Vorfall in einer Reihe tödlicher Unglücke auf der Route zwischen Westafrika und den Kanaren</description>
-      <pubDate>Wed, 02 Dec 2026 16:58:22 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/eqYV0w/rs:fill:150:0/plain/lido-images/2026/12/02/924212b1-a4b3-47c2-a03a-e7690e6eb6e4.jpg" />
-        <media:content width="800" url="https://i.ds.at/j_Hzaw/rs:fill:800:0/plain/lido-images/2026/12/02/924212b1-a4b3-47c2-a03a-e7690e6eb6e4.jpg" />
-        <media:credit>AFP/ANTONIO SEMPERE</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/eqYV0w/rs:fill:150:0/plain/lido-images/2026/12/02/924212b1-a4b3-47c2-a03a-e7690e6eb6e4.jpg" />
-      <media:credit>AFP/ANTONIO SEMPERE</media:credit>
     </item>
   </channel>
 </rss>

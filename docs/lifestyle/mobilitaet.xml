@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353473/mit-dem-mitsubishi-outlander-stufenlos-durch-den-schnee?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353473/mit-dem-mitsubishi-outlander-stufenlos-durch-den-schnee?ref=rss</link>
+      <title>Mit dem Mitsubishi Outlander stufenlos durch den Schnee</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IOlTQw/rs:fill:150:0/plain/lido-images/2026/12/10/72b5dc6c-8fba-4e60-8a78-2476914ea825.jpg"&gt;Die aktuelle Generation des Plug-in-Hybrid-SUVs ist zwar nicht sonderlich sparsam, aber außergewöhnlich geschmeidig und schon regelrecht luxuriös ausgefallen</description>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IOlTQw/rs:fill:150:0/plain/lido-images/2026/12/10/72b5dc6c-8fba-4e60-8a78-2476914ea825.jpg" />
+        <media:content width="800" url="https://i.ds.at/NzlTRQ/rs:fill:800:0/plain/lido-images/2026/12/10/72b5dc6c-8fba-4e60-8a78-2476914ea825.jpg" />
+        <media:credit>Benno Zelsacher</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IOlTQw/rs:fill:150:0/plain/lido-images/2026/12/10/72b5dc6c-8fba-4e60-8a78-2476914ea825.jpg" />
+      <media:credit>Benno Zelsacher</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353127/ki-rechenzentren-der-verbrenner-gilt-als-unverzichtbar?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353127/ki-rechenzentren-der-verbrenner-gilt-als-unverzichtbar?ref=rss</link>

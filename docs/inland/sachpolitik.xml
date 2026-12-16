@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Sachpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sachpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354203/wie-drei-milliarden-an-einsparungen-bei-den-pensionen-wegbrechen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354203/wie-drei-milliarden-an-einsparungen-bei-den-pensionen-wegbrechen?ref=rss</link>
+      <title>Wie drei Milliarden an Einsparungen bei den Pensionen wegbrechen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iz2Sag/rs:fill:150:0/plain/lido-images/2026/07/06/6aee8a46-f499-48bf-b54b-9997c092386b.jpg"&gt;Dem Beschäftigungspaket für Ältere fehlt die Einigung, der Teilpension die Nachfrage: Zwei große Konsolidierungspläne des Sozialministeriums entpuppten sich als uneinlösbarer Wunschtraum</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iz2Sag/rs:fill:150:0/plain/lido-images/2026/07/06/6aee8a46-f499-48bf-b54b-9997c092386b.jpg" />
+        <media:content width="800" url="https://i.ds.at/VrBbAw/rs:fill:800:0/plain/lido-images/2026/07/06/6aee8a46-f499-48bf-b54b-9997c092386b.jpg" />
+        <media:credit>Urban</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iz2Sag/rs:fill:150:0/plain/lido-images/2026/07/06/6aee8a46-f499-48bf-b54b-9997c092386b.jpg" />
+      <media:credit>Urban</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354022/wirtschaftliche-lage-der-auva-sehr-ernst-zukunft-zweier-spitaeler-ungewiss?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354022/wirtschaftliche-lage-der-auva-sehr-ernst-zukunft-zweier-spitaeler-ungewiss?ref=rss</link>

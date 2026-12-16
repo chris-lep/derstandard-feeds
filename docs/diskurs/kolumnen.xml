@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354389/wladimir-putin-in-miami?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354389/wladimir-putin-in-miami?ref=rss</link>
+      <title>Putin in Miami</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/rTPc4w/rs:fill:150:0/plain/lido-images/2026/12/15/a3c42b5c-4451-4bbb-b720-2a379876747e.jpg"&gt;Sein Auftritt bei der Trump-Gala sollte als Warnung für Europa dienen</description>
+      <pubDate>Tue, 15 Dec 2026 14:31:15 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/rTPc4w/rs:fill:150:0/plain/lido-images/2026/12/15/a3c42b5c-4451-4bbb-b720-2a379876747e.jpg" />
+        <media:content width="800" url="https://i.ds.at/q--0WQ/rs:fill:800:0/plain/lido-images/2026/12/15/a3c42b5c-4451-4bbb-b720-2a379876747e.jpg" />
+        <media:credit>IMAGO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/rTPc4w/rs:fill:150:0/plain/lido-images/2026/12/15/a3c42b5c-4451-4bbb-b720-2a379876747e.jpg" />
+      <media:credit>IMAGO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354112/mikl-leitner-gegen-stocker?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354112/mikl-leitner-gegen-stocker?ref=rss</link>
       <title>Mikl-Leitner gegen Stocker</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/wb6KDA/rs:fill:150:0/plain/lido-images/2026/10/27/7774b116-baba-4c6a-a2bf-ec38255cf36f.jpg"&gt;Von seiner NÖ-Parteifreundin bekommt der Kanzler wenig Zustimmung</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wb6KDA/rs:fill:150:0/plain/lido-images/2026/10/27/7774b116-baba-4c6a-a2bf-ec38255cf36f.jpg"&gt;Von seiner niederösterreichischen Parteifreundin bekommt der Kanzler wenig Zustimmung</description>
       <pubDate>Mon, 14 Dec 2026 15:27:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/wb6KDA/rs:fill:150:0/plain/lido-images/2026/10/27/7774b116-baba-4c6a-a2bf-ec38255cf36f.jpg" />
