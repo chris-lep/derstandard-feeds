@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354182/koerperkunst-bei-cirque-noel-dem-festival-fuer-zirkuskunst-in-graz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354182/koerperkunst-bei-cirque-noel-dem-festival-fuer-zirkuskunst-in-graz?ref=rss</link>
+      <title>Körperkunst bei Cirque Noël, dem Festival für Zirkuskunst in Graz</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RLN4iQ/rs:fill:150:0/plain/lido-images/2026/12/16/d65d37ac-0ad5-4e3e-b9a7-7eec65268468.jpg"&gt;Gravity &amp; Other Myths aus Australien sowie das spanische Kollektiv mit dem Namen "eia" sind in der steirischen Hauptstadt zu sehen – ab 18. Dezember</description>
+      <pubDate>Wed, 16 Dec 2026 11:40:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RLN4iQ/rs:fill:150:0/plain/lido-images/2026/12/16/d65d37ac-0ad5-4e3e-b9a7-7eec65268468.jpg" />
+        <media:content width="800" url="https://i.ds.at/Qg_fXA/rs:fill:800:0/plain/lido-images/2026/12/16/d65d37ac-0ad5-4e3e-b9a7-7eec65268468.jpg" />
+        <media:credit>Frank Emmers</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RLN4iQ/rs:fill:150:0/plain/lido-images/2026/12/16/d65d37ac-0ad5-4e3e-b9a7-7eec65268468.jpg" />
+      <media:credit>Frank Emmers</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352455/toxic-dreams-greifen-auf-1969-zurueck-mit-dionysus-in-26?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352455/toxic-dreams-greifen-auf-1969-zurueck-mit-dionysus-in-26?ref=rss</link>

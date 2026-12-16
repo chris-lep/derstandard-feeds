@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Gewerbeimmobilien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/gewerbeimmobilien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354278/wo-wohneigentum-guenstiger-wurde-und-wo-die-preise-wieder-anziehen-koennten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354278/wo-wohneigentum-guenstiger-wurde-und-wo-die-preise-wieder-anziehen-koennten?ref=rss</link>
+      <title>Wo Wohneigentum günstiger wurde – und wo die Preise wieder anziehen könnten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_FYDFg/rs:fill:150:0/plain/lido-images/2025/06/11/704e9be2-8c49-445c-b3f8-0b72f5a3ca3c.jpeg"&gt;Bis 2035 brauchen Ballungsräume 99.000 zusätzliche Wohnungen. In schrumpfenden ländlichen Bezirken gibt es schon jetzt zu viele, zeigt eine Analyse</description>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_FYDFg/rs:fill:150:0/plain/lido-images/2025/06/11/704e9be2-8c49-445c-b3f8-0b72f5a3ca3c.jpeg" />
+        <media:content width="800" url="https://i.ds.at/p4_pgw/rs:fill:800:0/plain/lido-images/2025/06/11/704e9be2-8c49-445c-b3f8-0b72f5a3ca3c.jpeg" />
+        <media:credit>Martin Putschögl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_FYDFg/rs:fill:150:0/plain/lido-images/2025/06/11/704e9be2-8c49-445c-b3f8-0b72f5a3ca3c.jpeg" />
+      <media:credit>Martin Putschögl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350944/der-deutsche-praesident-arbeitet-jetzt-in-einem-holzbau-aus-vorarlberg?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350944/der-deutsche-praesident-arbeitet-jetzt-in-einem-holzbau-aus-vorarlberg?ref=rss</link>

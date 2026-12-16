@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354599/nach-rekordstrafe-aliexpress-verspricht-mehr-kontrollen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354599/nach-rekordstrafe-aliexpress-verspricht-mehr-kontrollen?ref=rss</link>
+      <title>Nach Rekordstrafe: AliExpress verspricht mehr Kontrollen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/paaIOA/rs:fill:150:0/plain/lido-images/2026/07/20/c9408fdd-9d78-4c0f-810b-914a69af9b15.jpg"&gt;Mehr Personal für Kontrollen gegen illegale Produkte und Fälschungen. Im Juli hatte die EU-Kommission eine Geldstrafe von 550 Mio. Euro verhängt</description>
+      <pubDate>Wed, 16 Dec 2026 13:51:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/paaIOA/rs:fill:150:0/plain/lido-images/2026/07/20/c9408fdd-9d78-4c0f-810b-914a69af9b15.jpg" />
+        <media:content width="800" url="https://i.ds.at/eaHdvQ/rs:fill:800:0/plain/lido-images/2026/07/20/c9408fdd-9d78-4c0f-810b-914a69af9b15.jpg" />
+        <media:credit>REUTERS/Jon Nazca</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/paaIOA/rs:fill:150:0/plain/lido-images/2026/07/20/c9408fdd-9d78-4c0f-810b-914a69af9b15.jpg" />
+      <media:credit>REUTERS/Jon Nazca</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354209/nvidia-setzt-lieferung-mehrerer-ki-chips-nach-china-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354209/nvidia-setzt-lieferung-mehrerer-ki-chips-nach-china-aus?ref=rss</link>

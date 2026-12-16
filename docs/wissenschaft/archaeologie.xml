@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Archäologie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354149/am-amazonas-wurde-bereits-vor-ueber-750-jahren-brot-gebacken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354149/am-amazonas-wurde-bereits-vor-ueber-750-jahren-brot-gebacken?ref=rss</link>
+      <title>Am Amazonas wurde bereits vor über 750 Jahren Brot gebacken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ELutXA/rs:fill:150:0/plain/lido-images/2026/12/14/9aeecbcd-1f33-42c5-9c86-e13bfed20b5a.jpg"&gt;Lange, bevor die ersten Europäer in den Regenwald vordrangen, stellten Indigene dort bereits Brot her. Die Fladen waren jahrelang essbar, wie eine neue Studie zeigt</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ELutXA/rs:fill:150:0/plain/lido-images/2026/12/14/9aeecbcd-1f33-42c5-9c86-e13bfed20b5a.jpg" />
+        <media:content width="800" url="https://i.ds.at/ArawEg/rs:fill:800:0/plain/lido-images/2026/12/14/9aeecbcd-1f33-42c5-9c86-e13bfed20b5a.jpg" />
+        <media:credit>Gilton Mendes dos Santos</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ELutXA/rs:fill:150:0/plain/lido-images/2026/12/14/9aeecbcd-1f33-42c5-9c86-e13bfed20b5a.jpg" />
+      <media:credit>Gilton Mendes dos Santos</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354140/pharao-sahuras-eigentliche-grabkammer-in-4500-jahre-alter-pyramide-entdeckt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354140/pharao-sahuras-eigentliche-grabkammer-in-4500-jahre-alter-pyramide-entdeckt?ref=rss</link>

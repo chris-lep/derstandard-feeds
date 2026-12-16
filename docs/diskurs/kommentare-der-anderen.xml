@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354237/bei-forschung-sparen-es-steht-viel-auf-dem-spiel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354237/bei-forschung-sparen-es-steht-viel-auf-dem-spiel?ref=rss</link>
+      <title>Bei Forschung sparen? Es steht viel auf dem Spiel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CrB8Gw/rs:fill:150:0/plain/lido-images/2026/12/15/4a33e9a8-be38-4a53-923d-bfc88e74843a.jpg"&gt;Österreich profitiert besonders stark vom europäischen Forschungsprogramm Horizon Europe. Einsparungen beim EU-Budget würden uns daher besonders treffen und uns im internationalen Vergleich weiter zurückwerfen</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CrB8Gw/rs:fill:150:0/plain/lido-images/2026/12/15/4a33e9a8-be38-4a53-923d-bfc88e74843a.jpg" />
+        <media:content width="800" url="https://i.ds.at/ck17vA/rs:fill:800:0/plain/lido-images/2026/12/15/4a33e9a8-be38-4a53-923d-bfc88e74843a.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CrB8Gw/rs:fill:150:0/plain/lido-images/2026/12/15/4a33e9a8-be38-4a53-923d-bfc88e74843a.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354084/fuer-die-verbreiter-von-hass-gibt-es-eine-neue-schonfrist?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354084/fuer-die-verbreiter-von-hass-gibt-es-eine-neue-schonfrist?ref=rss</link>
       <title>Für die Verbreiter von Hass gibt es eine neue Schonfrist</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/vrvKAw/rs:fill:150:0/plain/lido-images/2026/12/14/2d72cc95-eba7-46da-96e1-9a46284f4106.jpg"&gt;Die neue 5-Tages-Frist für die Entfernung rechtswidriger Userkommentare kommt jenen zugute, die mit der Empörung und den Rechtsverletzungen anderer gezielt Reichweite und wirtschaftlichen Erfolg erzielen</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/vrvKAw/rs:fill:150:0/plain/lido-images/2026/12/14/2d72cc95-eba7-46da-96e1-9a46284f4106.jpg"&gt;Die neue Fünf-Tage-Frist für die Entfernung rechtswidriger Userkommentare kommt jenen zugute, die mit der Empörung und den Rechtsverletzungen anderer gezielt Reichweite und wirtschaftlichen Erfolg erzielen</description>
       <pubDate>Tue, 15 Dec 2026 13:00:00 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/vrvKAw/rs:fill:150:0/plain/lido-images/2026/12/14/2d72cc95-eba7-46da-96e1-9a46284f4106.jpg" />

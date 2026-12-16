@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350787/album-adventkalender-tuer-16-leben-trotz-tod?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350787/album-adventkalender-tuer-16-leben-trotz-tod?ref=rss</link>
+      <title>ALBUM-Adventkalender, Tür 16: Leben trotz Tod</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dLRPSw/rs:fill:150:0/plain/lido-images/2026/11/30/a4dbcf82-fe32-45e3-824a-a3482f3dd65a.jpg"&gt;Wolodymyr Jermolenko beschreibt in seinem Band den Lärm des andauernden Krieges in der Ukraine und die lautlosen Höllen</description>
+      <pubDate>Wed, 16 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dLRPSw/rs:fill:150:0/plain/lido-images/2026/11/30/a4dbcf82-fe32-45e3-824a-a3482f3dd65a.jpg" />
+        <media:content width="800" url="https://i.ds.at/eQJ0tw/rs:fill:800:0/plain/lido-images/2026/11/30/a4dbcf82-fe32-45e3-824a-a3482f3dd65a.jpg" />
+        <media:credit>Der Standard / Machado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dLRPSw/rs:fill:150:0/plain/lido-images/2026/11/30/a4dbcf82-fe32-45e3-824a-a3482f3dd65a.jpg" />
+      <media:credit>Der Standard / Machado</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354069/und-im-rueckspiegel-ein-blaulicht-gta-vi-als-letzte-feier-des-handwerks?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354069/und-im-rueckspiegel-ein-blaulicht-gta-vi-als-letzte-feier-des-handwerks?ref=rss</link>
@@ -39,8 +53,29 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352574/geschenketipps-aus-der-kulturredaktion-buecher-schwammerln-badeschlapfen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352574/geschenketipps-aus-der-kulturredaktion-buecher-schwammerln-badeschlapfen?ref=rss</link>
       <title>Geschenketipps aus der Kulturredaktion: Bücher, Schwammerln, Badeschlapfen</title>
-      <description>Auch dieses Jahr hat die Kulturredaktion echte Neuentdeckungen, Evergreens und etwas abseitige Geschenkideen auf Lager</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sOsO6w/rs:fill:150:0/plain/lido-images/2026/12/09/a90869a4-cfeb-4154-bde9-51b3e0dd4b0b.jpg"&gt;Auch dieses Jahr hat die Kulturredaktion echte Neuentdeckungen, Evergreens und etwas abseitige Geschenkideen auf Lager</description>
       <pubDate>Tue, 15 Dec 2026 08:45:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sOsO6w/rs:fill:150:0/plain/lido-images/2026/12/09/a90869a4-cfeb-4154-bde9-51b3e0dd4b0b.jpg" />
+        <media:content width="800" url="https://i.ds.at/jsRVew/rs:fill:800:0/plain/lido-images/2026/12/09/a90869a4-cfeb-4154-bde9-51b3e0dd4b0b.jpg" />
+        <media:credit>Suhrkamp</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sOsO6w/rs:fill:150:0/plain/lido-images/2026/12/09/a90869a4-cfeb-4154-bde9-51b3e0dd4b0b.jpg" />
+      <media:credit>Suhrkamp</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354086/16-filme-gegen-gewalt-im-kino-ist-die-rache-der-frauen-fuerchterlich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354086/16-filme-gegen-gewalt-im-kino-ist-die-rache-der-frauen-fuerchterlich?ref=rss</link>
+      <title>16 Filme gegen Gewalt: Im Kino ist die Rache der Frauen fürchterlich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Hbg9FQ/rs:fill:150:0/plain/lido-images/2026/11/30/a9873e76-b4e9-4a01-9719-8af5578da70e.jpg"&gt;Filmische Erweiterung der 16 Tage gegen Gewalt an Frauen: Eine feministische Filmauswahl, die unterschiedliche Facetten dieser Lebensrealität von Frauen sichtbar macht</description>
+      <pubDate>Tue, 15 Dec 2026 08:17:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Hbg9FQ/rs:fill:150:0/plain/lido-images/2026/11/30/a9873e76-b4e9-4a01-9719-8af5578da70e.jpg" />
+        <media:content width="800" url="https://i.ds.at/UzvEWA/rs:fill:800:0/plain/lido-images/2026/11/30/a9873e76-b4e9-4a01-9719-8af5578da70e.jpg" />
+        <media:credit>ORF</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Hbg9FQ/rs:fill:150:0/plain/lido-images/2026/11/30/a9873e76-b4e9-4a01-9719-8af5578da70e.jpg" />
+      <media:credit>ORF</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350785/album-adventkalender-tuer-15-du-und-ich-und-die-frau-im-schrank?ref=rss</guid>
@@ -671,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/tKvRgA/rs:fill:150:0/plain/lido-images/2026/12/03/00a76396-fc7e-4c60-a38c-e7d4619fba72.jpg" />
       <media:credit>REUTERS/Brendan McDermid</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352337/kulturerbe-unesco-zeichnet-bergmannsbrauch-aus-oesterreich-aus?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352337/kulturerbe-unesco-zeichnet-bergmannsbrauch-aus-oesterreich-aus?ref=rss</link>
-      <title>Kulturerbe: Unesco zeichnet Bergmannsbrauch aus Österreich aus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/72ZZug/rs:fill:150:0/plain/lido-images/2026/12/03/530a8966-0e2e-4345-b770-971a459e384e.png"&gt;Auf die Liste kamen auch der angolanische Paartanz Semba und die Sengeli-Musik aus Tansania</description>
-      <pubDate>Thu, 03 Dec 2026 08:53:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/72ZZug/rs:fill:150:0/plain/lido-images/2026/12/03/530a8966-0e2e-4345-b770-971a459e384e.png" />
-        <media:content width="800" url="https://i.ds.at/IQdnTg/rs:fill:800:0/plain/lido-images/2026/12/03/530a8966-0e2e-4345-b770-971a459e384e.png" />
-        <media:credit>Kopalnia Soli Bochnia</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/72ZZug/rs:fill:150:0/plain/lido-images/2026/12/03/530a8966-0e2e-4345-b770-971a459e384e.png" />
-      <media:credit>Kopalnia Soli Bochnia</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352312/schlapfenradius-ist-das-wort-des-jahres-2026?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352312/schlapfenradius-ist-das-wort-des-jahres-2026?ref=rss</link>
-      <title>"Schlapfenradius" ist das Wort des Jahres 2026</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EGgrNw/rs:fill:150:0/plain/lido-images/2026/12/03/82a2e41a-d73e-4d65-92b1-35a854f135d1.jpg"&gt;"Oaschbude" wurde zum Jugendwort 2026 gekürt. Bundeskanzler Stockers Sager zu Care-Arbeit wurde zum Unspruch des Jahres gewählt, der "Bist du deppert!"-Ausruf des ORF-Reporters Warmuth zum Spruch des Jahres</description>
-      <pubDate>Thu, 03 Dec 2026 05:31:11 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EGgrNw/rs:fill:150:0/plain/lido-images/2026/12/03/82a2e41a-d73e-4d65-92b1-35a854f135d1.jpg" />
-        <media:content width="800" url="https://i.ds.at/zadyXw/rs:fill:800:0/plain/lido-images/2026/12/03/82a2e41a-d73e-4d65-92b1-35a854f135d1.jpg" />
-        <media:credit>APA/BARBARA GINDL</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EGgrNw/rs:fill:150:0/plain/lido-images/2026/12/03/82a2e41a-d73e-4d65-92b1-35a854f135d1.jpg" />
-      <media:credit>APA/BARBARA GINDL</media:credit>
     </item>
   </channel>
 </rss>

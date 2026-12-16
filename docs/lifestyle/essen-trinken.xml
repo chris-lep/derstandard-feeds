@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352578/was-steckt-hinter-dem-dattel-trend?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352578/was-steckt-hinter-dem-dattel-trend?ref=rss</link>
+      <title>Was steckt hinter dem Dattel-Trend?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hhYDpw/rs:fill:150:0/plain/lido-images/2026/12/14/e7cbc34b-a25d-48d5-8936-7f1a0d2c260c.jpg"&gt;Lange fristete sie ein unscheinbares Dasein zwischen Rosinen, Feigen und anderen unsexy Trockenfrüchten. Doch plötzlich ist die Dattel überall. Warum?</description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hhYDpw/rs:fill:150:0/plain/lido-images/2026/12/14/e7cbc34b-a25d-48d5-8936-7f1a0d2c260c.jpg" />
+        <media:content width="800" url="https://i.ds.at/2p2CmQ/rs:fill:800:0/plain/lido-images/2026/12/14/e7cbc34b-a25d-48d5-8936-7f1a0d2c260c.jpg" />
+        <media:credit>REUTERS/Nir Elias</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hhYDpw/rs:fill:150:0/plain/lido-images/2026/12/14/e7cbc34b-a25d-48d5-8936-7f1a0d2c260c.jpg" />
+      <media:credit>REUTERS/Nir Elias</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353281/zum-anstossen-oesterreichischer-secco?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353281/zum-anstossen-oesterreichischer-secco?ref=rss</link>
+      <title>Zum Anstoßen: Österreichischer Secco</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5V6VUg/rs:fill:150:0/plain/lido-images/2026/12/09/990ed190-eba5-4e4b-8007-4d8599c590af.jpg"&gt;Cheers!</description>
+      <pubDate>Wed, 16 Dec 2026 02:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5V6VUg/rs:fill:150:0/plain/lido-images/2026/12/09/990ed190-eba5-4e4b-8007-4d8599c590af.jpg" />
+        <media:content width="800" url="https://i.ds.at/LE_J1Q/rs:fill:800:0/plain/lido-images/2026/12/09/990ed190-eba5-4e4b-8007-4d8599c590af.jpg" />
+        <media:credit>Heidi Seywald</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5V6VUg/rs:fill:150:0/plain/lido-images/2026/12/09/990ed190-eba5-4e4b-8007-4d8599c590af.jpg" />
+      <media:credit>Heidi Seywald</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354333/muschelkrise-an-der-adria-italiener-bangen-um-spaghetti-alle-vongole?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354333/muschelkrise-an-der-adria-italiener-bangen-um-spaghetti-alle-vongole?ref=rss</link>

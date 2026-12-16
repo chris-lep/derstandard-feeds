@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354447/openai-will-eine-der-beruehmtesten-probleme-der-mathematik-ghaben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354447/openai-will-eine-der-beruehmtesten-probleme-der-mathematik-ghaben?ref=rss</link>
+      <title>OpenAI will weiteres hochdotiertes Problem der Mathematik geknackt haben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JKGfXA/rs:fill:150:0/plain/lido-images/2026/12/16/a83abe39-547b-4319-875a-d1930376fd77.jpg"&gt;Die Beal-Vermutung dürfte mithilfe von KI gelöst worden sein – so wie in den Tagen zuvor schon die größten Probleme der Zahlentheorie mit einem neuartigen Ansatz</description>
+      <pubDate>Wed, 16 Dec 2026 04:38:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JKGfXA/rs:fill:150:0/plain/lido-images/2026/12/16/a83abe39-547b-4319-875a-d1930376fd77.jpg" />
+        <media:content width="800" url="https://i.ds.at/M3zUgA/rs:fill:800:0/plain/lido-images/2026/12/16/a83abe39-547b-4319-875a-d1930376fd77.jpg" />
+        <media:credit>REUTERS/Carlos Barria</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JKGfXA/rs:fill:150:0/plain/lido-images/2026/12/16/a83abe39-547b-4319-875a-d1930376fd77.jpg" />
+      <media:credit>REUTERS/Carlos Barria</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353508/wie-das-jahr-2026-die-mathematik-fuer-immer-veraenderte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353508/wie-das-jahr-2026-die-mathematik-fuer-immer-veraenderte?ref=rss</link>

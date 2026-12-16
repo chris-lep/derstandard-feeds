@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354482/hansi-hinterseer-ueber-ki-faelschungen-seines-todes-ich-lebe-noch?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354482/hansi-hinterseer-ueber-ki-faelschungen-seines-todes-ich-lebe-noch?ref=rss</link>
+      <title>Hansi Hinterseer über KI-Fälschungen seines Todes: "Ich lebe noch!"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nueuqA/rs:fill:150:0/plain/lido-images/2026/12/16/32d9a928-5872-4d15-a0f9-0219dcad1a4c.jpg"&gt;Im Internet wird Hansi Hinterseer regelmäßig für tot oder geschieden erklärt. Der Tiroler Volksmusiker sieht die Auswüchse der KI kritisch</description>
+      <pubDate>Wed, 16 Dec 2026 08:34:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nueuqA/rs:fill:150:0/plain/lido-images/2026/12/16/32d9a928-5872-4d15-a0f9-0219dcad1a4c.jpg" />
+        <media:content width="800" url="https://i.ds.at/9ePihA/rs:fill:800:0/plain/lido-images/2026/12/16/32d9a928-5872-4d15-a0f9-0219dcad1a4c.jpg" />
+        <media:credit>IMAGO/STAR-MEDIA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nueuqA/rs:fill:150:0/plain/lido-images/2026/12/16/32d9a928-5872-4d15-a0f9-0219dcad1a4c.jpg" />
+      <media:credit>IMAGO/STAR-MEDIA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354399/auch-black-eyed-peas-am-frequency-und-neue-bands-fuer-das-nova-rock?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354399/auch-black-eyed-peas-am-frequency-und-neue-bands-fuer-das-nova-rock?ref=rss</link>
