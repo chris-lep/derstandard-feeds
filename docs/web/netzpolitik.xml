@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354707/falsche-jobs-echte-front-wie-russland-mit-ki-weltweit-soldaten-koedert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354707/falsche-jobs-echte-front-wie-russland-mit-ki-weltweit-soldaten-koedert?ref=rss</link>
+      <title>Falsche Jobs, echte Front: Wie Russland mit KI weltweit Soldaten ködert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Bb-neA/rs:fill:150:0/plain/lido-images/2026/12/17/24741b26-1347-4aff-8af7-1322f454d64f.png"&gt;Anthropic, OpenAI und Meta legten eine russische Rekrutierungskampagne offen. Am Ende landeten die Opfer in Sturmabteilungen – und gingen in den sicheren Tod</description>
+      <pubDate>Thu, 17 Dec 2026 14:14:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Bb-neA/rs:fill:150:0/plain/lido-images/2026/12/17/24741b26-1347-4aff-8af7-1322f454d64f.png" />
+        <media:content width="800" url="https://i.ds.at/HyPF9A/rs:fill:800:0/plain/lido-images/2026/12/17/24741b26-1347-4aff-8af7-1322f454d64f.png" />
+        <media:credit>Meta Ad Library</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Bb-neA/rs:fill:150:0/plain/lido-images/2026/12/17/24741b26-1347-4aff-8af7-1322f454d64f.png" />
+      <media:credit>Meta Ad Library</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354783/kompetenzoffensive-soll-wissen-zu-kuenstlicher-intelligenz-staerken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354783/kompetenzoffensive-soll-wissen-zu-kuenstlicher-intelligenz-staerken?ref=rss</link>
+      <title>"Kompetenzoffensive" soll Wissen zu Künstlicher Intelligenz stärken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/HoFglg/rs:fill:150:0/plain/lido-images/2026/12/17/6ce7140c-31db-4ea8-b155-34cf060efddc.jpg"&gt;Anmeldung für zahlreiche Gratis-Workshops in ganz Österreich ab sofort möglich</description>
+      <pubDate>Thu, 17 Dec 2026 11:36:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/HoFglg/rs:fill:150:0/plain/lido-images/2026/12/17/6ce7140c-31db-4ea8-b155-34cf060efddc.jpg" />
+        <media:content width="800" url="https://i.ds.at/P-BIpg/rs:fill:800:0/plain/lido-images/2026/12/17/6ce7140c-31db-4ea8-b155-34cf060efddc.jpg" />
+        <media:credit>Pexels/Magda Ehlers</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/HoFglg/rs:fill:150:0/plain/lido-images/2026/12/17/6ce7140c-31db-4ea8-b155-34cf060efddc.jpg" />
+      <media:credit>Pexels/Magda Ehlers</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss</link>

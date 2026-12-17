@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354871/kulturbetriebe-burgenland-klagen-gegen-geringe-f246rderung-f252r-m246rbisch?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354871/kulturbetriebe-burgenland-klagen-gegen-geringe-f246rderung-f252r-m246rbisch?ref=rss</link>
+      <title>Kulturbetriebe Burgenland klagen gegen geringe Förderung für Mörbisch</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IAvMaw/rs:fill:150:0/plain/lido-images/2026/12/17/a1a9f6f2-3329-4d81-adb0-527f84fd4519.jpg"&gt;Seefestspiele erhalten laut KBB deutlich weniger Bundesförderung als andere Festspiele – Auch Oper im Steinbruch fordert nachvollziehbare Kriterien</description>
+      <pubDate>Thu, 17 Dec 2026 15:03:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IAvMaw/rs:fill:150:0/plain/lido-images/2026/12/17/a1a9f6f2-3329-4d81-adb0-527f84fd4519.jpg" />
+        <media:content width="800" url="https://i.ds.at/O18IAw/rs:fill:800:0/plain/lido-images/2026/12/17/a1a9f6f2-3329-4d81-adb0-527f84fd4519.jpg" />
+        <media:credit>APA/KURT PINTER/KURTPINTER.COM</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IAvMaw/rs:fill:150:0/plain/lido-images/2026/12/17/a1a9f6f2-3329-4d81-adb0-527f84fd4519.jpg" />
+      <media:credit>APA/KURT PINTER/KURTPINTER.COM</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354752/burgtheaterdirektor-stefan-bachmann-bewirbt-sich-um-wiederbestellung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354752/burgtheaterdirektor-stefan-bachmann-bewirbt-sich-um-wiederbestellung?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe?ref=rss</link>
+      <title>Suchtgefahr durch App-Design: EU brummt TikTok Milliardenstrafe auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/uCDqog/rs:fill:150:0/plain/lido-images/2026/12/17/0657d841-cef8-4962-b253-29be09702152.jpg"&gt;Die Strafe wegen des Suchtrisikos der Plattform ist die bisher höchste. TikTok muss das endlose Weiterscrollen abschalten, wirksame Bildschirmzeit-Pausen einführen und verhindern, dass Minderjährige den Dienst nachts nutzen</description>
+      <pubDate>Thu, 17 Dec 2026 12:15:16 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/uCDqog/rs:fill:150:0/plain/lido-images/2026/12/17/0657d841-cef8-4962-b253-29be09702152.jpg" />
+        <media:content width="800" url="https://i.ds.at/SuMQDA/rs:fill:800:0/plain/lido-images/2026/12/17/0657d841-cef8-4962-b253-29be09702152.jpg" />
+        <media:credit>REUTERS/Fred Greaves</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/uCDqog/rs:fill:150:0/plain/lido-images/2026/12/17/0657d841-cef8-4962-b253-29be09702152.jpg" />
+      <media:credit>REUTERS/Fred Greaves</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354758/meta-f252hrte-app-beschr228nkungen-f252r-teenager-in-den-usa-ein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354758/meta-f252hrte-app-beschr228nkungen-f252r-teenager-in-den-usa-ein?ref=rss</link>

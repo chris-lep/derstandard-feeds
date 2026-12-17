@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354764/altkleidercontainer-verschwinden-in-wien-ab-anfang-2027-aus-oeffentlichem-raum?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354764/altkleidercontainer-verschwinden-in-wien-ab-anfang-2027-aus-oeffentlichem-raum?ref=rss</link>
+      <title>Altkleidercontainer verschwinden in Wien ab Anfang 2027 aus öffentlichem Raum</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3aclsw/rs:fill:150:0/plain/lido-images/2026/04/29/4eff6a8d-2e99-4c70-bda6-55df58c7a307.jpg"&gt;Die Übergangsfrist, um die Sammelboxen zu entfernen, läuft bis Ende Februar. Die Sammel-Kapazitäten auf den 13 Mistplätzen für gut erhaltene Altkleidung werden ausgeweitet</description>
+      <pubDate>Thu, 17 Dec 2026 17:07:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3aclsw/rs:fill:150:0/plain/lido-images/2026/04/29/4eff6a8d-2e99-4c70-bda6-55df58c7a307.jpg" />
+        <media:content width="800" url="https://i.ds.at/VeQyGw/rs:fill:800:0/plain/lido-images/2026/04/29/4eff6a8d-2e99-4c70-bda6-55df58c7a307.jpg" />
+        <media:credit>Stadt Wien</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3aclsw/rs:fill:150:0/plain/lido-images/2026/04/29/4eff6a8d-2e99-4c70-bda6-55df58c7a307.jpg" />
+      <media:credit>Stadt Wien</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354877/nach-t246dlicher-schussabgabe-ermittlungen-gegen-wiener-polizisten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354877/nach-t246dlicher-schussabgabe-ermittlungen-gegen-wiener-polizisten?ref=rss</link>
+      <title>Nach tödlicher Schussabgabe: Ermittlungen gegen Wiener Polizisten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ja-jBA/rs:fill:150:0/plain/lido-images/2026/12/17/8e8c94f4-1862-4424-911c-6ca27c93cb89.jpg"&gt;Der Beamte hat am Samstag in Floridsdorf einen 22-Jährigen mit seiner Dienstwaffe erschossen. Geprüft wird, ob er in Notwehr gehandelt hat</description>
+      <pubDate>Thu, 17 Dec 2026 15:29:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ja-jBA/rs:fill:150:0/plain/lido-images/2026/12/17/8e8c94f4-1862-4424-911c-6ca27c93cb89.jpg" />
+        <media:content width="800" url="https://i.ds.at/dJQkGw/rs:fill:800:0/plain/lido-images/2026/12/17/8e8c94f4-1862-4424-911c-6ca27c93cb89.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ja-jBA/rs:fill:150:0/plain/lido-images/2026/12/17/8e8c94f4-1862-4424-911c-6ca27c93cb89.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354869/sturz-aus-25-metern-t246dlicher-arbeitsunfall-in-wien-leopoldstadt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354869/sturz-aus-25-metern-t246dlicher-arbeitsunfall-in-wien-leopoldstadt?ref=rss</link>
+      <title>Sturz aus 25 Metern: Tödlicher Arbeitsunfall in Wien-Leopoldstadt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RI5qmg/rs:fill:150:0/plain/lido-images/2026/05/23/8a2e6d16-6dde-4bba-8aca-8928bb92a777.jpg"&gt;Der 56-Jährige stürzte von einer Lkw-Hebebühne, der Notarzt konnte nur noch den Tod feststellen</description>
+      <pubDate>Thu, 17 Dec 2026 14:59:33 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RI5qmg/rs:fill:150:0/plain/lido-images/2026/05/23/8a2e6d16-6dde-4bba-8aca-8928bb92a777.jpg" />
+        <media:content width="800" url="https://i.ds.at/42Eyng/rs:fill:800:0/plain/lido-images/2026/05/23/8a2e6d16-6dde-4bba-8aca-8928bb92a777.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RI5qmg/rs:fill:150:0/plain/lido-images/2026/05/23/8a2e6d16-6dde-4bba-8aca-8928bb92a777.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354623/stromausfall-in-und-um-den-wiener-stephansdom-nach-trafobrand?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354623/stromausfall-in-und-um-den-wiener-stephansdom-nach-trafobrand?ref=rss</link>

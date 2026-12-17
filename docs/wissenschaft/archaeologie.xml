@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Archäologie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354781/fruehe-afrika-auswanderer-strandeten-vor-100000-jahren-in-arabien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354781/fruehe-afrika-auswanderer-strandeten-vor-100000-jahren-in-arabien?ref=rss</link>
+      <title>Frühe Afrika-Auswanderer strandeten vor 100.000 Jahren in Arabien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aQsIsw/rs:fill:150:0/plain/lido-images/2026/12/17/451cf95c-e7ab-4c56-ba6a-4ce9e027e9f0.jpg"&gt;Menschen mit einer Werkzeugtechnik aus dem Niltal lebten in Dhofar im heutigen Oman, als dort Gras wuchs, und hinterließen vor allem Steinabfall</description>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aQsIsw/rs:fill:150:0/plain/lido-images/2026/12/17/451cf95c-e7ab-4c56-ba6a-4ce9e027e9f0.jpg" />
+        <media:content width="800" url="https://i.ds.at/ZM0jHQ/rs:fill:800:0/plain/lido-images/2026/12/17/451cf95c-e7ab-4c56-ba6a-4ce9e027e9f0.jpg" />
+        <media:credit>Jeffrey Rose</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aQsIsw/rs:fill:150:0/plain/lido-images/2026/12/17/451cf95c-e7ab-4c56-ba6a-4ce9e027e9f0.jpg" />
+      <media:credit>Jeffrey Rose</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354149/am-amazonas-wurde-bereits-vor-ueber-750-jahren-brot-gebacken?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354149/am-amazonas-wurde-bereits-vor-ueber-750-jahren-brot-gebacken?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354903/klubstatus-im-tiroler-landtag-k252nftig-erst-ab-drei-mandataren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354903/klubstatus-im-tiroler-landtag-k252nftig-erst-ab-drei-mandataren?ref=rss</link>
+      <title>Klubstatus im Tiroler Landtag künftig erst ab drei Mandaten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AXi--g/rs:fill:150:0/plain/lido-images/2026/06/28/2ea53cdf-812c-44b6-b91f-324a183d6960.jpg"&gt;ÖVP und SPÖ beschlossen die Maßnahme zusammen mit der FPÖ. Liste Fritz, Grüne und Neos sowie Solo-Mandatar Dornauer stimmten dagegen</description>
+      <pubDate>Thu, 17 Dec 2026 18:08:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AXi--g/rs:fill:150:0/plain/lido-images/2026/06/28/2ea53cdf-812c-44b6-b91f-324a183d6960.jpg" />
+        <media:content width="800" url="https://i.ds.at/p1NGUA/rs:fill:800:0/plain/lido-images/2026/06/28/2ea53cdf-812c-44b6-b91f-324a183d6960.jpg" />
+        <media:credit>Alexander Danner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AXi--g/rs:fill:150:0/plain/lido-images/2026/06/28/2ea53cdf-812c-44b6-b91f-324a183d6960.jpg" />
+      <media:credit>Alexander Danner</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354794/vor-mit-rueckwaertsgang-verwechselt-klagenfurts-stadt-vize-stand-nach-crash-vor-gexekution?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354794/vor-mit-rueckwaertsgang-verwechselt-klagenfurts-stadt-vize-stand-nach-crash-vor-gexekution?ref=rss</link>
+      <title>Vor- mit Rückwärtsgang verwechselt: Klagenfurts Stadt-Vize stand nach Crash vor Gehaltsexekution</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pXLrWw/rs:fill:150:0/plain/lido-images/2026/12/17/4ddeffcb-27ef-4e24-ab64-6fc38468851a.jpg"&gt;Weil der Klagenfurter Vizebürgermeister Patrick Jonke bei einem Parteifest ein Auto crashte und den Schaden nicht zahlen wollte, sprach ein Gericht eine Exekutionsbewilligung für sein Gehalt aus</description>
+      <pubDate>Thu, 17 Dec 2026 13:51:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pXLrWw/rs:fill:150:0/plain/lido-images/2026/12/17/4ddeffcb-27ef-4e24-ab64-6fc38468851a.jpg" />
+        <media:content width="800" url="https://i.ds.at/acrsuA/rs:fill:800:0/plain/lido-images/2026/12/17/4ddeffcb-27ef-4e24-ab64-6fc38468851a.jpg" />
+        <media:credit>Justiz-Akt</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pXLrWw/rs:fill:150:0/plain/lido-images/2026/12/17/4ddeffcb-27ef-4e24-ab64-6fc38468851a.jpg" />
+      <media:credit>Justiz-Akt</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354654/erwin-pr246ll-wird-80-festgottesdienst-im-stift-melk?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354654/erwin-pr246ll-wird-80-festgottesdienst-im-stift-melk?ref=rss</link>

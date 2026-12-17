@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Lifestyle, die in keinem anderen Lifestyle-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:43 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354498/das-uhrenjahr-2026-und-die-speziellen-vorlieben-der-oesterreicher?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354498/das-uhrenjahr-2026-und-die-speziellen-vorlieben-der-oesterreicher?ref=rss</link>
+      <title>Das Uhrenjahr 2026 und die speziellen Vorlieben der Österreicher</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wcMTmg/rs:fill:150:0/plain/lido-images/2026/12/16/14f25171-255c-4710-8f39-481aacd58a44.jpg"&gt;Rolex dominiert weiterhin, doch IWC Schaffhausen und Breitling sind hierzulande deutlich beliebter als im internationalen Durchschnitt</description>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wcMTmg/rs:fill:150:0/plain/lido-images/2026/12/16/14f25171-255c-4710-8f39-481aacd58a44.jpg" />
+        <media:content width="800" url="https://i.ds.at/sS4d0g/rs:fill:800:0/plain/lido-images/2026/12/16/14f25171-255c-4710-8f39-481aacd58a44.jpg" />
+        <media:credit>Rolex</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wcMTmg/rs:fill:150:0/plain/lido-images/2026/12/16/14f25171-255c-4710-8f39-481aacd58a44.jpg" />
+      <media:credit>Rolex</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352922/laborglasblaeser-christian-mann?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352922/laborglasblaeser-christian-mann?ref=rss</link>
