@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354758/meta-f252hrte-app-beschr228nkungen-f252r-teenager-in-den-usa-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354758/meta-f252hrte-app-beschr228nkungen-f252r-teenager-in-den-usa-ein?ref=rss</link>
+      <title>Meta führte App-Beschränkungen für Teenager in den USA ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ltsEGw/rs:fill:150:0/plain/lido-images/2026/09/09/b08060ad-cfc2-462a-b5c6-68ae83bb4dd8.jpg"&gt;Ein tägliches Gesamtzeitlimit von zwei Stunden für Jugendliche auf Facebook und Instagram soll kommen. Zwischen Mitternacht und 6 Uhr sollen die Apps gesperrt werden</description>
+      <pubDate>Thu, 17 Dec 2026 10:18:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ltsEGw/rs:fill:150:0/plain/lido-images/2026/09/09/b08060ad-cfc2-462a-b5c6-68ae83bb4dd8.jpg" />
+        <media:content width="800" url="https://i.ds.at/2DwaDA/rs:fill:800:0/plain/lido-images/2026/09/09/b08060ad-cfc2-462a-b5c6-68ae83bb4dd8.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ltsEGw/rs:fill:150:0/plain/lido-images/2026/09/09/b08060ad-cfc2-462a-b5c6-68ae83bb4dd8.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354667/nvidia-chips-in-den-usa-in-gestohlenem-lkw-sichergestellt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354667/nvidia-chips-in-den-usa-in-gestohlenem-lkw-sichergestellt?ref=rss</link>
+      <title>Nvidia-Chips in den USA in gestohlenem Lkw sichergestellt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZGTQwA/rs:fill:150:0/plain/lido-images/2026/12/17/1e92dbd2-0988-499f-9356-9b8e6bdd5907.jpg"&gt;Laut der Polizei handelt es sich um Nvidia-Chips mit einem Wiederverkaufswert von insgesamt über 200 Millionen Dollar</description>
+      <pubDate>Thu, 17 Dec 2026 05:01:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZGTQwA/rs:fill:150:0/plain/lido-images/2026/12/17/1e92dbd2-0988-499f-9356-9b8e6bdd5907.jpg" />
+        <media:content width="800" url="https://i.ds.at/CbZSzA/rs:fill:800:0/plain/lido-images/2026/12/17/1e92dbd2-0988-499f-9356-9b8e6bdd5907.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZGTQwA/rs:fill:150:0/plain/lido-images/2026/12/17/1e92dbd2-0988-499f-9356-9b8e6bdd5907.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss</link>

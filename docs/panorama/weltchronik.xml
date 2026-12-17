@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354709/michelle-obama-t246chter-und-freundinnen-gaben-vibratortipps?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354709/michelle-obama-t246chter-und-freundinnen-gaben-vibratortipps?ref=rss</link>
+      <title>Michelle Obama: Töchter und Freundinnen gaben Vibratortipps</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/4vcQWg/rs:fill:150:0/plain/lido-images/2026/12/17/ea6e736c-74c7-40b1-a6fa-09b35d1662f5.jpg"&gt;Die 62-Jährige freut sich über die Offenheit der jüngeren Generation und dass sich junge Frauen nicht wegen ihrer Sexualität schämen</description>
+      <pubDate>Thu, 17 Dec 2026 08:42:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/4vcQWg/rs:fill:150:0/plain/lido-images/2026/12/17/ea6e736c-74c7-40b1-a6fa-09b35d1662f5.jpg" />
+        <media:content width="800" url="https://i.ds.at/-1r23g/rs:fill:800:0/plain/lido-images/2026/12/17/ea6e736c-74c7-40b1-a6fa-09b35d1662f5.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/WIN M</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/4vcQWg/rs:fill:150:0/plain/lido-images/2026/12/17/ea6e736c-74c7-40b1-a6fa-09b35d1662f5.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/WIN M</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354648/20-jahre-haft-in-gro223britannien-mann-wollte-royals-enthaupten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354648/20-jahre-haft-in-gro223britannien-mann-wollte-royals-enthaupten?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3wWAXw/rs:fill:150:0/plain/lido-images/2026/06/12/309d61f4-3a59-4520-b422-ba065b275f7f.jpg" />
       <media:credit>EPA/SEBASTIEN NOGIER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352570/mindestens-62-tote-bei-ausschreitungen-in-indonesischer-provinz-papua?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352570/mindestens-62-tote-bei-ausschreitungen-in-indonesischer-provinz-papua?ref=rss</link>
-      <title>Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/CM0PSQ/rs:fill:150:0/plain/lido-images/2026/12/04/1c9457a7-90a0-4948-9b8f-3a236c01c172.jpg"&gt;Die Proteste hatten am Dienstag begonnen und waren in Ausschreitungen umgeschlagen. Auslöser waren Gerüchte, wonach Studenten bei Demonstrationen zum Jahrestag der Unabhängigkeitserklärung Papuas vor 60 Jahren getötet worden seien</description>
-      <pubDate>Fri, 04 Dec 2026 07:06:12 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/CM0PSQ/rs:fill:150:0/plain/lido-images/2026/12/04/1c9457a7-90a0-4948-9b8f-3a236c01c172.jpg" />
-        <media:content width="800" url="https://i.ds.at/bjsAKw/rs:fill:800:0/plain/lido-images/2026/12/04/1c9457a7-90a0-4948-9b8f-3a236c01c172.jpg" />
-        <media:credit>AFP/AMSI RIO PONGLIKU</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/CM0PSQ/rs:fill:150:0/plain/lido-images/2026/12/04/1c9457a7-90a0-4948-9b8f-3a236c01c172.jpg" />
-      <media:credit>AFP/AMSI RIO PONGLIKU</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350788/album-adventkalender-tuer-17-ploetzlich-vier-alte-geschwister?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350788/album-adventkalender-tuer-17-ploetzlich-vier-alte-geschwister?ref=rss</link>
+      <title>ALBUM-Adventkalender, Tür 17: Plötzlich vier alte Geschwister</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QoZ7MA/rs:fill:150:0/plain/lido-images/2026/11/30/8481477f-54c1-4300-95f1-a91da94ed5ed.jpg"&gt;In Annemarie Andres neuem Roman befördert der Tod des Vaters zuerst Familiengeheimnisse und dann Erbstreitigkeiten</description>
+      <pubDate>Thu, 17 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QoZ7MA/rs:fill:150:0/plain/lido-images/2026/11/30/8481477f-54c1-4300-95f1-a91da94ed5ed.jpg" />
+        <media:content width="800" url="https://i.ds.at/JJVQdg/rs:fill:800:0/plain/lido-images/2026/11/30/8481477f-54c1-4300-95f1-a91da94ed5ed.jpg" />
+        <media:credit>Der Standard / Machado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QoZ7MA/rs:fill:150:0/plain/lido-images/2026/11/30/8481477f-54c1-4300-95f1-a91da94ed5ed.jpg" />
+      <media:credit>Der Standard / Machado</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350787/album-adventkalender-tuer-16-leben-trotz-tod?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350787/album-adventkalender-tuer-16-leben-trotz-tod?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/hlmMKA/rs:fill:150:0/plain/lido-images/2026/11/30/93fcee2e-b369-4094-b8a1-8d61b52bb685.jpg" />
       <media:credit>Der Standard / Machado</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352441/zeig-mir-dein-spotify-wrapped-und-ich-sag-dir-wer-du-bist?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352441/zeig-mir-dein-spotify-wrapped-und-ich-sag-dir-wer-du-bist?ref=rss</link>
-      <title>Zeig' mir dein Spotify "Wrapped" und ich sag' dir, wer du bist</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/tKvRgA/rs:fill:150:0/plain/lido-images/2026/12/03/00a76396-fc7e-4c60-a38c-e7d4619fba72.jpg"&gt;Pionier oder eher Mitläufer? Die Auswertung der Musikapp ist wieder da. Kritik an Spotify gerät in den Hintergrund</description>
-      <pubDate>Thu, 03 Dec 2026 14:24:37 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/tKvRgA/rs:fill:150:0/plain/lido-images/2026/12/03/00a76396-fc7e-4c60-a38c-e7d4619fba72.jpg" />
-        <media:content width="800" url="https://i.ds.at/t85YMA/rs:fill:800:0/plain/lido-images/2026/12/03/00a76396-fc7e-4c60-a38c-e7d4619fba72.jpg" />
-        <media:credit>REUTERS/Brendan McDermid</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/tKvRgA/rs:fill:150:0/plain/lido-images/2026/12/03/00a76396-fc7e-4c60-a38c-e7d4619fba72.jpg" />
-      <media:credit>REUTERS/Brendan McDermid</media:credit>
     </item>
   </channel>
 </rss>

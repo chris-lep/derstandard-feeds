@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353378/wie-europa-mit-eigenen-chips-durchstarten-will?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353378/wie-europa-mit-eigenen-chips-durchstarten-will?ref=rss</link>
+      <title>Wie Europa mit eigenen Chips durchstarten will</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LR9j4g/rs:fill:150:0/plain/lido-images/2026/12/09/9c2f6456-b864-4b05-b1a1-b7494551adc6.jpg"&gt;Unabhängigkeit von Intel, Arm &amp; Co: In Europa wird die offene Chiparchitektur Risc-V forciert. Ein europaweites Großprojekt soll vielfältige neue Anwendungen bringen</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LR9j4g/rs:fill:150:0/plain/lido-images/2026/12/09/9c2f6456-b864-4b05-b1a1-b7494551adc6.jpg" />
+        <media:content width="800" url="https://i.ds.at/Zh0RVg/rs:fill:800:0/plain/lido-images/2026/12/09/9c2f6456-b864-4b05-b1a1-b7494551adc6.jpg" />
+        <media:credit>AFP/ANTHONY WALLACE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LR9j4g/rs:fill:150:0/plain/lido-images/2026/12/09/9c2f6456-b864-4b05-b1a1-b7494551adc6.jpg" />
+      <media:credit>AFP/ANTHONY WALLACE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000341666/die-besten-wissenschaftsbuecher-fuer-weihnachten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000341666/die-besten-wissenschaftsbuecher-fuer-weihnachten?ref=rss</link>

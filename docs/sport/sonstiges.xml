@@ -6,11 +6,25 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354742/handball-em-spielerinnen-fordern-wegen-periode-verzicht-auf-weisse-hosen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354742/handball-em-spielerinnen-fordern-wegen-periode-verzicht-auf-weisse-hosen?ref=rss</link>
+      <title>Handball-EM: Spielerinnen fordern wegen Periode Verzicht auf weiße Hosen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ONKqRw/rs:fill:150:0/plain/lido-images/2026/12/17/5483727b-3149-4ee4-9a3c-7cbfe0d072d6.jpg"&gt;Französische Nationalspielerinnen beklagen die zusätzliche psychische Belastung durch Angst vor sichtbaren Blutflecken. Die Entscheidung liegt bei den Nationalverbänden</description>
+      <pubDate>Thu, 17 Dec 2026 09:52:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ONKqRw/rs:fill:150:0/plain/lido-images/2026/12/17/5483727b-3149-4ee4-9a3c-7cbfe0d072d6.jpg" />
+        <media:content width="800" url="https://i.ds.at/7-zMaQ/rs:fill:800:0/plain/lido-images/2026/12/17/5483727b-3149-4ee4-9a3c-7cbfe0d072d6.jpg" />
+        <media:credit>EPA/Art Service</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ONKqRw/rs:fill:150:0/plain/lido-images/2026/12/17/5483727b-3149-4ee4-9a3c-7cbfe0d072d6.jpg" />
+      <media:credit>EPA/Art Service</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354635/voellig-ueberrascht-golf-und-klettern-zittern-um-olympia-teilnahme?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354635/voellig-ueberrascht-golf-und-klettern-zittern-um-olympia-teilnahme?ref=rss</link>
-      <title>"Völlig überrascht": Golf und Klettern zittern um Olympia-Teilnahme</title>
+      <title>"Völlig überrascht": Golf und Klettern zittern um Olympia</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/GHKw0Q/rs:fill:150:0/plain/lido-images/2026/12/16/b21ddfc9-46d3-4b9a-abd7-892282cf697c.jpg"&gt;Eine Entscheidung soll bei der IOC-Generalversammlung Ende April 2027 fallen. Für den Fünfkampf wird es sehr eng</description>
       <pubDate>Wed, 16 Dec 2026 15:47:54 Z</pubDate>
       <media:group>

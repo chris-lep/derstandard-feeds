@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Immobilien, die in keinem anderen Immobilien-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354466/beschwerden-ueber-neuen-wiener-gemeindebau-in-der-pressgasse?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354466/beschwerden-ueber-neuen-wiener-gemeindebau-in-der-pressgasse?ref=rss</link>
+      <title>Beschwerden über neuen Wiener Gemeindebau in der Preßgasse</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2Uw0wA/rs:fill:150:0/plain/lido-images/2026/12/16/cf605067-fca2-46d8-954b-5f28d5033dea.jpg"&gt;Im wiederaufgebauten Gemeindebau in Wien-Wieden läuft noch nicht alles rund. Mieterinnen und Mieter beklagen hohe Energiekosten und diverse Baumängel</description>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2Uw0wA/rs:fill:150:0/plain/lido-images/2026/12/16/cf605067-fca2-46d8-954b-5f28d5033dea.jpg" />
+        <media:content width="800" url="https://i.ds.at/xjU23g/rs:fill:800:0/plain/lido-images/2026/12/16/cf605067-fca2-46d8-954b-5f28d5033dea.jpg" />
+        <media:credit>Martin Putschögl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2Uw0wA/rs:fill:150:0/plain/lido-images/2026/12/16/cf605067-fca2-46d8-954b-5f28d5033dea.jpg" />
+      <media:credit>Martin Putschögl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354148/was-macht-weihnachtsdeko-mit-unserer-psyche-und-wie-viel-ist-zu-viel?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354148/was-macht-weihnachtsdeko-mit-unserer-psyche-und-wie-viel-ist-zu-viel?ref=rss</link>

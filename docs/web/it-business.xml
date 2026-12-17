@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354541/virtualbox-am-ende-die-zukunft-der-beliebten-virtualisierungssoftware-scheint-duester?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354541/virtualbox-am-ende-die-zukunft-der-beliebten-virtualisierungssoftware-scheint-duester?ref=rss</link>
+      <title>Virtualbox am Ende? Die Zukunft der beliebten Virtualisierungssoftware scheint düster</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6SzosQ/rs:fill:150:0/plain/lido-images/2026/12/16/7529ddfc-e495-472b-ab72-c70fd5033bcf.jpg"&gt;Kaum mehr Entwicklungsaktivität und Berichte über die Kündigung zentraler Entwickler. Derzeit scheint nur noch minimale Wartung betrieben zu werden</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6SzosQ/rs:fill:150:0/plain/lido-images/2026/12/16/7529ddfc-e495-472b-ab72-c70fd5033bcf.jpg" />
+        <media:content width="800" url="https://i.ds.at/hBMGRw/rs:fill:800:0/plain/lido-images/2026/12/16/7529ddfc-e495-472b-ab72-c70fd5033bcf.jpg" />
+        <media:credit>Andreas Proschofsky</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6SzosQ/rs:fill:150:0/plain/lido-images/2026/12/16/7529ddfc-e495-472b-ab72-c70fd5033bcf.jpg" />
+      <media:credit>Andreas Proschofsky</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354599/nach-rekordstrafe-aliexpress-verspricht-mehr-kontrollen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354599/nach-rekordstrafe-aliexpress-verspricht-mehr-kontrollen?ref=rss</link>

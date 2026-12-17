@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Games.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/games.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354490/spieler-lieben-neues-ki-generiertes-action-game?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354490/spieler-lieben-neues-ki-generiertes-action-game?ref=rss</link>
+      <title>Spieler lieben neues KI-generiertes Action-Game</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sXnrdg/rs:fill:150:0/plain/lido-images/2026/12/16/b192d175-1388-416b-b135-fd7fb18ed3eb.jpg"&gt;Das Retro-Game wurde zu 99 Prozent mit Künstlicher Intelligenz erstellt. Ein Aufschrei der Community blieb bisher aus</description>
+      <pubDate>Thu, 17 Dec 2026 07:58:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sXnrdg/rs:fill:150:0/plain/lido-images/2026/12/16/b192d175-1388-416b-b135-fd7fb18ed3eb.jpg" />
+        <media:content width="800" url="https://i.ds.at/rUcTVA/rs:fill:800:0/plain/lido-images/2026/12/16/b192d175-1388-416b-b135-fd7fb18ed3eb.jpg" />
+        <media:credit>Starwick Studio</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sXnrdg/rs:fill:150:0/plain/lido-images/2026/12/16/b192d175-1388-416b-b135-fd7fb18ed3eb.jpg" />
+      <media:credit>Starwick Studio</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353298/3-advent-gewinnspiel-nintendo-switch-2-konsole?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353298/3-advent-gewinnspiel-nintendo-switch-2-konsole?ref=rss</link>

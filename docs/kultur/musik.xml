@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354689/doechii-team-verteidigt-sample-nutzung-von-somebody-that-i-used-to-know?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354689/doechii-team-verteidigt-sample-nutzung-von-somebody-that-i-used-to-know?ref=rss</link>
+      <title>Doechii-Team verteidigt Sample-Nutzung von "Somebody That I Used to Know"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8AZEIg/rs:fill:150:0/plain/lido-images/2026/12/17/31f219b5-9c3d-4540-8c0e-8ce1b04fb4ad.jpg"&gt;Nach der Schadensersatzforderung Gotyes über 10 Millionen Dollar erklärte das Team der US-Rapperin, eine schriftliche Nutzungserlaubnis eingeholt zu haben</description>
+      <pubDate>Thu, 17 Dec 2026 08:31:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8AZEIg/rs:fill:150:0/plain/lido-images/2026/12/17/31f219b5-9c3d-4540-8c0e-8ce1b04fb4ad.jpg" />
+        <media:content width="800" url="https://i.ds.at/O42cTw/rs:fill:800:0/plain/lido-images/2026/12/17/31f219b5-9c3d-4540-8c0e-8ce1b04fb4ad.jpg" />
+        <media:credit>REUTERS/Mario Anzuoni</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8AZEIg/rs:fill:150:0/plain/lido-images/2026/12/17/31f219b5-9c3d-4540-8c0e-8ce1b04fb4ad.jpg" />
+      <media:credit>REUTERS/Mario Anzuoni</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354679/sex-pistols-unterbrechen-tour-wegen-krankenhausaufenthalts?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354679/sex-pistols-unterbrechen-tour-wegen-krankenhausaufenthalts?ref=rss</link>
+      <title>Sex Pistols unterbrechen Tour wegen Krankenhausaufenthalts</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg"&gt;Der Gitarrist Steve Jones musste ins Krankenhaus, was zu einem verfrühten Ende der "50 Years of Punk"-Tour führte</description>
+      <pubDate>Thu, 17 Dec 2026 07:33:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+        <media:content width="800" url="https://i.ds.at/lnNuCw/rs:fill:800:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+        <media:credit>EPA/Marta Perez</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+      <media:credit>EPA/Marta Perez</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354482/hansi-hinterseer-ueber-ki-faelschungen-seines-todes-ich-lebe-noch?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354482/hansi-hinterseer-ueber-ki-faelschungen-seines-todes-ich-lebe-noch?ref=rss</link>

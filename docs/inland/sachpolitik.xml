@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Sachpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sachpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354792/stellung-jeder-f252nfte-jugendliche-252bergewichtig-ein-zehntel-adip246s?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354792/stellung-jeder-f252nfte-jugendliche-252bergewichtig-ein-zehntel-adip246s?ref=rss</link>
+      <title>Jeder fünfte Jugendliche bei Stellung übergewichtig, ein Zehntel adipös</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/w0aw1w/rs:fill:150:0/plain/lido-images/2026/01/15/24c32858-80a7-4468-a89a-bc97e71f72e3.jpg"&gt;Junge Männer sind bei Musterung im Langzeitvergleich etwas größer und deutlich schwerer. Nur zwölf Prozent haben nicht wenigstens eine Diagnose</description>
+      <pubDate>Thu, 17 Dec 2026 11:14:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/w0aw1w/rs:fill:150:0/plain/lido-images/2026/01/15/24c32858-80a7-4468-a89a-bc97e71f72e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/LiCjfA/rs:fill:800:0/plain/lido-images/2026/01/15/24c32858-80a7-4468-a89a-bc97e71f72e3.jpg" />
+        <media:credit>APA-Images / Franz Neumayr</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/w0aw1w/rs:fill:150:0/plain/lido-images/2026/01/15/24c32858-80a7-4468-a89a-bc97e71f72e3.jpg" />
+      <media:credit>APA-Images / Franz Neumayr</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354318/koenigsberger-ludwig-will-junkfood-werbung-die-sich-an-kinder-richtet-verbieten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354318/koenigsberger-ludwig-will-junkfood-werbung-die-sich-an-kinder-richtet-verbieten?ref=rss</link>

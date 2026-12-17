@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354631/neue-gravitationswellen-offenbaren-schwarze-loecher-die-eigentlich-zu-schwer-sind?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354631/neue-gravitationswellen-offenbaren-schwarze-loecher-die-eigentlich-zu-schwer-sind?ref=rss</link>
+      <title>Neue Gravitationswellen offenbaren Schwarze Löcher, die eigentlich zu schwer sind</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3qQ77w/rs:fill:150:0/plain/lido-images/2026/12/16/eabd9cd5-c387-414b-ac22-3a109dc7654d.jpg"&gt;Mit 77 und 52 Sonnenmassen fällt ein neu entdecktes Paar in einen Bereich, den sterbende Sterne nach gängiger Theorie nicht erreichen sollten</description>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3qQ77w/rs:fill:150:0/plain/lido-images/2026/12/16/eabd9cd5-c387-414b-ac22-3a109dc7654d.jpg" />
+        <media:content width="800" url="https://i.ds.at/7jb6Fg/rs:fill:800:0/plain/lido-images/2026/12/16/eabd9cd5-c387-414b-ac22-3a109dc7654d.jpg" />
+        <media:credit>LIGO Laboratory</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3qQ77w/rs:fill:150:0/plain/lido-images/2026/12/16/eabd9cd5-c387-414b-ac22-3a109dc7654d.jpg" />
+      <media:credit>LIGO Laboratory</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems?ref=rss</link>

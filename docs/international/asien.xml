@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Asien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/asien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354773/zahl-der-toten-bei-explosion-in-indischem-bergwerk-auf-ueber-30-gestiegen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354773/zahl-der-toten-bei-explosion-in-indischem-bergwerk-auf-ueber-30-gestiegen?ref=rss</link>
+      <title>Zahl der Toten bei Explosion in indischem Bergwerk auf über 30 gestiegen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6DgtBA/rs:fill:150:0/plain/lido-images/2026/12/17/a29f5037-29a2-4cd7-9d42-ab7b91cf39d0.jpg"&gt;20 Bergleute werden noch vermisst. Die unterirdische Explosion hatte sich am Sonntag während des Kohleabbaus in der Chinakuri-Mine ereignet</description>
+      <pubDate>Thu, 17 Dec 2026 10:44:30 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6DgtBA/rs:fill:150:0/plain/lido-images/2026/12/17/a29f5037-29a2-4cd7-9d42-ab7b91cf39d0.jpg" />
+        <media:content width="800" url="https://i.ds.at/2XeUlg/rs:fill:800:0/plain/lido-images/2026/12/17/a29f5037-29a2-4cd7-9d42-ab7b91cf39d0.jpg" />
+        <media:credit>EPA/PIYAL ADHIKARY</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6DgtBA/rs:fill:150:0/plain/lido-images/2026/12/17/a29f5037-29a2-4cd7-9d42-ab7b91cf39d0.jpg" />
+      <media:credit>EPA/PIYAL ADHIKARY</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354622/jordanische-christen-verzichten-auf-246ffentliche-weihnachtsfeiern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354622/jordanische-christen-verzichten-auf-246ffentliche-weihnachtsfeiern?ref=rss</link>

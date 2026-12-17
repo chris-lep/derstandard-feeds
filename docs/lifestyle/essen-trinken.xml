@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000348800/kanadas-nationalgericht-deftig-deftiger-poutine?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000348800/kanadas-nationalgericht-deftig-deftiger-poutine?ref=rss</link>
+      <title>Kanadas Nationalgericht: Deftig, deftiger, Poutine</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8UtXTQ/rs:fill:150:0/plain/lido-images/2026/11/11/d94ba1ce-640a-405b-ae35-4ca1df472c23.jpg"&gt;Pommes frites mit Bratensauce und Käsebruch sind nichts für empfindliche Mägen. Wer gegen Sodbrennen immun ist, kann sich noch Speck, Würstel, Hühnchen und vieles mehr oben drauf dazu bestellen</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8UtXTQ/rs:fill:150:0/plain/lido-images/2026/11/11/d94ba1ce-640a-405b-ae35-4ca1df472c23.jpg" />
+        <media:content width="800" url="https://i.ds.at/3UFLOQ/rs:fill:800:0/plain/lido-images/2026/11/11/d94ba1ce-640a-405b-ae35-4ca1df472c23.jpg" />
+        <media:credit>Hoang</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8UtXTQ/rs:fill:150:0/plain/lido-images/2026/11/11/d94ba1ce-640a-405b-ae35-4ca1df472c23.jpg" />
+      <media:credit>Hoang</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351752/alles-nur-show-warum-cocktailbars-drinks-mit-schall-und-rauch-inszenieren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351752/alles-nur-show-warum-cocktailbars-drinks-mit-schall-und-rauch-inszenieren?ref=rss</link>

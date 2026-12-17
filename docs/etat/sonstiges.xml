@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354671/israels-parlament-kippte-netanjahus-umstrittenes-mediengesetz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354671/israels-parlament-kippte-netanjahus-umstrittenes-mediengesetz?ref=rss</link>
+      <title>Israels Parlament kippte Netanjahus umstrittenes Mediengesetz</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Hyzfsg/rs:fill:150:0/plain/lido-images/2026/12/17/b75cac3f-9c6e-4de0-aa4b-e544b4267258.jpg"&gt;Das Gesetz sah die Schaffung einer neuen Medienaufsichtsbehörde vor. Kritiker sahen die Unabhängigkeit kritisch berichtender Sender gefährdet</description>
+      <pubDate>Thu, 17 Dec 2026 06:10:40 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Hyzfsg/rs:fill:150:0/plain/lido-images/2026/12/17/b75cac3f-9c6e-4de0-aa4b-e544b4267258.jpg" />
+        <media:content width="800" url="https://i.ds.at/AI_s4Q/rs:fill:800:0/plain/lido-images/2026/12/17/b75cac3f-9c6e-4de0-aa4b-e544b4267258.jpg" />
+        <media:credit>AFP/ILIA YEFIMOVICH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Hyzfsg/rs:fill:150:0/plain/lido-images/2026/12/17/b75cac3f-9c6e-4de0-aa4b-e544b4267258.jpg" />
+      <media:credit>AFP/ILIA YEFIMOVICH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354126/sachsen-anhalt-afd-strebt-k252ndigung-der-rundfunkvertr228ge-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354126/sachsen-anhalt-afd-strebt-k252ndigung-der-rundfunkvertr228ge-an?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354737/jede-zweite-heimische-vogelart-braucht-laut-birdlife-schutz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354737/jede-zweite-heimische-vogelart-braucht-laut-birdlife-schutz?ref=rss</link>
+      <title>Jede zweite heimische Vogelart braucht laut BirdLife Schutz</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5eWC8A/rs:fill:150:0/plain/lido-images/2026/12/17/19098fd3-0678-46fc-b07a-5777efdae45f.jpg"&gt;In Feuchtgebieten sowie auf Feldern und Wiesen lebende Tiere sind besonders betroffen. Nur 110 Arten benötigen keinen besonderen Handlungsbedarf</description>
+      <pubDate>Thu, 17 Dec 2026 09:39:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5eWC8A/rs:fill:150:0/plain/lido-images/2026/12/17/19098fd3-0678-46fc-b07a-5777efdae45f.jpg" />
+        <media:content width="800" url="https://i.ds.at/qgWlyg/rs:fill:800:0/plain/lido-images/2026/12/17/19098fd3-0678-46fc-b07a-5777efdae45f.jpg" />
+        <media:credit>APA/TSA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5eWC8A/rs:fill:150:0/plain/lido-images/2026/12/17/19098fd3-0678-46fc-b07a-5777efdae45f.jpg" />
+      <media:credit>APA/TSA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354556/rabiates-hoernchen-sorgt-fuer-das-siegerfoto-des-jahres?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354556/rabiates-hoernchen-sorgt-fuer-das-siegerfoto-des-jahres?ref=rss</link>
