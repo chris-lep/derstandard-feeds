@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355084/social-media-verbot-f252r-unter-16-j228hrige-in-norwegen-ab-juli-2027?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355084/social-media-verbot-f252r-unter-16-j228hrige-in-norwegen-ab-juli-2027?ref=rss</link>
+      <title>Social-Media-Verbot für Unter-16-Jährige in Norwegen ab Juli 2027</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SvTiUg/rs:fill:150:0/plain/lido-images/2026/12/18/2b0fc30d-52a1-4582-8e22-fd2abb74a1ab.jpg"&gt;Auch bestimmte Online-Spieleplattformen und Messengerdienste sind von dem Verbot betroffen</description>
+      <pubDate>Fri, 18 Dec 2026 15:39:18 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SvTiUg/rs:fill:150:0/plain/lido-images/2026/12/18/2b0fc30d-52a1-4582-8e22-fd2abb74a1ab.jpg" />
+        <media:content width="800" url="https://i.ds.at/b74b7Q/rs:fill:800:0/plain/lido-images/2026/12/18/2b0fc30d-52a1-4582-8e22-fd2abb74a1ab.jpg" />
+        <media:credit>REUTERS/Jana Rodenbusch</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SvTiUg/rs:fill:150:0/plain/lido-images/2026/12/18/2b0fc30d-52a1-4582-8e22-fd2abb74a1ab.jpg" />
+      <media:credit>REUTERS/Jana Rodenbusch</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355022/ki-chatbot-grok-half-spielsuechtigem-beim-suizid-nachdem-er-ihn-zu-sportwetten-animiert-hatte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355022/ki-chatbot-grok-half-spielsuechtigem-beim-suizid-nachdem-er-ihn-zu-sportwetten-animiert-hatte?ref=rss</link>
+      <title>KI-Chatbot Grok half Spielsüchtigem beim Suizid, nachdem er ihn zu Sportwetten animiert hatte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zWuhEQ/rs:fill:150:0/plain/lido-images/2026/12/18/85e2dd18-3c8b-4c52-b953-2c902103d7eb.jpg"&gt;In einer Klage wird den xAI-Gründern Elon Musk und Jimmy Ba vorgeworfen, Grok ohne ausreichendes Training veröffentlicht zu haben</description>
+      <pubDate>Fri, 18 Dec 2026 14:19:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zWuhEQ/rs:fill:150:0/plain/lido-images/2026/12/18/85e2dd18-3c8b-4c52-b953-2c902103d7eb.jpg" />
+        <media:content width="800" url="https://i.ds.at/FrEVOg/rs:fill:800:0/plain/lido-images/2026/12/18/85e2dd18-3c8b-4c52-b953-2c902103d7eb.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zWuhEQ/rs:fill:150:0/plain/lido-images/2026/12/18/85e2dd18-3c8b-4c52-b953-2c902103d7eb.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354707/falsche-jobs-echte-front-wie-russland-mit-ki-weltweit-soldaten-koedert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354707/falsche-jobs-echte-front-wie-russland-mit-ki-weltweit-soldaten-koedert?ref=rss</link>
@@ -678,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/_zyHtQ/rs:fill:150:0/plain/lido-images/2026/07/10/bc9571ba-3db9-4d93-adb5-cde7da099fe5.jpg" />
       <media:credit>IMAGO/teutopress GmbH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350905/von-hoecke-bis-kurz-von-einem-journalisten-der-keiner-sein-will?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350905/von-hoecke-bis-kurz-von-einem-journalisten-der-keiner-sein-will?ref=rss</link>
-      <title>„Ungeskriptet“ und unkritisch: Das Geschäftsmodell von YouTube-Phänomen Ben Berndt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/zrAriA/rs:fill:150:0/plain/lido-images/2026/11/25/a1421996-ad34-4153-94a9-b3e8992266f5.png"&gt;Der ehemalige Kampfsportler bietet regelmäßig Rechts-außen-Figuren ohne Einordnung oder kritische Nachfrage eine Bühne. Zuletzt war auch Ex-Bundeskanzler Sebastian Kurz bei ihm im Podcast</description>
-      <pubDate>Mon, 30 Nov 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/zrAriA/rs:fill:150:0/plain/lido-images/2026/11/25/a1421996-ad34-4153-94a9-b3e8992266f5.png" />
-        <media:content width="800" url="https://i.ds.at/unK4xA/rs:fill:800:0/plain/lido-images/2026/11/25/a1421996-ad34-4153-94a9-b3e8992266f5.png" />
-        <media:credit>YT/ Ungeskriptet by Ben</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/zrAriA/rs:fill:150:0/plain/lido-images/2026/11/25/a1421996-ad34-4153-94a9-b3e8992266f5.png" />
-      <media:credit>YT/ Ungeskriptet by Ben</media:credit>
     </item>
   </channel>
 </rss>

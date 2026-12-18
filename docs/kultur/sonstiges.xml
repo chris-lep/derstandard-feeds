@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355020/scharfe-polemik-um-konzert-von-russischem-chor-in-r246mischer-kirche?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355020/scharfe-polemik-um-konzert-von-russischem-chor-in-r246mischer-kirche?ref=rss</link>
+      <title>Auftritt eines russischen Chors in Rom löst heftige Polemik aus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Sq3aXA/rs:fill:150:0/plain/lido-images/2026/12/18/3c64e291-bf99-488b-b4e1-b19332f40722.jpg"&gt;Die christliche Vereinigung der Ukrainer in Italien fordert vom Vatikan Absage des Auftritts des Sretenski-Chors. Dieser soll das russische Militär unterstützt haben</description>
+      <pubDate>Fri, 18 Dec 2026 11:59:34 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Sq3aXA/rs:fill:150:0/plain/lido-images/2026/12/18/3c64e291-bf99-488b-b4e1-b19332f40722.jpg" />
+        <media:content width="800" url="https://i.ds.at/mnnVww/rs:fill:800:0/plain/lido-images/2026/12/18/3c64e291-bf99-488b-b4e1-b19332f40722.jpg" />
+        <media:credit>IMAGO/Matteo Nardone / ipa-agenc</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Sq3aXA/rs:fill:150:0/plain/lido-images/2026/12/18/3c64e291-bf99-488b-b4e1-b19332f40722.jpg" />
+      <media:credit>IMAGO/Matteo Nardone / ipa-agenc</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354957/popstar-justin-timberlake-in-doku-serie-ich-wurde-missbraucht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354957/popstar-justin-timberlake-in-doku-serie-ich-wurde-missbraucht?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/wg7NMQ/rs:fill:150:0/plain/lido-images/2026/07/06/79d29b7f-f6c5-4817-894b-efb858601600.jpg" />
       <media:credit>imago stock&amp;people</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351946/douglas-smith-bietet-ein-erschuetterndes-panorama-des-nationalsozialistischen-wien?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351946/douglas-smith-bietet-ein-erschuetterndes-panorama-des-nationalsozialistischen-wien?ref=rss</link>
-      <title>Douglas Smith bietet ein erschütterndes Panorama des nationalsozialistischen Wien</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/qZrz1Q/rs:fill:150:0/plain/lido-images/2026/12/02/05fc60b3-9ec6-4128-8fc8-03e130bab01f.jpg"&gt;In „Wien ohne Juden“ führt die überlebende jüdische Krankenschwester Mignon Langnas Tagebuch zwischen den Schergen Eichmanns und allzeit drohender Deportation</description>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/qZrz1Q/rs:fill:150:0/plain/lido-images/2026/12/02/05fc60b3-9ec6-4128-8fc8-03e130bab01f.jpg" />
-        <media:content width="800" url="https://i.ds.at/dpsvOg/rs:fill:800:0/plain/lido-images/2026/12/02/05fc60b3-9ec6-4128-8fc8-03e130bab01f.jpg" />
-        <media:credit>George Langnas</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/qZrz1Q/rs:fill:150:0/plain/lido-images/2026/12/02/05fc60b3-9ec6-4128-8fc8-03e130bab01f.jpg" />
-      <media:credit>George Langnas</media:credit>
     </item>
   </channel>
 </rss>

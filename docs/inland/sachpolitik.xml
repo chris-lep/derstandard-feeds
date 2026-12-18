@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Sachpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sachpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355016/messenger-ueberwachung-steht-nach-hoechstgerichts-entscheidung-wohl-vor-dem-aus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355016/messenger-ueberwachung-steht-nach-hoechstgerichts-entscheidung-wohl-vor-dem-aus?ref=rss</link>
+      <title>Messenger-Überwachung steht nach Höchstgerichts-Entscheidung wohl vor dem Aus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aXDzfA/rs:fill:150:0/plain/lido-images/2025/07/09/fdc0e5cb-fea3-4e75-8c65-4e87e01ca6da.jpeg"&gt;Die vom VfGH aufgestellten inhaltlichen Leitplanken und dass die Neos sofort ankündigten, das Projekt "in dieser Form nicht weiterverfolgen" zu wollen, sprechen gegen einen neuen Anlauf</description>
+      <pubDate>Fri, 18 Dec 2026 14:51:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aXDzfA/rs:fill:150:0/plain/lido-images/2025/07/09/fdc0e5cb-fea3-4e75-8c65-4e87e01ca6da.jpeg" />
+        <media:content width="800" url="https://i.ds.at/XmzFOA/rs:fill:800:0/plain/lido-images/2025/07/09/fdc0e5cb-fea3-4e75-8c65-4e87e01ca6da.jpeg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aXDzfA/rs:fill:150:0/plain/lido-images/2025/07/09/fdc0e5cb-fea3-4e75-8c65-4e87e01ca6da.jpeg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354973/bundestrojaner-gekippt-verfassungsgerichtshof-hebt-von-der-ueberwachung-auf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354973/bundestrojaner-gekippt-verfassungsgerichtshof-hebt-von-der-ueberwachung-auf?ref=rss</link>

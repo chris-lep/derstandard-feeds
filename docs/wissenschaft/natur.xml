@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355004/globalisierung-fuehrt-dazu-dass-pflanzenwelt-vereinheitlicht-wird?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355004/globalisierung-fuehrt-dazu-dass-pflanzenwelt-vereinheitlicht-wird?ref=rss</link>
+      <title>Globalisierung führt dazu, dass Pflanzenwelt vereinheitlicht wird</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SyfsGw/rs:fill:150:0/plain/lido-images/2026/12/18/3ebc5188-cec3-45d0-97c4-969942ed9e74.jpg"&gt;Rund 16.000 gebietsfremde Pflanzenarten machen der Biodiversität zu schaffen. Sie überwinden immer leichter Ozeane, Gebirge und andere Barrieren – mithilfe des Menschen</description>
+      <pubDate>Fri, 18 Dec 2026 17:26:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SyfsGw/rs:fill:150:0/plain/lido-images/2026/12/18/3ebc5188-cec3-45d0-97c4-969942ed9e74.jpg" />
+        <media:content width="800" url="https://i.ds.at/mjfEQw/rs:fill:800:0/plain/lido-images/2026/12/18/3ebc5188-cec3-45d0-97c4-969942ed9e74.jpg" />
+        <media:credit>Franz Essl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SyfsGw/rs:fill:150:0/plain/lido-images/2026/12/18/3ebc5188-cec3-45d0-97c4-969942ed9e74.jpg" />
+      <media:credit>Franz Essl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354828/sozialer-status-praegt-noch-lange-das-immunsystem?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354828/sozialer-status-praegt-noch-lange-das-immunsystem?ref=rss</link>

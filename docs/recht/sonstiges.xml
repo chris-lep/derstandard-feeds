@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355045/zahlreiche-schweine-verendet-16-monate-haft-f252r-n214-landwirt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355045/zahlreiche-schweine-verendet-16-monate-haft-f252r-n214-landwirt?ref=rss</link>
+      <title>Tierquälereiprozess gegen Schweinebauern, der über 1200 Tiere verhungern ließ</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tirZcw/rs:fill:150:0/plain/lido-images/2026/12/18/ab605e97-0bc5-477c-a39a-bcb6909fd21d.jpg"&gt;Ein unbescholtener 30-jähriger Landwirt kümmerte sich angeblich aus Überforderung im Bezirk Amstetten nicht um die eingesperrten Schweine. Dafür erhält er 16 Monate Haft</description>
+      <pubDate>Fri, 18 Dec 2026 13:11:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tirZcw/rs:fill:150:0/plain/lido-images/2026/12/18/ab605e97-0bc5-477c-a39a-bcb6909fd21d.jpg" />
+        <media:content width="800" url="https://i.ds.at/4s_aKg/rs:fill:800:0/plain/lido-images/2026/12/18/ab605e97-0bc5-477c-a39a-bcb6909fd21d.jpg" />
+        <media:credit>DER STANDARD / moe</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tirZcw/rs:fill:150:0/plain/lido-images/2026/12/18/ab605e97-0bc5-477c-a39a-bcb6909fd21d.jpg" />
+      <media:credit>DER STANDARD / moe</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354833/prozess-gegen-22-jaehrigen-nach-toedlicher-pruegelei-in-stadlau?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354833/prozess-gegen-22-jaehrigen-nach-toedlicher-pruegelei-in-stadlau?ref=rss</link>

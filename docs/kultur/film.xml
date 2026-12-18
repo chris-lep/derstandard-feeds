@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354966/steven-spielberg-wird-80-was-sind-seine-besten-filme?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354966/steven-spielberg-wird-80-was-sind-seine-besten-filme?ref=rss</link>
+      <title>Steven Spielberg wird 80: Was sind seine besten Filme?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/51sbvw/rs:fill:150:0/plain/lido-images/2026/12/18/755d3144-8d1f-4b6e-aec8-387c4cea2163.jpg"&gt;In Wien wird dem freundlichen Blockbuster-Giganten derzeit im Metro Kino und im Gartenbaukino gehuldigt. Auch wir gratulieren zum runden Geburtstag</description>
+      <pubDate>Fri, 18 Dec 2026 15:58:15 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/51sbvw/rs:fill:150:0/plain/lido-images/2026/12/18/755d3144-8d1f-4b6e-aec8-387c4cea2163.jpg" />
+        <media:content width="800" url="https://i.ds.at/TB74mw/rs:fill:800:0/plain/lido-images/2026/12/18/755d3144-8d1f-4b6e-aec8-387c4cea2163.jpg" />
+        <media:credit>EPA/IAN LANGSDON</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/51sbvw/rs:fill:150:0/plain/lido-images/2026/12/18/755d3144-8d1f-4b6e-aec8-387c4cea2163.jpg" />
+      <media:credit>EPA/IAN LANGSDON</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354769/frau-huendin-und-meer-die-sproede-literaturverfilmung-la-perra?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354769/frau-huendin-und-meer-die-sproede-literaturverfilmung-la-perra?ref=rss</link>

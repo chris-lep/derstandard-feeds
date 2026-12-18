@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354470/wie-trumps-schlachtschiff-zum-schwimmenden-milliardengrab-wurde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354470/wie-trumps-schlachtschiff-zum-schwimmenden-milliardengrab-wurde?ref=rss</link>
+      <title>Wie Trumps Schlachtschiff zum schwimmenden Milliardengrab wurde</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ULIxQA/rs:fill:150:0/plain/lido-images/2025/12/23/f39dd2b0-4f55-45c2-bc1d-595d07f9fedb.jpg"&gt;Es fehlen Facharbeiter, die Atomreaktoren können nicht ohne weiteres hergestellt werden und die Kosten haben sich verdoppelt. Davon abgesehen: Es gibt keine Railgun</description>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ULIxQA/rs:fill:150:0/plain/lido-images/2025/12/23/f39dd2b0-4f55-45c2-bc1d-595d07f9fedb.jpg" />
+        <media:content width="800" url="https://i.ds.at/V8OIsw/rs:fill:800:0/plain/lido-images/2025/12/23/f39dd2b0-4f55-45c2-bc1d-595d07f9fedb.jpg" />
+        <media:credit>REUTERS/Jessica Koscielniak</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ULIxQA/rs:fill:150:0/plain/lido-images/2025/12/23/f39dd2b0-4f55-45c2-bc1d-595d07f9fedb.jpg" />
+      <media:credit>REUTERS/Jessica Koscielniak</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354978/google-suche-spuckt-ohne-log-in-nur-mehr-drei-seiten-mit-suchergebnissen-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354978/google-suche-spuckt-ohne-log-in-nur-mehr-drei-seiten-mit-suchergebnissen-aus?ref=rss</link>

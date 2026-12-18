@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355078/sex-pistols-m252ssen-auch-abschlusskonzerte-ihrer-tour-absagen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355078/sex-pistols-m252ssen-auch-abschlusskonzerte-ihrer-tour-absagen?ref=rss</link>
+      <title>Sex Pistols müssen doch auch Abschlusskonzerte ihrer Tour absagen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg"&gt;Der Gesundheitszustand von Gitarrist Steve Jones hatte bereits einige Shows verunmöglicht. Zwei Auftritte in London wären Tourneeschlusspunkt gewesen</description>
+      <pubDate>Fri, 18 Dec 2026 15:21:45 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+        <media:content width="800" url="https://i.ds.at/lnNuCw/rs:fill:800:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+        <media:credit>EPA/Marta Perez</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/X4iZOg/rs:fill:150:0/plain/lido-images/2026/12/17/1130dc22-2906-4997-89e6-48816fa1da6f.jpg" />
+      <media:credit>EPA/Marta Perez</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354932/rapper-haftbefehl-ueberrascht-mit-zwei-neuen-alben-trotz-auszeit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354932/rapper-haftbefehl-ueberrascht-mit-zwei-neuen-alben-trotz-auszeit?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/qAthPQ/rs:fill:150:0/plain/lido-images/2026/12/02/d5362335-f429-4fae-8653-0d99dd935057.jpg" />
       <media:credit>APA/FLORIAN WIESER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352130/wie-us-jazzer-henry-threadgill-82-die-eigene-tonsprache-perfektioniert?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352130/wie-us-jazzer-henry-threadgill-82-die-eigene-tonsprache-perfektioniert?ref=rss</link>
-      <title>Wie US-Jazzer Henry Threadgill die eigene Tonsprache perfektioniert</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/MNSkjw/rs:fill:150:0/plain/lido-images/2026/12/02/079ed227-8a92-4272-b215-359553830790.jpg"&gt;Der wichtige Vertreter der afroamerikanischen Jazz-Avantgarde erreicht mit seiner Gruppe Zooid schwindelerregende Höhen der Abstraktion. Ein Porträt</description>
-      <pubDate>Wed, 02 Dec 2026 11:16:03 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/MNSkjw/rs:fill:150:0/plain/lido-images/2026/12/02/079ed227-8a92-4272-b215-359553830790.jpg" />
-        <media:content width="800" url="https://i.ds.at/ZoiLAg/rs:fill:800:0/plain/lido-images/2026/12/02/079ed227-8a92-4272-b215-359553830790.jpg" />
-        <media:credit>IMAGO/Votos-Roland Owsnitzki</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/MNSkjw/rs:fill:150:0/plain/lido-images/2026/12/02/079ed227-8a92-4272-b215-359553830790.jpg" />
-      <media:credit>IMAGO/Votos-Roland Owsnitzki</media:credit>
     </item>
   </channel>
 </rss>

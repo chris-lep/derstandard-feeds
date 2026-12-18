@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355105/grazer-budget-2027-mit-stimmen-von-kp214-und-gr252nen-beschlossen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355105/grazer-budget-2027-mit-stimmen-von-kp214-und-gr252nen-beschlossen?ref=rss</link>
+      <title>Grazer Budget 2027 mit Stimmen von KPÖ und Grünen beschlossen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lj7wmg/rs:fill:150:0/plain/lido-images/2026/09/02/7a73defe-ee01-4a58-8efa-f34ac574c327.jpg"&gt;Dagegen stimmte die gesamte Opposition aus ÖVP, FPÖ, SPÖ und Neos. Zuvor wurden Einwendungen zum Voranschlag besprochen</description>
+      <pubDate>Fri, 18 Dec 2026 20:22:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lj7wmg/rs:fill:150:0/plain/lido-images/2026/09/02/7a73defe-ee01-4a58-8efa-f34ac574c327.jpg" />
+        <media:content width="800" url="https://i.ds.at/d-FzcA/rs:fill:800:0/plain/lido-images/2026/09/02/7a73defe-ee01-4a58-8efa-f34ac574c327.jpg" />
+        <media:credit>APA/ERWIN SCHERIAU</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lj7wmg/rs:fill:150:0/plain/lido-images/2026/09/02/7a73defe-ee01-4a58-8efa-f34ac574c327.jpg" />
+      <media:credit>APA/ERWIN SCHERIAU</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ACK6Fw/rs:fill:150:0/plain/lido-images/2026/12/07/18e27629-1b37-42e4-b0a9-1cc5da095282.jpg" />
       <media:credit>APA/HELMUT FOHRINGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss</link>
-      <title>U-Ausschuss-Ladung: Kurz für Parlament nicht erreichbar</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/243weQ/rs:fill:150:0/plain/lido-images/2026/12/04/76c38002-e7a0-44db-85c4-91b2699f92a3.jpg"&gt;Der Ex-Kanzler soll am 17. Dezember im Pilnacek-U-Ausschuss aussagen. Die Ladung wurde zugestellt, aber nicht bestätigt – ein Telefonat scheiterte</description>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/243weQ/rs:fill:150:0/plain/lido-images/2026/12/04/76c38002-e7a0-44db-85c4-91b2699f92a3.jpg" />
-        <media:content width="800" url="https://i.ds.at/SE-HUA/rs:fill:800:0/plain/lido-images/2026/12/04/76c38002-e7a0-44db-85c4-91b2699f92a3.jpg" />
-        <media:credit>APA/GEORG HOCHMUTH</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/243weQ/rs:fill:150:0/plain/lido-images/2026/12/04/76c38002-e7a0-44db-85c4-91b2699f92a3.jpg" />
-      <media:credit>APA/GEORG HOCHMUTH</media:credit>
     </item>
   </channel>
 </rss>

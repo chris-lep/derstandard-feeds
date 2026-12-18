@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354240/quiz-von-kartenspielen-und-milchprodukten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354240/quiz-von-kartenspielen-und-milchprodukten?ref=rss</link>
+      <title>Quiz: Von Kartenspielen und Milchprodukten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tX8k-Q/rs:fill:150:0/plain/lido-images/2025/09/23/f73598f3-9d87-4fa0-95ab-8d042e574867.jpeg"&gt;Testen Sie Ihr Wissen über Sport, Geografie und Lifestyle</description>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tX8k-Q/rs:fill:150:0/plain/lido-images/2025/09/23/f73598f3-9d87-4fa0-95ab-8d042e574867.jpeg" />
+        <media:content width="800" url="https://i.ds.at/mbaCAQ/rs:fill:800:0/plain/lido-images/2025/09/23/f73598f3-9d87-4fa0-95ab-8d042e574867.jpeg" />
+        <media:credit>Oksana Kuzmina - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tX8k-Q/rs:fill:150:0/plain/lido-images/2025/09/23/f73598f3-9d87-4fa0-95ab-8d042e574867.jpeg" />
+      <media:credit>Oksana Kuzmina - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354020/nachhaltiger-winterurlaub-ein-rezept-fuer-festliche-bratensauce?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354020/nachhaltiger-winterurlaub-ein-rezept-fuer-festliche-bratensauce?ref=rss</link>

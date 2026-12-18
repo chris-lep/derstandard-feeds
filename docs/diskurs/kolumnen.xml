@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354995/der-naechste-us-praesident?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354995/der-naechste-us-praesident?ref=rss</link>
+      <title>Der nächste US-Präsident</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hiaXAA/rs:fill:150:0/plain/lido-images/2026/12/18/59a644f6-8a10-40c2-ac5f-e3eca8012eb6.jpg"&gt;J.D. Vance und Marco Rubio sollen gemeinsam kandidieren, sagt Trump</description>
+      <pubDate>Fri, 18 Dec 2026 15:24:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hiaXAA/rs:fill:150:0/plain/lido-images/2026/12/18/59a644f6-8a10-40c2-ac5f-e3eca8012eb6.jpg" />
+        <media:content width="800" url="https://i.ds.at/B64jLw/rs:fill:800:0/plain/lido-images/2026/12/18/59a644f6-8a10-40c2-ac5f-e3eca8012eb6.jpg" />
+        <media:credit>REUTERS/Jonathan Ernst</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hiaXAA/rs:fill:150:0/plain/lido-images/2026/12/18/59a644f6-8a10-40c2-ac5f-e3eca8012eb6.jpg" />
+      <media:credit>REUTERS/Jonathan Ernst</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354759/reform-mit-brandmauer?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354759/reform-mit-brandmauer?ref=rss</link>

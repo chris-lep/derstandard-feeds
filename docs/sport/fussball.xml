@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355106/schmids-frosinone-in-serie-a-von-tabellenfuehrer-lazio-zuhause-abgewatscht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355106/schmids-frosinone-in-serie-a-von-tabellenfuehrer-lazio-zuhause-abgewatscht?ref=rss</link>
+      <title>Schmids Frosinone in Serie A von Tabellenführer Lazio zuhause abgewatscht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eWWUNw/rs:fill:150:0/plain/lido-images/2026/12/18/c8575bc3-872e-4c2b-bacf-8816974105d5.jpg"&gt;Der ÖFB-Spieler steuerte beim 2:6 sein viertes Saisontor zur Ergebniskosmetik bei</description>
+      <pubDate>Fri, 18 Dec 2026 20:12:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eWWUNw/rs:fill:150:0/plain/lido-images/2026/12/18/c8575bc3-872e-4c2b-bacf-8816974105d5.jpg" />
+        <media:content width="800" url="https://i.ds.at/f3kFag/rs:fill:800:0/plain/lido-images/2026/12/18/c8575bc3-872e-4c2b-bacf-8816974105d5.jpg" />
+        <media:credit>EPA/FEDERICO PROIETTI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eWWUNw/rs:fill:150:0/plain/lido-images/2026/12/18/c8575bc3-872e-4c2b-bacf-8816974105d5.jpg" />
+      <media:credit>EPA/FEDERICO PROIETTI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354943/lienhart-und-swoboda-mit-ihren-klubs-im-achtelfinale-der-conference-league?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354943/lienhart-und-swoboda-mit-ihren-klubs-im-achtelfinale-der-conference-league?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/4qN3UA/rs:fill:150:0/plain/lido-images/2026/12/09/230ec31d-7daf-4f6b-b0c6-51fa362becb7.jpg" />
       <media:credit>APA/DIETMAR STIPLOVSEK</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353391/lask-haelt-mit-spaetem-22-gegen-fenerbahce-die-hoffnung-in-der-koenigsklasse-am-leben?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353391/lask-haelt-mit-spaetem-22-gegen-fenerbahce-die-hoffnung-in-der-koenigsklasse-am-leben?ref=rss</link>
-      <title>LASK hält mit spätem 2:2 gegen Fenerbahçe die Hoffnung in der Königsklasse am Leben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/O5NM2g/rs:fill:150:0/plain/lido-images/2026/12/09/5f69e854-d6c8-424a-8856-104a8c9603a9.jpg"&gt;Adeniran und Lang glichen zweimal einen Rückstand aus, das Remis war mindestens leistungsgerecht</description>
-      <pubDate>Wed, 09 Dec 2026 22:16:59 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/O5NM2g/rs:fill:150:0/plain/lido-images/2026/12/09/5f69e854-d6c8-424a-8856-104a8c9603a9.jpg" />
-        <media:content width="800" url="https://i.ds.at/qakjJw/rs:fill:800:0/plain/lido-images/2026/12/09/5f69e854-d6c8-424a-8856-104a8c9603a9.jpg" />
-        <media:credit>REUTERS/Elisabeth Mandl</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/O5NM2g/rs:fill:150:0/plain/lido-images/2026/12/09/5f69e854-d6c8-424a-8856-104a8c9603a9.jpg" />
-      <media:credit>REUTERS/Elisabeth Mandl</media:credit>
     </item>
   </channel>
 </rss>

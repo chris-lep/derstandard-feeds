@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</link>
+      <title>Trump tut so, als ob ihn der Krieg in Saudi-Arabien nichts anginge</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg"&gt;Der saudische Kronprinz Mohammed bin Salman blieb dem G-20-Treffen in Miami fern. Der US-Präsident macht Druck, dass er die Beziehungen zu Israel normalisiert</description>
+      <pubDate>Fri, 18 Dec 2026 13:06:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+        <media:content width="800" url="https://i.ds.at/ta4bKA/rs:fill:800:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+        <media:credit>via REUTERS/Bandar Algaloud/Cour</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+      <media:credit>via REUTERS/Bandar Algaloud/Cour</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354984/k252nftiger-ezb-pr228sident-tritt-als-biz-chef-zur252ck?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354984/k252nftiger-ezb-pr228sident-tritt-als-biz-chef-zur252ck?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
       <media:credit>REUTERS/Eduardo Munoz</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352763/kroatien-weist-vorschlag-montenegros-im-grenzstreit-zur252ck?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352763/kroatien-weist-vorschlag-montenegros-im-grenzstreit-zur252ck?ref=rss</link>
-      <title>Kroatien weist Vorschlag Montenegros im Grenzstreit zurück</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/YOa2Bg/rs:fill:150:0/plain/lido-images/2026/12/05/0a20e736-6ff6-4836-83b7-e77f1eca415d.jpg"&gt;Montenegro befindet sich derzeit auf der Zielgeraden der EU-Beitrittsgespräche und möchte diese noch vor Jahresende abschließen</description>
-      <pubDate>Sat, 05 Dec 2026 12:41:35 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/YOa2Bg/rs:fill:150:0/plain/lido-images/2026/12/05/0a20e736-6ff6-4836-83b7-e77f1eca415d.jpg" />
-        <media:content width="800" url="https://i.ds.at/bjhFoA/rs:fill:800:0/plain/lido-images/2026/12/05/0a20e736-6ff6-4836-83b7-e77f1eca415d.jpg" />
-        <media:credit>IMAGO/Lafargue Raphael/ABACA</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/YOa2Bg/rs:fill:150:0/plain/lido-images/2026/12/05/0a20e736-6ff6-4836-83b7-e77f1eca415d.jpg" />
-      <media:credit>IMAGO/Lafargue Raphael/ABACA</media:credit>
     </item>
   </channel>
 </rss>

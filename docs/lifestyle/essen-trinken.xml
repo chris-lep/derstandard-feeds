@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353209/so-schmeckt-weihnachten-in-vier-laendern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353209/so-schmeckt-weihnachten-in-vier-laendern?ref=rss</link>
+      <title>So schmeckt Weihnachten in vier Ländern – mitten in Wien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/cqX6EQ/rs:fill:150:0/plain/lido-images/2026/12/09/8668e6c0-a459-455a-88d1-2119d082f42e.jpg"&gt;Milchreis für die Wichtel, Nudeln zum Festmahl und Kekse mit Ananasfüllung: Vier Wiener Gastronomen erzählen, wie Weihnachten in ihrer Heimat schmeckt – Rezepte zum Nachkochen inklusive</description>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/cqX6EQ/rs:fill:150:0/plain/lido-images/2026/12/09/8668e6c0-a459-455a-88d1-2119d082f42e.jpg" />
+        <media:content width="800" url="https://i.ds.at/AnU6Ag/rs:fill:800:0/plain/lido-images/2026/12/09/8668e6c0-a459-455a-88d1-2119d082f42e.jpg" />
+        <media:credit>Florian Sulzer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/cqX6EQ/rs:fill:150:0/plain/lido-images/2026/12/09/8668e6c0-a459-455a-88d1-2119d082f42e.jpg" />
+      <media:credit>Florian Sulzer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354252/oesterreichischer-youtuber-eroeffnet-starburger-in-wien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354252/oesterreichischer-youtuber-eroeffnet-starburger-in-wien?ref=rss</link>
+      <title>Österreichischer Youtuber eröffnet Starburger in Wien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YKMUAw/rs:fill:150:0/plain/lido-images/2025/10/01/c126256d-0a00-43bd-b5c8-fa15412044ae.jpeg"&gt;Lukas Galgenmüller bietet im Zweiten Smashburger an und eine neue Anlaufstelle für Osttiroler Spezialitäten hat eröffnet</description>
+      <pubDate>Fri, 18 Dec 2026 11:43:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YKMUAw/rs:fill:150:0/plain/lido-images/2025/10/01/c126256d-0a00-43bd-b5c8-fa15412044ae.jpeg" />
+        <media:content width="800" url="https://i.ds.at/TnakBg/rs:fill:800:0/plain/lido-images/2025/10/01/c126256d-0a00-43bd-b5c8-fa15412044ae.jpeg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YKMUAw/rs:fill:150:0/plain/lido-images/2025/10/01/c126256d-0a00-43bd-b5c8-fa15412044ae.jpeg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000348800/kanadas-nationalgericht-deftig-deftiger-poutine?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000348800/kanadas-nationalgericht-deftig-deftiger-poutine?ref=rss</link>
