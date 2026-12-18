@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Fragen der Gesundheit.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/fragen-der-gesundheit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:24:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354848/bei-welchen-werten-macht-es-sinn-sie-zu-tracken-und-bei-welchen-nicht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354848/bei-welchen-werten-macht-es-sinn-sie-zu-tracken-und-bei-welchen-nicht?ref=rss</link>
+      <title>Bei welchen Werten macht es Sinn, sie zu tracken – und bei welchen nicht?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9tgNyQ/rs:fill:150:0/plain/lido-images/2026/07/13/5c62e087-0451-4b3e-af7a-ec75fb809298.jpg"&gt;Schrittzahl, Schlafphasen, Kalorienverbrauch, Stresslevel: Wearables versprechen einen umfassenden Einblick in die eigene Gesundheit. Doch nicht alle Messwerte sind gleich zuverlässig</description>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9tgNyQ/rs:fill:150:0/plain/lido-images/2026/07/13/5c62e087-0451-4b3e-af7a-ec75fb809298.jpg" />
+        <media:content width="800" url="https://i.ds.at/6-M_RA/rs:fill:800:0/plain/lido-images/2026/07/13/5c62e087-0451-4b3e-af7a-ec75fb809298.jpg" />
+        <media:credit>Getty Images/monkeybusinessimages</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9tgNyQ/rs:fill:150:0/plain/lido-images/2026/07/13/5c62e087-0451-4b3e-af7a-ec75fb809298.jpg" />
+      <media:credit>Getty Images/monkeybusinessimages</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352070/warum-haben-frauen-so-oft-blasenentzuendungen-und-was-hilft-wirklich?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352070/warum-haben-frauen-so-oft-blasenentzuendungen-und-was-hilft-wirklich?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Werbung.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/werbung.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354976/publicis-wirbt-fuer-hofer-und-aldi-sued?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354976/publicis-wirbt-fuer-hofer-und-aldi-sued?ref=rss</link>
+      <title>Publicis wirbt für Hofer und Aldi Süd</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-_zgcw/rs:fill:150:0/plain/lido-images/2025/08/29/6e806652-3657-4cdd-95c2-48370437a425.jpeg"&gt;Etatgewinn nach internationaler Ausschreibung unter sechs Kreativagenturen</description>
+      <pubDate>Fri, 18 Dec 2026 09:23:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-_zgcw/rs:fill:150:0/plain/lido-images/2025/08/29/6e806652-3657-4cdd-95c2-48370437a425.jpeg" />
+        <media:content width="800" url="https://i.ds.at/ECJYVw/rs:fill:800:0/plain/lido-images/2025/08/29/6e806652-3657-4cdd-95c2-48370437a425.jpeg" />
+        <media:credit>MagdaWygralak - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-_zgcw/rs:fill:150:0/plain/lido-images/2025/08/29/6e806652-3657-4cdd-95c2-48370437a425.jpeg" />
+      <media:credit>MagdaWygralak - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354228/meine-energie-hab-ich-sicher-von-wien-ad-standard-geht-an-wien-energie?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354228/meine-energie-hab-ich-sicher-von-wien-ad-standard-geht-an-wien-energie?ref=rss</link>

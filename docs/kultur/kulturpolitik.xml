@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kulturpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kulturpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354824/jurist-peschorn-zu-habsburg-juwelen-erwarte-mir-von-der-familie-aufklaerung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354824/jurist-peschorn-zu-habsburg-juwelen-erwarte-mir-von-der-familie-aufklaerung?ref=rss</link>
+      <title>Jurist Peschorn zu Habsburg-Juwelen: "Erwarte mir von der Familie Aufklärung"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FC-WGQ/rs:fill:150:0/plain/lido-images/2025/11/09/dab8003d-12f9-4eb2-96cd-7a897e9a3f5c.jpeg"&gt;Die Republik prüft ihre Besitzansprüche auf jene Juwelen, die die Familie Habsburg-Lothringen in einem kanadischen Bankschließfach hortete. Deren Ausfuhr war illegal</description>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FC-WGQ/rs:fill:150:0/plain/lido-images/2025/11/09/dab8003d-12f9-4eb2-96cd-7a897e9a3f5c.jpeg" />
+        <media:content width="800" url="https://i.ds.at/Qa4kow/rs:fill:800:0/plain/lido-images/2025/11/09/dab8003d-12f9-4eb2-96cd-7a897e9a3f5c.jpeg" />
+        <media:credit>A.E. Koechert</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FC-WGQ/rs:fill:150:0/plain/lido-images/2025/11/09/dab8003d-12f9-4eb2-96cd-7a897e9a3f5c.jpeg" />
+      <media:credit>A.E. Koechert</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354608/trotz-sparkur-franz-patay-verdient-weiter-bei-den-vbw?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354608/trotz-sparkur-franz-patay-verdient-weiter-bei-den-vbw?ref=rss</link>

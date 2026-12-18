@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353185/best-of-austria-geologische-highlights-und-rekorde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353185/best-of-austria-geologische-highlights-und-rekorde?ref=rss</link>
+      <title>Best of Austria: Geologische Highlights und Rekorde</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mKKRsw/rs:fill:150:0/plain/lido-images/2026/12/10/e61418d8-6ba0-4bac-a385-65768d64c909.jpg"&gt;Wenn es um einzigartige Gesteinsformationen, wissenschaftlichen Sammlungen oder Raritäten geht, gibt die internationale Geologenschaft eigene Maßstäbe vor</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mKKRsw/rs:fill:150:0/plain/lido-images/2026/12/10/e61418d8-6ba0-4bac-a385-65768d64c909.jpg" />
+        <media:content width="800" url="https://i.ds.at/p4nK4g/rs:fill:800:0/plain/lido-images/2026/12/10/e61418d8-6ba0-4bac-a385-65768d64c909.jpg" />
+        <media:credit>Archiv Schönlaub</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mKKRsw/rs:fill:150:0/plain/lido-images/2026/12/10/e61418d8-6ba0-4bac-a385-65768d64c909.jpg" />
+      <media:credit>Archiv Schönlaub</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352411/paula-von-lamberg-die-schwebende-graefin-als-oesterreichs-skisprung-pionierin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352411/paula-von-lamberg-die-schwebende-graefin-als-oesterreichs-skisprung-pionierin?ref=rss</link>

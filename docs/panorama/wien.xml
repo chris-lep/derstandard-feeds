@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355000/rechtsstreit-zwischen-familie-lugner-und-simone-beigelegt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355000/rechtsstreit-zwischen-familie-lugner-und-simone-beigelegt?ref=rss</link>
+      <title>Rechtsstreit zwischen Familie Lugner und Simone beigelegt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jshBbg/rs:fill:150:0/plain/lido-images/2026/12/18/61df618a-00b9-4d6d-9fab-36a710f63ab1.jpg"&gt;Die Witwe des Baumeisters zieht spätestens im April aus der Lugner-Villa aus und verzichtet auf Erbansprüche. Über den Geldbetrag wurde "Stillschweigen" vereinbart</description>
+      <pubDate>Fri, 18 Dec 2026 10:21:11 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jshBbg/rs:fill:150:0/plain/lido-images/2026/12/18/61df618a-00b9-4d6d-9fab-36a710f63ab1.jpg" />
+        <media:content width="800" url="https://i.ds.at/ZBDOfw/rs:fill:800:0/plain/lido-images/2026/12/18/61df618a-00b9-4d6d-9fab-36a710f63ab1.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jshBbg/rs:fill:150:0/plain/lido-images/2026/12/18/61df618a-00b9-4d6d-9fab-36a710f63ab1.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354994/gruppe-sofortma223nahmen-stellt-illegale-vapes-und-potenzmittel-in-haushaltswarengesch228ft-sicher?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354994/gruppe-sofortma223nahmen-stellt-illegale-vapes-und-potenzmittel-in-haushaltswarengesch228ft-sicher?ref=rss</link>
+      <title>Illegale Potenzmittel bei Händlern am Wiener Brunnenmarkt sichergestellt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Cg7FlQ/rs:fill:150:0/plain/lido-images/2025/04/10/59696ad1-c77d-4910-be50-9dd811b354c5.jpeg"&gt;Die Schwerpunktkontrolle bei Haushaltswarenständen in Ottakring erfolgte nach einem Hinweis aus der Bevölkerung. Auch illegale Vapes und Tabak wurden gefunden</description>
+      <pubDate>Fri, 18 Dec 2026 09:53:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Cg7FlQ/rs:fill:150:0/plain/lido-images/2025/04/10/59696ad1-c77d-4910-be50-9dd811b354c5.jpeg" />
+        <media:content width="800" url="https://i.ds.at/9umcHA/rs:fill:800:0/plain/lido-images/2025/04/10/59696ad1-c77d-4910-be50-9dd811b354c5.jpeg" />
+        <media:credit>IMAGO/Depositphotos</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Cg7FlQ/rs:fill:150:0/plain/lido-images/2025/04/10/59696ad1-c77d-4910-be50-9dd811b354c5.jpeg" />
+      <media:credit>IMAGO/Depositphotos</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354764/altkleidercontainer-verschwinden-in-wien-ab-anfang-2027-aus-oeffentlichem-raum?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354764/altkleidercontainer-verschwinden-in-wien-ab-anfang-2027-aus-oeffentlichem-raum?ref=rss</link>

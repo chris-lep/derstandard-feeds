@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:06 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</link>
+      <title>Portugal will Panzer aus Österreich kaufen und Milliardendeal mit Regierung abschließen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg"&gt;Laut einem ORF-Bericht ist der Kauf von 16 neuen Radpanzern geplant, die von einer US-Rüstungsfirma in Wien hergestellt werden. Der Auftrag soll direkt über die österreichische Regierung laufen</description>
+      <pubDate>Fri, 18 Dec 2026 08:20:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
+        <media:content width="800" url="https://i.ds.at/ozgcWw/rs:fill:800:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
+        <media:credit>Andreas Stockinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
+      <media:credit>Andreas Stockinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354850/nach-ueberstundenrausch-folgt-katerstimmung-im-klagenfurter-rathaus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354850/nach-ueberstundenrausch-folgt-katerstimmung-im-klagenfurter-rathaus?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/243weQ/rs:fill:150:0/plain/lido-images/2026/12/04/76c38002-e7a0-44db-85c4-91b2699f92a3.jpg" />
       <media:credit>APA/GEORG HOCHMUTH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352227/die-letzten-meter-zu-den-reformen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352227/die-letzten-meter-zu-den-reformen?ref=rss</link>
-      <title>Die letzten Meter zu den Reformen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Khqzug/rs:fill:150:0/plain/lido-images/2026/12/03/95e7049e-34c5-49e3-82f9-ea0ca183ae5a.jpg"&gt;Die Reformpartnerschaft geht ins Finale: Diese Woche sollen die Ergebnisse präsentiert werden. Gefeilscht wird noch um finanzielle Details</description>
-      <pubDate>Mon, 07 Dec 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Khqzug/rs:fill:150:0/plain/lido-images/2026/12/03/95e7049e-34c5-49e3-82f9-ea0ca183ae5a.jpg" />
-        <media:content width="800" url="https://i.ds.at/PUvlSg/rs:fill:800:0/plain/lido-images/2026/12/03/95e7049e-34c5-49e3-82f9-ea0ca183ae5a.jpg" />
-        <media:credit>Foto: Heribert Corn</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Khqzug/rs:fill:150:0/plain/lido-images/2026/12/03/95e7049e-34c5-49e3-82f9-ea0ca183ae5a.jpg" />
-      <media:credit>Foto: Heribert Corn</media:credit>
     </item>
   </channel>
 </rss>

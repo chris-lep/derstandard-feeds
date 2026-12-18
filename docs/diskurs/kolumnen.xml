@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354759/reform-mit-brandmauer?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354759/reform-mit-brandmauer?ref=rss</link>
+      <title>Reform mit Brandmauer</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/m3xYZg/rs:fill:150:0/plain/lido-images/2026/12/17/6acf9659-1b71-4eec-b97b-92123572068c.jpg"&gt;Ist die Reformpartnerschaft abgeschlossen, oder müsste das nicht ein Projekt in Permanenz sein?</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/m3xYZg/rs:fill:150:0/plain/lido-images/2026/12/17/6acf9659-1b71-4eec-b97b-92123572068c.jpg" />
+        <media:content width="800" url="https://i.ds.at/jhslvw/rs:fill:800:0/plain/lido-images/2026/12/17/6acf9659-1b71-4eec-b97b-92123572068c.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/m3xYZg/rs:fill:150:0/plain/lido-images/2026/12/17/6acf9659-1b71-4eec-b97b-92123572068c.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354806/der-oeffentlich-rechtliche-rundfunk-als-feind-und-buehne?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354806/der-oeffentlich-rechtliche-rundfunk-als-feind-und-buehne?ref=rss</link>
       <title>Der öffentlich-rechtliche Rundfunk als Feind und Bühne</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/THYUzA/rs:fill:150:0/plain/lido-images/2026/12/15/54f2ee37-a385-426d-860d-f5b997c66e27.jpg"&gt;Ulrich Siegmund will den MDR-Vertrag kündigen, aber davor noch dort seine Neujahrsansprache halten. Ein Blick durch Europa zeigt: Rechtspopulisten bekämpfen öffentlich-rechtliche Sender und nutzen gern deren Bühne</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/THYUzA/rs:fill:150:0/plain/lido-images/2026/12/15/54f2ee37-a385-426d-860d-f5b997c66e27.jpg"&gt;Ulrich Siegmund will den MDR-Vertrag kündigen, aber davor noch dort seine Neujahrsansprache halten. Ein Blick über Europa zeigt: Rechtspopulisten bekämpfen öffentlich-rechtliche Sender und nutzen gern deren Bühne</description>
       <pubDate>Thu, 17 Dec 2026 17:11:39 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/THYUzA/rs:fill:150:0/plain/lido-images/2026/12/15/54f2ee37-a385-426d-860d-f5b997c66e27.jpg" />

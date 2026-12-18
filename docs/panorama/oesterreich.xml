@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354925/s252df246hn-bringt-milderes-und-sonnigeres-wochenende?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354925/s252df246hn-bringt-milderes-und-sonnigeres-wochenende?ref=rss</link>
+      <title>Südföhn bringt milderes und sonnigeres Wochenende</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/X5E4OQ/rs:fill:150:0/plain/lido-images/2026/07/02/1ac39c43-e43a-49cc-af2c-8abf1baa2236.jpg"&gt;Im Süden wird es nass, andernorts verbläst der Wind die Nebenfelder. Für weiße Weihnachten stehen die Vorzeichen ungünstig</description>
+      <pubDate>Fri, 18 Dec 2026 06:59:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/X5E4OQ/rs:fill:150:0/plain/lido-images/2026/07/02/1ac39c43-e43a-49cc-af2c-8abf1baa2236.jpg" />
+        <media:content width="800" url="https://i.ds.at/ncM3zQ/rs:fill:800:0/plain/lido-images/2026/07/02/1ac39c43-e43a-49cc-af2c-8abf1baa2236.jpg" />
+        <media:credit>AFP/GREG BAKER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/X5E4OQ/rs:fill:150:0/plain/lido-images/2026/07/02/1ac39c43-e43a-49cc-af2c-8abf1baa2236.jpg" />
+      <media:credit>AFP/GREG BAKER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354833/prozess-gegen-22-jaehrigen-nach-toedlicher-pruegelei-in-stadlau?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354833/prozess-gegen-22-jaehrigen-nach-toedlicher-pruegelei-in-stadlau?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Ow7OuQ/rs:fill:150:0/plain/lido-images/2026/02/09/e5ee4dfd-ecca-424c-8a06-ee2d80998321.jpg" />
       <media:credit>IMAGO/Silas Stein</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352594/massenkarambolage-mit-14-autos-auf-westautobahn-in-oberoesterreich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352594/massenkarambolage-mit-14-autos-auf-westautobahn-in-oberoesterreich?ref=rss</link>
-      <title>Massenkarambolage mit 14 Autos auf Westautobahn in Oberösterreich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Drei Personen wurden bei dem Unfall nahe Sattledt in Fahrtrichtung Wien verletzt. Die A1 war für über zwei Stunden gesperrt</description>
-      <pubDate>Fri, 04 Dec 2026 08:18:38 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-        <media:credit>Christian Fischer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
-      <media:credit>Christian Fischer</media:credit>
     </item>
   </channel>
 </rss>

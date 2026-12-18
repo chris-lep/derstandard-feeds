@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354828/sozialer-status-praegt-noch-lange-das-immunsystem?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354828/sozialer-status-praegt-noch-lange-das-immunsystem?ref=rss</link>
+      <title>Sozialer Status prägt noch lange das Immunsystem</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/cleKVA/rs:fill:150:0/plain/lido-images/2026/12/17/45c3cb38-68f3-432a-8c4a-6f8727ac825a.jpg"&gt;Ranghohe Rhesusaffen bildeten nach einer Grippeimpfung mehr Antikörper. Ihr Vorsprung war noch ein Jahr später messbar, obwohl die Rangordnung längst eine andere war</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/cleKVA/rs:fill:150:0/plain/lido-images/2026/12/17/45c3cb38-68f3-432a-8c4a-6f8727ac825a.jpg" />
+        <media:content width="800" url="https://i.ds.at/ecpQRQ/rs:fill:800:0/plain/lido-images/2026/12/17/45c3cb38-68f3-432a-8c4a-6f8727ac825a.jpg" />
+        <media:credit>Noah Snyder-Mackler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/cleKVA/rs:fill:150:0/plain/lido-images/2026/12/17/45c3cb38-68f3-432a-8c4a-6f8727ac825a.jpg" />
+      <media:credit>Noah Snyder-Mackler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354737/jede-zweite-heimische-vogelart-braucht-laut-birdlife-schutz?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354737/jede-zweite-heimische-vogelart-braucht-laut-birdlife-schutz?ref=rss</link>

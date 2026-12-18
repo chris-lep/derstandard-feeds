@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354978/google-suche-spuckt-ohne-log-in-nur-mehr-drei-seiten-mit-suchergebnissen-aus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354978/google-suche-spuckt-ohne-log-in-nur-mehr-drei-seiten-mit-suchergebnissen-aus?ref=rss</link>
+      <title>Google-Suche spuckt ohne Log-in nur mehr drei Seiten mit Suchergebnissen aus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0jDEUg/rs:fill:150:0/plain/lido-images/2026/12/18/33a89914-4411-4c3a-87a7-384d79c7c626.png"&gt;Usern wird das kaum auffallen, SEO-Agenturen dafür umso mehr. Die Maßnahme ist Teil eines großen Umbaus der Google-Suche zum "persönlichen Wissensagenten"</description>
+      <pubDate>Fri, 18 Dec 2026 11:02:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0jDEUg/rs:fill:150:0/plain/lido-images/2026/12/18/33a89914-4411-4c3a-87a7-384d79c7c626.png" />
+        <media:content width="800" url="https://i.ds.at/794mUQ/rs:fill:800:0/plain/lido-images/2026/12/18/33a89914-4411-4c3a-87a7-384d79c7c626.png" />
+        <media:credit>Screenshot/Google</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0jDEUg/rs:fill:150:0/plain/lido-images/2026/12/18/33a89914-4411-4c3a-87a7-384d79c7c626.png" />
+      <media:credit>Screenshot/Google</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354827/boiler-mit-grafikkarten-trainiert-ki-und-sorgt-fuer-warme-dusche?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354827/boiler-mit-grafikkarten-trainiert-ki-und-sorgt-fuer-warme-dusche?ref=rss</link>
+      <title>Boiler mit Grafikkarten trainiert KI und sorgt für warme Dusche</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qZ4MLA/rs:fill:150:0/plain/lido-images/2026/12/17/f6303bb9-7da9-4924-8ff2-739de2cbc591.jpg"&gt;Der Superheat I2C mit integrierter Highend-Hardware kann gekauft oder gemietet werden und Wasser auf bis zu 60 Grad vorheizen</description>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qZ4MLA/rs:fill:150:0/plain/lido-images/2026/12/17/f6303bb9-7da9-4924-8ff2-739de2cbc591.jpg" />
+        <media:content width="800" url="https://i.ds.at/sqshnw/rs:fill:800:0/plain/lido-images/2026/12/17/f6303bb9-7da9-4924-8ff2-739de2cbc591.jpg" />
+        <media:credit>Superheat</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qZ4MLA/rs:fill:150:0/plain/lido-images/2026/12/17/f6303bb9-7da9-4924-8ff2-739de2cbc591.jpg" />
+      <media:credit>Superheat</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354714/totes-produkt-steht-apples-vision-pro-vor-dem-ende?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354714/totes-produkt-steht-apples-vision-pro-vor-dem-ende?ref=rss</link>

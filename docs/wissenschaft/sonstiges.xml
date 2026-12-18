@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353354/warum-es-manchmal-klug-sein-kann-das-falsche-zu-tun?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353354/warum-es-manchmal-klug-sein-kann-das-falsche-zu-tun?ref=rss</link>
+      <title>Warum es manchmal klug sein kann, das Falsche zu tun</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RNqfrQ/rs:fill:150:0/plain/lido-images/2026/12/16/ac772586-d222-4af2-b261-1c7525073f04.jpg"&gt;Studien mit verspielten Tieren zeigen, dass der direkte Weg zum Erfolg nicht immer der beste ist</description>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RNqfrQ/rs:fill:150:0/plain/lido-images/2026/12/16/ac772586-d222-4af2-b261-1c7525073f04.jpg" />
+        <media:content width="800" url="https://i.ds.at/pv9ltQ/rs:fill:800:0/plain/lido-images/2026/12/16/ac772586-d222-4af2-b261-1c7525073f04.jpg" />
+        <media:credit>imago images / Nature Picture Library</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RNqfrQ/rs:fill:150:0/plain/lido-images/2026/12/16/ac772586-d222-4af2-b261-1c7525073f04.jpg" />
+      <media:credit>imago images / Nature Picture Library</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353594/people-prefer-films-that-mirror-their-personalities?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353594/people-prefer-films-that-mirror-their-personalities?ref=rss</link>

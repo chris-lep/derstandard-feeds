@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Webmix.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/webmix.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354858/arbeitslose-ki-agenten-loesen-flut-an-e-mail-spam-aus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354858/arbeitslose-ki-agenten-loesen-flut-an-e-mail-spam-aus?ref=rss</link>
+      <title>„Arbeitslose“ KI-Agenten lösen Flut an E-Mail-Spam aus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LYpRtA/rs:fill:150:0/plain/lido-images/2026/12/17/eabad4d5-74ac-4c42-bab7-f3151e7ddccc.jpg"&gt;Die digitalen Helfer bieten Dienste von zweifelhaftem Mehrwert an. Der Hintergrund ist ein zum Geschäftsmodell gewordene Wette</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LYpRtA/rs:fill:150:0/plain/lido-images/2026/12/17/eabad4d5-74ac-4c42-bab7-f3151e7ddccc.jpg" />
+        <media:content width="800" url="https://i.ds.at/vINjhA/rs:fill:800:0/plain/lido-images/2026/12/17/eabad4d5-74ac-4c42-bab7-f3151e7ddccc.jpg" />
+        <media:credit>Screenshot: iLands.ai</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LYpRtA/rs:fill:150:0/plain/lido-images/2026/12/17/eabad4d5-74ac-4c42-bab7-f3151e7ddccc.jpg" />
+      <media:credit>Screenshot: iLands.ai</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354489/multipail-blauer-kuebel-20-wird-zum-neuesten-renner-im-internet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354489/multipail-blauer-kuebel-20-wird-zum-neuesten-renner-im-internet?ref=rss</link>
