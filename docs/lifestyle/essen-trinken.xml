@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354400/wiener-schinkenrolle-mit-gemuesemayonnaise?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354400/wiener-schinkenrolle-mit-gemuesemayonnaise?ref=rss</link>
+      <title>Wiener Schinkenrolle mit Gemüsemayonnaise</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gOkRJQ/rs:fill:150:0/plain/lido-images/2026/12/15/7a2ed364-d301-4334-8577-a2ab4ec5b1d7.jpg"&gt;Nicht zu dünne Schinkenscheiben, gefüllt mit Gemüsemayonnaise, dazu ein resches Semmerl, fertig ist der Retro-Klassiker</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gOkRJQ/rs:fill:150:0/plain/lido-images/2026/12/15/7a2ed364-d301-4334-8577-a2ab4ec5b1d7.jpg" />
+        <media:content width="800" url="https://i.ds.at/KweQaQ/rs:fill:800:0/plain/lido-images/2026/12/15/7a2ed364-d301-4334-8577-a2ab4ec5b1d7.jpg" />
+        <media:credit>Helga Gartner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gOkRJQ/rs:fill:150:0/plain/lido-images/2026/12/15/7a2ed364-d301-4334-8577-a2ab4ec5b1d7.jpg" />
+      <media:credit>Helga Gartner</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354245/wo-man-in-wien-richtig-guten-panettone-bekommt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354245/wo-man-in-wien-richtig-guten-panettone-bekommt?ref=rss</link>

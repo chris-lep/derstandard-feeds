@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Asien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/asien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355154/explosion-in-indischem-bergwerk-hoffnung-auf-220berlebende-schwindet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355154/explosion-in-indischem-bergwerk-hoffnung-auf-220berlebende-schwindet?ref=rss</link>
+      <title>Explosion in indischem Bergwerk: Hoffnung auf Überlebende schwindet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/l8m9eA/rs:fill:150:0/plain/lido-images/2026/12/19/2fe42d83-6a75-4dcb-9126-0484fdff38c2.jpg"&gt;Insgesamt 58 Arbeiter wurden in der Kohlemine eingeschlossen, bisher wurden 50 Leichen geborgen</description>
+      <pubDate>Sat, 19 Dec 2026 14:55:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/l8m9eA/rs:fill:150:0/plain/lido-images/2026/12/19/2fe42d83-6a75-4dcb-9126-0484fdff38c2.jpg" />
+        <media:content width="800" url="https://i.ds.at/0_FOPw/rs:fill:800:0/plain/lido-images/2026/12/19/2fe42d83-6a75-4dcb-9126-0484fdff38c2.jpg" />
+        <media:credit>REUTERS/Sahiba Chawdhary</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/l8m9eA/rs:fill:150:0/plain/lido-images/2026/12/19/2fe42d83-6a75-4dcb-9126-0484fdff38c2.jpg" />
+      <media:credit>REUTERS/Sahiba Chawdhary</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug?ref=rss</link>

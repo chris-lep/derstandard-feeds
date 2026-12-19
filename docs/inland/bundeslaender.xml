@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355153/klagenfurt-wahl-214vp-mandatar-geht-zu-fsp-von-b252rgermeister-scheider?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355153/klagenfurt-wahl-214vp-mandatar-geht-zu-fsp-von-b252rgermeister-scheider?ref=rss</link>
+      <title>Klagenfurt-Wahl: ÖVP-Mandatar Geiger wechselt zu FSP von Bürgermeister Scheider</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7mWVjA/rs:fill:150:0/plain/lido-images/2026/02/13/704f6e8d-ae20-4897-8d3f-2c630f147f22.jpg"&gt;Der frühere ÖVP-Parteiobmann und Stadtrat Markus Geiger geht zur Freien Sozialen Bürgerpartei. Erst Mitte November war FSP-Klubobmann Gußnig ins ÖVP-Team gewechselt</description>
+      <pubDate>Sat, 19 Dec 2026 14:35:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7mWVjA/rs:fill:150:0/plain/lido-images/2026/02/13/704f6e8d-ae20-4897-8d3f-2c630f147f22.jpg" />
+        <media:content width="800" url="https://i.ds.at/of1uhw/rs:fill:800:0/plain/lido-images/2026/02/13/704f6e8d-ae20-4897-8d3f-2c630f147f22.jpg" />
+        <media:credit>APA/PETER LINDNER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7mWVjA/rs:fill:150:0/plain/lido-images/2026/02/13/704f6e8d-ae20-4897-8d3f-2c630f147f22.jpg" />
+      <media:credit>APA/PETER LINDNER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355031/in-kaerntner-klassenzimmern-muss-weiterhin-ein-bild-des-landeshauptmanns-haengen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355031/in-kaerntner-klassenzimmern-muss-weiterhin-ein-bild-des-landeshauptmanns-haengen?ref=rss</link>

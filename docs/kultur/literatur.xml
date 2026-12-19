@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354158/hallo-was-lesen-sie-franz-sauer?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354158/hallo-was-lesen-sie-franz-sauer?ref=rss</link>
+      <title>Hallo, was lesen Sie, Franz Sauer?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/n5IinQ/rs:fill:150:0/plain/lido-images/2026/12/14/3597907c-99af-48a5-b818-29a6422b39c7.jpg"&gt;Franz Sauer, 52, war zunächst im Veranstaltungsgeschäft tätig, bevor er 2000 zum Magazin "Wiener" wechselte, dessen Herausgeber er seit 2016 ist</description>
+      <pubDate>Sat, 19 Dec 2026 16:34:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/n5IinQ/rs:fill:150:0/plain/lido-images/2026/12/14/3597907c-99af-48a5-b818-29a6422b39c7.jpg" />
+        <media:content width="800" url="https://i.ds.at/MFMBEQ/rs:fill:800:0/plain/lido-images/2026/12/14/3597907c-99af-48a5-b818-29a6422b39c7.jpg" />
+        <media:credit>Manfred Rebhandl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/n5IinQ/rs:fill:150:0/plain/lido-images/2026/12/14/3597907c-99af-48a5-b818-29a6422b39c7.jpg" />
+      <media:credit>Manfred Rebhandl</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354686/antonio-fian-gegenstrategien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354686/antonio-fian-gegenstrategien?ref=rss</link>
+      <title>Antonio Fian: Gegenstrategien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tlmkXw/rs:fill:150:0/plain/lido-images/2026/10/26/8ae1d723-53fe-4088-a282-4628fd826931.jpg"&gt;Manchmal hilft einfach nur Selbstfürsorge</description>
+      <pubDate>Sat, 19 Dec 2026 12:25:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tlmkXw/rs:fill:150:0/plain/lido-images/2026/10/26/8ae1d723-53fe-4088-a282-4628fd826931.jpg" />
+        <media:content width="800" url="https://i.ds.at/ol05uw/rs:fill:800:0/plain/lido-images/2026/10/26/8ae1d723-53fe-4088-a282-4628fd826931.jpg" />
+        <media:credit>Ramon Espelt via www.imago-image</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tlmkXw/rs:fill:150:0/plain/lido-images/2026/10/26/8ae1d723-53fe-4088-a282-4628fd826931.jpg" />
+      <media:credit>Ramon Espelt via www.imago-image</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354319/einfach-danke-sagen-neue-buecher-ueber-hoeflichkeit-und-die-kraft-des-denkens?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354319/einfach-danke-sagen-neue-buecher-ueber-hoeflichkeit-und-die-kraft-des-denkens?ref=rss</link>

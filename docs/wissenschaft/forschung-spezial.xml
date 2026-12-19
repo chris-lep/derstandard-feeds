@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352264/erstmals-pflanzenwirkstoff-gegen-endometriose-im-all-getestet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352264/erstmals-pflanzenwirkstoff-gegen-endometriose-im-all-getestet?ref=rss</link>
+      <title>Erstmals Pflanzenwirkstoff gegen Endometriose im All getestet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/z-hYXw/rs:fill:150:0/plain/lido-images/2026/02/17/b9ca011d-1c22-403b-801c-a66f07b42e07.jpg"&gt;Forschende aus Innsbruck und Neapel erproben in einem Weltraumlabor Naturextrakte, die die Symptome der schmerzhaften Erkrankung lindern könnten</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/z-hYXw/rs:fill:150:0/plain/lido-images/2026/02/17/b9ca011d-1c22-403b-801c-a66f07b42e07.jpg" />
+        <media:content width="800" url="https://i.ds.at/2vs9Uw/rs:fill:800:0/plain/lido-images/2026/02/17/b9ca011d-1c22-403b-801c-a66f07b42e07.jpg" />
+        <media:credit>Olga Mishyna - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/z-hYXw/rs:fill:150:0/plain/lido-images/2026/02/17/b9ca011d-1c22-403b-801c-a66f07b42e07.jpg" />
+      <media:credit>Olga Mishyna - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353541/wie-3d-druck-den-betonbau-revolutionieren-koennte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353541/wie-3d-druck-den-betonbau-revolutionieren-koennte?ref=rss</link>

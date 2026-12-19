@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354881/optimismus-und-kampfeswillen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354881/optimismus-und-kampfeswillen?ref=rss</link>
+      <title>Optimismus – und Kampfeswillen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1jA03g/rs:fill:150:0/plain/lido-images/2026/12/17/b8f24056-d8b7-484d-afa8-7c5bb3ff596f.jpg"&gt;Über die trüben Aussichten und wie man ihnen begegnet</description>
+      <pubDate>Sat, 19 Dec 2026 14:22:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1jA03g/rs:fill:150:0/plain/lido-images/2026/12/17/b8f24056-d8b7-484d-afa8-7c5bb3ff596f.jpg" />
+        <media:content width="800" url="https://i.ds.at/1-ga0A/rs:fill:800:0/plain/lido-images/2026/12/17/b8f24056-d8b7-484d-afa8-7c5bb3ff596f.jpg" />
+        <media:credit>IMAGO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1jA03g/rs:fill:150:0/plain/lido-images/2026/12/17/b8f24056-d8b7-484d-afa8-7c5bb3ff596f.jpg" />
+      <media:credit>IMAGO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354995/der-naechste-us-praesident?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354995/der-naechste-us-praesident?ref=rss</link>

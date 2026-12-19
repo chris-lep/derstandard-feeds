@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Sonstiges.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 22:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354521/historiker-ueber-dune-das-imperium-ist-die-uebliche-organisationsform-der-menschheit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354521/historiker-ueber-dune-das-imperium-ist-die-uebliche-organisationsform-der-menschheit?ref=rss</link>
+      <title>Historiker über "Dune": "Das Imperium ist die übliche Organisationsform der Menschheit"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/cDpalg/rs:fill:150:0/plain/lido-images/2026/12/16/5a26939c-e39d-4a39-a83a-13e701b8dfe0.jpg"&gt;Macht, Gewalt und religiöser Fanatismus: Das Science-Fiction-Epos steckt voller Geschichte. Johannes Preiser-Kapeller über die Wurzeln und Botschaften der Weltordnung von "Dune"</description>
+      <pubDate>Sat, 19 Dec 2026 12:09:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/cDpalg/rs:fill:150:0/plain/lido-images/2026/12/16/5a26939c-e39d-4a39-a83a-13e701b8dfe0.jpg" />
+        <media:content width="800" url="https://i.ds.at/UhQ8Cg/rs:fill:800:0/plain/lido-images/2026/12/16/5a26939c-e39d-4a39-a83a-13e701b8dfe0.jpg" />
+        <media:credit>Warner Bros.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/cDpalg/rs:fill:150:0/plain/lido-images/2026/12/16/5a26939c-e39d-4a39-a83a-13e701b8dfe0.jpg" />
+      <media:credit>Warner Bros.</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353884/spurensuche-nach-der-angeblichen-judennase-des-siegfriedskopfs?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353884/spurensuche-nach-der-angeblichen-judennase-des-siegfriedskopfs?ref=rss</link>

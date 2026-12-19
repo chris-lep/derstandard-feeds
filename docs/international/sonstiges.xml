@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355138/diplomaten-verwaltungsexpertin-aus-guyana-k246nnte-vorl228ufig-un-f252hren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355138/diplomaten-verwaltungsexpertin-aus-guyana-k246nnte-vorl228ufig-un-f252hren?ref=rss</link>
+      <title>Wegen Streits um Guterres-Nachfolge: Verwaltungsexpertin aus Guyana könnte vorläufig UN führen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aZXtEg/rs:fill:150:0/plain/lido-images/2026/12/19/bf5f23c0-9e02-4283-8b71-584d8bff233d.jpg"&gt;Eine Einigung auf die dauerhafte Nachfolge im Amt des scheidenden UN-Generalsekretärs Guterres scheint weiter nicht greifbar. Daher greift man nun wohl zu einer Übergangslösung</description>
+      <pubDate>Sat, 19 Dec 2026 10:40:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aZXtEg/rs:fill:150:0/plain/lido-images/2026/12/19/bf5f23c0-9e02-4283-8b71-584d8bff233d.jpg" />
+        <media:content width="800" url="https://i.ds.at/BMRGcQ/rs:fill:800:0/plain/lido-images/2026/12/19/bf5f23c0-9e02-4283-8b71-584d8bff233d.jpg" />
+        <media:credit>imago images/Xinhua</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aZXtEg/rs:fill:150:0/plain/lido-images/2026/12/19/bf5f23c0-9e02-4283-8b71-584d8bff233d.jpg" />
+      <media:credit>imago images/Xinhua</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/e_VaPw/rs:fill:150:0/plain/lido-images/2026/12/06/61ea04b5-b693-431e-af99-b04ac65bbb80.jpg" />
       <media:credit>AFP/PATRICK MEINHARDT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352774/pr228sidententochter-in-usbekistan-bekommt-noch-mehr-macht?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352774/pr228sidententochter-in-usbekistan-bekommt-noch-mehr-macht?ref=rss</link>
-      <title>Präsidententochter in Usbekistan bekommt noch mehr Macht</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg"&gt;Saida Mirsijojewa übernimmt Vorsitz der Regierungspartei und festigt ihre Position als mögliche Nachfolgerin des Präsidenten</description>
-      <pubDate>Sat, 05 Dec 2026 15:23:02 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
-        <media:content width="800" url="https://i.ds.at/WmN_Mw/rs:fill:800:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
-        <media:credit>REUTERS/Eduardo Munoz</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/9wfk3g/rs:fill:150:0/plain/lido-images/2026/12/05/5190235d-5260-4066-8fd3-f9674f4e6af4.jpg" />
-      <media:credit>REUTERS/Eduardo Munoz</media:credit>
     </item>
   </channel>
 </rss>
