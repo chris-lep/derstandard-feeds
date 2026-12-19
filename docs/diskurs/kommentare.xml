@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:06 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355038/regierung-neustart-im-kleinen-gegen-die-unzufriedenheit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355038/regierung-neustart-im-kleinen-gegen-die-unzufriedenheit?ref=rss</link>
+      <title>Regierung: Neustart im Kleinen gegen die Unzufriedenheit</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg"&gt;Die Regierung braucht ein Betriebssystem für die zweite Halbzeit. Energiepreise, Standort und Arbeitsplätze im Fokus.</description>
+      <pubDate>Sat, 19 Dec 2026 07:53:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+        <media:content width="800" url="https://i.ds.at/WK-X3g/rs:fill:800:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354980/klare-worte-aber-alte-positionen-der-neuen-israelischen-regierung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354980/klare-worte-aber-alte-positionen-der-neuen-israelischen-regierung?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/2ECF_w/rs:fill:150:0/plain/lido-images/2026/12/03/c8774144-4828-4b2a-a5f6-7dac5c141bad.jpg" />
       <media:credit>IMAGO/Christian Ohde</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352378/trump-denkt-viel-zu-spaet-darueber-nach-hegseth-zu-feuern?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352378/trump-denkt-viel-zu-spaet-darueber-nach-hegseth-zu-feuern?ref=rss</link>
-      <title>Trump denkt viel zu spät darüber nach, Hegseth zu feuern</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/TrenIw/rs:fill:150:0/plain/lido-images/2026/12/03/d1cd45d4-0f9b-4318-be58-d2bd37b60ddb.jpg"&gt;Der US-Verteidigungsminister ist für den US-Präsidenten nicht mehr der nützliche, treue Soldat, sondern längst eine echte Belastung – vor allem, wenn die Mehrheiten im Kongress wechseln</description>
-      <pubDate>Thu, 03 Dec 2026 15:13:56 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/TrenIw/rs:fill:150:0/plain/lido-images/2026/12/03/d1cd45d4-0f9b-4318-be58-d2bd37b60ddb.jpg" />
-        <media:content width="800" url="https://i.ds.at/yinOhw/rs:fill:800:0/plain/lido-images/2026/12/03/d1cd45d4-0f9b-4318-be58-d2bd37b60ddb.jpg" />
-        <media:credit>REUTERS/Luisa Gonzalez</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/TrenIw/rs:fill:150:0/plain/lido-images/2026/12/03/d1cd45d4-0f9b-4318-be58-d2bd37b60ddb.jpg" />
-      <media:credit>REUTERS/Luisa Gonzalez</media:credit>
     </item>
   </channel>
 </rss>

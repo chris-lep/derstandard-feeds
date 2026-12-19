@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Diskurs, die in keinem anderen Diskurs-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:06 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354761/diagnose-rbd-gibt-es-hier-betroffene-oder-angehoerige?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354761/diagnose-rbd-gibt-es-hier-betroffene-oder-angehoerige?ref=rss</link>
@@ -34,6 +34,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/gEVhHQ/rs:fill:150:0/plain/lido-images/2026/12/18/14be0fae-7872-4127-a700-4a1727730b3d.jpg" />
       <media:credit>Fischer Tor</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353874/trump-tut-so-als-ob-ihn-der-krieg-in-saudi-arabien-nichts-anginge?ref=rss</link>
+      <title>Trump tut so, als ob ihn der Krieg in Saudi-Arabien nichts anginge</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg"&gt;Der saudische Kronprinz Mohammed bin Salman blieb dem G-20-Treffen in Miami fern. Der US-Präsident macht Druck, dass er die Beziehungen zu Israel normalisiert</description>
+      <pubDate>Fri, 18 Dec 2026 13:06:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+        <media:content width="800" url="https://i.ds.at/ta4bKA/rs:fill:800:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+        <media:credit>via REUTERS/Bandar Algaloud/Cour</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-LVrbw/rs:fill:150:0/plain/lido-images/2026/12/16/5f39ab55-5696-43c8-a522-bc5e72633a67.jpg" />
+      <media:credit>via REUTERS/Bandar Algaloud/Cour</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354734/psychotherapeutin-nach-einigen-jahren-wechseln-gibt-es-erfahrungen?ref=rss</guid>
@@ -691,20 +705,6 @@
         <media:credit>Getty Images</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/xxnPXw/rs:fill:150:0/plain/lido-images/2025/09/30/a4097f62-907c-47a8-86b5-55e3bd6c0db2.jpeg" />
-      <media:credit>Getty Images</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352590/die-grosszuegigsten-oder-skurrilsten-weihnachtsgeschenke-eurer-arbeitgeber?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352590/die-grosszuegigsten-oder-skurrilsten-weihnachtsgeschenke-eurer-arbeitgeber?ref=rss</link>
-      <title>Die großzügigsten oder skurrilsten Weihnachtsgeschenke eurer Arbeitgeber?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ZBBHbQ/rs:fill:150:0/plain/lido-images/2025/12/19/a4b76f2f-0c44-4a7f-bfe3-d9aac1499137.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ZBBHbQ/rs:fill:150:0/plain/lido-images/2025/12/19/a4b76f2f-0c44-4a7f-bfe3-d9aac1499137.jpg" />
-        <media:content width="800" url="https://i.ds.at/_7jO6A/rs:fill:800:0/plain/lido-images/2025/12/19/a4b76f2f-0c44-4a7f-bfe3-d9aac1499137.jpg" />
-        <media:credit>Getty Images</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ZBBHbQ/rs:fill:150:0/plain/lido-images/2025/12/19/a4b76f2f-0c44-4a7f-bfe3-d9aac1499137.jpg" />
       <media:credit>Getty Images</media:credit>
     </item>
   </channel>

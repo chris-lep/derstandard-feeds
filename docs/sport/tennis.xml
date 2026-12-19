@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Tennis.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/tennis.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355134/misolic-rutscht-nach-berrettini-aus-ins-hauptfeld-der-australian-open?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355134/misolic-rutscht-nach-berrettini-aus-ins-hauptfeld-der-australian-open?ref=rss</link>
+      <title>Misolic rutscht nach Berrettini-Aus ins Hauptfeld der Australian Open</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8bi-EQ/rs:fill:150:0/plain/lido-images/2026/12/19/9dd99c4e-c7c0-44ef-a331-914b9d5ad588.jpg"&gt;Steirer profitiert nach seiner Fußverletzung noch von einem geschützten Ranking</description>
+      <pubDate>Sat, 19 Dec 2026 10:10:35 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8bi-EQ/rs:fill:150:0/plain/lido-images/2026/12/19/9dd99c4e-c7c0-44ef-a331-914b9d5ad588.jpg" />
+        <media:content width="800" url="https://i.ds.at/BuzoIA/rs:fill:800:0/plain/lido-images/2026/12/19/9dd99c4e-c7c0-44ef-a331-914b9d5ad588.jpg" />
+        <media:credit>IMAGN IMAGES via Reuters/GEOFF B</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8bi-EQ/rs:fill:150:0/plain/lido-images/2026/12/19/9dd99c4e-c7c0-44ef-a331-914b9d5ad588.jpg" />
+      <media:credit>IMAGN IMAGES via Reuters/GEOFF B</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354221/djokovic-startet-die-jagd-auf-seinen-25-grand-slam-titel-in-adelaide?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354221/djokovic-startet-die-jagd-auf-seinen-25-grand-slam-titel-in-adelaide?ref=rss</link>

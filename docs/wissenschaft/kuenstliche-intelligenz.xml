@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert?ref=rss</link>
+      <title>KI knackt amouröse Wiener Geheimbotschaften aus dem 19. Jahrhundert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GVDcyA/rs:fill:150:0/plain/lido-images/2026/12/18/6125ba07-f895-4b9b-935c-524a6128e15d.jpg"&gt;Jüngste Modelle der künstlichen Intelligenz bedrohen nicht nur gängige Verschlüsselungsverfahren, sie machen auch codierte Liebesbriefe in historischen Zeitungen lesbar</description>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GVDcyA/rs:fill:150:0/plain/lido-images/2026/12/18/6125ba07-f895-4b9b-935c-524a6128e15d.jpg" />
+        <media:content width="800" url="https://i.ds.at/Ef9LwA/rs:fill:800:0/plain/lido-images/2026/12/18/6125ba07-f895-4b9b-935c-524a6128e15d.jpg" />
+        <media:credit>ANNO/ÖNB</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GVDcyA/rs:fill:150:0/plain/lido-images/2026/12/18/6125ba07-f895-4b9b-935c-524a6128e15d.jpg" />
+      <media:credit>ANNO/ÖNB</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354799/ki-aus-oberoesterreich-uebertrifft-google-und-amazon-bei-prognose-wettbewerb?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354799/ki-aus-oberoesterreich-uebertrifft-google-und-amazon-bei-prognose-wettbewerb?ref=rss</link>

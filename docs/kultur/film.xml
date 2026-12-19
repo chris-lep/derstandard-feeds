@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355012/netflix-satire-the-gallerist-amuesiert-sich-ueber-kunstwelt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355012/netflix-satire-the-gallerist-amuesiert-sich-ueber-kunstwelt?ref=rss</link>
+      <title>Netflix-Satire "The Gallerist" amüsiert sich über Kunstwelt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/q26r1g/rs:fill:150:0/plain/lido-images/2026/12/18/cd8ab3ee-ccf6-4f83-b86e-495ee7c2c66f.jpg"&gt;Der toll besetzte, teils spannende und stellensweise blöde Film zeigt die Absurditäten des Kunstbetriebs auf. Ein unterhaltsamer "Dark Comedy Thriller" für die Feiertage</description>
+      <pubDate>Sat, 19 Dec 2026 10:05:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/q26r1g/rs:fill:150:0/plain/lido-images/2026/12/18/cd8ab3ee-ccf6-4f83-b86e-495ee7c2c66f.jpg" />
+        <media:content width="800" url="https://i.ds.at/FMUSbg/rs:fill:800:0/plain/lido-images/2026/12/18/cd8ab3ee-ccf6-4f83-b86e-495ee7c2c66f.jpg" />
+        <media:credit>IMAGO/Landmark Media</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/q26r1g/rs:fill:150:0/plain/lido-images/2026/12/18/cd8ab3ee-ccf6-4f83-b86e-495ee7c2c66f.jpg" />
+      <media:credit>IMAGO/Landmark Media</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355133/kost252m-debatte-china-sagt-premiere-von-neuem-dune-film-ab?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355133/kost252m-debatte-china-sagt-premiere-von-neuem-dune-film-ab?ref=rss</link>
+      <title>Debatte um Kostüm: China sagt Premiere von neuem "Dune"-Film ab</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8hoTtw/rs:fill:150:0/plain/lido-images/2026/12/13/82117d97-9691-49f6-ba8f-c0f3c9c11db5.jpg"&gt;Hauptdarsteller Timothée Chalamet trägt ein vom Dalai Lama inspiriertes Kostüm – Absage aber ohne offiziellen Grund</description>
+      <pubDate>Sat, 19 Dec 2026 09:56:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8hoTtw/rs:fill:150:0/plain/lido-images/2026/12/13/82117d97-9691-49f6-ba8f-c0f3c9c11db5.jpg" />
+        <media:content width="800" url="https://i.ds.at/PpEwng/rs:fill:800:0/plain/lido-images/2026/12/13/82117d97-9691-49f6-ba8f-c0f3c9c11db5.jpg" />
+        <media:credit>Warner Bros.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8hoTtw/rs:fill:150:0/plain/lido-images/2026/12/13/82117d97-9691-49f6-ba8f-c0f3c9c11db5.jpg" />
+      <media:credit>Warner Bros.</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354947/dokumentarfilm-entlarvt-das-orchester-als-ideale-vernunftehe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354947/dokumentarfilm-entlarvt-das-orchester-als-ideale-vernunftehe?ref=rss</link>
+      <title>Dokumentarfilm entlarvt das Orchester als ideale Vernunftehe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7IVZWg/rs:fill:150:0/plain/lido-images/2026/12/18/89f86dd1-d414-426d-9c4e-094ba5137a8d.jpg"&gt;Philippe Béziat blickt in seiner Doku "Wir, das Orchester" über das Orchestre de Paris auf eine trotz Spannungen funktionierende Gemeinschaft</description>
+      <pubDate>Sat, 19 Dec 2026 09:42:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7IVZWg/rs:fill:150:0/plain/lido-images/2026/12/18/89f86dd1-d414-426d-9c4e-094ba5137a8d.jpg" />
+        <media:content width="800" url="https://i.ds.at/ujduPw/rs:fill:800:0/plain/lido-images/2026/12/18/89f86dd1-d414-426d-9c4e-094ba5137a8d.jpg" />
+        <media:credit>L.F.P, Alamode</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7IVZWg/rs:fill:150:0/plain/lido-images/2026/12/18/89f86dd1-d414-426d-9c4e-094ba5137a8d.jpg" />
+      <media:credit>L.F.P, Alamode</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354966/steven-spielberg-wird-80-was-sind-seine-besten-filme?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354966/steven-spielberg-wird-80-was-sind-seine-besten-filme?ref=rss</link>

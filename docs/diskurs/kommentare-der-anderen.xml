@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:06 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354603/eine-skihalle-schifoan-bitte-am-berg?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354603/eine-skihalle-schifoan-bitte-am-berg?ref=rss</link>
+      <title>Eine Skihalle? Schifoan bitte am Berg!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/55iJXg/rs:fill:150:0/plain/lido-images/2026/12/16/71883db1-4b81-4025-b2c7-ea45f432ab01.jpg"&gt;Dem großen Traum vieler, eine Skihalle in Wien zu realisieren, steht die Realität im Weg: enormer Energieaufwand, ein zu kleines Einzugsgebiet samt hoher Betriebskosten. Von Landfraß und Verkehrsfragen gar nicht zu reden</description>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/55iJXg/rs:fill:150:0/plain/lido-images/2026/12/16/71883db1-4b81-4025-b2c7-ea45f432ab01.jpg" />
+        <media:content width="800" url="https://i.ds.at/NFnPGA/rs:fill:800:0/plain/lido-images/2026/12/16/71883db1-4b81-4025-b2c7-ea45f432ab01.jpg" />
+        <media:credit>AFP/JEAN-CHRISTOPHE VERHAEGEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/55iJXg/rs:fill:150:0/plain/lido-images/2026/12/16/71883db1-4b81-4025-b2c7-ea45f432ab01.jpg" />
+      <media:credit>AFP/JEAN-CHRISTOPHE VERHAEGEN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354777/europa-sollte-israels-neustart-nutzen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354777/europa-sollte-israels-neustart-nutzen?ref=rss</link>

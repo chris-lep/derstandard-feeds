@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353541/wie-3d-druck-den-betonbau-revolutionieren-koennte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353541/wie-3d-druck-den-betonbau-revolutionieren-koennte?ref=rss</link>
+      <title>Wie 3D-Druck den Betonbau revolutionieren könnte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qgNXPg/rs:fill:150:0/plain/lido-images/2025/09/10/d97faebe-3ec5-4794-9cc4-51d4eed6fc4a.jpeg"&gt;Weniger Material, weniger CO₂: Forscherin Nina Sam untersucht, wie sich mit 3D-gedrucktem Beton ressourcenschonender bauen lässt</description>
+      <pubDate>Sat, 19 Dec 2026 09:05:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qgNXPg/rs:fill:150:0/plain/lido-images/2025/09/10/d97faebe-3ec5-4794-9cc4-51d4eed6fc4a.jpeg" />
+        <media:content width="800" url="https://i.ds.at/cvRQaw/rs:fill:800:0/plain/lido-images/2025/09/10/d97faebe-3ec5-4794-9cc4-51d4eed6fc4a.jpeg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qgNXPg/rs:fill:150:0/plain/lido-images/2025/09/10/d97faebe-3ec5-4794-9cc4-51d4eed6fc4a.jpeg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353378/wie-europa-mit-eigenen-chips-durchstarten-will?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353378/wie-europa-mit-eigenen-chips-durchstarten-will?ref=rss</link>

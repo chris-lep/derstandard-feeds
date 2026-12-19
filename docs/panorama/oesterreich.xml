@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355128/die-latschenkiefer-ist-214sterreichs-baum-des-jahres-2027?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355128/die-latschenkiefer-ist-214sterreichs-baum-des-jahres-2027?ref=rss</link>
+      <title>Die Latschenkiefer ist Österreichs Baum des Jahres 2027</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/c6AAoA/rs:fill:150:0/plain/lido-images/2026/12/19/0ee82c18-30da-40ec-bb1a-831485496efd.jpg"&gt;Die robuste Gebirgsbaumart prägt Österreichs Alpenraum, Minister Totschnig lobte bei der Kür ihre Widerstandsfähigkeit</description>
+      <pubDate>Sat, 19 Dec 2026 09:06:11 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/c6AAoA/rs:fill:150:0/plain/lido-images/2026/12/19/0ee82c18-30da-40ec-bb1a-831485496efd.jpg" />
+        <media:content width="800" url="https://i.ds.at/fzt8Yw/rs:fill:800:0/plain/lido-images/2026/12/19/0ee82c18-30da-40ec-bb1a-831485496efd.jpg" />
+        <media:credit>mesc</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/c6AAoA/rs:fill:150:0/plain/lido-images/2026/12/19/0ee82c18-30da-40ec-bb1a-831485496efd.jpg" />
+      <media:credit>mesc</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355082/pakete-f252r-weihnachten-duo-t252rmte-in-k228rnten-mit-fracht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355082/pakete-f252r-weihnachten-duo-t252rmte-in-k228rnten-mit-fracht?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/gU0ZjQ/rs:fill:150:0/plain/lido-images/2026/01/12/cf335ea1-4020-4736-a298-133b4d7ffda0.jpg" />
       <media:credit>IMAGO/Beyza Comert</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352997/bergrettung-nieder246sterreichwien-warnt-vor-leichtsinn-im-winter?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352997/bergrettung-nieder246sterreichwien-warnt-vor-leichtsinn-im-winter?ref=rss</link>
-      <title>Bergrettung Niederösterreich/Wien warnt vor Leichtsinn im Winter</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/oAiD9g/rs:fill:150:0/plain/lido-images/2026/11/02/32261c0a-0cc5-48e8-b32e-f1e1dd191433.jpg"&gt;Zahlreiche Einsätze hätten laut der Bergrettung mit guter Tourenvorbereitung vermieden werden können. Für heuer wird ein neuer Einsatzrekord erwartet</description>
-      <pubDate>Mon, 07 Dec 2026 11:41:20 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/oAiD9g/rs:fill:150:0/plain/lido-images/2026/11/02/32261c0a-0cc5-48e8-b32e-f1e1dd191433.jpg" />
-        <media:content width="800" url="https://i.ds.at/Uhd87A/rs:fill:800:0/plain/lido-images/2026/11/02/32261c0a-0cc5-48e8-b32e-f1e1dd191433.jpg" />
-        <media:credit>Bergrettung Hochkönig</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/oAiD9g/rs:fill:150:0/plain/lido-images/2026/11/02/32261c0a-0cc5-48e8-b32e-f1e1dd191433.jpg" />
-      <media:credit>Bergrettung Hochkönig</media:credit>
     </item>
   </channel>
 </rss>
