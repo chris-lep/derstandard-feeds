@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:33:07 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355025/rinds-huehner-kalbskopfsuppe-mit-einlage-ein-fleischfest-fuer-den-winter?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355025/rinds-huehner-kalbskopfsuppe-mit-einlage-ein-fleischfest-fuer-den-winter?ref=rss</link>
+      <title>Rinds-Hühner-Kalbskopfsuppe mit Einlage: Ein Fleischfest für den Winter</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/uJ1f1Q/rs:fill:150:0/plain/lido-images/2026/12/18/a86842e2-bc14-4a52-a5ef-281eb46e6c69.jpg"&gt;Im italienischen Bollitto Misto werden Kalbskopf, Kalbsfuß, Rindszunge, Ochsenschlepp, fette Würste und ein Suppenhuhn gesiedet</description>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/uJ1f1Q/rs:fill:150:0/plain/lido-images/2026/12/18/a86842e2-bc14-4a52-a5ef-281eb46e6c69.jpg" />
+        <media:content width="800" url="https://i.ds.at/_Euhqw/rs:fill:800:0/plain/lido-images/2026/12/18/a86842e2-bc14-4a52-a5ef-281eb46e6c69.jpg" />
+        <media:credit>Supannada "Piano" Plupthong</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/uJ1f1Q/rs:fill:150:0/plain/lido-images/2026/12/18/a86842e2-bc14-4a52-a5ef-281eb46e6c69.jpg" />
+      <media:credit>Supannada "Piano" Plupthong</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354400/wiener-schinkenrolle-mit-gemuesemayonnaise?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354400/wiener-schinkenrolle-mit-gemuesemayonnaise?ref=rss</link>

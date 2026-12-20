@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:33:06 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354362/lutz-seiler-entfuehrt-in-das-tickende-herz-auf-mythische-reise?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354362/lutz-seiler-entfuehrt-in-das-tickende-herz-auf-mythische-reise?ref=rss</link>
+      <title>Lutz Seiler entführt in "Das tickende Herz" auf mythische Reise</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ovCQOQ/rs:fill:150:0/plain/lido-images/2026/12/15/ada8fdd7-e60b-4244-8019-ef308b3e17e0.jpg"&gt;Der Autor schickt sein Alter Ego auf eine Reise auf den Spuren einer mysteriösen "Fellfrau", die ihn aus den Zusammenhängen von Zeit und Realität führt</description>
+      <pubDate>Sun, 20 Dec 2026 15:35:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ovCQOQ/rs:fill:150:0/plain/lido-images/2026/12/15/ada8fdd7-e60b-4244-8019-ef308b3e17e0.jpg" />
+        <media:content width="800" url="https://i.ds.at/RgkxVA/rs:fill:800:0/plain/lido-images/2026/12/15/ada8fdd7-e60b-4244-8019-ef308b3e17e0.jpg" />
+        <media:credit>juergen-bauer.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ovCQOQ/rs:fill:150:0/plain/lido-images/2026/12/15/ada8fdd7-e60b-4244-8019-ef308b3e17e0.jpg" />
+      <media:credit>juergen-bauer.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354303/moritz-aisslinger-legt-ein-ideales-sachbuch-ueber-das-jahr-null-als-wendepunkt-vor?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354303/moritz-aisslinger-legt-ein-ideales-sachbuch-ueber-das-jahr-null-als-wendepunkt-vor?ref=rss</link>

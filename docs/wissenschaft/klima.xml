@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Klima.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/klima.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:33:06 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354821/die-arktis-wird-gruener-und-kompensiert-emissionen-des-tauenden-permafrosts?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354821/die-arktis-wird-gruener-und-kompensiert-emissionen-des-tauenden-permafrosts?ref=rss</link>
+      <title>Die Arktis wird grüner – und bindet Emissionen des tauenden Permafrosts</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/W-K9Cw/rs:fill:150:0/plain/lido-images/2026/12/17/f26a9e25-e6d9-40ae-965f-a2aafd1a579a.jpg"&gt;Permafrostböden gelten als gefährliche Klimazeitbombe. Gleichzeitig breitet sich ganz im Norden die Vegetation aus, die viel der frei werdenden Treibhausgase "schluckt"</description>
+      <pubDate>Sun, 20 Dec 2026 11:00:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/W-K9Cw/rs:fill:150:0/plain/lido-images/2026/12/17/f26a9e25-e6d9-40ae-965f-a2aafd1a579a.jpg" />
+        <media:content width="800" url="https://i.ds.at/oy3nTA/rs:fill:800:0/plain/lido-images/2026/12/17/f26a9e25-e6d9-40ae-965f-a2aafd1a579a.jpg" />
+        <media:credit>IMAGO/imageBROKER/Mara &amp; Moritz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/W-K9Cw/rs:fill:150:0/plain/lido-images/2026/12/17/f26a9e25-e6d9-40ae-965f-a2aafd1a579a.jpg" />
+      <media:credit>IMAGO/imageBROKER/Mara &amp; Moritz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354600/wie-der-extreme-el-nino-europas-winter-beeinflussen-koennte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354600/wie-der-extreme-el-nino-europas-winter-beeinflussen-koennte?ref=rss</link>

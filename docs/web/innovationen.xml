@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:33:05 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355184/die-usa-planen-noch-mehr-ki-in-der-flugsicherung-einzusetzen-als-bisher-bekannt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355184/die-usa-planen-noch-mehr-ki-in-der-flugsicherung-einzusetzen-als-bisher-bekannt?ref=rss</link>
+      <title>Die USA planen, noch mehr KI in der Flugsicherung einzusetzen, als bisher bekannt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/S_eARg/rs:fill:150:0/plain/lido-images/2026/12/20/72ed1a49-ecd3-49c7-8f7e-210392fc99eb.jpg"&gt;Eine Sprecherin der Flugsicherheitsbehörde pocht jedoch darauf, dass keine Fluglotsen gänzlich ersetzt werden sollen</description>
+      <pubDate>Sun, 20 Dec 2026 16:36:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/S_eARg/rs:fill:150:0/plain/lido-images/2026/12/20/72ed1a49-ecd3-49c7-8f7e-210392fc99eb.jpg" />
+        <media:content width="800" url="https://i.ds.at/JGR8kg/rs:fill:800:0/plain/lido-images/2026/12/20/72ed1a49-ecd3-49c7-8f7e-210392fc99eb.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/KEVIN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/S_eARg/rs:fill:150:0/plain/lido-images/2026/12/20/72ed1a49-ecd3-49c7-8f7e-210392fc99eb.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/KEVIN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354554/weniger-handy-am-nachtkasterl-internetradio-pure-evoke-one-im-praxistest?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354554/weniger-handy-am-nachtkasterl-internetradio-pure-evoke-one-im-praxistest?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/LLXJxw/rs:fill:150:0/plain/lido-images/2026/02/08/47b645c2-1ba9-45e6-8976-147b3c444441.jpg" />
       <media:credit>AFP/KCNA VIA KNS/STR</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351280/millow-wie-pilze-und-hafer-fleischersatz-revolutionieren-sollen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351280/millow-wie-pilze-und-hafer-fleischersatz-revolutionieren-sollen?ref=rss</link>
-      <title>Millow: Wie Pilze und Hafer Fleischersatz revolutionieren sollen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/7Is5vw/rs:fill:150:0/plain/lido-images/2026/11/26/2309ee88-3b51-4f80-bcd5-21cfb3a45cca.jpg"&gt;Das Produkt aus Schweden verspricht stark reduzierten Ressourcenverbrauch und Gesundheitsvorteile. DER STANDARD ist zur Kostprobe ausgerückt</description>
-      <pubDate>Sun, 29 Nov 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/7Is5vw/rs:fill:150:0/plain/lido-images/2026/11/26/2309ee88-3b51-4f80-bcd5-21cfb3a45cca.jpg" />
-        <media:content width="800" url="https://i.ds.at/gRUzhQ/rs:fill:800:0/plain/lido-images/2026/11/26/2309ee88-3b51-4f80-bcd5-21cfb3a45cca.jpg" />
-        <media:credit>DER STANDARD/Pichler</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/7Is5vw/rs:fill:150:0/plain/lido-images/2026/11/26/2309ee88-3b51-4f80-bcd5-21cfb3a45cca.jpg" />
-      <media:credit>DER STANDARD/Pichler</media:credit>
     </item>
   </channel>
 </rss>

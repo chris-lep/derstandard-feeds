@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:33:05 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355226/gesundheitsholding-weist-vorhaltungen-gegen-klinikum-gmunden-zur252ck?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355226/gesundheitsholding-weist-vorhaltungen-gegen-klinikum-gmunden-zur252ck?ref=rss</link>
+      <title>Schnellere OP-Termine gegen Geld: Vorwürfe gegen Klinikum Gmunden zurückgewiesen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KWY68g/rs:fill:150:0/plain/lido-images/2026/12/20/0322352f-290f-4af9-ab8b-d46f13467ce3.jpg"&gt;Laut Kronen Zeitung habe es einen Hinweis gegeben, dass Patienten gegen Geld bei Operationen vorgereiht worden seien. Die Oberösterreichische Gesundheitsholding weist das zurück</description>
+      <pubDate>Sun, 20 Dec 2026 13:47:08 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KWY68g/rs:fill:150:0/plain/lido-images/2026/12/20/0322352f-290f-4af9-ab8b-d46f13467ce3.jpg" />
+        <media:content width="800" url="https://i.ds.at/ttE3iw/rs:fill:800:0/plain/lido-images/2026/12/20/0322352f-290f-4af9-ab8b-d46f13467ce3.jpg" />
+        <media:credit>APA/HARALD SCHNEIDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KWY68g/rs:fill:150:0/plain/lido-images/2026/12/20/0322352f-290f-4af9-ab8b-d46f13467ce3.jpg" />
+      <media:credit>APA/HARALD SCHNEIDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Mc_-PQ/rs:fill:150:0/plain/lido-images/2026/12/09/4fda8cc3-39b9-413e-bd5e-193b32c8abca.jpg" />
       <media:credit>APA/ROLAND SCHLAGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353313/wien-beschliesst-ausweitung-der-dienstgeberabgabe-fuer-oeffi-ausbau?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353313/wien-beschliesst-ausweitung-der-dienstgeberabgabe-fuer-oeffi-ausbau?ref=rss</link>
-      <title>Wien beschließt Ausweitung der Dienstgeberabgabe für Öffi-Ausbau</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/lTV8iw/rs:fill:150:0/plain/lido-images/2026/03/26/81c01ae4-3fe6-4dcd-881d-4c57a5c4a23e.jpg"&gt;Die rot-pinke Stadtregierung streicht Ausnahmen für Ältere und freie Dienstnehmer. Die Abgabe betrifft Arbeitgeber und besteht seit 1970</description>
-      <pubDate>Wed, 09 Dec 2026 12:25:38 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/lTV8iw/rs:fill:150:0/plain/lido-images/2026/03/26/81c01ae4-3fe6-4dcd-881d-4c57a5c4a23e.jpg" />
-        <media:content width="800" url="https://i.ds.at/iZLlNg/rs:fill:800:0/plain/lido-images/2026/03/26/81c01ae4-3fe6-4dcd-881d-4c57a5c4a23e.jpg" />
-        <media:credit>APA/MAX SLOVENCIK</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/lTV8iw/rs:fill:150:0/plain/lido-images/2026/03/26/81c01ae4-3fe6-4dcd-881d-4c57a5c4a23e.jpg" />
-      <media:credit>APA/MAX SLOVENCIK</media:credit>
     </item>
   </channel>
 </rss>
