@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Diskurs, die in keinem anderen Diskurs-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:17 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354755/welche-tipps-habt-ihr-fuer-die-betreuung-pflegebeduerftiger-angehoeriger?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354755/welche-tipps-habt-ihr-fuer-die-betreuung-pflegebeduerftiger-angehoeriger?ref=rss</link>
+      <title>Welche Tipps habt ihr für die Betreuung pflegebedürftiger Angehöriger?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Yw2jew/rs:fill:150:0/plain/lido-images/2026/02/18/395b3846-c309-4816-b0cf-f8f14a5a1d35.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Yw2jew/rs:fill:150:0/plain/lido-images/2026/02/18/395b3846-c309-4816-b0cf-f8f14a5a1d35.jpg" />
+        <media:content width="800" url="https://i.ds.at/cvLC7w/rs:fill:800:0/plain/lido-images/2026/02/18/395b3846-c309-4816-b0cf-f8f14a5a1d35.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Yw2jew/rs:fill:150:0/plain/lido-images/2026/02/18/395b3846-c309-4816-b0cf-f8f14a5a1d35.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354761/diagnose-rbd-gibt-es-hier-betroffene-oder-angehoerige?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354761/diagnose-rbd-gibt-es-hier-betroffene-oder-angehoerige?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/nbVawg/rs:fill:150:0/plain/lido-images/2025/07/25/0b50abd7-5b2d-4d62-aeae-76dfc3de0744.jpeg" />
       <media:credit>Gina Sanders - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352220/umgang-mit-spuerbaren-extrasystolen-im-alltag-eure-erfahrungen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352220/umgang-mit-spuerbaren-extrasystolen-im-alltag-eure-erfahrungen?ref=rss</link>
-      <title>Umgang mit spürbaren Extrasystolen im Alltag – eure Erfahrungen?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/xxnPXw/rs:fill:150:0/plain/lido-images/2025/09/30/a4097f62-907c-47a8-86b5-55e3bd6c0db2.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/xxnPXw/rs:fill:150:0/plain/lido-images/2025/09/30/a4097f62-907c-47a8-86b5-55e3bd6c0db2.jpeg" />
-        <media:content width="800" url="https://i.ds.at/YwhFlw/rs:fill:800:0/plain/lido-images/2025/09/30/a4097f62-907c-47a8-86b5-55e3bd6c0db2.jpeg" />
-        <media:credit>Getty Images</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/xxnPXw/rs:fill:150:0/plain/lido-images/2025/09/30/a4097f62-907c-47a8-86b5-55e3bd6c0db2.jpeg" />
-      <media:credit>Getty Images</media:credit>
     </item>
   </channel>
 </rss>

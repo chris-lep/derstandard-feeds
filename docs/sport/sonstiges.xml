@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354587/darts-und-alkohol-trendsport-pendelt-zwischen-professionalisierung-und-leiwander-freizeitbetaetigung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354587/darts-und-alkohol-trendsport-pendelt-zwischen-professionalisierung-und-leiwander-freizeitbetaetigung?ref=rss</link>
+      <title>Darts und Alkohol: Trendsport pendelt zwischen Professionalisierung und "leiwander Freizeitbetätigung"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AesqHw/rs:fill:150:0/plain/lido-images/2026/12/17/406f26f9-6551-4f81-b5d4-2cebe30b2ec6.jpg"&gt;Das Alkoholverbot für Österreichs Spitze dehnt sich 2027 von zwei auf sechs Wochenenden aus. In unteren Ligen wird weiterhin gebechert, aber ebenfalls weniger als früher. Bierverkauf als Einnahmequelle</description>
+      <pubDate>Sun, 20 Dec 2026 10:38:08 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AesqHw/rs:fill:150:0/plain/lido-images/2026/12/17/406f26f9-6551-4f81-b5d4-2cebe30b2ec6.jpg" />
+        <media:content width="800" url="https://i.ds.at/DBVTAQ/rs:fill:800:0/plain/lido-images/2026/12/17/406f26f9-6551-4f81-b5d4-2cebe30b2ec6.jpg" />
+        <media:credit>Action Images via Reuters/Paul C</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AesqHw/rs:fill:150:0/plain/lido-images/2026/12/17/406f26f9-6551-4f81-b5d4-2cebe30b2ec6.jpg" />
+      <media:credit>Action Images via Reuters/Paul C</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355099/schnelles-aus-bei-darts-wm-von-doppel-champ-wright-nach-titelansage?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355099/schnelles-aus-bei-darts-wm-von-doppel-champ-wright-nach-titelansage?ref=rss</link>

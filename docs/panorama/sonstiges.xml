@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355210/gro223e-lawinengefahr-im-westen-und-s252den-m228223ig-im-osten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355210/gro223e-lawinengefahr-im-westen-und-s252den-m228223ig-im-osten?ref=rss</link>
+      <title>Große Lawinengefahr im Westen und Süden Österreichs</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/F6AzcQ/rs:fill:150:0/plain/lido-images/2026/11/29/153ae8cb-3443-4aeb-a123-4d1cd3b8d17c.jpg"&gt;In Osttirol, sowie in Teilen Salzburgs und Kärnten gilt derzeit die zweithöchste Lawinengefahrenstufe. Im Osten ist die Lage entspannter</description>
+      <pubDate>Sun, 20 Dec 2026 10:35:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/F6AzcQ/rs:fill:150:0/plain/lido-images/2026/11/29/153ae8cb-3443-4aeb-a123-4d1cd3b8d17c.jpg" />
+        <media:content width="800" url="https://i.ds.at/SeYKyQ/rs:fill:800:0/plain/lido-images/2026/11/29/153ae8cb-3443-4aeb-a123-4d1cd3b8d17c.jpg" />
+        <media:credit>IMAGO/Sachelle Babbar</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/F6AzcQ/rs:fill:150:0/plain/lido-images/2026/11/29/153ae8cb-3443-4aeb-a123-4d1cd3b8d17c.jpg" />
+      <media:credit>IMAGO/Sachelle Babbar</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355206/weisse-weihnachten-2026-nur-in-den-bergen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355206/weisse-weihnachten-2026-nur-in-den-bergen?ref=rss</link>
+      <title>Weiße Weihnachten 2026 nur in den Bergen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg"&gt;Die Temperaturen sind in den Niederungen deutlich zu hoch für Schnee. Am 24. Dezember wird es in keiner einzigen Landeshauptstadt weiß werden</description>
+      <pubDate>Sun, 20 Dec 2026 10:16:43 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
+        <media:content width="800" url="https://i.ds.at/kVNoaA/rs:fill:800:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
+        <media:credit>AFP/INA FASSBENDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
+      <media:credit>AFP/INA FASSBENDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352160/bekommen-auch-die-schlimmen-kinder-geschenke-liebes-christkind?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352160/bekommen-auch-die-schlimmen-kinder-geschenke-liebes-christkind?ref=rss</link>
@@ -95,7 +123,7 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354996/freiheitsentzug-in-kinder-wgs-justizministerium-drueckt-weiter-aufs-tempo?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354996/freiheitsentzug-in-kinder-wgs-justizministerium-drueckt-weiter-aufs-tempo?ref=rss</link>
       <title>Freiheitsentzug in Kinder-WGs: Justizministerium drückt weiter aufs Tempo</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/20lygQ/rs:fill:150:0/plain/lido-images/2026/12/18/5989e595-6b8f-4e6d-895b-b9eeee8c4208.jpg"&gt;Die geplante Regelung, um "Systemsprenger" mit krimineller Vorgeschichte festzuhalten, sei auch auf andere Kinder anwendbar, fürchten Kritiker. Das Ministerium verweist auf das kommende Begutachtungsverfahren</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/20lygQ/rs:fill:150:0/plain/lido-images/2026/12/18/5989e595-6b8f-4e6d-895b-b9eeee8c4208.jpg"&gt;Die geplante Regelung, um "Systemsprenger" mit krimineller Vorgeschichte festzuhalten, sei auch auf andere Kinder anwendbar, fürchten Kritiker. Das Ministerium verweist auf Änderungen im Entwurf</description>
       <pubDate>Sat, 19 Dec 2026 08:21:09 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/20lygQ/rs:fill:150:0/plain/lido-images/2026/12/18/5989e595-6b8f-4e6d-895b-b9eeee8c4208.jpg" />
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/qERu4w/rs:fill:150:0/plain/lido-images/2025/09/01/df997f7d-55c4-4ffc-b089-121d04a8ce73.jpeg" />
       <media:credit>APA/HANS KLAUS TECHT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353498/prozess-nach-gewaltexzessen-bandenkriminalitaet-laengst-in-oesterreich-angekommen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353498/prozess-nach-gewaltexzessen-bandenkriminalitaet-laengst-in-oesterreich-angekommen?ref=rss</link>
-      <title>Prozess nach Gewaltexzessen: "Bandenkriminalität längst in Österreich angekommen"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ySselQ/rs:fill:150:0/plain/lido-images/2026/12/10/9f450874-3551-4869-a357-3def32558424.jpg"&gt;Über Monate lieferten sich zwei syrische Gruppen in Graz blutige Straßenschlachten. Der Gerichtsprozess gegen 17 der sogenannten "505er" mutierte zur Hochsicherheitsverhandlung</description>
-      <pubDate>Thu, 10 Dec 2026 14:24:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ySselQ/rs:fill:150:0/plain/lido-images/2026/12/10/9f450874-3551-4869-a357-3def32558424.jpg" />
-        <media:content width="800" url="https://i.ds.at/KXflGg/rs:fill:800:0/plain/lido-images/2026/12/10/9f450874-3551-4869-a357-3def32558424.jpg" />
-        <media:credit>APA/KARIN ZEHETLEITNER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ySselQ/rs:fill:150:0/plain/lido-images/2026/12/10/9f450874-3551-4869-a357-3def32558424.jpg" />
-      <media:credit>APA/KARIN ZEHETLEITNER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353500/-siebeneinhalb-jahre-haft-f252r-220berfall-auf-wiener-dorotheum-filiale?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353500/-siebeneinhalb-jahre-haft-f252r-220berfall-auf-wiener-dorotheum-filiale?ref=rss</link>
-      <title>Siebeneinhalb Jahre Haft für bewaffneten Überfall auf Wiener Dorotheum-Filiale</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ycGXbg/rs:fill:150:0/plain/lido-images/2026/08/10/00c33efa-4a3b-4927-a88a-4b0c8b7b0f0a.jpg"&gt;Der 36-Jährige ließ beim Eintreffen der Polizei die Beute zurück und flüchtete. Das Urteil ist rechtskräftig</description>
-      <pubDate>Thu, 10 Dec 2026 10:58:50 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ycGXbg/rs:fill:150:0/plain/lido-images/2026/08/10/00c33efa-4a3b-4927-a88a-4b0c8b7b0f0a.jpg" />
-        <media:content width="800" url="https://i.ds.at/UXvgCg/rs:fill:800:0/plain/lido-images/2026/08/10/00c33efa-4a3b-4927-a88a-4b0c8b7b0f0a.jpg" />
-        <media:credit>APA/TOBIAS STEINMAURER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ycGXbg/rs:fill:150:0/plain/lido-images/2026/08/10/00c33efa-4a3b-4927-a88a-4b0c8b7b0f0a.jpg" />
-      <media:credit>APA/TOBIAS STEINMAURER</media:credit>
     </item>
   </channel>
 </rss>

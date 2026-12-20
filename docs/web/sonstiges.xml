@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353503/4-advent-gewinnspiel-hamilton-khaki-field-mechanical-call-of-duty?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353503/4-advent-gewinnspiel-hamilton-khaki-field-mechanical-call-of-duty?ref=rss</link>
+      <title>4. Advent-Gewinnspiel: Hamilton Khaki Field Mechanical „Call of Duty“</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EsaA-w/rs:fill:150:0/plain/lido-images/2026/12/10/7d4e886c-5448-4c02-a8c0-2681afbe9dc3.jpg"&gt;Gemeinsam mit Juwelier Theuerer verlost DER STANDARD die begehrte vergriffene und hochwertige Armbanduhr von Hamilton</description>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EsaA-w/rs:fill:150:0/plain/lido-images/2026/12/10/7d4e886c-5448-4c02-a8c0-2681afbe9dc3.jpg" />
+        <media:content width="800" url="https://i.ds.at/Kt017g/rs:fill:800:0/plain/lido-images/2026/12/10/7d4e886c-5448-4c02-a8c0-2681afbe9dc3.jpg" />
+        <media:credit>Hamilton</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EsaA-w/rs:fill:150:0/plain/lido-images/2026/12/10/7d4e886c-5448-4c02-a8c0-2681afbe9dc3.jpg" />
+      <media:credit>Hamilton</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355103/microsoft-r252stet-sich-schneller-gegen-versch228rfte-hacker-angriffe?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355103/microsoft-r252stet-sich-schneller-gegen-versch228rfte-hacker-angriffe?ref=rss</link>

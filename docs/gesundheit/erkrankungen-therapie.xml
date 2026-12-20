@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Erkrankungen &amp; Therapie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/erkrankungen-therapie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 23:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352405/zu-besuch-im-tageshospiz-prost-auf-das-leben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352405/zu-besuch-im-tageshospiz-prost-auf-das-leben?ref=rss</link>
+      <title>Zu Besuch im Tageshospiz: Prost, auf das Leben!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iL9cow/rs:fill:150:0/plain/lido-images/2026/12/15/eea875bd-9744-460e-8c86-82e7af5bc342.jpg"&gt;Im Tageshospiz verbringen unheilbar kranke Menschen einen Tag außerhalb ihrer eigenen vier Wände, werden betreut und finden Gesellschaft. Der Tod ist hier kein Tabu, aber auch nicht ständig Thema</description>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iL9cow/rs:fill:150:0/plain/lido-images/2026/12/15/eea875bd-9744-460e-8c86-82e7af5bc342.jpg" />
+        <media:content width="800" url="https://i.ds.at/L0ssdA/rs:fill:800:0/plain/lido-images/2026/12/15/eea875bd-9744-460e-8c86-82e7af5bc342.jpg" />
+        <media:credit>Helena Lea Manhartsberger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iL9cow/rs:fill:150:0/plain/lido-images/2026/12/15/eea875bd-9744-460e-8c86-82e7af5bc342.jpg" />
+      <media:credit>Helena Lea Manhartsberger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354605/prostatakrebs-neues-screening-soll-die-richtigen-maenner-erreichen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354605/prostatakrebs-neues-screening-soll-die-richtigen-maenner-erreichen?ref=rss</link>

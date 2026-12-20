@@ -6,11 +6,25 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355205/weihnachtshopping-in-fernost-les-pecheurs-de-perles-an-der-staatsoper?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355205/weihnachtshopping-in-fernost-les-pecheurs-de-perles-an-der-staatsoper?ref=rss</link>
+      <title>Weihnachtshopping in Fernost: "Les Pêcheurs de perles" an der Staatsoper</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ss1IMQ/rs:fill:150:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg"&gt;Georges Bizets Frühwerk ist bis zum Christtag mit neuen Spitzenkräften zu erleben</description>
+      <pubDate>Sun, 20 Dec 2026 10:40:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ss1IMQ/rs:fill:150:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
+        <media:content width="800" url="https://i.ds.at/-cWVOw/rs:fill:800:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
+        <media:credit>STephan Brückner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ss1IMQ/rs:fill:150:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
+      <media:credit>STephan Brückner</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353292/in-ungeduld-des-herzens-streut-maresi-riegner-sternenstaub?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353292/in-ungeduld-des-herzens-streut-maresi-riegner-sternenstaub?ref=rss</link>
-      <title>In „Ungeduld des Herzens“ streut Maresi Riegner Sternenstaub</title>
+      <title>In "Ungeduld des Herzens" streut Maresi Riegner Sternenstaub</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/zIn1Ig/rs:fill:150:0/plain/lido-images/2026/12/19/e608cafd-53b9-4ddf-8e2c-1d50e5ac8a7b.jpg"&gt;Die Dramatisierung des Stefan-Zweig-Romans entsteht im Wiener Akademietheater in der Regie Jan Bosses vor allem als Spiel vom Fragen</description>
       <pubDate>Sat, 19 Dec 2026 10:08:49 Z</pubDate>
       <media:group>

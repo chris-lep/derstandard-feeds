@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Mensch.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/mensch.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354970/wie-viel-perfektionismus-steckt-hinter-dem-drang-zu-prokrastinieren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354970/wie-viel-perfektionismus-steckt-hinter-dem-drang-zu-prokrastinieren?ref=rss</link>
+      <title>Wie viel Perfektionismus steckt hinter dem Drang zu prokrastinieren?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fCtqjA/rs:fill:150:0/plain/lido-images/2026/12/18/35410a9c-d00b-4de8-8fe2-3b1a47b31a15.jpg"&gt;Unbequeme Aufgaben werden gern auf später verschoben. Warum wir das tun, haben Forscher nun mithilfe eines mathematischen Modells untersucht – mit manch überraschendem Ergebnis</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fCtqjA/rs:fill:150:0/plain/lido-images/2026/12/18/35410a9c-d00b-4de8-8fe2-3b1a47b31a15.jpg" />
+        <media:content width="800" url="https://i.ds.at/DotmcQ/rs:fill:800:0/plain/lido-images/2026/12/18/35410a9c-d00b-4de8-8fe2-3b1a47b31a15.jpg" />
+        <media:credit>IMAGO/Zoonar.com/Evgeniia Gordee</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fCtqjA/rs:fill:150:0/plain/lido-images/2026/12/18/35410a9c-d00b-4de8-8fe2-3b1a47b31a15.jpg" />
+      <media:credit>IMAGO/Zoonar.com/Evgeniia Gordee</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354412/toedlicher-fluch-des-schlagzeugers-ist-statistisch-nicht-nachzuweisen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354412/toedlicher-fluch-des-schlagzeugers-ist-statistisch-nicht-nachzuweisen?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354874/audio-experte-beim-85-mal-last-christmas-hoert-der-spass-auf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354874/audio-experte-beim-85-mal-last-christmas-hoert-der-spass-auf?ref=rss</link>
+      <title>Audio-Experte: "Beim 85. Mal 'Last Christmas' hört der Spaß auf"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/UkmkxQ/rs:fill:150:0/plain/lido-images/2026/12/18/e72f1a33-0af8-4624-a37f-d6c7f4eb22cb.png"&gt;Tontechniker Emanuel Lobaza weiß, was Weihnachtssongs ausmacht und warum wir sie lieben, obwohl sie uns alle Jahre wieder auf die Nerven gehen</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/UkmkxQ/rs:fill:150:0/plain/lido-images/2026/12/18/e72f1a33-0af8-4624-a37f-d6c7f4eb22cb.png" />
+        <media:content width="800" url="https://i.ds.at/VxuJeg/rs:fill:800:0/plain/lido-images/2026/12/18/e72f1a33-0af8-4624-a37f-d6c7f4eb22cb.png" />
+        <media:credit>sony</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/UkmkxQ/rs:fill:150:0/plain/lido-images/2026/12/18/e72f1a33-0af8-4624-a37f-d6c7f4eb22cb.png" />
+      <media:credit>sony</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355078/sex-pistols-m252ssen-auch-abschlusskonzerte-ihrer-tour-absagen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355078/sex-pistols-m252ssen-auch-abschlusskonzerte-ihrer-tour-absagen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/rjY_CA/rs:fill:150:0/plain/lido-images/2025/03/09/13ef95e1-7a20-4c7b-be2c-3f88e8234fd2.jpeg" />
       <media:credit>Foto: APA/MAX SLOVENCIK</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352276/spotify-wrapped-2026-oesterreich-hoert-raf-camora-und-mr-brightside?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352276/spotify-wrapped-2026-oesterreich-hoert-raf-camora-und-mr-brightside?ref=rss</link>
-      <title>Spotify Wrapped 2026: Österreich hört RAF Camora und "Mr. Brightside"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/qAthPQ/rs:fill:150:0/plain/lido-images/2026/12/02/d5362335-f429-4fae-8653-0d99dd935057.jpg"&gt;Der Musik-Streamingdienst stellt seine diesjährige Auswertung vor</description>
-      <pubDate>Wed, 02 Dec 2026 15:27:30 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/qAthPQ/rs:fill:150:0/plain/lido-images/2026/12/02/d5362335-f429-4fae-8653-0d99dd935057.jpg" />
-        <media:content width="800" url="https://i.ds.at/OZtVbA/rs:fill:800:0/plain/lido-images/2026/12/02/d5362335-f429-4fae-8653-0d99dd935057.jpg" />
-        <media:credit>APA/FLORIAN WIESER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/qAthPQ/rs:fill:150:0/plain/lido-images/2026/12/02/d5362335-f429-4fae-8653-0d99dd935057.jpg" />
-      <media:credit>APA/FLORIAN WIESER</media:credit>
     </item>
   </channel>
 </rss>

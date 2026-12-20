@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354114/anna-karenina-goldberg-variationen-fantomas-tv-tipps-fuer-sonntag?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354114/anna-karenina-goldberg-variationen-fantomas-tv-tipps-fuer-sonntag?ref=rss</link>
+      <title>"Anna Karenina", Goldberg-Variationen, "Fantomas": TV-Tipps für Sonntag</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0TLsDA/rs:fill:150:0/plain/lido-images/2026/12/14/e8aa95ae-56d5-4449-b4e2-5b0cdb062675.jpg"&gt;Außerdem eine Dokumentation über die Schauspielerin Marina Vlady und die "Pressestunde"</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0TLsDA/rs:fill:150:0/plain/lido-images/2026/12/14/e8aa95ae-56d5-4449-b4e2-5b0cdb062675.jpg" />
+        <media:content width="800" url="https://i.ds.at/ekZ7vQ/rs:fill:800:0/plain/lido-images/2026/12/14/e8aa95ae-56d5-4449-b4e2-5b0cdb062675.jpg" />
+        <media:credit>© 2012 Focus Features LLC/All ri</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0TLsDA/rs:fill:150:0/plain/lido-images/2026/12/14/e8aa95ae-56d5-4449-b4e2-5b0cdb062675.jpg" />
+      <media:credit>© 2012 Focus Features LLC/All ri</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354588/was-sie-heute-streamen-koennen-eine-geschichte-aus-zwei-staedten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354588/was-sie-heute-streamen-koennen-eine-geschichte-aus-zwei-staedten?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/bSgW2Q/rs:fill:150:0/plain/lido-images/2026/12/03/2dfe84d9-0b24-4171-9157-ff698ffd6002.jpg" />
       <media:credit>ORF</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353423/charmanter-betrueger-who-the-hell-is-hamish?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353423/charmanter-betrueger-who-the-hell-is-hamish?ref=rss</link>
-      <title>Charmanter Betrüger: "Who the hell is Hamish</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EJmyIQ/rs:fill:150:0/plain/lido-images/2026/12/10/c58ae1bc-3c0b-4b8e-bcaa-ffe6226e2f44.jpg"&gt;Was Sie heute streamen können: Die australische Serie erzählt die Geschichte eines spektakulären Millionenbetrugs nach einer wahren Begebenheit</description>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EJmyIQ/rs:fill:150:0/plain/lido-images/2026/12/10/c58ae1bc-3c0b-4b8e-bcaa-ffe6226e2f44.jpg" />
-        <media:content width="800" url="https://i.ds.at/_wVl8w/rs:fill:800:0/plain/lido-images/2026/12/10/c58ae1bc-3c0b-4b8e-bcaa-ffe6226e2f44.jpg" />
-        <media:credit>Paramount+</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EJmyIQ/rs:fill:150:0/plain/lido-images/2026/12/10/c58ae1bc-3c0b-4b8e-bcaa-ffe6226e2f44.jpg" />
-      <media:credit>Paramount+</media:credit>
     </item>
   </channel>
 </rss>

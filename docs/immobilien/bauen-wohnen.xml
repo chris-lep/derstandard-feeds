@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354577/ausstellung-im-mak-wiener-wohnkultur-vor-1938-inszeniert-wie-ein-psychothriller?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354577/ausstellung-im-mak-wiener-wohnkultur-vor-1938-inszeniert-wie-ein-psychothriller?ref=rss</link>
+      <title>Ausstellung im MAK: Wiener Wohnkultur vor 1938, inszeniert wie ein Psychothriller</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/w4vNPA/rs:fill:150:0/plain/lido-images/2026/12/17/57c25b2e-b952-4512-8757-952654e2ca36.jpg"&gt;Die Ausstellung "Before Dark" wurde von Bühnenbildnerin Anna Viebrock inszeniert und erzählt von zerstörten Lebenswelten. Mitzubringen: Nerven wie Drahtseile</description>
+      <pubDate>Sun, 20 Dec 2026 08:56:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/w4vNPA/rs:fill:150:0/plain/lido-images/2026/12/17/57c25b2e-b952-4512-8757-952654e2ca36.jpg" />
+        <media:content width="800" url="https://i.ds.at/k6JJww/rs:fill:800:0/plain/lido-images/2026/12/17/57c25b2e-b952-4512-8757-952654e2ca36.jpg" />
+        <media:credit>Wojciech Czaja</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/w4vNPA/rs:fill:150:0/plain/lido-images/2026/12/17/57c25b2e-b952-4512-8757-952654e2ca36.jpg" />
+      <media:credit>Wojciech Czaja</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354331/wohnung-gekauft-dach-offen-wer-zahlt-wenn-der-bautraeger-pleitegeht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354331/wohnung-gekauft-dach-offen-wer-zahlt-wenn-der-bautraeger-pleitegeht?ref=rss</link>

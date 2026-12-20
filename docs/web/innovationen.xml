@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354554/weniger-handy-am-nachtkasterl-internetradio-pure-evoke-one-im-praxistest?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354554/weniger-handy-am-nachtkasterl-internetradio-pure-evoke-one-im-praxistest?ref=rss</link>
+      <title>Weniger Handy am Nachtkasterl: Internetradio Pure Evoke One im Praxistest</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/njQiPA/rs:fill:150:0/plain/lido-images/2026/12/16/46bacaf6-0b67-43ee-ab45-540e76d9b9e1.jpg"&gt;Wer morgens zum Smartphone greift, landet oft schneller in Mails und Social-Media-Feeds als geplant. Ein klassisches Digitalradio soll genau das verhindern</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/njQiPA/rs:fill:150:0/plain/lido-images/2026/12/16/46bacaf6-0b67-43ee-ab45-540e76d9b9e1.jpg" />
+        <media:content width="800" url="https://i.ds.at/CDBEjQ/rs:fill:800:0/plain/lido-images/2026/12/16/46bacaf6-0b67-43ee-ab45-540e76d9b9e1.jpg" />
+        <media:credit>Pure</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/njQiPA/rs:fill:150:0/plain/lido-images/2026/12/16/46bacaf6-0b67-43ee-ab45-540e76d9b9e1.jpg" />
+      <media:credit>Pure</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354790/smarter-sprint-britisches-unternehmen-entwickelt-erste-vollstaendig-digitalisierte-laufbahn?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354790/smarter-sprint-britisches-unternehmen-entwickelt-erste-vollstaendig-digitalisierte-laufbahn?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7Is5vw/rs:fill:150:0/plain/lido-images/2026/11/26/2309ee88-3b51-4f80-bcd5-21cfb3a45cca.jpg" />
       <media:credit>DER STANDARD/Pichler</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350935/sony-mdr-3r-im-test-wie-viel-1979-steckt-im-neuen-walkman-kopfhoerer?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350935/sony-mdr-3r-im-test-wie-viel-1979-steckt-im-neuen-walkman-kopfhoerer?ref=rss</link>
-      <title>Sony MDR-3R im Test: Wie viel 1979 steckt im neuen Walkman-Kopfhörer?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QZmIPg/rs:fill:150:0/plain/lido-images/2026/11/25/d2fa9a7c-ed1d-4548-8043-6908bc61777e.jpg"&gt;Überraschend guter Klang, aber trotz USB-C-Anschluss mehr Retro-Chic als moderner Kopfhörer</description>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QZmIPg/rs:fill:150:0/plain/lido-images/2026/11/25/d2fa9a7c-ed1d-4548-8043-6908bc61777e.jpg" />
-        <media:content width="800" url="https://i.ds.at/ZHri7g/rs:fill:800:0/plain/lido-images/2026/11/25/d2fa9a7c-ed1d-4548-8043-6908bc61777e.jpg" />
-        <media:credit>STANDARD/aam</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QZmIPg/rs:fill:150:0/plain/lido-images/2026/11/25/d2fa9a7c-ed1d-4548-8043-6908bc61777e.jpg" />
-      <media:credit>STANDARD/aam</media:credit>
     </item>
   </channel>
 </rss>

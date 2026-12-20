@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:17 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354699/etwas-stimmt-nicht-am-arbeitsmarkt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354699/etwas-stimmt-nicht-am-arbeitsmarkt?ref=rss</link>
+      <title>Etwas stimmt nicht am Arbeitsmarkt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/piM-4w/rs:fill:150:0/plain/lido-images/2026/12/17/bb9ea303-a797-43bd-8aee-4a1d4123cd3c.jpg"&gt;Viele offene Stellen, hohe Arbeitslosigkeit – wie passt das zusammen? Über die Widersprüche am Arbeitsmarkt hinaus sollten wir mehr über den Sinn der Arbeit nachdenken</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/piM-4w/rs:fill:150:0/plain/lido-images/2026/12/17/bb9ea303-a797-43bd-8aee-4a1d4123cd3c.jpg" />
+        <media:content width="800" url="https://i.ds.at/1b1e_Q/rs:fill:800:0/plain/lido-images/2026/12/17/bb9ea303-a797-43bd-8aee-4a1d4123cd3c.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/piM-4w/rs:fill:150:0/plain/lido-images/2026/12/17/bb9ea303-a797-43bd-8aee-4a1d4123cd3c.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354603/eine-skihalle-schifoan-bitte-am-berg?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354603/eine-skihalle-schifoan-bitte-am-berg?ref=rss</link>

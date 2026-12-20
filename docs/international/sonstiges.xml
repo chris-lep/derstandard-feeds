@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352636/diplomat-emil-brix-heute-sind-alle-in-den-faengen-des-nationalpopulismus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352636/diplomat-emil-brix-heute-sind-alle-in-den-faengen-des-nationalpopulismus?ref=rss</link>
+      <title>Diplomat Emil Brix: "Heute sind alle in den Fängen des Nationalpopulismus"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wqLmsg/rs:fill:150:0/plain/lido-images/2026/12/04/bbda2a03-fa48-4561-b942-5bff47d23e99.jpg"&gt;Emil Brix hat als Botschafter viel erlebt. Zum 70er ein Gespräch über einen Fauxpas im Buckingham Palace, den Wert einer geregelten Weltordnung, Europas Sterblichkeit und Putins Furcht vor einer Revolution</description>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wqLmsg/rs:fill:150:0/plain/lido-images/2026/12/04/bbda2a03-fa48-4561-b942-5bff47d23e99.jpg" />
+        <media:content width="800" url="https://i.ds.at/zQAUzg/rs:fill:800:0/plain/lido-images/2026/12/04/bbda2a03-fa48-4561-b942-5bff47d23e99.jpg" />
+        <media:credit>Regine Hendrich</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wqLmsg/rs:fill:150:0/plain/lido-images/2026/12/04/bbda2a03-fa48-4561-b942-5bff47d23e99.jpg" />
+      <media:credit>Regine Hendrich</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355138/diplomaten-verwaltungsexpertin-aus-guyana-k246nnte-vorl228ufig-un-f252hren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355138/diplomaten-verwaltungsexpertin-aus-guyana-k246nnte-vorl228ufig-un-f252hren?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3d7yaw/rs:fill:150:0/plain/lido-images/2026/12/07/296bb4ce-1bab-4a52-aa64-cf4e98496a27.jpg" />
       <media:credit>AFP/BIROL BEBEK</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352891/wahlkommission-gambias-pr228sident-barrow-im-amt-best228tigt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352891/wahlkommission-gambias-pr228sident-barrow-im-amt-best228tigt?ref=rss</link>
-      <title>Wahlkommission: Gambias Präsident Barrow im Amt bestätigt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/e_VaPw/rs:fill:150:0/plain/lido-images/2026/12/06/61ea04b5-b693-431e-af99-b04ac65bbb80.jpg"&gt;Mit 39 Prozent der Stimmen setzte sich Barrow gegen Oppositionsführer Ousainou Darboe durch, der 34 Prozent erhielt</description>
-      <pubDate>Sun, 06 Dec 2026 19:45:22 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/e_VaPw/rs:fill:150:0/plain/lido-images/2026/12/06/61ea04b5-b693-431e-af99-b04ac65bbb80.jpg" />
-        <media:content width="800" url="https://i.ds.at/ViFMJg/rs:fill:800:0/plain/lido-images/2026/12/06/61ea04b5-b693-431e-af99-b04ac65bbb80.jpg" />
-        <media:credit>AFP/PATRICK MEINHARDT</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/e_VaPw/rs:fill:150:0/plain/lido-images/2026/12/06/61ea04b5-b693-431e-af99-b04ac65bbb80.jpg" />
-      <media:credit>AFP/PATRICK MEINHARDT</media:credit>
     </item>
   </channel>
 </rss>
