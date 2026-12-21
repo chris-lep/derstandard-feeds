@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 20:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355419/wksta-ermittelt-wegen-illegaler-preisabsprachen-in-der-stadt-salzburg?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355419/wksta-ermittelt-wegen-illegaler-preisabsprachen-in-der-stadt-salzburg?ref=rss</link>
+      <title>WKStA ermittelt wegen illegaler Preisabsprachen in der Stadt Salzburg</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gaQCXw/rs:fill:150:0/plain/lido-images/2025/05/30/8246e4ab-0bb7-4251-aa01-8e6dcf687715.jpeg"&gt;Bei Arbeiten an einem Schulgebäude sollen überhöhte Montagepreise verrechnet worden sein. Der potenzielle Schaden beläuft sich auf rund 300.000 Euro</description>
+      <pubDate>Mon, 21 Dec 2026 14:35:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gaQCXw/rs:fill:150:0/plain/lido-images/2025/05/30/8246e4ab-0bb7-4251-aa01-8e6dcf687715.jpeg" />
+        <media:content width="800" url="https://i.ds.at/Nsm9Pw/rs:fill:800:0/plain/lido-images/2025/05/30/8246e4ab-0bb7-4251-aa01-8e6dcf687715.jpeg" />
+        <media:credit>Stefanie Ruep</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gaQCXw/rs:fill:150:0/plain/lido-images/2025/05/30/8246e4ab-0bb7-4251-aa01-8e6dcf687715.jpeg" />
+      <media:credit>Stefanie Ruep</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355197/vorarlbergs-gruenen-chef-ueber-seine-acht-stunden-rede-eine-stunde-haette-ich-noch-durchgehalten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355197/vorarlbergs-gruenen-chef-ueber-seine-acht-stunden-rede-eine-stunde-haette-ich-noch-durchgehalten?ref=rss</link>

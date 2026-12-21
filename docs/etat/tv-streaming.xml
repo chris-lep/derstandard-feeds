@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354866/schwung-tanz-herzschmerz-soy-luna-das-maedchen-auf-den-rollschuhen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354866/schwung-tanz-herzschmerz-soy-luna-das-maedchen-auf-den-rollschuhen?ref=rss</link>
+      <title>Schwung, Tanz, Herzschmerz: "Soy Luna", das Mädchen auf den Rollschuhen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MarO2g/rs:fill:150:0/plain/lido-images/2026/12/16/eec8c1f4-8bf7-4237-af06-91c2978734d1.jpg"&gt;Heute streamen: Luna Valenta ist "Zurück auf den Rollen" und löst in der Telenovela von Disney Probleme mit einer schwungvollen Choreografie</description>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MarO2g/rs:fill:150:0/plain/lido-images/2026/12/16/eec8c1f4-8bf7-4237-af06-91c2978734d1.jpg" />
+        <media:content width="800" url="https://i.ds.at/jNC4Ng/rs:fill:800:0/plain/lido-images/2026/12/16/eec8c1f4-8bf7-4237-af06-91c2978734d1.jpg" />
+        <media:credit>Disney+</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MarO2g/rs:fill:150:0/plain/lido-images/2026/12/16/eec8c1f4-8bf7-4237-af06-91c2978734d1.jpg" />
+      <media:credit>Disney+</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355339/71-song-contest-zehn-deutsche-acts-im-rennen-um-ticket-f252r-burgas?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355339/71-song-contest-zehn-deutsche-acts-im-rennen-um-ticket-f252r-burgas?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/WJ-jXA/rs:fill:150:0/plain/lido-images/2026/12/13/84a8b31f-7d1a-4368-85fa-567967a6e4e3.jpg" />
       <media:credit>ORF/WDR/Zeitsprung Pictures/Willi Weber</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353450/royal-streamen-doku-ueber-prinzessin-kate?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353450/royal-streamen-doku-ueber-prinzessin-kate?ref=rss</link>
-      <title>Royal streamen: Doku über "Prinzessin Kate"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/bCZCiQ/rs:fill:150:0/plain/lido-images/2026/12/10/b51cf997-0f67-4a30-a0d9-fa443adfdb60.jpg"&gt;Dokutipp: Vom bürgerlichen Elternhaus zur künftigen Königin von Großbritannien, zu sehen in der ZDF-Mediathek</description>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/bCZCiQ/rs:fill:150:0/plain/lido-images/2026/12/10/b51cf997-0f67-4a30-a0d9-fa443adfdb60.jpg" />
-        <media:content width="800" url="https://i.ds.at/nOm0BA/rs:fill:800:0/plain/lido-images/2026/12/10/b51cf997-0f67-4a30-a0d9-fa443adfdb60.jpg" />
-        <media:credit>IMAGO/James Marsh/Shutterstock</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/bCZCiQ/rs:fill:150:0/plain/lido-images/2026/12/10/b51cf997-0f67-4a30-a0d9-fa443adfdb60.jpg" />
-      <media:credit>IMAGO/James Marsh/Shutterstock</media:credit>
     </item>
   </channel>
 </rss>

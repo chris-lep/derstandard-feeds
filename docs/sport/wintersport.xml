@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Wintersport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/wintersport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 20:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355449/-meillard-fuehrt-im-alta-badia-slalom-knapp-vor-braathen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355449/-meillard-fuehrt-im-alta-badia-slalom-knapp-vor-braathen?ref=rss</link>
+      <title>Meillard gewinnt Slalom in Alta Badia, Österreicher fahren hinterher</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9gXGuw/rs:fill:150:0/plain/lido-images/2026/12/21/2d622666-2111-40ba-b923-b21f213f386e.jpg"&gt;ÖSV-Läufer enttäuschten im Flutlichtrennen auf der Gran Risa: Matt fuhr als bester auf Platz 14. Pinheiro Braathen patzte und wurde Siebenter</description>
+      <pubDate>Mon, 21 Dec 2026 17:59:41 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9gXGuw/rs:fill:150:0/plain/lido-images/2026/12/21/2d622666-2111-40ba-b923-b21f213f386e.jpg" />
+        <media:content width="800" url="https://i.ds.at/Nqo8aA/rs:fill:800:0/plain/lido-images/2026/12/21/2d622666-2111-40ba-b923-b21f213f386e.jpg" />
+        <media:credit>AFP/MARCO BERTORELLO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9gXGuw/rs:fill:150:0/plain/lido-images/2026/12/21/2d622666-2111-40ba-b923-b21f213f386e.jpg" />
+      <media:credit>AFP/MARCO BERTORELLO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355252/capitals-schlagen-salzburg-kac-verliert-gegen-schlusslicht-pioneers?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355252/capitals-schlagen-salzburg-kac-verliert-gegen-schlusslicht-pioneers?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/e26HmQ/rs:fill:150:0/plain/lido-images/2026/11/29/1951d979-5d64-4d28-9a76-c5a9b86207d3.jpg" />
       <media:credit>IMAGO/Fotostand / Werner</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353858/b?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353858/b?ref=rss</link>
-      <title>Braathen triumphiert in Val d'Isere, Hirscher verpasst bei Comeback zweiten Durchgang</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/P0ecxw/rs:fill:150:0/plain/lido-images/2026/12/12/75a6f97d-d74c-4f48-afd9-636068286d52.jpg"&gt;Meillard wurde Zweiter, Radamus Dritter. ÖSV-Läufer Brennsteiner verpasste das Podest als Vierter knapp</description>
-      <pubDate>Sat, 12 Dec 2026 10:21:01 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/P0ecxw/rs:fill:150:0/plain/lido-images/2026/12/12/75a6f97d-d74c-4f48-afd9-636068286d52.jpg" />
-        <media:content width="800" url="https://i.ds.at/d8qfig/rs:fill:800:0/plain/lido-images/2026/12/12/75a6f97d-d74c-4f48-afd9-636068286d52.jpg" />
-        <media:credit>AFP/JEFF PACHOUD</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/P0ecxw/rs:fill:150:0/plain/lido-images/2026/12/12/75a6f97d-d74c-4f48-afd9-636068286d52.jpg" />
-      <media:credit>AFP/JEFF PACHOUD</media:credit>
     </item>
   </channel>
 </rss>

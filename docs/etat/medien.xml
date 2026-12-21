@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355425/fall-block-beschlagnahme-bei-zeit-rechtswidrig-entscheidet-oberlandesgericht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355425/fall-block-beschlagnahme-bei-zeit-rechtswidrig-entscheidet-oberlandesgericht?ref=rss</link>
+      <title>Fall Block: Beschlagnahme bei "Zeit" rechtswidrig, entscheidet Oberlandesgericht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dfMfCg/rs:fill:150:0/plain/lido-images/2026/06/04/5745e428-e44f-4547-9d19-8ace3d567cf3.jpg"&gt;Behörden haben 160 Stunden Interviewmaterial sichergestellt, Medienhaus widersprach zurecht, entschied Instanz</description>
+      <pubDate>Mon, 21 Dec 2026 15:08:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dfMfCg/rs:fill:150:0/plain/lido-images/2026/06/04/5745e428-e44f-4547-9d19-8ace3d567cf3.jpg" />
+        <media:content width="800" url="https://i.ds.at/B8qW5g/rs:fill:800:0/plain/lido-images/2026/06/04/5745e428-e44f-4547-9d19-8ace3d567cf3.jpg" />
+        <media:credit>APA/dpa/Ulrich Perrey</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dfMfCg/rs:fill:150:0/plain/lido-images/2026/06/04/5745e428-e44f-4547-9d19-8ace3d567cf3.jpg" />
+      <media:credit>APA/dpa/Ulrich Perrey</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355374/sachsen-anhalt-schickt-ex-hdj-funktionaer-nothdurft-in-mdr-rundfunkrat?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355374/sachsen-anhalt-schickt-ex-hdj-funktionaer-nothdurft-in-mdr-rundfunkrat?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/HiS_Uw/rs:fill:150:0/plain/lido-images/2026/11/26/2653a66a-260b-4d9a-a012-764ac615fdbe.jpg" />
       <media:credit>APA/ROLAND SCHLAGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352179/channel-4-zog-doku-ueber-verurteilten-bbc-moderator-huw-edwards-zurueck?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352179/channel-4-zog-doku-ueber-verurteilten-bbc-moderator-huw-edwards-zurueck?ref=rss</link>
-      <title>Channel 4 zog Doku über verurteilten BBC-Moderator Huw Edwards zurück</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/33IfZw/rs:fill:150:0/plain/lido-images/2026/12/02/e57f546c-6cd4-4a11-9762-204d0dcabd57.jpg"&gt;Nach Protesten von Betroffenen, Opferverbänden und auch von Politikern</description>
-      <pubDate>Wed, 02 Dec 2026 11:02:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/33IfZw/rs:fill:150:0/plain/lido-images/2026/12/02/e57f546c-6cd4-4a11-9762-204d0dcabd57.jpg" />
-        <media:content width="800" url="https://i.ds.at/3peg6A/rs:fill:800:0/plain/lido-images/2026/12/02/e57f546c-6cd4-4a11-9762-204d0dcabd57.jpg" />
-        <media:credit>REUTERS/Chris J Ratcliffe</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/33IfZw/rs:fill:150:0/plain/lido-images/2026/12/02/e57f546c-6cd4-4a11-9762-204d0dcabd57.jpg" />
-      <media:credit>REUTERS/Chris J Ratcliffe</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister?ref=rss</link>
+      <title>Datenleck bei Ikea-Dienstleister</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/OO9qDw/rs:fill:150:0/plain/lido-images/2026/12/21/44cd4e50-244a-4fe9-bea3-6f1932c6a939.jpg"&gt;Es handelte es sich um einen Vorfall beim externen Dienstleister Yotpo. Der Datendiebstahl umfasste Namen, E-Mail-Adressen und Angaben zu gekauften Produkten</description>
+      <pubDate>Mon, 21 Dec 2026 17:53:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/OO9qDw/rs:fill:150:0/plain/lido-images/2026/12/21/44cd4e50-244a-4fe9-bea3-6f1932c6a939.jpg" />
+        <media:content width="800" url="https://i.ds.at/7tqvXQ/rs:fill:800:0/plain/lido-images/2026/12/21/44cd4e50-244a-4fe9-bea3-6f1932c6a939.jpg" />
+        <media:credit>AFP/LOIC VENANCE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/OO9qDw/rs:fill:150:0/plain/lido-images/2026/12/21/44cd4e50-244a-4fe9-bea3-6f1932c6a939.jpg" />
+      <media:credit>AFP/LOIC VENANCE</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355400/angreifer-kontrollierter-inhalt-e?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355400/angreifer-kontrollierter-inhalt-e?ref=rss</link>
+      <title>Apps von Bawag und Easybank nach ungewöhnlichen Pushnachrichten wieder online</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg"&gt;Laut Unternehmen gab es keinen Zugriff auf Kundengeräte. Apps und E-Banking waren aus Sicherheitsgründen mehrere Stunden lang deaktiviert worden</description>
+      <pubDate>Mon, 21 Dec 2026 13:39:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+        <media:content width="800" url="https://i.ds.at/polbMA/rs:fill:800:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+        <media:credit>DER STANDARD/Pichler/Easybank</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+      <media:credit>DER STANDARD/Pichler/Easybank</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355350/bericht-neue-app-soll-religioese-aktivitaeten-in-china-ueberwachen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355350/bericht-neue-app-soll-religioese-aktivitaeten-in-china-ueberwachen?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/mYdKAQ/rs:fill:150:0/plain/lido-images/2026/12/01/a5caf6e0-3449-432a-bcc8-b76ab5fc7616.jpg" />
       <media:credit>IMAGO/Matt Kaminsky</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351972/viel-aufregung-um-reichlich-wenig-ki-findet-theoretische-schwaechen-bei-verschluesselung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351972/viel-aufregung-um-reichlich-wenig-ki-findet-theoretische-schwaechen-bei-verschluesselung?ref=rss</link>
-      <title>Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg"&gt;Nach ausführlichen Spekulationen im Vorfeld stellt sich eine aktuelle Entdeckung von Anthropic zu Post-Quanten-Verschlüsselung als kein Anlass zur Sorge heraus.</description>
-      <pubDate>Tue, 01 Dec 2026 10:35:56 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
-        <media:content width="800" url="https://i.ds.at/cd_Ekw/rs:fill:800:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/DOTzPQ/rs:fill:150:0/plain/lido-images/2026/11/17/05366f82-5ad6-4bef-a041-655c33f4caff.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351843/telegram-warnt-vor-massiven-angriffen-auf-iphones-ohne-aktuelles-ios?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351843/telegram-warnt-vor-massiven-angriffen-auf-iphones-ohne-aktuelles-ios?ref=rss</link>
-      <title>Telegram warnt vor "massiven" Angriffen auf iPhones ohne aktuelles iOS</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/hAweLQ/rs:fill:150:0/plain/lido-images/2025/05/06/a8ea68af-bfe1-4164-837e-272c3f60dbac.jpeg"&gt;Die wohl gemeinte "MoldyRoost"-Kampagne verbreitet Malware und kann im schlimmsten Fall bereits durch den Besuch einer Website Daten abgreifen</description>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/hAweLQ/rs:fill:150:0/plain/lido-images/2025/05/06/a8ea68af-bfe1-4164-837e-272c3f60dbac.jpeg" />
-        <media:content width="800" url="https://i.ds.at/faQBQw/rs:fill:800:0/plain/lido-images/2025/05/06/a8ea68af-bfe1-4164-837e-272c3f60dbac.jpeg" />
-        <media:credit>REUTERS/Manuel Orbegozo</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/hAweLQ/rs:fill:150:0/plain/lido-images/2025/05/06/a8ea68af-bfe1-4164-837e-272c3f60dbac.jpeg" />
-      <media:credit>REUTERS/Manuel Orbegozo</media:credit>
     </item>
   </channel>
 </rss>

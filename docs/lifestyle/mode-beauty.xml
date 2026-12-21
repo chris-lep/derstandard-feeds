@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mode &amp; Kosmetik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mode-beauty.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:32:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353275/warum-das-nachbauen-historischer-duefte-komplizierter-ist-als-ein-neuentwurf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353275/warum-das-nachbauen-historischer-duefte-komplizierter-ist-als-ein-neuentwurf?ref=rss</link>
+      <title>Warum das Nachbauen historischer Düfte komplizierter ist als ein Neuentwurf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/olD78w/rs:fill:150:0/plain/lido-images/2026/12/09/74f6ba4f-aa5a-49d1-9bcf-ab399a1f91a5.jpg"&gt;Starparfümeur Francis Kurkdjian hat Vintage-Düfte originalgetreu nachgebaut und erzählt über die technischen und kommerziellen Herausforderungen solcher Projekte</description>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/olD78w/rs:fill:150:0/plain/lido-images/2026/12/09/74f6ba4f-aa5a-49d1-9bcf-ab399a1f91a5.jpg" />
+        <media:content width="800" url="https://i.ds.at/t7qGvg/rs:fill:800:0/plain/lido-images/2026/12/09/74f6ba4f-aa5a-49d1-9bcf-ab399a1f91a5.jpg" />
+        <media:credit>Dior</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/olD78w/rs:fill:150:0/plain/lido-images/2026/12/09/74f6ba4f-aa5a-49d1-9bcf-ab399a1f91a5.jpg" />
+      <media:credit>Dior</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354745/was-ziehe-ich-an-anne-carson-zeigt-wie-man-dresscodes-smart-unterlaeuft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354745/was-ziehe-ich-an-anne-carson-zeigt-wie-man-dresscodes-smart-unterlaeuft?ref=rss</link>

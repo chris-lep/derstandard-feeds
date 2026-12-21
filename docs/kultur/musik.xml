@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355378/merge-im-porgy-als-reizvolle-stilkollision?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355378/merge-im-porgy-als-reizvolle-stilkollision?ref=rss</link>
+      <title>"Merge" im Porgy als reizvolle Stilkollision</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wykZgA/rs:fill:150:0/plain/lido-images/2026/12/21/1fcd5774-7fad-4597-8858-a2b67f2b17b1.jpg"&gt;Das Koehne Quartett und die Sängerin Sara Filipova präsentieren am Mittwoch im Wiener Porgy &amp; Bess das Album "Merge", das Gitarrist Karl Ritter konzipiert hat</description>
+      <pubDate>Mon, 21 Dec 2026 14:13:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wykZgA/rs:fill:150:0/plain/lido-images/2026/12/21/1fcd5774-7fad-4597-8858-a2b67f2b17b1.jpg" />
+        <media:content width="800" url="https://i.ds.at/BFtWRA/rs:fill:800:0/plain/lido-images/2026/12/21/1fcd5774-7fad-4597-8858-a2b67f2b17b1.jpg" />
+        <media:credit>Skye Kiss</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wykZgA/rs:fill:150:0/plain/lido-images/2026/12/21/1fcd5774-7fad-4597-8858-a2b67f2b17b1.jpg" />
+      <media:credit>Skye Kiss</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355014/mondbeschau-gut-gealterter-post-punk-und-siouxsies-uebungsheft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355014/mondbeschau-gut-gealterter-post-punk-und-siouxsies-uebungsheft?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/t_9lpQ/rs:fill:150:0/plain/lido-images/2026/12/03/70fed8af-8b7f-42fc-bfd7-b46cd288a07d.jpg" />
       <media:credit>AFP/KATIE FLORES</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352422/ki-songflut-von-90000-neuen-titeln-taeglich-kampf-der-streamingdienste?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352422/ki-songflut-von-90000-neuen-titeln-taeglich-kampf-der-streamingdienste?ref=rss</link>
-      <title>KI-Songflut von 90.000 neuen Titeln täglich: Kampf der Streamingdienste</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/SS8tcQ/rs:fill:150:0/plain/lido-images/2026/12/03/c266cf40-3e13-494b-9ce1-56c458e9e68f.jpg"&gt;Allein Spotify hat heuer bereits mehr als 50 Millionen KI-Nummern aus Empfehlungen gestrichen – Deezer kündigt Nutzertool zum Aussieben von KI-Tracks an</description>
-      <pubDate>Thu, 03 Dec 2026 10:52:15 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/SS8tcQ/rs:fill:150:0/plain/lido-images/2026/12/03/c266cf40-3e13-494b-9ce1-56c458e9e68f.jpg" />
-        <media:content width="800" url="https://i.ds.at/Jb8ocw/rs:fill:800:0/plain/lido-images/2026/12/03/c266cf40-3e13-494b-9ce1-56c458e9e68f.jpg" />
-        <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/SS8tcQ/rs:fill:150:0/plain/lido-images/2026/12/03/c266cf40-3e13-494b-9ce1-56c458e9e68f.jpg" />
-      <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
     </item>
   </channel>
 </rss>

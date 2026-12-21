@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 10:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:32:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest?ref=rss</link>
+      <title>Drittes Millenniumsproblem der Mathematik durch KI gelöst</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/oD5d6g/rs:fill:150:0/plain/lido-images/2025/06/19/78df55ce-fc5f-4d2a-8cde-805c09672fa4.jpeg"&gt;Eine Variante der Vermutung von Birch und Swinnerton-Dyer wurde durch Modelle von OpenAI bewiesen. Zum Einsatz kam erneut eine mächtige neue mathematische Theorie</description>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/oD5d6g/rs:fill:150:0/plain/lido-images/2025/06/19/78df55ce-fc5f-4d2a-8cde-805c09672fa4.jpeg" />
+        <media:content width="800" url="https://i.ds.at/xDLDfg/rs:fill:800:0/plain/lido-images/2025/06/19/78df55ce-fc5f-4d2a-8cde-805c09672fa4.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/oD5d6g/rs:fill:150:0/plain/lido-images/2025/06/19/78df55ce-fc5f-4d2a-8cde-805c09672fa4.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert?ref=rss</link>

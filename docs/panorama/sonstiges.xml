@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354386/runterfahren-lockerer-takten-durchatmen-wie-man-streit-zu-weihnachten-verhindert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354386/runterfahren-lockerer-takten-durchatmen-wie-man-streit-zu-weihnachten-verhindert?ref=rss</link>
+      <title>Runterfahren, lockerer takten, durchatmen: Wie man Streit zu Weihnachten verhindert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/HB7inA/rs:fill:150:0/plain/lido-images/2026/12/21/771681f8-f7a9-4aa3-bc0f-8fe393fc5fe0.jpg"&gt;An den Feiertagen eskalieren Konflikte leichter als sonst. Und auch das Risiko für häusliche Gewalt steigt. Woran das liegt und was man dagegen tun kann, erklären zwei Expertinnen</description>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/HB7inA/rs:fill:150:0/plain/lido-images/2026/12/21/771681f8-f7a9-4aa3-bc0f-8fe393fc5fe0.jpg" />
+        <media:content width="800" url="https://i.ds.at/nilj-w/rs:fill:800:0/plain/lido-images/2026/12/21/771681f8-f7a9-4aa3-bc0f-8fe393fc5fe0.jpg" />
+        <media:credit>Der Standard / Fatih Aydogdu</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/HB7inA/rs:fill:150:0/plain/lido-images/2026/12/21/771681f8-f7a9-4aa3-bc0f-8fe393fc5fe0.jpg" />
+      <media:credit>Der Standard / Fatih Aydogdu</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355430/wechsel-in-wiener-oevp-korosec-soll-neue-nichtamtsfuehrende-stadtraetin-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355430/wechsel-in-wiener-oevp-korosec-soll-neue-nichtamtsfuehrende-stadtraetin-werden?ref=rss</link>
+      <title>Wechsel in Wiener ÖVP: Korosec soll neue nichtamtsführende Stadträtin werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wt_G8g/rs:fill:150:0/plain/lido-images/2026/12/21/7a5c773e-4cef-4ddd-920f-a7a9b191cdad.jpg"&gt;Der Umbau wird notwendig, weil die bisherige Stadträtin Kasia Greco auf eigenen Wunsch in die Privatwirtschaft wechselt. Der Wechsel soll im Jänner erfolgen</description>
+      <pubDate>Mon, 21 Dec 2026 16:30:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wt_G8g/rs:fill:150:0/plain/lido-images/2026/12/21/7a5c773e-4cef-4ddd-920f-a7a9b191cdad.jpg" />
+        <media:content width="800" url="https://i.ds.at/tnHEfw/rs:fill:800:0/plain/lido-images/2026/12/21/7a5c773e-4cef-4ddd-920f-a7a9b191cdad.jpg" />
+        <media:credit>APA/HANS KLAUS TECHT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wt_G8g/rs:fill:150:0/plain/lido-images/2026/12/21/7a5c773e-4cef-4ddd-920f-a7a9b191cdad.jpg" />
+      <media:credit>APA/HANS KLAUS TECHT</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354484/bessere-risikokommunikation-soll-lawinenberichte-verstaendlicher-machen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354484/bessere-risikokommunikation-soll-lawinenberichte-verstaendlicher-machen?ref=rss</link>
+      <title>Bessere Risikokommunikation soll Lawinenberichte verständlicher machen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ptLuYQ/rs:fill:150:0/plain/lido-images/2026/12/21/74a96f5f-9c89-4a62-bfa2-ced7d7e521ae.jpg"&gt;Lawinenwarndienste aus Österreich, Südtirol, Trentino und Bayern haben ein neues Layout. Europaweit kommt 2027/28 eine sprachlich modernisierte Gefahrenskala</description>
+      <pubDate>Mon, 21 Dec 2026 16:17:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ptLuYQ/rs:fill:150:0/plain/lido-images/2026/12/21/74a96f5f-9c89-4a62-bfa2-ced7d7e521ae.jpg" />
+        <media:content width="800" url="https://i.ds.at/w7tIjQ/rs:fill:800:0/plain/lido-images/2026/12/21/74a96f5f-9c89-4a62-bfa2-ced7d7e521ae.jpg" />
+        <media:credit>LWD-Salzburg</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ptLuYQ/rs:fill:150:0/plain/lido-images/2026/12/21/74a96f5f-9c89-4a62-bfa2-ced7d7e521ae.jpg" />
+      <media:credit>LWD-Salzburg</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355380/betrunkener-firmenchef-baute-unfall-fluechtete-und-wollte-schuld-auf-mitarbeiter-schieben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355380/betrunkener-firmenchef-baute-unfall-fluechtete-und-wollte-schuld-auf-mitarbeiter-schieben?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
       <media:credit>IMAGO/Sven Simon</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352927/geistige-resilienz-und-neue-app-was-bei-der-zivilen-landesverteidigung-weitergeht?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352927/geistige-resilienz-und-neue-app-was-bei-der-zivilen-landesverteidigung-weitergeht?ref=rss</link>
-      <title>"Geistige Resilienz" und neue App: Was bei der zivilen Landesverteidigung weitergeht</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/tsKQiQ/rs:fill:150:0/plain/lido-images/2026/12/10/6b7202e7-2c4c-447b-a594-125de1a50bbf.jpg"&gt;Hybride Angriffe nehmen auch in Österreich zu. Kritische Infrastruktur soll deshalb besser gesichert, der Zivilschutz stärker in der Gesellschaft verankert werden. Ein Überblick</description>
-      <pubDate>Fri, 11 Dec 2026 17:05:03 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/tsKQiQ/rs:fill:150:0/plain/lido-images/2026/12/10/6b7202e7-2c4c-447b-a594-125de1a50bbf.jpg" />
-        <media:content width="800" url="https://i.ds.at/a19bVQ/rs:fill:800:0/plain/lido-images/2026/12/10/6b7202e7-2c4c-447b-a594-125de1a50bbf.jpg" />
-        <media:credit>APA/GEORG HOCHMUTH</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/tsKQiQ/rs:fill:150:0/plain/lido-images/2026/12/10/6b7202e7-2c4c-447b-a594-125de1a50bbf.jpg" />
-      <media:credit>APA/GEORG HOCHMUTH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353809/nach-vorwuerfen-und-ruecktritt-im-wiener-marktamt-neue-leiterin-bestellt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353809/nach-vorwuerfen-und-ruecktritt-im-wiener-marktamt-neue-leiterin-bestellt?ref=rss</link>
-      <title>Nach Vorwürfen und Rücktritt im Wiener Marktamt: Neue Leiterin bestellt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/yPQH8A/rs:fill:150:0/plain/lido-images/2026/12/11/a223f876-06a6-4004-b6c8-88d9ce4cdaac.jpg"&gt;Eva Schantl-Wurz ist neue Chefin der MA 59. Ihr Vorgänger war nach Vorwürfen unter anderem wegen Mobbings zurückgetreten</description>
-      <pubDate>Fri, 11 Dec 2026 15:51:44 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/yPQH8A/rs:fill:150:0/plain/lido-images/2026/12/11/a223f876-06a6-4004-b6c8-88d9ce4cdaac.jpg" />
-        <media:content width="800" url="https://i.ds.at/2qyMsw/rs:fill:800:0/plain/lido-images/2026/12/11/a223f876-06a6-4004-b6c8-88d9ce4cdaac.jpg" />
-        <media:credit>Stadt Wien / David Bohmann</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/yPQH8A/rs:fill:150:0/plain/lido-images/2026/12/11/a223f876-06a6-4004-b6c8-88d9ce4cdaac.jpg" />
-      <media:credit>Stadt Wien / David Bohmann</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353685/firma-verkauft-tickets-fuer-tatsaechlich-liebe-events-die-nicht-stattfinden?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353685/firma-verkauft-tickets-fuer-tatsaechlich-liebe-events-die-nicht-stattfinden?ref=rss</link>
-      <title>Firma verkauft Tickets für "Tatsächlich … Liebe"-Events, die nicht stattfinden</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/7Dtufg/rs:fill:150:0/plain/lido-images/2026/12/11/624d7ea4-7796-499b-a103-20ba087d2f5b.jpg"&gt;Stadthalle Wien und Design Center Linz sagen: Der Weihnachtsfilm werde sicher nicht bei ihnen "live in concert" gezeigt. Karten kann man dafür dennoch kaufen</description>
-      <pubDate>Fri, 11 Dec 2026 13:07:06 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/7Dtufg/rs:fill:150:0/plain/lido-images/2026/12/11/624d7ea4-7796-499b-a103-20ba087d2f5b.jpg" />
-        <media:content width="800" url="https://i.ds.at/DhfvlQ/rs:fill:800:0/plain/lido-images/2026/12/11/624d7ea4-7796-499b-a103-20ba087d2f5b.jpg" />
-        <media:credit>ORF</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/7Dtufg/rs:fill:150:0/plain/lido-images/2026/12/11/624d7ea4-7796-499b-a103-20ba087d2f5b.jpg" />
-      <media:credit>ORF</media:credit>
     </item>
   </channel>
 </rss>

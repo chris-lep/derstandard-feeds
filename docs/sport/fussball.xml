@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355356/sturm-graz-hat-einen-neuen-trainer-robin-peter-war-der-globale-pressing-koenig?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355356/sturm-graz-hat-einen-neuen-trainer-robin-peter-war-der-globale-pressing-koenig?ref=rss</link>
+      <title>Sturm Graz hat einen neuen Trainer: Robin Peter war der globale Pressing-König</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1KFGkA/rs:fill:150:0/plain/lido-images/2026/12/21/fc0c4c57-d382-4818-ab6d-7ff08a880504.jpg"&gt;Mit der Verpflichtung des Deutschen baut die Führungsriege der Grazer weiter auf die Red-Bull-Schule. Peter führte ADO Den Haag in die Eredivisie, konnte dort aber nicht reüssieren</description>
+      <pubDate>Mon, 21 Dec 2026 15:18:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1KFGkA/rs:fill:150:0/plain/lido-images/2026/12/21/fc0c4c57-d382-4818-ab6d-7ff08a880504.jpg" />
+        <media:content width="800" url="https://i.ds.at/YlVX0A/rs:fill:800:0/plain/lido-images/2026/12/21/fc0c4c57-d382-4818-ab6d-7ff08a880504.jpg" />
+        <media:credit>APA/ERWIN SCHERIAU</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1KFGkA/rs:fill:150:0/plain/lido-images/2026/12/21/fc0c4c57-d382-4818-ab6d-7ff08a880504.jpg" />
+      <media:credit>APA/ERWIN SCHERIAU</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355363/endlich-so-weit-gruenes-licht-fuer-heimstadion-der-wsg-tirol?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355363/endlich-so-weit-gruenes-licht-fuer-heimstadion-der-wsg-tirol?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7-_vFA/rs:fill:150:0/plain/lido-images/2026/12/12/856a8a47-fd9a-4cff-9ffa-92d128cf433f.jpg" />
       <media:credit>APA/GEORG HOCHMUTH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353889/fu223ball-dortmund-behauptete-tabellenf252hrung-mit-42-gegen-augsburg?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353889/fu223ball-dortmund-behauptete-tabellenf252hrung-mit-42-gegen-augsburg?ref=rss</link>
-      <title>Plötzlich Standard-Experten: Borussia Dortmund baut Tabellenführung aus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Mn-vYQ/rs:fill:150:0/plain/lido-images/2026/12/12/593e35d0-2703-4ac0-8798-1ec840425a0e.jpg"&gt;Der BVB liegt vorerst vier Punkte vorne. Baumgartner trifft bei Leipzigs 1:4-Pleite in Köln</description>
-      <pubDate>Sat, 12 Dec 2026 16:51:22 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Mn-vYQ/rs:fill:150:0/plain/lido-images/2026/12/12/593e35d0-2703-4ac0-8798-1ec840425a0e.jpg" />
-        <media:content width="800" url="https://i.ds.at/566s0A/rs:fill:800:0/plain/lido-images/2026/12/12/593e35d0-2703-4ac0-8798-1ec840425a0e.jpg" />
-        <media:credit>IMAGO/HMB Media/Madeleine Fantin</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Mn-vYQ/rs:fill:150:0/plain/lido-images/2026/12/12/593e35d0-2703-4ac0-8798-1ec840425a0e.jpg" />
-      <media:credit>IMAGO/HMB Media/Madeleine Fantin</media:credit>
     </item>
   </channel>
 </rss>

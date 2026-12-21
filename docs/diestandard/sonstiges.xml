@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts dieStandard, die in keinem anderen dieStandard-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diestandard/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:32:00 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355385/frauen-und-m228dchenberatung-soll-in-l228ndern-ausgebaut-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355385/frauen-und-m228dchenberatung-soll-in-l228ndern-ausgebaut-werden?ref=rss</link>
@@ -20,6 +20,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ctEH9Q/rs:fill:150:0/plain/lido-images/2026/12/11/50a2d0e2-ae94-461e-b9b0-9588dbd9376e.jpg" />
       <media:credit>IMAGO/Michael Indra</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355314/geplante-neuerungen-im-sexualstrafrecht-nutzer-von-nudifier-apps-sollen-bestraft-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355314/geplante-neuerungen-im-sexualstrafrecht-nutzer-von-nudifier-apps-sollen-bestraft-werden?ref=rss</link>
+      <title>Neuerungen im Sexualstrafrecht: Härtere Strafen für KI-Nacktbilder und Sauna-Spanner geplant</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/y1fZQQ/rs:fill:150:0/plain/lido-images/2026/12/21/359f34a2-6316-4e49-8819-d7b5bbd67dd4.jpg"&gt;Justizministerin Sporrer legt die Vorschläge ihres Ressorts vor: Das Ja-heißt-Ja-Prinzip wird eingeführt, Deepfakes und unerwünschte Nacktbilder verboten. Härtere Strafen soll es für Gruppendelikte geben</description>
+      <pubDate>Mon, 21 Dec 2026 12:16:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/y1fZQQ/rs:fill:150:0/plain/lido-images/2026/12/21/359f34a2-6316-4e49-8819-d7b5bbd67dd4.jpg" />
+        <media:content width="800" url="https://i.ds.at/_oXw1Q/rs:fill:800:0/plain/lido-images/2026/12/21/359f34a2-6316-4e49-8819-d7b5bbd67dd4.jpg" />
+        <media:credit>APA/HANS KLAUS TECHT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/y1fZQQ/rs:fill:150:0/plain/lido-images/2026/12/21/359f34a2-6316-4e49-8819-d7b5bbd67dd4.jpg" />
+      <media:credit>APA/HANS KLAUS TECHT</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353843/231000-pflegende-angeh246rige-sind-pensionisten?ref=rss</guid>

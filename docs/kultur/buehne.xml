@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 20:33:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353288/der-zahn-ein-angstabbau-stueck-im-theater-der-jugend-in-wien?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353288/der-zahn-ein-angstabbau-stueck-im-theater-der-jugend-in-wien?ref=rss</link>
+      <title>"Der Zahn" – ein Angstabbau-Stück im Theater der Jugend in Wien</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LEMTyQ/rs:fill:150:0/plain/lido-images/2026/12/21/2fb017da-8ce4-4782-84a5-3def672eb4db.jpg"&gt;Im gleichnamigen Comic von Ayşe Klinge sorgt eine Vampir-Sippe für Grusel – und überzeugt</description>
+      <pubDate>Mon, 21 Dec 2026 13:33:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LEMTyQ/rs:fill:150:0/plain/lido-images/2026/12/21/2fb017da-8ce4-4782-84a5-3def672eb4db.jpg" />
+        <media:content width="800" url="https://i.ds.at/DJ_T3A/rs:fill:800:0/plain/lido-images/2026/12/21/2fb017da-8ce4-4782-84a5-3def672eb4db.jpg" />
+        <media:credit>Victoria Nazarova</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LEMTyQ/rs:fill:150:0/plain/lido-images/2026/12/21/2fb017da-8ce4-4782-84a5-3def672eb4db.jpg" />
+      <media:credit>Victoria Nazarova</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355239/musical-alle-reden-nur-noch-von-jamie-mit-lukas-mayer-in-baden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355239/musical-alle-reden-nur-noch-von-jamie-mit-lukas-mayer-in-baden?ref=rss</link>
@@ -58,10 +72,10 @@
       <media:group>
         <media:content width="150" url="https://i.ds.at/ss1IMQ/rs:fill:150:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
         <media:content width="800" url="https://i.ds.at/-cWVOw/rs:fill:800:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
-        <media:credit>STephan Brückner</media:credit>
+        <media:credit>Stephan Brückler</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/ss1IMQ/rs:fill:150:0/plain/lido-images/2026/12/20/f2047031-a686-43b2-8960-0d01b365216a.jpg" />
-      <media:credit>STephan Brückner</media:credit>
+      <media:credit>Stephan Brückler</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353292/in-ungeduld-des-herzens-streut-maresi-riegner-sternenstaub?ref=rss</guid>
