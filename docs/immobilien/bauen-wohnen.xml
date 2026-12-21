@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354939/markus-k-war-wohnungslos-mir-wurde-mitgeteilt-dass-ich-in-15-minuten-ausziehe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354939/markus-k-war-wohnungslos-mir-wurde-mitgeteilt-dass-ich-in-15-minuten-ausziehe?ref=rss</link>
+      <title>Markus K. war wohnungslos: "Mir wurde mitgeteilt, dass ich in 15 Minuten ausziehe"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FCpdUQ/rs:fill:150:0/plain/lido-images/2026/12/18/a05e797b-57a2-4d54-83f6-1093d2dfcdc8.jpg"&gt;Durch ein Burnout und seine Depressionen verlor Markus K. seine Gemeindewohnung. Danach lebte er längere Zeit in einer Unterkunft von Neunerhaus</description>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FCpdUQ/rs:fill:150:0/plain/lido-images/2026/12/18/a05e797b-57a2-4d54-83f6-1093d2dfcdc8.jpg" />
+        <media:content width="800" url="https://i.ds.at/k16TlQ/rs:fill:800:0/plain/lido-images/2026/12/18/a05e797b-57a2-4d54-83f6-1093d2dfcdc8.jpg" />
+        <media:credit>Lisi Specht</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FCpdUQ/rs:fill:150:0/plain/lido-images/2026/12/18/a05e797b-57a2-4d54-83f6-1093d2dfcdc8.jpg" />
+      <media:credit>Lisi Specht</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354577/ausstellung-im-mak-wiener-wohnkultur-vor-1938-inszeniert-wie-ein-psychothriller?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354577/ausstellung-im-mak-wiener-wohnkultur-vor-1938-inszeniert-wie-ein-psychothriller?ref=rss</link>

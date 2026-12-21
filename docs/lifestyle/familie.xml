@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Familie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/familie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355060/ist-weihnachten-ein-anlass-den-kontakt-zur-familie-wieder-aufzunehmen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355060/ist-weihnachten-ein-anlass-den-kontakt-zur-familie-wieder-aufzunehmen?ref=rss</link>
+      <title>Ist Weihnachten ein Anlass, den Kontakt zur Familie wieder aufzunehmen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/axvb6A/rs:fill:150:0/plain/lido-images/2026/12/18/a3ee1de6-d365-461f-8b9d-64943f5564a0.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/axvb6A/rs:fill:150:0/plain/lido-images/2026/12/18/a3ee1de6-d365-461f-8b9d-64943f5564a0.jpg" />
+        <media:content width="800" url="https://i.ds.at/F6JZ4A/rs:fill:800:0/plain/lido-images/2026/12/18/a3ee1de6-d365-461f-8b9d-64943f5564a0.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/axvb6A/rs:fill:150:0/plain/lido-images/2026/12/18/a3ee1de6-d365-461f-8b9d-64943f5564a0.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354031/was-tun-bis-das-christkind-kommt-13-tipps-fuer-familien-in-wien?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354031/was-tun-bis-das-christkind-kommt-13-tipps-fuer-familien-in-wien?ref=rss</link>
@@ -411,6 +425,20 @@
         <media:credit>Getty Images</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/8PY40g/rs:fill:150:0/plain/lido-images/2026/11/24/1a0f4e18-ba80-409b-a2fd-ddb136ffd7c7.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000316389/warum-immer-mehr-erwachsene-mit-ihren-boomer-eltern-brechen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000316389/warum-immer-mehr-erwachsene-mit-ihren-boomer-eltern-brechen?ref=rss</link>
+      <title>Warum immer mehr Erwachsene mit ihren Boomer-Eltern brechen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5Svz4w/rs:fill:150:0/plain/lido-images/2026/04/14/30328901-4a8e-49b5-8302-bd8d6d25d672.jpg"&gt;Kontaktabbruch gilt längst nicht mehr als Tabu. Psychologe Ramón Schlemmbach erklärt, warum sich Konflikte oft über Jahre zuspitzen – und welche Muster besonders häufig dahinterstecken</description>
+      <pubDate>Tue, 14 Apr 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5Svz4w/rs:fill:150:0/plain/lido-images/2026/04/14/30328901-4a8e-49b5-8302-bd8d6d25d672.jpg" />
+        <media:content width="800" url="https://i.ds.at/Z5jCYA/rs:fill:800:0/plain/lido-images/2026/04/14/30328901-4a8e-49b5-8302-bd8d6d25d672.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5Svz4w/rs:fill:150:0/plain/lido-images/2026/04/14/30328901-4a8e-49b5-8302-bd8d6d25d672.jpg" />
       <media:credit>Getty Images</media:credit>
     </item>
   </channel>

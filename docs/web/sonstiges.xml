@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355230/spektakulaere-recherche-enttarnte-spione-die-falle-fuer-us-whistleblower-stellten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355230/spektakulaere-recherche-enttarnte-spione-die-falle-fuer-us-whistleblower-stellten?ref=rss</link>
+      <title>Spektakuläre Recherche enttarnte Spione, die Falle für US-Whistleblower stellten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mCwNeQ/rs:fill:150:0/plain/lido-images/2026/12/20/7a04ae6e-69ac-4405-af38-000a7d7d847a.jpg"&gt;Reporter enthüllten, dass mutmaßlich chinesische Agenten den "The Intercept"-Kanal für Hinweisgeber gekapert haben</description>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mCwNeQ/rs:fill:150:0/plain/lido-images/2026/12/20/7a04ae6e-69ac-4405-af38-000a7d7d847a.jpg" />
+        <media:content width="800" url="https://i.ds.at/3DCO6A/rs:fill:800:0/plain/lido-images/2026/12/20/7a04ae6e-69ac-4405-af38-000a7d7d847a.jpg" />
+        <media:credit>AFP/JUSTIN TALLIS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mCwNeQ/rs:fill:150:0/plain/lido-images/2026/12/20/7a04ae6e-69ac-4405-af38-000a7d7d847a.jpg" />
+      <media:credit>AFP/JUSTIN TALLIS</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353503/4-advent-gewinnspiel-hamilton-khaki-field-mechanical-call-of-duty?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353503/4-advent-gewinnspiel-hamilton-khaki-field-mechanical-call-of-duty?ref=rss</link>

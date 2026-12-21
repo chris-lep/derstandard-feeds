@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354634/muse-dots-und-co-will-ich-ihnen-mein-ganzes-leben-abgeben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354634/muse-dots-und-co-will-ich-ihnen-mein-ganzes-leben-abgeben?ref=rss</link>
+      <title>Muse, Dots und Co: Will ich ihnen mein ganzes Leben abgeben?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Es2Qeg/rs:fill:150:0/plain/lido-images/2026/12/18/8c559b26-2f99-4bac-a969-55bd23c72213.jpg"&gt;Neue KI-Assistenten sollen planen, bestellen, organisieren und recherchieren. Das klingt nach Entlastung. Bezahlt wird sie oft mit sehr privaten Daten</description>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Es2Qeg/rs:fill:150:0/plain/lido-images/2026/12/18/8c559b26-2f99-4bac-a969-55bd23c72213.jpg" />
+        <media:content width="800" url="https://i.ds.at/eefePQ/rs:fill:800:0/plain/lido-images/2026/12/18/8c559b26-2f99-4bac-a969-55bd23c72213.jpg" />
+        <media:credit>REUTERS/Jeenah Moon</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Es2Qeg/rs:fill:150:0/plain/lido-images/2026/12/18/8c559b26-2f99-4bac-a969-55bd23c72213.jpg" />
+      <media:credit>REUTERS/Jeenah Moon</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354240/quiz-von-kartenspielen-und-milchprodukten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354240/quiz-von-kartenspielen-und-milchprodukten?ref=rss</link>

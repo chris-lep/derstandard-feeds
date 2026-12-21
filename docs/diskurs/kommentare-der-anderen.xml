@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354507/klimakrise-und-ungleichheit-haben-gemeinsame-ursachen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354507/klimakrise-und-ungleichheit-haben-gemeinsame-ursachen?ref=rss</link>
+      <title>Klimakrise und Ungleichheit haben gemeinsame Ursachen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Aa1Z5A/rs:fill:150:0/plain/lido-images/2026/12/16/f077d56b-a1ed-4562-8bde-905b2709b97a.jpg"&gt;Während die Wohlhabenden weiter reicher werden, zieht der Staat im Namen der „Fiskaldisziplin“ Geld von Sozial- und Klimaprogrammen ab. Österreich muss sein Wirtschaftskonzept neu aufstellen – und über Vermögenssteuern reden</description>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Aa1Z5A/rs:fill:150:0/plain/lido-images/2026/12/16/f077d56b-a1ed-4562-8bde-905b2709b97a.jpg" />
+        <media:content width="800" url="https://i.ds.at/uoEHzQ/rs:fill:800:0/plain/lido-images/2026/12/16/f077d56b-a1ed-4562-8bde-905b2709b97a.jpg" />
+        <media:credit>APA/WELOVEÖTZTAL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Aa1Z5A/rs:fill:150:0/plain/lido-images/2026/12/16/f077d56b-a1ed-4562-8bde-905b2709b97a.jpg" />
+      <media:credit>APA/WELOVEÖTZTAL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354699/etwas-stimmt-nicht-am-arbeitsmarkt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354699/etwas-stimmt-nicht-am-arbeitsmarkt?ref=rss</link>

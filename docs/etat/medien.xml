@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355374/sachsen-anhalt-schickt-ex-hdj-funktionaer-nothdurft-in-mdr-rundfunkrat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355374/sachsen-anhalt-schickt-ex-hdj-funktionaer-nothdurft-in-mdr-rundfunkrat?ref=rss</link>
+      <title>Sachsen-Anhalt schickt Ex-HDJ-Funktionär Nothdurft in MDR-Rundfunkrat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ff7WhQ/rs:fill:150:0/plain/lido-images/2026/12/21/31652b68-d06e-459c-b664-bfc3227d4dcb.jpg"&gt;Der Staatskanzleichef war Funktionär der mittlerweile verbotenen neonazistischen Heimattreuen Deutschen Jugend</description>
+      <pubDate>Mon, 21 Dec 2026 12:27:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ff7WhQ/rs:fill:150:0/plain/lido-images/2026/12/21/31652b68-d06e-459c-b664-bfc3227d4dcb.jpg" />
+        <media:content width="800" url="https://i.ds.at/vJ7kgQ/rs:fill:800:0/plain/lido-images/2026/12/21/31652b68-d06e-459c-b664-bfc3227d4dcb.jpg" />
+        <media:credit>IMAGO/Michael Taeger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ff7WhQ/rs:fill:150:0/plain/lido-images/2026/12/21/31652b68-d06e-459c-b664-bfc3227d4dcb.jpg" />
+      <media:credit>IMAGO/Michael Taeger</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355338/fpoe-beantragt-schliessung-der-wz-und-ende-des-media-hub-der-wiener-zeitung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355338/fpoe-beantragt-schliessung-der-wz-und-ende-des-media-hub-der-wiener-zeitung?ref=rss</link>
+      <title>FPÖ beantragt Schließung der "WZ" und Ende des Media Hub der Wiener Zeitung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aTalxg/rs:fill:150:0/plain/lido-images/2026/12/21/b600d736-e246-4559-9d3b-6041b55090cb.png"&gt;Wiener Zeitung GmbH solle nur noch die Verlautbarungsplattform des Bundes betreiben, heißt es in Entschließungsantrag</description>
+      <pubDate>Mon, 21 Dec 2026 10:53:20 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aTalxg/rs:fill:150:0/plain/lido-images/2026/12/21/b600d736-e246-4559-9d3b-6041b55090cb.png" />
+        <media:content width="800" url="https://i.ds.at/EKBmxw/rs:fill:800:0/plain/lido-images/2026/12/21/b600d736-e246-4559-9d3b-6041b55090cb.png" />
+        <media:credit>WZ.at Screenshot</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aTalxg/rs:fill:150:0/plain/lido-images/2026/12/21/b600d736-e246-4559-9d3b-6041b55090cb.png" />
+      <media:credit>WZ.at Screenshot</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354926/nahtoderfahrungen-mit-erwin-proell-im-blattsalat?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354926/nahtoderfahrungen-mit-erwin-proell-im-blattsalat?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/33IfZw/rs:fill:150:0/plain/lido-images/2026/12/02/e57f546c-6cd4-4a11-9762-204d0dcabd57.jpg" />
       <media:credit>REUTERS/Chris J Ratcliffe</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352116/marcant-fake-news-und-ns-recherche-wer-die-grimme-online-preise-bekommt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352116/marcant-fake-news-und-ns-recherche-wer-die-grimme-online-preise-bekommt?ref=rss</link>
-      <title>Marcant, Fake News und NS-Recherche: Wer die Grimme-Online-Preise bekommt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Gq4A1A/rs:fill:150:0/plain/lido-images/2026/12/02/b2a6a7e2-b025-4fc6-9868-1689d4362ffb.jpg"&gt;Beispiele für Online-Publizistik in Essen ausgezeichnet</description>
-      <pubDate>Wed, 02 Dec 2026 06:50:26 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Gq4A1A/rs:fill:150:0/plain/lido-images/2026/12/02/b2a6a7e2-b025-4fc6-9868-1689d4362ffb.jpg" />
-        <media:content width="800" url="https://i.ds.at/PcXjtw/rs:fill:800:0/plain/lido-images/2026/12/02/b2a6a7e2-b025-4fc6-9868-1689d4362ffb.jpg" />
-        <media:credit>ZDF und Maximilian Neidlinger, p</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Gq4A1A/rs:fill:150:0/plain/lido-images/2026/12/02/b2a6a7e2-b025-4fc6-9868-1689d4362ffb.jpg" />
-      <media:credit>ZDF und Maximilian Neidlinger, p</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351962/rechtes-portal-exxpress-schrieb-2025-knapp-26-millionen-euro-verlust?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351962/rechtes-portal-exxpress-schrieb-2025-knapp-26-millionen-euro-verlust?ref=rss</link>
-      <title>Rechtes Portal "Exxpress" schrieb 2025 knapp 2,6 Millionen Euro Verlust</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/R-KyTA/rs:fill:150:0/plain/lido-images/2026/12/01/f936ab4c-4e84-4045-8860-ed934189891a.jpg"&gt;In der Bilanz haben sich nach fünf Jahren mittlerweile 9,5 Millionen Euro Verlust angehäuft</description>
-      <pubDate>Tue, 01 Dec 2026 10:50:30 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/R-KyTA/rs:fill:150:0/plain/lido-images/2026/12/01/f936ab4c-4e84-4045-8860-ed934189891a.jpg" />
-        <media:content width="800" url="https://i.ds.at/cpY3uQ/rs:fill:800:0/plain/lido-images/2026/12/01/f936ab4c-4e84-4045-8860-ed934189891a.jpg" />
-        <media:credit>APA/ROLAND SCHLAGER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/R-KyTA/rs:fill:150:0/plain/lido-images/2026/12/01/f936ab4c-4e84-4045-8860-ed934189891a.jpg" />
-      <media:credit>APA/ROLAND SCHLAGER</media:credit>
     </item>
   </channel>
 </rss>
