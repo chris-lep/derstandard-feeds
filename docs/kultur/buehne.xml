@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Bühne.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/buehne.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355650/salzburger-festspiele-duo-im-rennen-um-kaufm228nnische-direktion?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355650/salzburger-festspiele-duo-im-rennen-um-kaufm228nnische-direktion?ref=rss</link>
+      <title>Duo im Rennen um kaufmännische Direktion der Salzburger Festspiele</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zTKtMg/rs:fill:150:0/plain/lido-images/2026/12/22/a23578f8-6c63-460a-aeac-5c01e3a78d1c.jpg"&gt;Unter den beiden Finalisten ist Lukas Crepaz, die Identität der zweiten Bewerberin wurde nicht bekanntgegeben. Die Entscheidung fällt in den Vertragsverhandlungen</description>
+      <pubDate>Tue, 22 Dec 2026 17:36:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zTKtMg/rs:fill:150:0/plain/lido-images/2026/12/22/a23578f8-6c63-460a-aeac-5c01e3a78d1c.jpg" />
+        <media:content width="800" url="https://i.ds.at/hFOg4w/rs:fill:800:0/plain/lido-images/2026/12/22/a23578f8-6c63-460a-aeac-5c01e3a78d1c.jpg" />
+        <media:credit>SF/Stefan Zauner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zTKtMg/rs:fill:150:0/plain/lido-images/2026/12/22/a23578f8-6c63-460a-aeac-5c01e3a78d1c.jpg" />
+      <media:credit>SF/Stefan Zauner</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355533/wintersaison-der-festspiele-erl-waerme-finden-bei-verdi?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355533/wintersaison-der-festspiele-erl-waerme-finden-bei-verdi?ref=rss</link>

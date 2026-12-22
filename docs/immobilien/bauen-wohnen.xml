@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355493/wo-sich-normalverdiener-noch-170-quadratmeter-wohnung-leisten-koennen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355493/wo-sich-normalverdiener-noch-170-quadratmeter-wohnung-leisten-koennen?ref=rss</link>
+      <title>Wo sich Normalverdiener noch 170 Quadratmeter Wohnung leisten können</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IK1jbw/rs:fill:150:0/plain/lido-images/2025/04/13/2e246ff0-073a-448e-8334-31a5004c5382.jpeg"&gt;Mit Ausnahme von Wien gibt es ein erhebliches West-Ost-Gefälle beim Verhältnis von Wohnungspreisen zu Einkommen, zeigt eine Analyse</description>
+      <pubDate>Tue, 22 Dec 2026 15:53:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IK1jbw/rs:fill:150:0/plain/lido-images/2025/04/13/2e246ff0-073a-448e-8334-31a5004c5382.jpeg" />
+        <media:content width="800" url="https://i.ds.at/Y5rYog/rs:fill:800:0/plain/lido-images/2025/04/13/2e246ff0-073a-448e-8334-31a5004c5382.jpeg" />
+        <media:credit>ah_fotobox - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IK1jbw/rs:fill:150:0/plain/lido-images/2025/04/13/2e246ff0-073a-448e-8334-31a5004c5382.jpeg" />
+      <media:credit>ah_fotobox - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355388/bodenpreise-verdoppelten-sich-in-den-vergangenen-elf-jahren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355388/bodenpreise-verdoppelten-sich-in-den-vergangenen-elf-jahren?ref=rss</link>

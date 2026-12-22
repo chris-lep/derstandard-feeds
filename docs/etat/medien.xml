@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355605/sachsen-anhalt-siegmund-beauftragt-kuendigung-von-medienstaatsvertraegen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355605/sachsen-anhalt-siegmund-beauftragt-kuendigung-von-medienstaatsvertraegen?ref=rss</link>
+      <title>Sachsen-Anhalt: Siegmund beauftragt Kündigung von Medienstaatsverträgen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/oRXkoQ/rs:fill:150:0/plain/lido-images/2026/12/22/deaf90e7-a630-481c-b867-e912897f5a9f.jpg"&gt;"Zustimmungsgesetz" wird Landtag vorgelegt</description>
+      <pubDate>Tue, 22 Dec 2026 13:37:47 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/oRXkoQ/rs:fill:150:0/plain/lido-images/2026/12/22/deaf90e7-a630-481c-b867-e912897f5a9f.jpg" />
+        <media:content width="800" url="https://i.ds.at/FGe2fA/rs:fill:800:0/plain/lido-images/2026/12/22/deaf90e7-a630-481c-b867-e912897f5a9f.jpg" />
+        <media:credit>REUTERS/Annegret Hilse</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/oRXkoQ/rs:fill:150:0/plain/lido-images/2026/12/22/deaf90e7-a630-481c-b867-e912897f5a9f.jpg" />
+      <media:credit>REUTERS/Annegret Hilse</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355558/berlusconis-mfe-plant-allianz-mit-youtube-fuer-werbegeschaeft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355558/berlusconis-mfe-plant-allianz-mit-youtube-fuer-werbegeschaeft?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/n6EMmw/rs:fill:150:0/plain/lido-images/2026/12/04/22f7dcc3-9e23-44fa-bbd6-0e9d73bf567a.jpg" />
       <media:credit>Radio Orange 94.0</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352404/ganze-woche-f252hrte-leser-in-die-irre-presserat-r252gte-zeitschrift?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352404/ganze-woche-f252hrte-leser-in-die-irre-presserat-r252gte-zeitschrift?ref=rss</link>
-      <title>Autorin schrieb über Bruder: Presserat rügt "Ganze Woche" wegen Irreführung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg"&gt;Die Autorin verfasste einen kritischen Bericht über das Bundesheer auf Basis von Infos ihres Bruders. Das Medium wollte die familiären Hintergründe offenbar bewusst verschleiern</description>
-      <pubDate>Thu, 03 Dec 2026 10:24:45 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
-        <media:content width="800" url="https://i.ds.at/C8ygqQ/rs:fill:800:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
-        <media:credit>Die Ganze Woche</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/haSGxw/rs:fill:150:0/plain/lido-images/2026/12/03/dea2b1af-1d9e-4dce-b0e0-3529019129e9.jpg" />
-      <media:credit>Die Ganze Woche</media:credit>
     </item>
   </channel>
 </rss>

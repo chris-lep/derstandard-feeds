@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Sonstiges.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355441/historische-urania-lichtbilder-wurden-unesco-dokumentenerbe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355441/historische-urania-lichtbilder-wurden-unesco-dokumentenerbe?ref=rss</link>
+      <title>Historische Urania-Lichtbilder wurden Unesco-Dokumentenerbe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aQyF_Q/rs:fill:150:0/plain/lido-images/2026/12/22/24556a73-3fd5-45ea-9e9e-a02dacb4b406.jpg"&gt;Das Register „Memory of Austria“ wächst auf 92 Einträge. Unter den 13 Neuaufnahmen befindet sich auch die einzigartige, gut 60.000 Stück umfassende Lichtbildersammlung der Wiener Urania</description>
+      <pubDate>Tue, 22 Dec 2026 15:54:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aQyF_Q/rs:fill:150:0/plain/lido-images/2026/12/22/24556a73-3fd5-45ea-9e9e-a02dacb4b406.jpg" />
+        <media:content width="800" url="https://i.ds.at/rjX3WQ/rs:fill:800:0/plain/lido-images/2026/12/22/24556a73-3fd5-45ea-9e9e-a02dacb4b406.jpg" />
+        <media:credit>ÖVA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aQyF_Q/rs:fill:150:0/plain/lido-images/2026/12/22/24556a73-3fd5-45ea-9e9e-a02dacb4b406.jpg" />
+      <media:credit>ÖVA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354521/historiker-ueber-dune-das-imperium-ist-die-uebliche-organisationsform-der-menschheit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354521/historiker-ueber-dune-das-imperium-ist-die-uebliche-organisationsform-der-menschheit?ref=rss</link>

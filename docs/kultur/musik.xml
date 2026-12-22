@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355661/rapper-50-cent-f252r-drogenvergehen-begnadigt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355661/rapper-50-cent-f252r-drogenvergehen-begnadigt?ref=rss</link>
+      <title>Rapper 50 Cent für Drogenvergehen begnadigt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DYrGoA/rs:fill:150:0/plain/lido-images/2026/12/22/de5e4f42-671d-4df5-80b5-43e2ed6016bf.jpg"&gt;Der 51-jährige Rapper war vor rund 30 Jahren wegen des Besitzes und des versuchten Verkaufs von Drogen zu einer mehrere Monate langen Haftstrafe verurteilt worden</description>
+      <pubDate>Tue, 22 Dec 2026 21:01:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DYrGoA/rs:fill:150:0/plain/lido-images/2026/12/22/de5e4f42-671d-4df5-80b5-43e2ed6016bf.jpg" />
+        <media:content width="800" url="https://i.ds.at/F4m8HA/rs:fill:800:0/plain/lido-images/2026/12/22/de5e4f42-671d-4df5-80b5-43e2ed6016bf.jpg" />
+        <media:credit>AFP/KATIE FLORES</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DYrGoA/rs:fill:150:0/plain/lido-images/2026/12/22/de5e4f42-671d-4df5-80b5-43e2ed6016bf.jpg" />
+      <media:credit>AFP/KATIE FLORES</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355516/peter-kraus-findet-handy-filmer-bei-konzerten-eigentlich-furchtbar?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355516/peter-kraus-findet-handy-filmer-bei-konzerten-eigentlich-furchtbar?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3oxLAg/rs:fill:150:0/plain/lido-images/2026/12/03/2645fb58-4cb1-4d2b-b4e9-29dc4dde350b.jpg" />
       <media:credit>© Wiener Konzerthaus / Andrea Humer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352476/195-milliarden-klicks-bad-bunny-hat-2026-bei-spotify-die-nase-vorn?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352476/195-milliarden-klicks-bad-bunny-hat-2026-bei-spotify-die-nase-vorn?ref=rss</link>
-      <title>19,5 Milliarden Klicks: Bad Bunny hat 2026 bei Spotify die Nase vorn</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/scjb8w/rs:fill:150:0/plain/lido-images/2026/12/03/382960a3-8770-4357-8f7d-6f5e1480672f.jpg"&gt;Der Musiker ist bereits zum fünften Mal binnen sieben Jahren an der Spitze der weltweiten Spotify-Rangliste</description>
-      <pubDate>Thu, 03 Dec 2026 13:32:15 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/scjb8w/rs:fill:150:0/plain/lido-images/2026/12/03/382960a3-8770-4357-8f7d-6f5e1480672f.jpg" />
-        <media:content width="800" url="https://i.ds.at/8yprKw/rs:fill:800:0/plain/lido-images/2026/12/03/382960a3-8770-4357-8f7d-6f5e1480672f.jpg" />
-        <media:credit>AFP/CLEMENT MAHOUDEAU</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/scjb8w/rs:fill:150:0/plain/lido-images/2026/12/03/382960a3-8770-4357-8f7d-6f5e1480672f.jpg" />
-      <media:credit>AFP/CLEMENT MAHOUDEAU</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:53:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355413/ein-weihnachtsgeschenk-fuer-die-krone?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355413/ein-weihnachtsgeschenk-fuer-die-krone?ref=rss</link>
+      <title>Ein Weihnachtsgeschenk für die "Krone"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Fmpznw/rs:fill:150:0/plain/lido-images/2026/12/22/744a3f77-319a-4261-83f5-e28433da740f.jpg"&gt;Die Wurm/Sobotka-Affäre kann als Beginn einer Kampagne zum Machtwechsel gelesen werden</description>
+      <pubDate>Tue, 22 Dec 2026 12:50:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Fmpznw/rs:fill:150:0/plain/lido-images/2026/12/22/744a3f77-319a-4261-83f5-e28433da740f.jpg" />
+        <media:content width="800" url="https://i.ds.at/l9Xc-Q/rs:fill:800:0/plain/lido-images/2026/12/22/744a3f77-319a-4261-83f5-e28433da740f.jpg" />
+        <media:credit>IMAGO/Radek Petrasek</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Fmpznw/rs:fill:150:0/plain/lido-images/2026/12/22/744a3f77-319a-4261-83f5-e28433da740f.jpg" />
+      <media:credit>IMAGO/Radek Petrasek</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355343/putins-aggressiver-kurs?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355343/putins-aggressiver-kurs?ref=rss</link>
