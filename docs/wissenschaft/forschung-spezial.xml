@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351440/wie-aus-schwer-verstaendlichen-lauten-sprache-wird?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351440/wie-aus-schwer-verstaendlichen-lauten-sprache-wird?ref=rss</link>
+      <title>Wie aus schwer verständlichen Lauten Sprache wird</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NFT6Ew/rs:fill:150:0/plain/lido-images/2026/11/27/4c714a69-7919-4aa9-9e2e-34c4e1228246.jpg"&gt;Was ein Laut bei Menschen mit eingeschränkter Sprechfähigkeit bedeutet, wissen oft nur die engsten Bezugspersonen. Eine App kann die sehr individuelle Sprache für andere übersetzen</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NFT6Ew/rs:fill:150:0/plain/lido-images/2026/11/27/4c714a69-7919-4aa9-9e2e-34c4e1228246.jpg" />
+        <media:content width="800" url="https://i.ds.at/VGabng/rs:fill:800:0/plain/lido-images/2026/11/27/4c714a69-7919-4aa9-9e2e-34c4e1228246.jpg" />
+        <media:credit>IMAGO/Jordi Mora Igual</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NFT6Ew/rs:fill:150:0/plain/lido-images/2026/11/27/4c714a69-7919-4aa9-9e2e-34c4e1228246.jpg" />
+      <media:credit>IMAGO/Jordi Mora Igual</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350119/was-drohnenforscher-von-vogelschwaermen-lernen-koennen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350119/was-drohnenforscher-von-vogelschwaermen-lernen-koennen?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355279/wird-die-geschichte-im-geschichtsunterricht-abgeschafft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355279/wird-die-geschichte-im-geschichtsunterricht-abgeschafft?ref=rss</link>
+      <title>Wird die Geschichte im Geschichtsunterricht abgeschafft?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/f7LdYg/rs:fill:150:0/plain/lido-images/2026/12/21/524cad32-4cda-4696-8b4a-5aeeb72ffa07.jpg"&gt;Im neuen Lehrplan für "Geschichte und politische Bildung" geht das Wesentliche des Schulfachs verloren: das Verstehen vergangener und fremder Kulturen und Gesellschaften</description>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/f7LdYg/rs:fill:150:0/plain/lido-images/2026/12/21/524cad32-4cda-4696-8b4a-5aeeb72ffa07.jpg" />
+        <media:content width="800" url="https://i.ds.at/CVt_Fw/rs:fill:800:0/plain/lido-images/2026/12/21/524cad32-4cda-4696-8b4a-5aeeb72ffa07.jpg" />
+        <media:credit>ATRPhoto - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/f7LdYg/rs:fill:150:0/plain/lido-images/2026/12/21/524cad32-4cda-4696-8b4a-5aeeb72ffa07.jpg" />
+      <media:credit>ATRPhoto - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354507/klimakrise-und-ungleichheit-haben-gemeinsame-ursachen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354507/klimakrise-und-ungleichheit-haben-gemeinsame-ursachen?ref=rss</link>

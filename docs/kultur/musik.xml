@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355516/peter-kraus-findet-handy-filmer-bei-konzerten-eigentlich-furchtbar?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355516/peter-kraus-findet-handy-filmer-bei-konzerten-eigentlich-furchtbar?ref=rss</link>
+      <title>Peter Kraus findet Handy-Filmer bei Konzerten "eigentlich furchtbar"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ri3pBA/rs:fill:150:0/plain/lido-images/2026/12/22/e1f7eaf6-e56c-41ac-b170-c5e1e66e0732.jpg"&gt;Der legendäre Rock'n'Roll-Sänger sieht aber auch positive Seiten daran – 2027 geht er mit seinem Sohn Mike auf Tour und kommt auch nach Wien</description>
+      <pubDate>Tue, 22 Dec 2026 09:29:43 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ri3pBA/rs:fill:150:0/plain/lido-images/2026/12/22/e1f7eaf6-e56c-41ac-b170-c5e1e66e0732.jpg" />
+        <media:content width="800" url="https://i.ds.at/pA1wUA/rs:fill:800:0/plain/lido-images/2026/12/22/e1f7eaf6-e56c-41ac-b170-c5e1e66e0732.jpg" />
+        <media:credit>IMAGO/Funke Foto Services</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ri3pBA/rs:fill:150:0/plain/lido-images/2026/12/22/e1f7eaf6-e56c-41ac-b170-c5e1e66e0732.jpg" />
+      <media:credit>IMAGO/Funke Foto Services</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355378/merge-im-porgy-als-reizvolle-stilkollision?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355378/merge-im-porgy-als-reizvolle-stilkollision?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/scjb8w/rs:fill:150:0/plain/lido-images/2026/12/03/382960a3-8770-4357-8f7d-6f5e1480672f.jpg" />
       <media:credit>AFP/CLEMENT MAHOUDEAU</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352462/jennifer-lopez-kommt-im-juli-2027-in-die-wiener-stadthalle?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352462/jennifer-lopez-kommt-im-juli-2027-in-die-wiener-stadthalle?ref=rss</link>
-      <title>Jennifer Lopez kommt im Juli 2027 in die Wiener Stadthalle</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/t_9lpQ/rs:fill:150:0/plain/lido-images/2026/12/03/70fed8af-8b7f-42fc-bfd7-b46cd288a07d.jpg"&gt;Im Sommer 2027 spielt die Sängerin erstmals eine Show in Österreich</description>
-      <pubDate>Thu, 03 Dec 2026 12:48:27 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/t_9lpQ/rs:fill:150:0/plain/lido-images/2026/12/03/70fed8af-8b7f-42fc-bfd7-b46cd288a07d.jpg" />
-        <media:content width="800" url="https://i.ds.at/90eWbQ/rs:fill:800:0/plain/lido-images/2026/12/03/70fed8af-8b7f-42fc-bfd7-b46cd288a07d.jpg" />
-        <media:credit>AFP/KATIE FLORES</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/t_9lpQ/rs:fill:150:0/plain/lido-images/2026/12/03/70fed8af-8b7f-42fc-bfd7-b46cd288a07d.jpg" />
-      <media:credit>AFP/KATIE FLORES</media:credit>
     </item>
   </channel>
 </rss>

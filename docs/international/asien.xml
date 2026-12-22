@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Asien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/asien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 20:12:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355551/nordkoreas-machthaber-kim-kuendigt-ausbau-von-atomwaffenarsenal-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355551/nordkoreas-machthaber-kim-kuendigt-ausbau-von-atomwaffenarsenal-an?ref=rss</link>
+      <title>Nordkoreas Machthaber Kim kündigt Ausbau von Atomwaffenarsenal an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CRH9Hw/rs:fill:150:0/plain/lido-images/2026/12/22/7ebeaf8e-b89a-4038-b89d-ece692ed1959.jpg"&gt;Wegen seines Atomwaffen- und Raketenprogramms unterliegt Nordkorea seit Jahren umfassenden internationalen Sanktionen</description>
+      <pubDate>Tue, 22 Dec 2026 11:07:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CRH9Hw/rs:fill:150:0/plain/lido-images/2026/12/22/7ebeaf8e-b89a-4038-b89d-ece692ed1959.jpg" />
+        <media:content width="800" url="https://i.ds.at/Ps3J7g/rs:fill:800:0/plain/lido-images/2026/12/22/7ebeaf8e-b89a-4038-b89d-ece692ed1959.jpg" />
+        <media:credit>via REUTERS/KCNA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CRH9Hw/rs:fill:150:0/plain/lido-images/2026/12/22/7ebeaf8e-b89a-4038-b89d-ece692ed1959.jpg" />
+      <media:credit>via REUTERS/KCNA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355154/explosion-in-indischem-bergwerk-hoffnung-auf-220berlebende-schwindet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355154/explosion-in-indischem-bergwerk-hoffnung-auf-220berlebende-schwindet?ref=rss</link>

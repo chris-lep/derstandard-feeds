@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Archäologie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:10:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355497/sarkophage-von-ehefrau-und-sohn-des-pharaos-ramses-ii-entdeckt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355497/sarkophage-von-ehefrau-und-sohn-des-pharaos-ramses-ii-entdeckt?ref=rss</link>
+      <title>Sarkophage von Ehefrau und Sohn des Pharaos Ramses II. entdeckt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Hfj7Tg/rs:fill:150:0/plain/lido-images/2026/12/22/d590d7a7-5838-4812-994e-5cd6ca635c52.jpg"&gt;Erst jetzt fanden Archäologen eine versiegelte Grabkammer mit den Sarkophagen, die zu den Familienmitgliedern des berühmten altägyptischen Königs gehören dürften</description>
+      <pubDate>Tue, 22 Dec 2026 10:57:33 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Hfj7Tg/rs:fill:150:0/plain/lido-images/2026/12/22/d590d7a7-5838-4812-994e-5cd6ca635c52.jpg" />
+        <media:content width="800" url="https://i.ds.at/pujRBw/rs:fill:800:0/plain/lido-images/2026/12/22/d590d7a7-5838-4812-994e-5cd6ca635c52.jpg" />
+        <media:credit>AFP</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Hfj7Tg/rs:fill:150:0/plain/lido-images/2026/12/22/d590d7a7-5838-4812-994e-5cd6ca635c52.jpg" />
+      <media:credit>AFP</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354875/kein-seniler-gott-neu-entzifferte-verse-stellen-3000-jahre-altes-epos-auf-den-kopf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354875/kein-seniler-gott-neu-entzifferte-verse-stellen-3000-jahre-altes-epos-auf-den-kopf?ref=rss</link>

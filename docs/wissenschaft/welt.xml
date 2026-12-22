@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Welt.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/welt.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355246/daenischer-mathematiker-loest-nach-20-jahren-gigantisches-lego-problem?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355246/daenischer-mathematiker-loest-nach-20-jahren-gigantisches-lego-problem?ref=rss</link>
+      <title>Dänischer Mathematiker löst nach 20 Jahren gigantisches Lego-Problem</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/UMzUeg/rs:fill:150:0/plain/lido-images/2026/12/20/7bdf379d-2c8b-4234-a222-d0baa5a08312.jpg"&gt;Wie viele verschiedene Konstruktionen lassen sich aus elf klassischen Lego-Steinen bilden? Søren Eilers hat jetzt mit KI und Supercomputern eine Zahl mit 19 Stellen ermittelt</description>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/UMzUeg/rs:fill:150:0/plain/lido-images/2026/12/20/7bdf379d-2c8b-4234-a222-d0baa5a08312.jpg" />
+        <media:content width="800" url="https://i.ds.at/LoyTtw/rs:fill:800:0/plain/lido-images/2026/12/20/7bdf379d-2c8b-4234-a222-d0baa5a08312.jpg" />
+        <media:credit>APA/dpa/Daniel Karmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/UMzUeg/rs:fill:150:0/plain/lido-images/2026/12/20/7bdf379d-2c8b-4234-a222-d0baa5a08312.jpg" />
+      <media:credit>APA/dpa/Daniel Karmann</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355088/jeder-vierte-in-oesterreich-glaubt-an-geheime-weltregierung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355088/jeder-vierte-in-oesterreich-glaubt-an-geheime-weltregierung?ref=rss</link>

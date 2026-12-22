@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355388/bodenpreise-verdoppelten-sich-in-den-vergangenen-elf-jahren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355388/bodenpreise-verdoppelten-sich-in-den-vergangenen-elf-jahren?ref=rss</link>
+      <title>Bodenpreise verdoppelten sich in den vergangenen elf Jahren</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mrP8Ag/rs:fill:150:0/plain/lido-images/2026/12/21/2d223280-8e40-43fb-92a6-56fb7d8ea818.jpg"&gt;Das Wohnimmobilien-Dashboard der Nationalbank wurde um einen Bodenpreisindex erweitert</description>
+      <pubDate>Tue, 22 Dec 2026 06:25:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mrP8Ag/rs:fill:150:0/plain/lido-images/2026/12/21/2d223280-8e40-43fb-92a6-56fb7d8ea818.jpg" />
+        <media:content width="800" url="https://i.ds.at/_sWh2A/rs:fill:800:0/plain/lido-images/2026/12/21/2d223280-8e40-43fb-92a6-56fb7d8ea818.jpg" />
+        <media:credit>AdobeStock/Ralf Geithe</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mrP8Ag/rs:fill:150:0/plain/lido-images/2026/12/21/2d223280-8e40-43fb-92a6-56fb7d8ea818.jpg" />
+      <media:credit>AdobeStock/Ralf Geithe</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354939/markus-k-war-wohnungslos-mir-wurde-mitgeteilt-dass-ich-in-15-minuten-ausziehe?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354939/markus-k-war-wohnungslos-mir-wurde-mitgeteilt-dass-ich-in-15-minuten-ausziehe?ref=rss</link>
@@ -328,6 +342,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ZNxOqQ/rs:fill:150:0/plain/lido-images/2026/11/19/27ff20f9-57f0-4e73-80c7-18767885dec6.jpg" />
       <media:credit>Randy Duchaine/Alamy</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000308745/ab-wann-brauchen-kinder-ein-eigenes-zimmer-und-wie-sollte-es-aussehen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000308745/ab-wann-brauchen-kinder-ein-eigenes-zimmer-und-wie-sollte-es-aussehen?ref=rss</link>
+      <title>Ab wann brauchen Kinder ein eigenes Zimmer, und wie sollte es aussehen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ggSLRg/rs:fill:150:0/plain/lido-images/2026/02/16/08aed62e-e648-4d11-bd35-72fb8ed9eb8e.jpg"&gt;Die Frage, ab wann ein Kinderzimmer nötig ist, beschäftigt viele Eltern. Fachleute erklären, ab welchem Alter der Rückzugsort unverzichtbar ist</description>
+      <pubDate>Tue, 17 Feb 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ggSLRg/rs:fill:150:0/plain/lido-images/2026/02/16/08aed62e-e648-4d11-bd35-72fb8ed9eb8e.jpg" />
+        <media:content width="800" url="https://i.ds.at/I9SzAw/rs:fill:800:0/plain/lido-images/2026/02/16/08aed62e-e648-4d11-bd35-72fb8ed9eb8e.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ggSLRg/rs:fill:150:0/plain/lido-images/2026/02/16/08aed62e-e648-4d11-bd35-72fb8ed9eb8e.jpg" />
+      <media:credit>Getty Images</media:credit>
     </item>
   </channel>
 </rss>

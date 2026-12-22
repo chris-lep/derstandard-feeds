@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 12:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353138/bmw-x7-mit-platz-fuer-sieben-und-es-kommt-doch-auf-die-groesse-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353138/bmw-x7-mit-platz-fuer-sieben-und-es-kommt-doch-auf-die-groesse-an?ref=rss</link>
+      <title>BMW X7 mit Platz für sieben: Und es kommt doch auf die Größe an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tuJYNw/rs:fill:150:0/plain/lido-images/2026/12/08/02148bd7-2d1d-4260-99fe-196068b103da.jpg"&gt;Der Nobel-SUV zählt zu den größten seiner Gattung und ist ganz auf Komfort ausgerichtet, hat aber auch ausreichend Leistung, um das Gewicht zu stemmen</description>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tuJYNw/rs:fill:150:0/plain/lido-images/2026/12/08/02148bd7-2d1d-4260-99fe-196068b103da.jpg" />
+        <media:content width="800" url="https://i.ds.at/wjzIog/rs:fill:800:0/plain/lido-images/2026/12/08/02148bd7-2d1d-4260-99fe-196068b103da.jpg" />
+        <media:credit>Andreas Stockinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tuJYNw/rs:fill:150:0/plain/lido-images/2026/12/08/02148bd7-2d1d-4260-99fe-196068b103da.jpg" />
+      <media:credit>Andreas Stockinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353132/der-opel-astra-schaut-boese-ist-aber-brav-bis-zum-anschlag?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353132/der-opel-astra-schaut-boese-ist-aber-brav-bis-zum-anschlag?ref=rss</link>

@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355466/anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355466/anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle?ref=rss</link>
+      <title>Anthropic verschärft Sicherheitsregeln für KI-Modelle</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gjKV2A/rs:fill:150:0/plain/lido-images/2026/12/22/ab7ba440-ef89-4c90-a683-69dffc42a0fe.jpg"&gt;Die Änderungen an Chatbot Claudes Regelwerk sollen sicherstellen, dass die Systeme unter menschlicher Kontrolle bleiben, so das Unternehmen</description>
+      <pubDate>Tue, 22 Dec 2026 06:14:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gjKV2A/rs:fill:150:0/plain/lido-images/2026/12/22/ab7ba440-ef89-4c90-a683-69dffc42a0fe.jpg" />
+        <media:content width="800" url="https://i.ds.at/woI2lQ/rs:fill:800:0/plain/lido-images/2026/12/22/ab7ba440-ef89-4c90-a683-69dffc42a0fe.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gjKV2A/rs:fill:150:0/plain/lido-images/2026/12/22/ab7ba440-ef89-4c90-a683-69dffc42a0fe.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355457/us-kongress-billigt-verschaerfte-chipexporte-protest-aus-eu-und-china?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355457/us-kongress-billigt-verschaerfte-chipexporte-protest-aus-eu-und-china?ref=rss</link>
+      <title>US-Kongress billigt verschärfte Chipexporte: Protest aus EU und China</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Odbjrg/rs:fill:150:0/plain/lido-images/2026/12/22/ea339169-7b76-41fd-ae12-ad17f81167b2.jpg"&gt;China kündigte mögliche Gegenmaßnahmen an. Von dem Gesetz wären auch niederländische und deutsche Firmen betroffen</description>
+      <pubDate>Tue, 22 Dec 2026 05:01:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Odbjrg/rs:fill:150:0/plain/lido-images/2026/12/22/ea339169-7b76-41fd-ae12-ad17f81167b2.jpg" />
+        <media:content width="800" url="https://i.ds.at/no99Sw/rs:fill:800:0/plain/lido-images/2026/12/22/ea339169-7b76-41fd-ae12-ad17f81167b2.jpg" />
+        <media:credit>APA/BARBARA GINDL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Odbjrg/rs:fill:150:0/plain/lido-images/2026/12/22/ea339169-7b76-41fd-ae12-ad17f81167b2.jpg" />
+      <media:credit>APA/BARBARA GINDL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354008/ist-die-ki-der-bessere-dr-google?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354008/ist-die-ki-der-bessere-dr-google?ref=rss</link>

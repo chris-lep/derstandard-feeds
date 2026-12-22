@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Sachpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sachpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355559/pais-kompetenzzentrum-entsteht-im-universitaetsklinikum-tulln?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355559/pais-kompetenzzentrum-entsteht-im-universitaetsklinikum-tulln?ref=rss</link>
+      <title>PAIS-Kompetenzzentrum entsteht im Universitätsklinikum Tulln</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/P1XlHw/rs:fill:150:0/plain/lido-images/2026/12/22/4187346a-606b-4eb0-bd0b-f2cb3f5b3516.jpg"&gt;Mit dem Kompetenzzentrum für postakute Infektionssyndrome sollen auch Menschen mit ME/CFS Hilfe erhalten</description>
+      <pubDate>Tue, 22 Dec 2026 11:20:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/P1XlHw/rs:fill:150:0/plain/lido-images/2026/12/22/4187346a-606b-4eb0-bd0b-f2cb3f5b3516.jpg" />
+        <media:content width="800" url="https://i.ds.at/c5J17A/rs:fill:800:0/plain/lido-images/2026/12/22/4187346a-606b-4eb0-bd0b-f2cb3f5b3516.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/P1XlHw/rs:fill:150:0/plain/lido-images/2026/12/22/4187346a-606b-4eb0-bd0b-f2cb3f5b3516.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355423/messenger-220berwachung-neuer-gesetzesentwurf-in-einigen-wochen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355423/messenger-220berwachung-neuer-gesetzesentwurf-in-einigen-wochen?ref=rss</link>
@@ -20,6 +34,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/8Y-RNA/rs:fill:150:0/plain/lido-images/2025/10/24/68d77606-498e-442d-b138-86abcb1d748e.jpeg" />
       <media:credit>imago images/CHROMORANGE</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355327/nach-spenden-flop-wie-nun-doch-30-millionen-gegen-armut-helfen-sollen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355327/nach-spenden-flop-wie-nun-doch-30-millionen-gegen-armut-helfen-sollen?ref=rss</link>
+      <title>Nach Spenden-Flop: Wie nun doch 30 Millionen gegen Armut helfen sollen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AZtIGA/rs:fill:150:0/plain/lido-images/2026/11/19/eaf4bfca-8d72-42be-a041-126029d4db6e.jpg"&gt;Weil niemand in den neuen Fonds für Armutsbekämpfung einzahlen wollte, trieb Sozialministerin Schumann doch noch Steuergeld auf. Jetzt liegt eine Liste geförderter Projekte vor</description>
+      <pubDate>Mon, 21 Dec 2026 13:02:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AZtIGA/rs:fill:150:0/plain/lido-images/2026/11/19/eaf4bfca-8d72-42be-a041-126029d4db6e.jpg" />
+        <media:content width="800" url="https://i.ds.at/OZ9YLg/rs:fill:800:0/plain/lido-images/2026/11/19/eaf4bfca-8d72-42be-a041-126029d4db6e.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AZtIGA/rs:fill:150:0/plain/lido-images/2026/11/19/eaf4bfca-8d72-42be-a041-126029d4db6e.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354666/armut-oder-jobwunder-wie-es-schutzberechtigten-nach-verlust-der-sozialhilfe-erging?ref=rss</guid>

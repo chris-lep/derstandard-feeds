@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355477/interne-pruefung-zum-vorwurf-der-op-vorreihungen-in-gmunden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355477/interne-pruefung-zum-vorwurf-der-op-vorreihungen-in-gmunden?ref=rss</link>
+      <title>Interne Prüfung zum Vorwurf der OP-Vorreihungen in Gmunden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/DeqAkg/rs:fill:150:0/plain/lido-images/2026/12/22/fb07989b-6f93-4895-b4e8-a26864212509.jpg"&gt;Oberösterreichische Gesundheitsholding weist die Anschuldigungen weiterhin zurück. Transparency International nennt Phänomen informeller Zahlungen im Gesundheitsbereich in Österreich "riesig"</description>
+      <pubDate>Tue, 22 Dec 2026 09:12:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/DeqAkg/rs:fill:150:0/plain/lido-images/2026/12/22/fb07989b-6f93-4895-b4e8-a26864212509.jpg" />
+        <media:content width="800" url="https://i.ds.at/kQzUbA/rs:fill:800:0/plain/lido-images/2026/12/22/fb07989b-6f93-4895-b4e8-a26864212509.jpg" />
+        <media:credit>APA/BARBARA GINDL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/DeqAkg/rs:fill:150:0/plain/lido-images/2026/12/22/fb07989b-6f93-4895-b4e8-a26864212509.jpg" />
+      <media:credit>APA/BARBARA GINDL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354386/runterfahren-lockerer-takten-durchatmen-wie-man-streit-zu-weihnachten-verhindert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354386/runterfahren-lockerer-takten-durchatmen-wie-man-streit-zu-weihnachten-verhindert?ref=rss</link>
@@ -24,7 +38,7 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355430/wechsel-in-wiener-oevp-korosec-soll-neue-nichtamtsfuehrende-stadtraetin-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355430/wechsel-in-wiener-oevp-korosec-soll-neue-nichtamtsfuehrende-stadtraetin-werden?ref=rss</link>
-      <title>Wechsel in Wiener ÖVP: Korosec soll neue nichtamtsführende Stadträtin werden</title>
+      <title>Wechsel in Wiener ÖVP: Korosec soll nichtamtsführende Stadträtin werden</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/wt_G8g/rs:fill:150:0/plain/lido-images/2026/12/21/7a5c773e-4cef-4ddd-920f-a7a9b191cdad.jpg"&gt;Der Umbau wird notwendig, weil die bisherige Stadträtin Kasia Greco auf eigenen Wunsch in die Privatwirtschaft wechselt. Der Wechsel soll im Jänner erfolgen</description>
       <pubDate>Mon, 21 Dec 2026 16:30:23 Z</pubDate>
       <media:group>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/d-70DA/rs:fill:150:0/plain/lido-images/2026/12/13/9300b01d-f256-4679-913e-f26fea84fee5.jpg" />
       <media:credit>IMAGO/Loredana Sangiuliano / SOP</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353866/14-j228hriger-wiener-starb-beim-trainsurfen-in-nieder246sterreich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353866/14-j228hriger-wiener-starb-beim-trainsurfen-in-nieder246sterreich?ref=rss</link>
-      <title>14-jähriger Wiener starb beim "Trainsurfen" in Niederösterreich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg"&gt;Am Freitagabend fanden Einsatzkräfte einen reglosen Jugendlichen zwischen Bahngleisen beim Bahnhof Perchtoldsdorf. Die Polizei sucht die beiden Begleiter des 14-Jährigen</description>
-      <pubDate>Sat, 12 Dec 2026 10:08:54 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-        <media:content width="800" url="https://i.ds.at/W-O-Sw/rs:fill:800:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-        <media:credit>IMAGO/Sven Simon</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-      <media:credit>IMAGO/Sven Simon</media:credit>
     </item>
   </channel>
 </rss>

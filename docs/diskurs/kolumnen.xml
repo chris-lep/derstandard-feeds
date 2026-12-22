@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355343/putins-aggressiver-kurs?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355343/putins-aggressiver-kurs?ref=rss</link>
+      <title>Putins aggressiver Kurs</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2VTkZg/rs:fill:150:0/plain/lido-images/2026/12/21/15404fc5-d57d-4493-a8cd-633c679b0fac.jpg"&gt;Solange es in Russland keinen Widerstand gibt, so lange wird der russische Präsident den Krieg weiterführen</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2VTkZg/rs:fill:150:0/plain/lido-images/2026/12/21/15404fc5-d57d-4493-a8cd-633c679b0fac.jpg" />
+        <media:content width="800" url="https://i.ds.at/BDyrqA/rs:fill:800:0/plain/lido-images/2026/12/21/15404fc5-d57d-4493-a8cd-633c679b0fac.jpg" />
+        <media:credit>IMAGO/Grigory Sysoev</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2VTkZg/rs:fill:150:0/plain/lido-images/2026/12/21/15404fc5-d57d-4493-a8cd-633c679b0fac.jpg" />
+      <media:credit>IMAGO/Grigory Sysoev</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355434/das-unheilvolle-praesidentenportraet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355434/das-unheilvolle-praesidentenportraet?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355421/auch-nur-menschen-selbst-ki-agenten-erzeugen-sinnlose-buerokratie?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355421/auch-nur-menschen-selbst-ki-agenten-erzeugen-sinnlose-buerokratie?ref=rss</link>
+      <title>Auch nur Menschen: Selbst KI-Agenten erzeugen sinnlose Bürokratie</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xsnRLw/rs:fill:150:0/plain/lido-images/2026/12/21/0ea86c36-eea5-4e3e-8907-08445972c977.jpg"&gt;Skripte, Berichte, Memos und 61.000 Genehmigungsanfragen pro Tag</description>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xsnRLw/rs:fill:150:0/plain/lido-images/2026/12/21/0ea86c36-eea5-4e3e-8907-08445972c977.jpg" />
+        <media:content width="800" url="https://i.ds.at/KuQ_gg/rs:fill:800:0/plain/lido-images/2026/12/21/0ea86c36-eea5-4e3e-8907-08445972c977.jpg" />
+        <media:credit>Studiocanal</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xsnRLw/rs:fill:150:0/plain/lido-images/2026/12/21/0ea86c36-eea5-4e3e-8907-08445972c977.jpg" />
+      <media:credit>Studiocanal</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355347/indien-astrologie-apps-mit-ki-chatbots-mittlerweile-beliebter-als-dating-apps?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355347/indien-astrologie-apps-mit-ki-chatbots-mittlerweile-beliebter-als-dating-apps?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/LGDhAg/rs:fill:150:0/plain/lido-images/2026/09/25/22cb8c1c-aa1b-432b-a452-c1202dff563c.jpg" />
       <media:credit>VZ_Art - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351721/klimaanlage-mit-salzloesung-spart-bis-zu-65-prozent-energiekosten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351721/klimaanlage-mit-salzloesung-spart-bis-zu-65-prozent-energiekosten?ref=rss</link>
-      <title>Klimaanlage mit Salzlösung spart bis zu 65 Prozent Energiekosten</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/E9Cj6Q/rs:fill:150:0/plain/lido-images/2026/11/30/0f02874a-99bf-40b1-bd6f-e0ade1c4e6ee.jpg"&gt;Das System von Blue Frontier setzt auf Lufttrocknung und Sumpfkühlung und verzichtet dabei auf ein konventionelles Kältemittel</description>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/E9Cj6Q/rs:fill:150:0/plain/lido-images/2026/11/30/0f02874a-99bf-40b1-bd6f-e0ade1c4e6ee.jpg" />
-        <media:content width="800" url="https://i.ds.at/efA6_w/rs:fill:800:0/plain/lido-images/2026/11/30/0f02874a-99bf-40b1-bd6f-e0ade1c4e6ee.jpg" />
-        <media:credit>Blue Frontier</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/E9Cj6Q/rs:fill:150:0/plain/lido-images/2026/11/30/0f02874a-99bf-40b1-bd6f-e0ade1c4e6ee.jpg" />
-      <media:credit>Blue Frontier</media:credit>
     </item>
   </channel>
 </rss>

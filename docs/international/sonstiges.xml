@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354981/bekommt-trumps-gazaplan-unter-eisenkot-eine-neue-chance?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354981/bekommt-trumps-gazaplan-unter-eisenkot-eine-neue-chance?ref=rss</link>
+      <title>Bekommt Trumps Gazaplan unter Eisenkot eine neue Chance?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZrU42Q/rs:fill:150:0/plain/lido-images/2026/12/22/a665dff0-32dc-4f27-9ea9-f77ae8552fa1.jpg"&gt;Die Hamas ist im von ihr kontrollierten Teil des Gazastreifens weiter an der Macht. Israels neue Regierung setzt eine Frist für ihre Entwaffnung</description>
+      <pubDate>Tue, 22 Dec 2026 12:28:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZrU42Q/rs:fill:150:0/plain/lido-images/2026/12/22/a665dff0-32dc-4f27-9ea9-f77ae8552fa1.jpg" />
+        <media:content width="800" url="https://i.ds.at/i6rx7Q/rs:fill:800:0/plain/lido-images/2026/12/22/a665dff0-32dc-4f27-9ea9-f77ae8552fa1.jpg" />
+        <media:credit>IMAGO/Hassan Salem</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZrU42Q/rs:fill:150:0/plain/lido-images/2026/12/22/a665dff0-32dc-4f27-9ea9-f77ae8552fa1.jpg" />
+      <media:credit>IMAGO/Hassan Salem</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355361/wer-kontrolliert-kuenftig-den-unsinkbaren-flugzeugtraeger-mit-palmen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355361/wer-kontrolliert-kuenftig-den-unsinkbaren-flugzeugtraeger-mit-palmen?ref=rss</link>
+      <title>Wer kontrolliert künftig den "unsinkbaren Flugzeugträger mit Palmen"?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hwzAUw/rs:fill:150:0/plain/lido-images/2026/03/21/69b7ea06-4564-47e5-8e41-11f7c140ee95.jpg"&gt;Donald Trump verunmöglichte bisher die Rückgabe des Chagos-Archipels von London an Mauritius. Nun veröffentlichen die Malediven Beweise, die ihrerseits Ansprüche untermauern sollen</description>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hwzAUw/rs:fill:150:0/plain/lido-images/2026/03/21/69b7ea06-4564-47e5-8e41-11f7c140ee95.jpg" />
+        <media:content width="800" url="https://i.ds.at/mQlgEA/rs:fill:800:0/plain/lido-images/2026/03/21/69b7ea06-4564-47e5-8e41-11f7c140ee95.jpg" />
+        <media:credit>REUTERS/Handout .</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hwzAUw/rs:fill:150:0/plain/lido-images/2026/03/21/69b7ea06-4564-47e5-8e41-11f7c140ee95.jpg" />
+      <media:credit>REUTERS/Handout .</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354838/if-ai-takes-all-the-jobs-what-will-people-do-all-day?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354838/if-ai-takes-all-the-jobs-what-will-people-do-all-day?ref=rss</link>
+      <title>If AI takes all the jobs, what will people do all day?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KsmW_w/rs:fill:150:0/plain/lido-images/2026/12/17/f72698eb-9c59-492d-9924-2d23dc4841f1.jpg"&gt;For clues, look at the millions who already work when they don’t have to</description>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KsmW_w/rs:fill:150:0/plain/lido-images/2026/12/17/f72698eb-9c59-492d-9924-2d23dc4841f1.jpg" />
+        <media:content width="800" url="https://i.ds.at/MjxLuQ/rs:fill:800:0/plain/lido-images/2026/12/17/f72698eb-9c59-492d-9924-2d23dc4841f1.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KsmW_w/rs:fill:150:0/plain/lido-images/2026/12/17/f72698eb-9c59-492d-9924-2d23dc4841f1.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355452/-uno-sicherheitsrat-nominiert-vorl228ufige-generalsekret228rin?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355452/-uno-sicherheitsrat-nominiert-vorl228ufige-generalsekret228rin?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Ge2yuw/rs:fill:150:0/plain/lido-images/2026/12/08/c5bd2540-ebe3-4c92-9915-33f86d29407b.jpg" />
       <media:credit>via REUTERS/Hendrik Schmidt</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353156/gericht-in-kenia-gesundheitsabkommen-mit-usa-ist-verfassungswidrig?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353156/gericht-in-kenia-gesundheitsabkommen-mit-usa-ist-verfassungswidrig?ref=rss</link>
-      <title>Gericht in Kenia: Gesundheitsabkommen mit USA ist verfassungswidrig</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg"&gt;Das Abkommen entspricht laut einem Urteil nicht den kenianischen Datenschutzbestimmungen</description>
-      <pubDate>Tue, 08 Dec 2026 17:07:48 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
-        <media:content width="800" url="https://i.ds.at/ztmO0A/rs:fill:800:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
-        <media:credit>REUTERS/Monicah Mwangi</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/5WbEAg/rs:fill:150:0/plain/lido-images/2026/12/08/b48eed08-08d5-46a9-8a66-a6c1386a3c0c.jpg" />
-      <media:credit>REUTERS/Monicah Mwangi</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353100/fast-100-tote-bei-heftigen-k228mpfen-im-s252dwesten-somalias?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353100/fast-100-tote-bei-heftigen-k228mpfen-im-s252dwesten-somalias?ref=rss</link>
-      <title>Fast 100 Tote bei heftigen Kämpfen im Südwesten Somalias</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg"&gt;Bis zu 15 Zivilisten sollen unter den Getöteten sein. Laut einem Arzt sei die Stadt Baidoa "zur Hölle auf Erden geworden"</description>
-      <pubDate>Tue, 08 Dec 2026 09:27:56 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
-        <media:content width="800" url="https://i.ds.at/TELpkw/rs:fill:800:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
-        <media:credit>REUTERS/Stringer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/dVjKkQ/rs:fill:150:0/plain/lido-images/2026/12/08/a433e872-5bb3-4157-969f-1f569d43d24d.jpg" />
-      <media:credit>REUTERS/Stringer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss</link>
-      <title>Gemischte Bilanz zwei Jahre nach dem Sturz des Assad-Regimes</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg"&gt;Interimspräsident Ahmed al-Sharaa hat das vom Bürgerkrieg zerstörte Land auf die internationale Bühne zurückgebracht. Aber im Inneren steigen Armut und Frustration</description>
-      <pubDate>Tue, 08 Dec 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
-        <media:content width="800" url="https://i.ds.at/kyo3xQ/rs:fill:800:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
-        <media:credit>AFP/MAHMUD HAMS</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/rFsj8Q/rs:fill:150:0/plain/lido-images/2026/12/05/e844762b-0a8f-4352-8b18-5b2ff8036beb.jpg" />
-      <media:credit>AFP/MAHMUD HAMS</media:credit>
     </item>
   </channel>
 </rss>
