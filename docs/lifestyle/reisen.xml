@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Reisen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/reisen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354382/sechs-ungewoehnliche-ziele-fuer-den-skiurlaub?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354382/sechs-ungewoehnliche-ziele-fuer-den-skiurlaub?ref=rss</link>
+      <title>Sechs ungewöhnliche Ziele für den Skiurlaub</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QYXn7g/rs:fill:150:0/plain/lido-images/2026/12/15/c2d4b323-5473-44a6-b535-52ec133e8f90.jpg"&gt;Immer nur Österreich, Südtirol oder die Schweiz? Wer im Skiurlaub mehr erleben möchte als volle Pisten und Après-Ski, findet andernorts spannende Alternativen</description>
+      <pubDate>Wed, 23 Dec 2026 17:06:43 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QYXn7g/rs:fill:150:0/plain/lido-images/2026/12/15/c2d4b323-5473-44a6-b535-52ec133e8f90.jpg" />
+        <media:content width="800" url="https://i.ds.at/-WBDdw/rs:fill:800:0/plain/lido-images/2026/12/15/c2d4b323-5473-44a6-b535-52ec133e8f90.jpg" />
+        <media:credit>Unsplash</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QYXn7g/rs:fill:150:0/plain/lido-images/2026/12/15/c2d4b323-5473-44a6-b535-52ec133e8f90.jpg" />
+      <media:credit>Unsplash</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354321/romantik-zwischen-den-jahren-fuenf-destination-dupes-fuer-verliebte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354321/romantik-zwischen-den-jahren-fuenf-destination-dupes-fuer-verliebte?ref=rss</link>

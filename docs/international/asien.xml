@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Asien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/asien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355779/taliban-zw246lf-tote-bei-pakistanischem-luftangriff-in-afghanistan?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355779/taliban-zw246lf-tote-bei-pakistanischem-luftangriff-in-afghanistan?ref=rss</link>
+      <title>Taliban melden zwölf Tote bei pakistanischem Luftangriff in Afghanistan</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NL5O-g/rs:fill:150:0/plain/lido-images/2026/12/23/85ec67b5-e6d8-4f01-bb3e-4d43c6382ed6.jpg"&gt;Mindestens acht Zivilisten wurden bei dem pakistanischen Luftangriff getötet, bestätigte die Uno-Hilfsmission für Afghanistan</description>
+      <pubDate>Wed, 23 Dec 2026 12:23:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NL5O-g/rs:fill:150:0/plain/lido-images/2026/12/23/85ec67b5-e6d8-4f01-bb3e-4d43c6382ed6.jpg" />
+        <media:content width="800" url="https://i.ds.at/c88o3g/rs:fill:800:0/plain/lido-images/2026/12/23/85ec67b5-e6d8-4f01-bb3e-4d43c6382ed6.jpg" />
+        <media:credit>REUTERS/Stringer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NL5O-g/rs:fill:150:0/plain/lido-images/2026/12/23/85ec67b5-e6d8-4f01-bb3e-4d43c6382ed6.jpg" />
+      <media:credit>REUTERS/Stringer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355751/philippinen-neuer-vize-in-manila-nach-sara-dutertes-amtsenthebung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355751/philippinen-neuer-vize-in-manila-nach-sara-dutertes-amtsenthebung?ref=rss</link>

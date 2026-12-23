@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355749/ki-rennen-ausser-kontrolle-im-silicon-valley-sind-hexen-und-wahrsager-wieder-gefragt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355749/ki-rennen-ausser-kontrolle-im-silicon-valley-sind-hexen-und-wahrsager-wieder-gefragt?ref=rss</link>
+      <title>KI-Rennen außer Kontrolle: Im Silicon Valley sind Hexen und Wahrsager wieder gefragt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/cQ9y3w/rs:fill:150:0/plain/lido-images/2026/12/23/044186e8-6d5b-437d-abc8-d76fcb055d89.jpg"&gt;Führungskräfte von OpenAI, Meta und Co. greifen häufiger zu Astrologie, Tarot und Salbeiräucherungen. Das Ziel: Das Rennen gewinnen</description>
+      <pubDate>Wed, 23 Dec 2026 16:56:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/cQ9y3w/rs:fill:150:0/plain/lido-images/2026/12/23/044186e8-6d5b-437d-abc8-d76fcb055d89.jpg" />
+        <media:content width="800" url="https://i.ds.at/8kDuEg/rs:fill:800:0/plain/lido-images/2026/12/23/044186e8-6d5b-437d-abc8-d76fcb055d89.jpg" />
+        <media:credit>EPA/ISAAC FONTANA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/cQ9y3w/rs:fill:150:0/plain/lido-images/2026/12/23/044186e8-6d5b-437d-abc8-d76fcb055d89.jpg" />
+      <media:credit>EPA/ISAAC FONTANA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355631/elektro-pickup-um-25000-dollar-produktion-des-anti-cybertruck-laeuft-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355631/elektro-pickup-um-25000-dollar-produktion-des-anti-cybertruck-laeuft-an?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/PqhMcA/rs:fill:150:0/plain/lido-images/2026/12/02/ea02ce85-d418-4060-af94-4db06d725ae1.jpg" />
       <media:credit>REUTERS</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352217/oberstes-britisches-gericht-kippt-urteil-gegen-apple?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352217/oberstes-britisches-gericht-kippt-urteil-gegen-apple?ref=rss</link>
-      <title>Oberstes britisches Gericht kippt Urteil gegen Apple</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ZmkVSg/rs:fill:150:0/plain/lido-images/2026/12/02/6dd34602-ded7-45a2-b50c-20d4a23c1ea2.jpg"&gt;Im Verfahren geht es um die Nutzung von 4G-Patenten. Jetzt hat das Höchstgericht zwei vorige Urteile aufgehoben</description>
-      <pubDate>Wed, 02 Dec 2026 12:47:15 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ZmkVSg/rs:fill:150:0/plain/lido-images/2026/12/02/6dd34602-ded7-45a2-b50c-20d4a23c1ea2.jpg" />
-        <media:content width="800" url="https://i.ds.at/EgdyEw/rs:fill:800:0/plain/lido-images/2026/12/02/6dd34602-ded7-45a2-b50c-20d4a23c1ea2.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ZmkVSg/rs:fill:150:0/plain/lido-images/2026/12/02/6dd34602-ded7-45a2-b50c-20d4a23c1ea2.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
     </item>
   </channel>
 </rss>

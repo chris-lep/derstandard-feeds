@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354294/ein-quiz-ueber-tiefseegraeben-und-berberaffen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354294/ein-quiz-ueber-tiefseegraeben-und-berberaffen?ref=rss</link>
+      <title>Ein Quiz über Tiefseegräben und Berberaffen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9LBxeA/rs:fill:150:0/plain/lido-images/2026/11/03/a7cd1029-60ce-436d-a071-295970a58849.jpg"&gt;Testen Sie Ihr Wissen über Geografie, Anatomie und Wassersport</description>
+      <pubDate>Wed, 23 Dec 2026 12:25:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9LBxeA/rs:fill:150:0/plain/lido-images/2026/11/03/a7cd1029-60ce-436d-a071-295970a58849.jpg" />
+        <media:content width="800" url="https://i.ds.at/gJwp4Q/rs:fill:800:0/plain/lido-images/2026/11/03/a7cd1029-60ce-436d-a071-295970a58849.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9LBxeA/rs:fill:150:0/plain/lido-images/2026/11/03/a7cd1029-60ce-436d-a071-295970a58849.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352883/aktive-fonds-oder-etfs-wie-gebuehren-die-rendite-schmaelern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352883/aktive-fonds-oder-etfs-wie-gebuehren-die-rendite-schmaelern?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kunst.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kunst.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355790/sobotka-portraet-wie-es-1953-zur-ahnengalerie-im-parlament-kam?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355790/sobotka-portraet-wie-es-1953-zur-ahnengalerie-im-parlament-kam?ref=rss</link>
+      <title>Sobotka-Porträt: Wie es 1953 zur Ahnengalerie im Parlament kam</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5hnNbg/rs:fill:150:0/plain/lido-images/2026/12/23/97af5325-a58c-4eed-8c98-f92a9a87223f.jpg"&gt;Die Galerie ehemaliger Nationalratspräsidenten nahm mit einem Auftrag an eine verarmte Künstlerin ihren Anfang. Eine Entscheidung zu Wurms Werk könnte im Jänner fallen</description>
+      <pubDate>Wed, 23 Dec 2026 17:25:08 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5hnNbg/rs:fill:150:0/plain/lido-images/2026/12/23/97af5325-a58c-4eed-8c98-f92a9a87223f.jpg" />
+        <media:content width="800" url="https://i.ds.at/IYAgQQ/rs:fill:800:0/plain/lido-images/2026/12/23/97af5325-a58c-4eed-8c98-f92a9a87223f.jpg" />
+        <media:credit>Parlamentsdirektion/Buch</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5hnNbg/rs:fill:150:0/plain/lido-images/2026/12/23/97af5325-a58c-4eed-8c98-f92a9a87223f.jpg" />
+      <media:credit>Parlamentsdirektion/Buch</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355615/satanische-duefte-aufregung-um-die-neuen-kirchenfenster-von-notre-dame?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355615/satanische-duefte-aufregung-um-die-neuen-kirchenfenster-von-notre-dame?ref=rss</link>

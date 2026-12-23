@@ -464,6 +464,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000348501": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000348502": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000348565": {
   "last_seen": "2026-11-29",
   "ressort": "Wissenschaft",
@@ -1865,6 +1875,16 @@
   "section": "Sudoku"
  },
  "3000000351627": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351628": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351629": {
   "last_seen": "2026-12-23",
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
@@ -11234,6 +11254,11 @@
   "path": "etat/tv/serien",
   "section": "Serien"
  },
+ "3000000354294": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/blogs/quizblog-eurasia",
+  "section": "Quizblog: EurAsia"
+ },
  "3000000354295": {
   "last_seen": "2026-12-16",
   "path": "diskurs/community/meinforum",
@@ -11473,6 +11498,11 @@
   "last_seen": "2026-12-23",
   "path": "recht/blog-rechtsblog-pichler-rechtsanwalt",
   "section": "Rechtsblog: Pichler Rechtsanwalt GmbH"
+ },
+ "3000000354382": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/reisen/reiseaktuell",
+  "section": "Reisen aktuell"
  },
  "3000000354384": {
   "last_seen": "2026-12-17",
@@ -12253,6 +12283,11 @@
   "last_seen": "2026-12-17",
   "path": "etat/medien",
   "section": "Medien"
+ },
+ "3000000354616": {
+  "last_seen": "2026-12-23",
+  "path": "kultur/film",
+  "section": "Film"
  },
  "3000000354617": {
   "last_seen": "2026-12-18",
@@ -14514,6 +14549,11 @@
   "path": "diestandard",
   "section": "dieStandard"
  },
+ "3000000355275": {
+  "last_seen": "2026-12-23",
+  "path": "etat/menschen",
+  "section": "Medienmenschen"
+ },
  "3000000355276": {
   "last_seen": "2026-12-22",
   "path": "diskurs/community/meinforum",
@@ -14579,6 +14619,11 @@
   "path": "international/nahost",
   "section": "Nahost"
  },
+ "3000000355295": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000355296": {
   "last_seen": "2026-12-21",
   "path": "sport/fussball/sturmgraz",
@@ -14588,6 +14633,11 @@
   "last_seen": "2026-12-23",
   "path": "international/amerika/usa",
   "section": "USA"
+ },
+ "3000000355302": {
+  "last_seen": "2026-12-23",
+  "path": "lifestyle/essentrinken",
+  "section": "Essen & Trinken"
  },
  "3000000355304": {
   "last_seen": "2026-12-23",
@@ -14768,6 +14818,11 @@
   "last_seen": "2026-12-23",
   "path": "kultur/kunst",
   "section": "Kunst"
+ },
+ "3000000355369": {
+  "last_seen": "2026-12-23",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000355372": {
   "last_seen": "2026-12-23",
@@ -15244,6 +15299,11 @@
   "path": "web/innovationen/ki",
   "section": "KI"
  },
+ "3000000355541": {
+  "last_seen": "2026-12-23",
+  "path": "web/webmix",
+  "section": "Webmix"
+ },
  "3000000355543": {
   "last_seen": "2026-12-23",
   "path": "diskurs/debatten/kommentare-der-anderen",
@@ -15313,6 +15373,11 @@
   "last_seen": "2026-12-23",
   "path": "wissenschaft/klima",
   "section": "Klima"
+ },
+ "3000000355584": {
+  "last_seen": "2026-12-23",
+  "path": "inland",
+  "section": "Inland"
  },
  "3000000355586": {
   "last_seen": "2026-12-23",
@@ -15409,10 +15474,20 @@
   "path": "sport/wintersport/ski",
   "section": "Skisport"
  },
+ "3000000355629": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich/gerichtsreportagen",
+  "section": "Gerichtsreportagen"
+ },
  "3000000355631": {
   "last_seen": "2026-12-23",
   "path": "web/innovationen",
   "section": "Innovationen"
+ },
+ "3000000355637": {
+  "last_seen": "2026-12-23",
+  "path": "sport",
+  "section": "Sport"
  },
  "3000000355638": {
   "last_seen": "2026-12-23",
@@ -15433,6 +15508,11 @@
   "last_seen": "2026-12-23",
   "path": "international/amerika/mexiko",
   "section": "Mexiko"
+ },
+ "3000000355643": {
+  "last_seen": "2026-12-23",
+  "path": "wissenschaft/zeit/archaeologie",
+  "section": "Archäologie"
  },
  "3000000355644": {
   "last_seen": "2026-12-23",
@@ -15599,6 +15679,11 @@
   "path": "immobilien",
   "section": "Immobilien"
  },
+ "3000000355696": {
+  "last_seen": "2026-12-23",
+  "path": "web",
+  "section": "Web"
+ },
  "3000000355697": {
   "last_seen": "2026-12-23",
   "path": "inland/parteien/koalition",
@@ -15624,6 +15709,11 @@
   "path": "immobilien/bauenwohnen/wohnbau",
   "section": "Wohnbau in Österreich"
  },
+ "3000000355702": {
+  "last_seen": "2026-12-23",
+  "path": "panorama",
+  "section": "Panorama"
+ },
  "3000000355703": {
   "last_seen": "2026-12-23",
   "path": "web/netzpolitik/itsecurity",
@@ -15648,6 +15738,11 @@
   "last_seen": "2026-12-23",
   "path": "etat/tv",
   "section": "Streaming & TV"
+ },
+ "3000000355716": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
  },
  "3000000355718": {
   "last_seen": "2026-12-23",
@@ -15704,15 +15799,30 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000355746": {
+  "last_seen": "2026-12-23",
+  "path": "panorama",
+  "section": "Panorama"
+ },
  "3000000355747": {
   "last_seen": "2026-12-23",
   "path": "kultur/buehne/musiktheater",
   "section": "Musiktheater"
  },
+ "3000000355749": {
+  "last_seen": "2026-12-23",
+  "path": "web/innovationen/ki",
+  "section": "KI"
+ },
  "3000000355751": {
   "last_seen": "2026-12-23",
   "path": "international/asien/philippinen",
   "section": "Philippinen"
+ },
+ "3000000355752": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/kommentare/harrer",
+  "section": "Gudrun Harrer: Analysen & Kommentare"
  },
  "3000000355755": {
   "last_seen": "2026-12-23",
@@ -15734,6 +15844,11 @@
   "path": "international/europa/deutschland",
   "section": "Deutschland"
  },
+ "3000000355772": {
+  "last_seen": "2026-12-23",
+  "path": "wissenschaft/natur",
+  "section": "Natur"
+ },
  "3000000355773": {
   "last_seen": "2026-12-23",
   "path": "web/netzpolitik/itsecurity",
@@ -15743,5 +15858,170 @@
   "last_seen": "2026-12-23",
   "path": "international/nahost/israel",
   "section": "Israel"
+ },
+ "3000000355776": {
+  "last_seen": "2026-12-23",
+  "path": "inland/bundeslaender/vorarlberg",
+  "section": "Vorarlberg"
+ },
+ "3000000355779": {
+  "last_seen": "2026-12-23",
+  "path": "international/asien/afghanistan",
+  "section": "Afghanistan"
+ },
+ "3000000355780": {
+  "last_seen": "2026-12-23",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000355784": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
+ "3000000355788": {
+  "last_seen": "2026-12-23",
+  "path": "international/europa/ungarn",
+  "section": "Ungarn"
+ },
+ "3000000355790": {
+  "last_seen": "2026-12-23",
+  "path": "kultur/kunst",
+  "section": "Kunst"
+ },
+ "3000000355791": {
+  "last_seen": "2026-12-23",
+  "path": "kultur/kultur-kommentiert",
+  "section": "Kultur kommentiert"
+ },
+ "3000000355792": {
+  "last_seen": "2026-12-23",
+  "path": "etat/tv",
+  "section": "Streaming & TV"
+ },
+ "3000000355793": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich/laenderchronik",
+  "section": "Bundesländer"
+ },
+ "3000000355794": {
+  "last_seen": "2026-12-23",
+  "path": "sport/fussball",
+  "section": "Fußball"
+ },
+ "3000000355795": {
+  "last_seen": "2026-12-23",
+  "path": "international/nahost",
+  "section": "Nahost"
+ },
+ "3000000355798": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich/laenderchronik",
+  "section": "Bundesländer"
+ },
+ "3000000355799": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355801": {
+  "last_seen": "2026-12-23",
+  "path": "diskurs/kommentare/bruckner",
+  "section": "Regina Bruckner"
+ },
+ "3000000355807": {
+  "last_seen": "2026-12-23",
+  "path": "international/nahost",
+  "section": "Nahost"
+ },
+ "3000000355808": {
+  "last_seen": "2026-12-23",
+  "path": "wissenschaft/natur/palaeontologie",
+  "section": "Paläontologie"
+ },
+ "3000000355809": {
+  "last_seen": "2026-12-23",
+  "path": "international/amerika",
+  "section": "Amerika"
+ },
+ "3000000355811": {
+  "last_seen": "2026-12-23",
+  "path": "web/netzpolitik/datenschutz",
+  "section": "Datenschutz"
+ },
+ "3000000355812": {
+  "last_seen": "2026-12-23",
+  "path": "etat/orf",
+  "section": "ORF"
+ },
+ "3000000355813": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000355814": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355816": {
+  "last_seen": "2026-12-23",
+  "path": "international/europa/frankreich",
+  "section": "Frankreich"
+ },
+ "3000000355817": {
+  "last_seen": "2026-12-23",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000355819": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000355820": {
+  "last_seen": "2026-12-23",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000355828": {
+  "last_seen": "2026-12-23",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000355829": {
+  "last_seen": "2026-12-23",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000355832": {
+  "last_seen": "2026-12-23",
+  "path": "international/amerika",
+  "section": "Amerika"
+ },
+ "3000000355833": {
+  "last_seen": "2026-12-23",
+  "path": "international/europa/italien",
+  "section": "Italien"
+ },
+ "3000000355835": {
+  "last_seen": "2026-12-23",
+  "path": "international/uno",
+  "section": "UNO"
+ },
+ "3000000355836": {
+  "last_seen": "2026-12-23",
+  "path": "web/netzpolitik/datenschutz",
+  "section": "Datenschutz"
+ },
+ "3000000355837": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000355838": {
+  "last_seen": "2026-12-23",
+  "path": "panorama/weltchronik/deutschlandchronik",
+  "section": "Deutschland-Chronik"
  }
 }

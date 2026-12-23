@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355794/wm-play-off-der-oefb-frauen-gegen-el-salvador-in-rabat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355794/wm-play-off-der-oefb-frauen-gegen-el-salvador-in-rabat?ref=rss</link>
+      <title>WM-Play-off der ÖFB-Frauen gegen El Salvador in Rabat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ttbjUw/rs:fill:150:0/plain/lido-images/2026/12/06/86ee1ad1-9b2e-4e4f-9faa-b3913c86e44f.jpg"&gt;Am 26. Februar kann Österreichs Team im Mohamed VI Football Complex das erste WM-Ticket der Geschichte fixieren</description>
+      <pubDate>Wed, 23 Dec 2026 13:43:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ttbjUw/rs:fill:150:0/plain/lido-images/2026/12/06/86ee1ad1-9b2e-4e4f-9faa-b3913c86e44f.jpg" />
+        <media:content width="800" url="https://i.ds.at/eGH5Cw/rs:fill:800:0/plain/lido-images/2026/12/06/86ee1ad1-9b2e-4e4f-9faa-b3913c86e44f.jpg" />
+        <media:credit>IMAGO/Fröhlich Pascal</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ttbjUw/rs:fill:150:0/plain/lido-images/2026/12/06/86ee1ad1-9b2e-4e4f-9faa-b3913c86e44f.jpg" />
+      <media:credit>IMAGO/Fröhlich Pascal</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355755/karlsruhe-trennt-sich-von-trainer-senft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355755/karlsruhe-trennt-sich-von-trainer-senft?ref=rss</link>
       <title>Karlsruhe trennt sich von Trainer Senft</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/BgrGwQ/rs:fill:150:0/plain/lido-images/2026/12/23/ad79269e-db3a-43d5-8240-2a7ea6cd5008.jpg"&gt;Ex-Austria-Coach Thorsten Fink dürfte Nachfolger des Österreichers beim KSC werden</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/BgrGwQ/rs:fill:150:0/plain/lido-images/2026/12/23/ad79269e-db3a-43d5-8240-2a7ea6cd5008.jpg"&gt;Ex-Austria-Coach Thorsten Fink ist Nachfolger des Österreichers beim KSC</description>
       <pubDate>Wed, 23 Dec 2026 10:37:05 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/BgrGwQ/rs:fill:150:0/plain/lido-images/2026/12/23/ad79269e-db3a-43d5-8240-2a7ea6cd5008.jpg" />
@@ -38,7 +52,7 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355668/fu223ball-konrad-laimer-wieder-fu223baller-des-jahres?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355668/fu223ball-konrad-laimer-wieder-fu223baller-des-jahres?ref=rss</link>
-      <title>Konrad Laimer wieder "Fußballer des Jahres"</title>
+      <title>Konrad Laimer wieder Fußballer des Jahres</title>
       <description>&lt;img style="float: right" src="https://i.ds.at/Azjw5Q/rs:fill:150:0/plain/lido-images/2026/12/23/cb1a83c5-e93a-4b6d-8a85-84e3de6df725.jpg"&gt;Der Bayern-Profi und Nationalteamspieler konnte seinen Titel souverän gegen Sascha Horvath und Christoph Baumgartner verteidigen. Laimer spricht von einer "großen Ehre und Wertschätzung"</description>
       <pubDate>Wed, 23 Dec 2026 04:34:53 Z</pubDate>
       <media:group>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/HuRljA/rs:fill:150:0/plain/lido-images/2026/12/13/0a11b68f-e0b6-4076-9756-5ac8b15588d6.jpg" />
       <media:credit>IMAGO/Jacques Feeney / Offside</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353965/fu223ball-salzburg-wac-endstand-22?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353965/fu223ball-salzburg-wac-endstand-22?ref=rss</link>
-      <title>Salzburg lässt gegen Schlusslicht WAC Punkte liegen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3iYhjA/rs:fill:150:0/plain/lido-images/2026/12/13/eb9a7cb4-0dfc-46ce-ab4b-5ffcfdda9d09.jpg"&gt;Die Bullen holen zwar einen 0:2-Rückstand auf, kommen aber nicht zum Sieg. Auf Spitzenreiter Rapid fehlen sieben Punkte</description>
-      <pubDate>Sun, 13 Dec 2026 15:36:40 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3iYhjA/rs:fill:150:0/plain/lido-images/2026/12/13/eb9a7cb4-0dfc-46ce-ab4b-5ffcfdda9d09.jpg" />
-        <media:content width="800" url="https://i.ds.at/yGGPoQ/rs:fill:800:0/plain/lido-images/2026/12/13/eb9a7cb4-0dfc-46ce-ab4b-5ffcfdda9d09.jpg" />
-        <media:credit>APA/Jasmin Walter</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3iYhjA/rs:fill:150:0/plain/lido-images/2026/12/13/eb9a7cb4-0dfc-46ce-ab4b-5ffcfdda9d09.jpg" />
-      <media:credit>APA/Jasmin Walter</media:credit>
     </item>
   </channel>
 </rss>

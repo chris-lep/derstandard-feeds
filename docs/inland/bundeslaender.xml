@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355776/lochau-sued-soll-bregenz-nord-werden-initiative-will-gemeindegrenzen-verschieben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355776/lochau-sued-soll-bregenz-nord-werden-initiative-will-gemeindegrenzen-verschieben?ref=rss</link>
+      <title>Lochau Süd soll Bregenz Nord werden: Initiative will Gemeindegrenzen verschieben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/d2UXBg/rs:fill:150:0/plain/lido-images/2026/12/23/e02f9762-4777-4155-b98b-ca293fbc3cf9.jpg"&gt;Die Initiative betont, dass der Lebensmittelpunkt der Bewohner von Lochau Süd längst Bregenz sei. Die derzeitige Gemeindegrenze bilde diese Realität nicht ab</description>
+      <pubDate>Wed, 23 Dec 2026 12:35:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/d2UXBg/rs:fill:150:0/plain/lido-images/2026/12/23/e02f9762-4777-4155-b98b-ca293fbc3cf9.jpg" />
+        <media:content width="800" url="https://i.ds.at/tca5XQ/rs:fill:800:0/plain/lido-images/2026/12/23/e02f9762-4777-4155-b98b-ca293fbc3cf9.jpg" />
+        <media:credit>APA/ANGELIKA GRABHER-HOLLE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/d2UXBg/rs:fill:150:0/plain/lido-images/2026/12/23/e02f9762-4777-4155-b98b-ca293fbc3cf9.jpg" />
+      <media:credit>APA/ANGELIKA GRABHER-HOLLE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355646/rinder-tbc-abschuss-von-rotwild-in-vorarlberger-seuchengebiet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355646/rinder-tbc-abschuss-von-rotwild-in-vorarlberger-seuchengebiet?ref=rss</link>

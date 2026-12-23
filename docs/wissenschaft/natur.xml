@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355808/triceratops-willard-war-selbst-fuer-t-rex-eine-riskante-beute?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355808/triceratops-willard-war-selbst-fuer-t-rex-eine-riskante-beute?ref=rss</link>
+      <title>Triceratops Willard war selbst für T. rex eine riskante Beute</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/V6iYEg/rs:fill:150:0/plain/lido-images/2026/12/23/332b8609-b4c5-4243-84df-b67eb0683773.jpg"&gt;Mehr als acht Meter lang, geschätzt bis zu 13,3 Tonnen schwer: Das nun analysierte Skelett in der Schweiz zählt zu den größten seiner Art</description>
+      <pubDate>Wed, 23 Dec 2026 17:07:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/V6iYEg/rs:fill:150:0/plain/lido-images/2026/12/23/332b8609-b4c5-4243-84df-b67eb0683773.jpg" />
+        <media:content width="800" url="https://i.ds.at/ot5o7w/rs:fill:800:0/plain/lido-images/2026/12/23/332b8609-b4c5-4243-84df-b67eb0683773.jpg" />
+        <media:credit>Illustr.: Davide Bonadonna</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/V6iYEg/rs:fill:150:0/plain/lido-images/2026/12/23/332b8609-b4c5-4243-84df-b67eb0683773.jpg" />
+      <media:credit>Illustr.: Davide Bonadonna</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355772/betrogene-vogelmaennchen-spionieren-eher-bei-den-nachbarn?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355772/betrogene-vogelmaennchen-spionieren-eher-bei-den-nachbarn?ref=rss</link>
+      <title>Betrogene Vogelmännchen spionieren eher bei den Nachbarn</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1y5qvg/rs:fill:150:0/plain/lido-images/2026/12/23/c9bc3022-81d8-4d55-a0f9-24f5d39d530c.jpg"&gt;Zitronenwaldsänger inspizieren fremde Nester. Ob die Männchen vom Seitensprung ihrer Partnerin wissen, ist offen. Untreue Weibchen zeigen das umgekehrte Muster</description>
+      <pubDate>Wed, 23 Dec 2026 14:34:53 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1y5qvg/rs:fill:150:0/plain/lido-images/2026/12/23/c9bc3022-81d8-4d55-a0f9-24f5d39d530c.jpg" />
+        <media:content width="800" url="https://i.ds.at/vu3Vxw/rs:fill:800:0/plain/lido-images/2026/12/23/c9bc3022-81d8-4d55-a0f9-24f5d39d530c.jpg" />
+        <media:credit>William H. Majoros</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1y5qvg/rs:fill:150:0/plain/lido-images/2026/12/23/c9bc3022-81d8-4d55-a0f9-24f5d39d530c.jpg" />
+      <media:credit>William H. Majoros</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355616/achtarmige-invasoren-kraken-erobern-massenhaft-englands-kuestengewaesser?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355616/achtarmige-invasoren-kraken-erobern-massenhaft-englands-kuestengewaesser?ref=rss</link>

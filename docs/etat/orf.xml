@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355812/orf-soll-magazinchefin-freigestellt-haben-unternehmen-schweigt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355812/orf-soll-magazinchefin-freigestellt-haben-unternehmen-schweigt?ref=rss</link>
+      <title>ORF soll Magazinchefin freigestellt haben – Unternehmen schweigt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ioJWAw/rs:fill:150:0/plain/lido-images/2025/11/25/e491c762-cd17-430c-9319-cc6ba3d4cc0c.jpeg"&gt;Magazinchefin Lisa Totzauer war für den STANDARD bisher nicht erreichbar</description>
+      <pubDate>Wed, 23 Dec 2026 16:50:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ioJWAw/rs:fill:150:0/plain/lido-images/2025/11/25/e491c762-cd17-430c-9319-cc6ba3d4cc0c.jpeg" />
+        <media:content width="800" url="https://i.ds.at/FvZt1Q/rs:fill:800:0/plain/lido-images/2025/11/25/e491c762-cd17-430c-9319-cc6ba3d4cc0c.jpeg" />
+        <media:credit>Harald Fidler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ioJWAw/rs:fill:150:0/plain/lido-images/2025/11/25/e491c762-cd17-430c-9319-cc6ba3d4cc0c.jpeg" />
+      <media:credit>Harald Fidler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355536/mueller-schinwald-uebernimmt-fuer-orf-von-wehrschuetz-in-der-ukraine-schwarz-in-london?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355536/mueller-schinwald-uebernimmt-fuer-orf-von-wehrschuetz-in-der-ukraine-schwarz-in-london?ref=rss</link>

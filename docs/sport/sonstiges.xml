@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355637/wann-und-wie-beginne-ich-nach-krankheit-oder-erkaeltung-wieder-mit-sport-sechs-wichtige-tipps?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355637/wann-und-wie-beginne-ich-nach-krankheit-oder-erkaeltung-wieder-mit-sport-sechs-wichtige-tipps?ref=rss</link>
+      <title>Wann und wie beginne ich nach Krankheit oder Erkältung wieder mit Sport? Sechs wichtige Tipps</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/f--uyg/rs:fill:150:0/plain/lido-images/2026/12/22/abb702fc-4530-42c4-8211-e3993467271b.jpg"&gt;Beim Comeback geht Umfang vor Intensität. Sportmediziner Robert Fritz legt Geduld ans Herz: Lieber sieben als drei Tage fieberfrei sein und nicht eine Saison, die Karriere oder mehr aufs Spiel setzen</description>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/f--uyg/rs:fill:150:0/plain/lido-images/2026/12/22/abb702fc-4530-42c4-8211-e3993467271b.jpg" />
+        <media:content width="800" url="https://i.ds.at/kXrCGA/rs:fill:800:0/plain/lido-images/2026/12/22/abb702fc-4530-42c4-8211-e3993467271b.jpg" />
+        <media:credit>APA/dpa/Thomas Warnack</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/f--uyg/rs:fill:150:0/plain/lido-images/2026/12/22/abb702fc-4530-42c4-8211-e3993467271b.jpg" />
+      <media:credit>APA/dpa/Thomas Warnack</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355576/ukrainischer-paralympics-sieger-bei-russischem-angriff-getoetet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355576/ukrainischer-paralympics-sieger-bei-russischem-angriff-getoetet?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/9mfMkw/rs:fill:150:0/plain/lido-images/2026/12/06/9fbd01bf-ed49-41a4-94a9-4e8f8b42751f.jpg" />
       <media:credit>AFP/BRANISLAV RACKO</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352024/im-winter-bei-schnee-und-eis-draussen-laufen-eine-gute-idee?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352024/im-winter-bei-schnee-und-eis-draussen-laufen-eine-gute-idee?ref=rss</link>
-      <title>Im Winter bei Schnee und Eis draußen laufen: Eine gute Idee?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/CBC7pg/rs:fill:150:0/plain/lido-images/2026/12/05/92752e0d-9a6b-4f25-b4d8-a87b3e4babe3.jpg"&gt;Wer dem Laufsport im Freien auch im Winter frönen will, sollte unbedingt ein paar essenzielle Dinge beachten. Lauftrainerin Diana Dzaviza gibt Tipps, wie man Verletzungen vermeiden kann und nicht so leicht Gefahr läuft zu erkranken</description>
-      <pubDate>Sun, 06 Dec 2026 15:03:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/CBC7pg/rs:fill:150:0/plain/lido-images/2026/12/05/92752e0d-9a6b-4f25-b4d8-a87b3e4babe3.jpg" />
-        <media:content width="800" url="https://i.ds.at/WDsZew/rs:fill:800:0/plain/lido-images/2026/12/05/92752e0d-9a6b-4f25-b4d8-a87b3e4babe3.jpg" />
-        <media:credit>Dzaviza</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/CBC7pg/rs:fill:150:0/plain/lido-images/2026/12/05/92752e0d-9a6b-4f25-b4d8-a87b3e4babe3.jpg" />
-      <media:credit>Dzaviza</media:credit>
     </item>
   </channel>
 </rss>
