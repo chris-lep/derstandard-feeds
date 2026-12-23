@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355669/trump-nach-erstem-treffen-mit-eisenkot-keine-unmittelbaren-plaene-fuer-den-iran?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355669/trump-nach-erstem-treffen-mit-eisenkot-keine-unmittelbaren-plaene-fuer-den-iran?ref=rss</link>
+      <title>Erstes Treffen mit Eisenkot: Trump will Israel Milliarden-Hilfe streichen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FTsCGw/rs:fill:150:0/plain/lido-images/2026/12/23/64d3b6c0-d7a1-4420-897b-8d91ca8ad523.jpg"&gt;US-Präsident Donald Trump lobte den neuen israelischen Premierminister Gadi Eisenkot als "netten" Mann. Dennoch wolle er die Hilfen für Israel streichen</description>
+      <pubDate>Wed, 23 Dec 2026 04:45:41 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FTsCGw/rs:fill:150:0/plain/lido-images/2026/12/23/64d3b6c0-d7a1-4420-897b-8d91ca8ad523.jpg" />
+        <media:content width="800" url="https://i.ds.at/BdQIAA/rs:fill:800:0/plain/lido-images/2026/12/23/64d3b6c0-d7a1-4420-897b-8d91ca8ad523.jpg" />
+        <media:credit>AFP/SAUL LOEB</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FTsCGw/rs:fill:150:0/plain/lido-images/2026/12/23/64d3b6c0-d7a1-4420-897b-8d91ca8ad523.jpg" />
+      <media:credit>AFP/SAUL LOEB</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355612/georgien-blockiert-vierjahresvorschlag-fuer-osze-vorsitz?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355612/georgien-blockiert-vierjahresvorschlag-fuer-osze-vorsitz?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Imj4iQ/rs:fill:150:0/plain/lido-images/2026/12/10/dec7b157-8907-41c4-86e8-e837d2f92501.jpg" />
       <media:credit>IMAGO/Wang Ye</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353401/eu-vereinfacht-genehmigungen-f252r-milit228rtransporte?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353401/eu-vereinfacht-genehmigungen-f252r-milit228rtransporte?ref=rss</link>
-      <title>EU erleichtert Genehmigungen für Militärtransporte</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/B7NXQw/rs:fill:150:0/plain/lido-images/2026/11/18/093fa501-1e01-4fb4-9980-a9c0745c7a3f.jpg"&gt;Schnellere Transporte von Truppen und Militärgerät sollen damit möglich sein. Militärtransporte haben im Krisenfall Vorrang</description>
-      <pubDate>Thu, 10 Dec 2026 05:30:11 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/B7NXQw/rs:fill:150:0/plain/lido-images/2026/11/18/093fa501-1e01-4fb4-9980-a9c0745c7a3f.jpg" />
-        <media:content width="800" url="https://i.ds.at/e2ZOuw/rs:fill:800:0/plain/lido-images/2026/11/18/093fa501-1e01-4fb4-9980-a9c0745c7a3f.jpg" />
-        <media:credit>IMAGO/dts Nachrichtenagentur</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/B7NXQw/rs:fill:150:0/plain/lido-images/2026/11/18/093fa501-1e01-4fb4-9980-a9c0745c7a3f.jpg" />
-      <media:credit>IMAGO/dts Nachrichtenagentur</media:credit>
     </item>
   </channel>
 </rss>

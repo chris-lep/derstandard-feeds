@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › IT-Business.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/it-business.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:36:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355689/nach-der-spionageaffaere-plant-jensen-huang-seine-nachfolge-aber-nur-im-notfall?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355689/nach-der-spionageaffaere-plant-jensen-huang-seine-nachfolge-aber-nur-im-notfall?ref=rss</link>
+      <title>Nach der Spionageaffäre plant Jensen Huang seine Nachfolge, aber nur im Notfall</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/poFkAA/rs:fill:150:0/plain/lido-images/2026/12/23/2496c39f-c090-46e0-a3b1-23c9f8cf5503.jpg"&gt;Räumen will der Nvidia-CEO seinen Chefsessel aber noch lange nicht. Dafür entschuldigt sich Huang bei der Belegschaft, während S&amp;P den Ausblick auf negativ setzt</description>
+      <pubDate>Wed, 23 Dec 2026 10:44:52 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/poFkAA/rs:fill:150:0/plain/lido-images/2026/12/23/2496c39f-c090-46e0-a3b1-23c9f8cf5503.jpg" />
+        <media:content width="800" url="https://i.ds.at/TZktyg/rs:fill:800:0/plain/lido-images/2026/12/23/2496c39f-c090-46e0-a3b1-23c9f8cf5503.jpg" />
+        <media:credit>AFP/JOSH EDELSON</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/poFkAA/rs:fill:150:0/plain/lido-images/2026/12/23/2496c39f-c090-46e0-a3b1-23c9f8cf5503.jpg" />
+      <media:credit>AFP/JOSH EDELSON</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355480/milliarden-fuer-tech-start-ups-es-gibt-immer-mehr-unicorns?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355480/milliarden-fuer-tech-start-ups-es-gibt-immer-mehr-unicorns?ref=rss</link>
+      <title>Milliarden für Tech-Start-ups: Es gibt immer mehr Unicorns</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EKOCOQ/rs:fill:150:0/plain/lido-images/2026/12/22/8595c3ff-837f-4483-8c93-0b6b2378331e.jpg"&gt;Branchenkenner warnen zunehmend vor einer Marktkorrektur</description>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EKOCOQ/rs:fill:150:0/plain/lido-images/2026/12/22/8595c3ff-837f-4483-8c93-0b6b2378331e.jpg" />
+        <media:content width="800" url="https://i.ds.at/dN7WSQ/rs:fill:800:0/plain/lido-images/2026/12/22/8595c3ff-837f-4483-8c93-0b6b2378331e.jpg" />
+        <media:credit>AFP/CHARLY TRIBALLEAU</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EKOCOQ/rs:fill:150:0/plain/lido-images/2026/12/22/8595c3ff-837f-4483-8c93-0b6b2378331e.jpg" />
+      <media:credit>AFP/CHARLY TRIBALLEAU</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354541/virtualbox-am-ende-die-zukunft-der-beliebten-virtualisierungssoftware-scheint-duester?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354541/virtualbox-am-ende-die-zukunft-der-beliebten-virtualisierungssoftware-scheint-duester?ref=rss</link>

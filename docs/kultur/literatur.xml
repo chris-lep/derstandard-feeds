@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355742/bachmann-preis-2027-mit-neuem-prozedere-bei-der-textauswahl?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355742/bachmann-preis-2027-mit-neuem-prozedere-bei-der-textauswahl?ref=rss</link>
+      <title>Bachmann-Preis 2027 mit neuem Prozedere bei der Textauswahl</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XT-uHA/rs:fill:150:0/plain/lido-images/2026/12/23/860f7188-b16e-4780-8d01-b885778d1623.jpg"&gt;Neue Jury, neue Regeln: 2027 sind in Klagenfurt erstmals auch Langgedichte zugelassen. Zudem werden die Einreichungen der Jury künftig anonymisiert vorgelegt</description>
+      <pubDate>Wed, 23 Dec 2026 10:08:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XT-uHA/rs:fill:150:0/plain/lido-images/2026/12/23/860f7188-b16e-4780-8d01-b885778d1623.jpg" />
+        <media:content width="800" url="https://i.ds.at/SSIxQw/rs:fill:800:0/plain/lido-images/2026/12/23/860f7188-b16e-4780-8d01-b885778d1623.jpg" />
+        <media:credit>APA/WOLFGANG JANNACH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XT-uHA/rs:fill:150:0/plain/lido-images/2026/12/23/860f7188-b16e-4780-8d01-b885778d1623.jpg" />
+      <media:credit>APA/WOLFGANG JANNACH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355481/frankfurter-buchmesse-soll-festival-mit-stars-wie-obama-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355481/frankfurter-buchmesse-soll-festival-mit-stars-wie-obama-werden?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355735/webb-teleskop-erspaeht-sterne-aus-dem-urstoff-des-kosmos?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355735/webb-teleskop-erspaeht-sterne-aus-dem-urstoff-des-kosmos?ref=rss</link>
+      <title>Webb-Teleskop erspäht Sterne aus dem Urstoff des Kosmos</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JozTlQ/rs:fill:150:0/plain/lido-images/2026/12/23/eb5f86db-a510-4efe-b926-e721a4e41fa9.jpg"&gt;Zwei Sternhaufen der Galaxie Hebe bestehen mindestens zur Hälfte aus Population-III-Sternen, den ersten Sternen des Universums. Bisher kannte man diese nur aus der Theorie</description>
+      <pubDate>Wed, 23 Dec 2026 10:56:28 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JozTlQ/rs:fill:150:0/plain/lido-images/2026/12/23/eb5f86db-a510-4efe-b926-e721a4e41fa9.jpg" />
+        <media:content width="800" url="https://i.ds.at/ze5U6w/rs:fill:800:0/plain/lido-images/2026/12/23/eb5f86db-a510-4efe-b926-e721a4e41fa9.jpg" />
+        <media:credit>NASA, ESA, CSA, STScI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JozTlQ/rs:fill:150:0/plain/lido-images/2026/12/23/eb5f86db-a510-4efe-b926-e721a4e41fa9.jpg" />
+      <media:credit>NASA, ESA, CSA, STScI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355658/erstmals-beide-stufen-gefangen-starship-von-spacex-landet-erfolgreich-in-texas?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355658/erstmals-beide-stufen-gefangen-starship-von-spacex-landet-erfolgreich-in-texas?ref=rss</link>

@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355773/datenleck-nach-cyberangriff-auf-seilbahnhersteller-doppelmayr?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355773/datenleck-nach-cyberangriff-auf-seilbahnhersteller-doppelmayr?ref=rss</link>
+      <title>Datenleck nach Cyberangriff auf Seilbahnhersteller Doppelmayr</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/63bKKg/rs:fill:150:0/plain/lido-images/2025/11/28/6f0c38c1-4bcd-49a0-8c13-efb5d08c2ccc.jpeg"&gt;Unbefugte kopierten Mitte Dezember personenbezogene Daten von einem Webserver des Konzerns. Seilbahnanlagen blieben laut dem Unternehmen unberührt</description>
+      <pubDate>Wed, 23 Dec 2026 11:48:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/63bKKg/rs:fill:150:0/plain/lido-images/2025/11/28/6f0c38c1-4bcd-49a0-8c13-efb5d08c2ccc.jpeg" />
+        <media:content width="800" url="https://i.ds.at/dfP2ug/rs:fill:800:0/plain/lido-images/2025/11/28/6f0c38c1-4bcd-49a0-8c13-efb5d08c2ccc.jpeg" />
+        <media:credit>Benedikt Narodoslawsky</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/63bKKg/rs:fill:150:0/plain/lido-images/2025/11/28/6f0c38c1-4bcd-49a0-8c13-efb5d08c2ccc.jpeg" />
+      <media:credit>Benedikt Narodoslawsky</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355703/dubiose-nachrichten-der-easybank-app-waren-folge-von-sicherheitsproblem?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355703/dubiose-nachrichten-der-easybank-app-waren-folge-von-sicherheitsproblem?ref=rss</link>
+      <title>Dubiose Nachrichten der Easybank-App waren Folge von Sicherheitsproblem</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg"&gt;Unbefugter Zugriff auf Versandsystem, laut Unternehmen aber keine Gefahr für Kundendaten und Konten</description>
+      <pubDate>Wed, 23 Dec 2026 09:30:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+        <media:content width="800" url="https://i.ds.at/polbMA/rs:fill:800:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+        <media:credit>DER STANDARD/Pichler/Easybank</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pRIt4w/rs:fill:150:0/plain/lido-images/2026/12/21/04f52192-dd55-4223-9150-54ff59807d89.jpg" />
+      <media:credit>DER STANDARD/Pichler/Easybank</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355067/2026-war-ein-uebles-jahr-fuer-it-sicherheit-2027-wird-noch-viel-schlimmer?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355067/2026-war-ein-uebles-jahr-fuer-it-sicherheit-2027-wird-noch-viel-schlimmer?ref=rss</link>
+      <title>2026 war ein übles Jahr für IT-Sicherheit, 2027 wird noch viel schlimmer</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/05azTw/rs:fill:150:0/plain/lido-images/2025/09/10/4512578b-7620-4976-ae20-4699236ad681.jpeg"&gt;Neue KI-Tools bringen viele altbekannte Annahmen ins Schwanken. Das dürfte das kommende zu einem sehr unerfreulichen Jahr in Fragen Sicherheit machen</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/05azTw/rs:fill:150:0/plain/lido-images/2025/09/10/4512578b-7620-4976-ae20-4699236ad681.jpeg" />
+        <media:content width="800" url="https://i.ds.at/FJEa-A/rs:fill:800:0/plain/lido-images/2025/09/10/4512578b-7620-4976-ae20-4699236ad681.jpeg" />
+        <media:credit>Purichaya - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/05azTw/rs:fill:150:0/plain/lido-images/2025/09/10/4512578b-7620-4976-ae20-4699236ad681.jpeg" />
+      <media:credit>Purichaya - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355478/minderjaehriger-baute-mit-ki-darknet-marktplatz-fuer-drogenhandel?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355478/minderjaehriger-baute-mit-ki-darknet-marktplatz-fuer-drogenhandel?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/TSt0kA/rs:fill:150:0/plain/lido-images/2026/12/04/3cd66495-4c7a-4ea2-a545-89021f6915c1.jpg" />
       <media:credit>AFP/JONATHAN ERNST</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352361/terroristen-mit-chatgpt-abo-wie-die-boko-haram-ki-nutzt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352361/terroristen-mit-chatgpt-abo-wie-die-boko-haram-ki-nutzt?ref=rss</link>
-      <title>Terroristen mit ChatGPT-Abo: Wie die Boko Haram KI nutzt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg"&gt;Von Propaganda und Bombembau bis zur Einsatzplanung ist sie zum alltäglichen Werkzeug geworden – dabei werden auch bekannte Frontier-Modelle verwendet</description>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
-        <media:content width="800" url="https://i.ds.at/G-6Bmg/rs:fill:800:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
-        <media:credit>Pexels/Dan Galvani Sommavilla</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/fKhXNw/rs:fill:150:0/plain/lido-images/2026/12/03/046b9913-c800-46bc-b5a8-1e810cadffff.jpg" />
-      <media:credit>Pexels/Dan Galvani Sommavilla</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss</link>
-      <title>Roche offenbar von Cyberattacke getroffen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg"&gt;Die Hacker behaupteten im Darknet, Daten von Patienten, Mitarbeitern und medizinischem Fachpersonal gestohlen zu haben</description>
-      <pubDate>Thu, 03 Dec 2026 22:16:34 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
-        <media:content width="800" url="https://i.ds.at/cAYdHQ/rs:fill:800:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
-        <media:credit>REUTERS/Arnd Wiegmann</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/G7dGKQ/rs:fill:150:0/plain/lido-images/2026/11/24/fc853025-155c-412c-85fe-7c2c450bcf38.jpg" />
-      <media:credit>REUTERS/Arnd Wiegmann</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352371/qr-code-auf-xerox-druckern-fuehrt-zu-chinesischer-porno-website?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352371/qr-code-auf-xerox-druckern-fuehrt-zu-chinesischer-porno-website?ref=rss</link>
-      <title>QR-Code auf Xerox-Druckern führt zu chinesischer Porno-Website</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/qkNA8w/rs:fill:150:0/plain/lido-images/2026/12/03/b458d714-8eec-4a2a-a096-9cee512f7a68.jpg"&gt;Der Vorfall in Großbritannien sollte in Erinnerung rufen, mit QR-Codes verknüpfte Domains nicht aufzugeben</description>
-      <pubDate>Thu, 03 Dec 2026 14:24:34 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/qkNA8w/rs:fill:150:0/plain/lido-images/2026/12/03/b458d714-8eec-4a2a-a096-9cee512f7a68.jpg" />
-        <media:content width="800" url="https://i.ds.at/P2UUkA/rs:fill:800:0/plain/lido-images/2026/12/03/b458d714-8eec-4a2a-a096-9cee512f7a68.jpg" />
-        <media:credit>Xerox</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/qkNA8w/rs:fill:150:0/plain/lido-images/2026/12/03/b458d714-8eec-4a2a-a096-9cee512f7a68.jpg" />
-      <media:credit>Xerox</media:credit>
     </item>
   </channel>
 </rss>

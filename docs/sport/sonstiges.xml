@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355576/ukrainischer-paralympics-sieger-bei-russischem-angriff-getoetet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355576/ukrainischer-paralympics-sieger-bei-russischem-angriff-getoetet?ref=rss</link>
+      <title>Ukrainischer Paralympics-Sieger bei russischem Angriff getötet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-LbDwg/rs:fill:150:0/plain/lido-images/2026/12/22/5b8f7d0b-86b6-4fcb-839e-52e428795a08.jpg"&gt;In Rio gewann Mykhailo Popov 2016 Gold im Tischtennis, in Saporischschja trainierte er Kinder und Kriegsveteranen. Das Internationale Paralympische Komitee reagierte bislang nicht auf seinen Tod</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-LbDwg/rs:fill:150:0/plain/lido-images/2026/12/22/5b8f7d0b-86b6-4fcb-839e-52e428795a08.jpg" />
+        <media:content width="800" url="https://i.ds.at/a622OA/rs:fill:800:0/plain/lido-images/2026/12/22/5b8f7d0b-86b6-4fcb-839e-52e428795a08.jpg" />
+        <media:credit>REUTERS/Annegret Hilse</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-LbDwg/rs:fill:150:0/plain/lido-images/2026/12/22/5b8f7d0b-86b6-4fcb-839e-52e428795a08.jpg" />
+      <media:credit>REUTERS/Annegret Hilse</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355620/streit-um-russische-sportler-kein-weltcup-der-fechter-in-paris?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355620/streit-um-russische-sportler-kein-weltcup-der-fechter-in-paris?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/CBC7pg/rs:fill:150:0/plain/lido-images/2026/12/05/92752e0d-9a6b-4f25-b4d8-a87b3e4babe3.jpg" />
       <media:credit>Dzaviza</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352683/oesterreichs-frauenfussball-verdient-mehr-aufmerksamkeit?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352683/oesterreichs-frauenfussball-verdient-mehr-aufmerksamkeit?ref=rss</link>
-      <title>Österreichs Frauenfußball verdient mehr Aufmerksamkeit</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg"&gt;Das WM-Playoff zwischen Österreich und der Schweiz hatte fast alles, was ein gutes Fußballspiel ausmacht. Doch Kulisse und TV-Berichterstattung passten nicht ins Bild</description>
-      <pubDate>Sun, 06 Dec 2026 12:07:51 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
-        <media:content width="800" url="https://i.ds.at/MogTKw/rs:fill:800:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
-        <media:credit>IMAGO/Fröhlich Pascal</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/mnVjEQ/rs:fill:150:0/plain/lido-images/2026/12/06/2da136ce-8287-4470-b8e8-919404962d78.jpg" />
-      <media:credit>IMAGO/Fröhlich Pascal</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,63 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355472/gudenus-ist-als-autor-wieder-da-und-hat-kremlpropaganda-im-gepaeck?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355472/gudenus-ist-als-autor-wieder-da-und-hat-kremlpropaganda-im-gepaeck?ref=rss</link>
+      <title>Gudenus ist (als Autor) wieder da – und hat Kremlpropaganda im Gepäck</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/4ohMwg/rs:fill:150:0/plain/lido-images/2026/12/22/38627dc4-4ee6-482e-9aae-67804d74965f.jpg"&gt;Johann Gudenus’ Abgesang auf Europa klingt wie ein stellenweise peinliches Wunschkonzert für Russland. Warum macht der Ex-FPÖ-Politiker das?</description>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/4ohMwg/rs:fill:150:0/plain/lido-images/2026/12/22/38627dc4-4ee6-482e-9aae-67804d74965f.jpg" />
+        <media:content width="800" url="https://i.ds.at/A3b_Og/rs:fill:800:0/plain/lido-images/2026/12/22/38627dc4-4ee6-482e-9aae-67804d74965f.jpg" />
+        <media:credit>IMAGO/SEPA.Media</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/4ohMwg/rs:fill:150:0/plain/lido-images/2026/12/22/38627dc4-4ee6-482e-9aae-67804d74965f.jpg" />
+      <media:credit>IMAGO/SEPA.Media</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355697/regierung-graebt-sich-meter-fuer-meter-durch-den-reformstollen-und-hofft-auf-durchbruch-2027?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355697/regierung-graebt-sich-meter-fuer-meter-durch-den-reformstollen-und-hofft-auf-durchbruch-2027?ref=rss</link>
+      <title>Regierung gräbt sich "Meter für Meter" durch den Reformstollen – und hofft auf Durchbruch 2027</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/VqljXw/rs:fill:150:0/plain/lido-images/2026/12/23/5e4ae2ed-834e-4fa5-a1f4-3440aef98fbc.jpg"&gt;Zum Jahresausklang beschwört die Dreierkoalition Einigkeit und lobt ihre Reformbilanz. Doch während Kanzler und Vizekanzler Erfolge feiern, räumt die Außenministerin ein, dass davon bei den Menschen noch wenig ankommt</description>
+      <pubDate>Wed, 23 Dec 2026 09:38:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/VqljXw/rs:fill:150:0/plain/lido-images/2026/12/23/5e4ae2ed-834e-4fa5-a1f4-3440aef98fbc.jpg" />
+        <media:content width="800" url="https://i.ds.at/F1WCVw/rs:fill:800:0/plain/lido-images/2026/12/23/5e4ae2ed-834e-4fa5-a1f4-3440aef98fbc.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/VqljXw/rs:fill:150:0/plain/lido-images/2026/12/23/5e4ae2ed-834e-4fa5-a1f4-3440aef98fbc.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355676/sp214-legt-5-punkte-plan-f252r-rechenzentren-in-214sterreich-vor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355676/sp214-legt-5-punkte-plan-f252r-rechenzentren-in-214sterreich-vor?ref=rss</link>
+      <title>SPÖ legt Fünf-Punkte-Plan mit strengen Regeln für Rechenzentren in Österreich vor</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/80GBcQ/rs:fill:150:0/plain/lido-images/2026/12/23/7be6b826-67f4-4c02-87a5-623c2e46c3f1.jpg"&gt;Im Zentrum stehen unter anderem Vorrang für europäische Betreiber und Trinkwasserschutz. "Rechenzentren gibt es nur nach unseren Regeln", sagte Umweltsprecherin Julia Herr</description>
+      <pubDate>Wed, 23 Dec 2026 06:26:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/80GBcQ/rs:fill:150:0/plain/lido-images/2026/12/23/7be6b826-67f4-4c02-87a5-623c2e46c3f1.jpg" />
+        <media:content width="800" url="https://i.ds.at/9Hecag/rs:fill:800:0/plain/lido-images/2026/12/23/7be6b826-67f4-4c02-87a5-623c2e46c3f1.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/80GBcQ/rs:fill:150:0/plain/lido-images/2026/12/23/7be6b826-67f4-4c02-87a5-623c2e46c3f1.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355342/erwin-proell-wird-80-unterstellen-sie-mir-keine-boesartigkeit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355342/erwin-proell-wird-80-unterstellen-sie-mir-keine-boesartigkeit?ref=rss</link>
+      <title>Erwin Pröll wird 80: "Unterstellen Sie mir keine Bösartigkeit!"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3YdDIw/rs:fill:150:0/plain/lido-images/2026/12/21/dd1e0811-6f7b-4403-a20d-8cb383076f92.jpg"&gt;Niederösterreichs Altlandeshauptmann wird 80. Er warnt vor schrumpfenden Kultur-Budgets und will Christian Stocker nicht gegen Johanna Mikl-Leitner verteidigen</description>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3YdDIw/rs:fill:150:0/plain/lido-images/2026/12/21/dd1e0811-6f7b-4403-a20d-8cb383076f92.jpg" />
+        <media:content width="800" url="https://i.ds.at/cd6QUQ/rs:fill:800:0/plain/lido-images/2026/12/21/dd1e0811-6f7b-4403-a20d-8cb383076f92.jpg" />
+        <media:credit>Regine Hendrich</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3YdDIw/rs:fill:150:0/plain/lido-images/2026/12/21/dd1e0811-6f7b-4403-a20d-8cb383076f92.jpg" />
+      <media:credit>Regine Hendrich</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351030/zu-weihnachten-in-die-kirche-das-ist-fuer-mehr-als-ein-drittel-wichtig?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351030/zu-weihnachten-in-die-kirche-das-ist-fuer-mehr-als-ein-drittel-wichtig?ref=rss</link>
@@ -650,62 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/U5Epaw/rs:fill:150:0/plain/lido-images/2026/10/22/6aa0504a-1759-4019-b9ed-c31cce5c9675.jpg" />
       <media:credit>APA/HELMUT FOHRINGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353334/traumhafte-reformen-was-ginge-wenn-alles-ginge?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353334/traumhafte-reformen-was-ginge-wenn-alles-ginge?ref=rss</link>
-      <title>Traumhafte Reformen: Was ginge, wenn alles ginge</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Fs7F5g/rs:fill:150:0/plain/lido-images/2026/12/10/0e7a897d-dffe-48f1-aabc-f7d6b0a931b2.jpg"&gt;Die "Reformpartner" aus Regierung, Ländern und Gemeinden sollten Österreich in Sachen Bildung, Gesundheit, Verwaltung und Energie verbessern. In einer idealen Welt wäre noch weit mehr weitergegangen. Was wäre das, und was brächte es dem Land?</description>
-      <pubDate>Fri, 11 Dec 2026 15:02:11 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Fs7F5g/rs:fill:150:0/plain/lido-images/2026/12/10/0e7a897d-dffe-48f1-aabc-f7d6b0a931b2.jpg" />
-        <media:content width="800" url="https://i.ds.at/7oc2pw/rs:fill:800:0/plain/lido-images/2026/12/10/0e7a897d-dffe-48f1-aabc-f7d6b0a931b2.jpg" />
-        <media:credit>Der Standard - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Fs7F5g/rs:fill:150:0/plain/lido-images/2026/12/10/0e7a897d-dffe-48f1-aabc-f7d6b0a931b2.jpg" />
-      <media:credit>Der Standard - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353709/bundesstaatsanwaltschaft-sporrer-hofft-nur-noch-auf-einigung-im-laufe-der-legislaturperiode?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353709/bundesstaatsanwaltschaft-sporrer-hofft-nur-noch-auf-einigung-im-laufe-der-legislaturperiode?ref=rss</link>
-      <title>Bundesstaatsanwaltschaft: Sporrer hofft nur noch auf Einigung "im Laufe der Legislaturperiode"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/vBTqnA/rs:fill:150:0/plain/lido-images/2026/12/11/b44c34a4-1113-4424-8694-9f6530a072f5.jpg"&gt;Bei der Bundesstaatsanwaltschaft pocht Justizministerin Anna Sporrer (SPÖ) im Nationalrat auf den "gelebten Parlamentarismus" – ihre Zuversicht auf eine baldige Einigung scheint inzwischen gewichen zu sein</description>
-      <pubDate>Fri, 11 Dec 2026 11:14:43 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/vBTqnA/rs:fill:150:0/plain/lido-images/2026/12/11/b44c34a4-1113-4424-8694-9f6530a072f5.jpg" />
-        <media:content width="800" url="https://i.ds.at/XX_0EQ/rs:fill:800:0/plain/lido-images/2026/12/11/b44c34a4-1113-4424-8694-9f6530a072f5.jpg" />
-        <media:credit>APA/HELMUT FOHRINGER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/vBTqnA/rs:fill:150:0/plain/lido-images/2026/12/11/b44c34a4-1113-4424-8694-9f6530a072f5.jpg" />
-      <media:credit>APA/HELMUT FOHRINGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353694/asyl-familiennachzug-schrumpft-noch-einmal?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353694/asyl-familiennachzug-schrumpft-noch-einmal?ref=rss</link>
-      <title>Regierung verkleinert Quote für den Familiennachzug von 314 auf 278</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/BM6KeQ/rs:fill:150:0/plain/lido-images/2026/12/11/060a64be-e2f7-4657-8b26-43d76a57c067.jpg"&gt;Einem Veto des Burgenlands wurde stattgegeben, daher ist die Zahl noch einmal niedriger ausgefallen</description>
-      <pubDate>Fri, 11 Dec 2026 09:22:08 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/BM6KeQ/rs:fill:150:0/plain/lido-images/2026/12/11/060a64be-e2f7-4657-8b26-43d76a57c067.jpg" />
-        <media:content width="800" url="https://i.ds.at/5MW5dA/rs:fill:800:0/plain/lido-images/2026/12/11/060a64be-e2f7-4657-8b26-43d76a57c067.jpg" />
-        <media:credit>APA/ROLAND SCHLAGER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/BM6KeQ/rs:fill:150:0/plain/lido-images/2026/12/11/060a64be-e2f7-4657-8b26-43d76a57c067.jpg" />
-      <media:credit>APA/ROLAND SCHLAGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353676/burgenl228ndischer-fp214-mandatar-fuhr-alkoholisiert?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353676/burgenl228ndischer-fp214-mandatar-fuhr-alkoholisiert?ref=rss</link>
-      <title>Führerschein weg: Burgenländischer FPÖ-Mandatar fuhr alkoholisiert</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/BQkv6w/rs:fill:150:0/plain/lido-images/2026/05/23/adea2702-124a-4e15-912d-371876a62d24.jpg"&gt;Rudolf Smolej bleibt Landtagsabgeordneter, gibt allerdings die Landesgeschäftsführung ab. Unter anderem aufgrund des langen Arbeitswegs nach Eisenstadt</description>
-      <pubDate>Fri, 11 Dec 2026 08:15:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/BQkv6w/rs:fill:150:0/plain/lido-images/2026/05/23/adea2702-124a-4e15-912d-371876a62d24.jpg" />
-        <media:content width="800" url="https://i.ds.at/hg0CPw/rs:fill:800:0/plain/lido-images/2026/05/23/adea2702-124a-4e15-912d-371876a62d24.jpg" />
-        <media:credit>IMAGO/Sven Simon</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/BQkv6w/rs:fill:150:0/plain/lido-images/2026/05/23/adea2702-124a-4e15-912d-371876a62d24.jpg" />
-      <media:credit>IMAGO/Sven Simon</media:credit>
     </item>
   </channel>
 </rss>

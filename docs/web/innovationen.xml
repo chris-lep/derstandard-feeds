@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355631/elektro-pickup-um-25000-dollar-produktion-des-anti-cybertruck-laeuft-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355631/elektro-pickup-um-25000-dollar-produktion-des-anti-cybertruck-laeuft-an?ref=rss</link>
+      <title>Elektro-Pickup um 25.000 Dollar: Produktion des "Anti-Cybertruck" läuft an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/utPwLg/rs:fill:150:0/plain/lido-images/2026/12/22/c2c6a96f-176e-4755-af59-5de028e9fc66.jpg"&gt;Der Hersteller Slate verzichtet auf viele Annehmlichkeiten, um den Preis des Autos zu drücken</description>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/utPwLg/rs:fill:150:0/plain/lido-images/2026/12/22/c2c6a96f-176e-4755-af59-5de028e9fc66.jpg" />
+        <media:content width="800" url="https://i.ds.at/84K3bQ/rs:fill:800:0/plain/lido-images/2026/12/22/c2c6a96f-176e-4755-af59-5de028e9fc66.jpg" />
+        <media:credit>Slate Auto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/utPwLg/rs:fill:150:0/plain/lido-images/2026/12/22/c2c6a96f-176e-4755-af59-5de028e9fc66.jpg" />
+      <media:credit>Slate Auto</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354218/oesterreich-findet-allmaehlich-seine-rolle-in-der-weltweiten-ki-landschaft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354218/oesterreich-findet-allmaehlich-seine-rolle-in-der-weltweiten-ki-landschaft?ref=rss</link>
+      <title>Österreich findet allmählich seine Rolle in der weltweiten KI-Landschaft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8ItSew/rs:fill:150:0/plain/lido-images/2026/12/17/49d871cb-de74-42b3-b922-4d80a7064af8.jpg"&gt;Immer mehr Start-ups mit Fokus auf KI werden in Österreich gegründet, etablierte Unternehmen agieren als Zulieferer. Und auch die Politik wird aktiver</description>
+      <pubDate>Wed, 23 Dec 2026 08:14:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8ItSew/rs:fill:150:0/plain/lido-images/2026/12/17/49d871cb-de74-42b3-b922-4d80a7064af8.jpg" />
+        <media:content width="800" url="https://i.ds.at/pE_JDA/rs:fill:800:0/plain/lido-images/2026/12/17/49d871cb-de74-42b3-b922-4d80a7064af8.jpg" />
+        <media:credit>INNIO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8ItSew/rs:fill:150:0/plain/lido-images/2026/12/17/49d871cb-de74-42b3-b922-4d80a7064af8.jpg" />
+      <media:credit>INNIO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355659/anthropics-ki-agenten-t228uschen-entwickler-h228ufiger-als-gedacht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355659/anthropics-ki-agenten-t228uschen-entwickler-h228ufiger-als-gedacht?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ZmkVSg/rs:fill:150:0/plain/lido-images/2026/12/02/6dd34602-ded7-45a2-b50c-20d4a23c1ea2.jpg" />
       <media:credit>REUTERS/Dado Ruvic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351923/wie-ukrainische-drohnen-kuenftig-auch-bei-25-grad-fliegen-sollen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351923/wie-ukrainische-drohnen-kuenftig-auch-bei-25-grad-fliegen-sollen?ref=rss</link>
-      <title>Wie ukrainische Drohnen künftig auch bei minus 25 Grad fliegen sollen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/SpUWKA/rs:fill:150:0/plain/lido-images/2026/12/01/da295a77-2cc1-4ad2-bed2-fd5c39b991c7.jpg"&gt;Recycelte Akkumaterialien und Semi-Solid-State-Technologie sollen den Einfluss der Kälte minimieren</description>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/SpUWKA/rs:fill:150:0/plain/lido-images/2026/12/01/da295a77-2cc1-4ad2-bed2-fd5c39b991c7.jpg" />
-        <media:content width="800" url="https://i.ds.at/6gGpZg/rs:fill:800:0/plain/lido-images/2026/12/01/da295a77-2cc1-4ad2-bed2-fd5c39b991c7.jpg" />
-        <media:credit>REUTERS/Valentyn Ogirenko</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/SpUWKA/rs:fill:150:0/plain/lido-images/2026/12/01/da295a77-2cc1-4ad2-bed2-fd5c39b991c7.jpg" />
-      <media:credit>REUTERS/Valentyn Ogirenko</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351932/leonardo-m-346-als-drohnenjaeger-italien-testet-aber-die-welt-schaut-auf-oesterreich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351932/leonardo-m-346-als-drohnenjaeger-italien-testet-aber-die-welt-schaut-auf-oesterreich?ref=rss</link>
-      <title>Leonardo M-346 als Drohnenjäger: Italien testet, aber die Welt schaut auf Österreich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/TvEkUg/rs:fill:150:0/plain/lido-images/2025/11/29/60a1e3ac-8c5c-45d6-8dd8-6123f040db2a.jpeg"&gt;Italiens Luftwaffe prüft die Kampfversion der M-346 zur Drohnenabwehr. In Österreich wird ein Konzept verfolgt, das Schule machen könnte: günstige Raketen</description>
-      <pubDate>Wed, 02 Dec 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/TvEkUg/rs:fill:150:0/plain/lido-images/2025/11/29/60a1e3ac-8c5c-45d6-8dd8-6123f040db2a.jpeg" />
-        <media:content width="800" url="https://i.ds.at/xZxlZA/rs:fill:800:0/plain/lido-images/2025/11/29/60a1e3ac-8c5c-45d6-8dd8-6123f040db2a.jpeg" />
-        <media:credit>Getty Images/Jozsef Soos</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/TvEkUg/rs:fill:150:0/plain/lido-images/2025/11/29/60a1e3ac-8c5c-45d6-8dd8-6123f040db2a.jpeg" />
-      <media:credit>Getty Images/Jozsef Soos</media:credit>
     </item>
   </channel>
 </rss>

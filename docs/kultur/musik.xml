@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 21:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355528/ist-justin-timberlake-zu-helfen-eine-neue-dokuserie-versucht-es?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355528/ist-justin-timberlake-zu-helfen-eine-neue-dokuserie-versucht-es?ref=rss</link>
+      <title>Ist Justin Timberlake zu helfen? Eine neue Dokuserie versucht es</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Dr8ijQ/rs:fill:150:0/plain/lido-images/2026/12/22/cd09358e-2701-4188-8ec9-c18db7ad3361.jpg"&gt;Der Sänger steht für sein Verhalten gegenüber Frauen unter Kritik. Die Dokuserie "Timberlake" soll sein Image generalsanieren – und schießt am Ziel vorbei</description>
+      <pubDate>Wed, 23 Dec 2026 08:33:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Dr8ijQ/rs:fill:150:0/plain/lido-images/2026/12/22/cd09358e-2701-4188-8ec9-c18db7ad3361.jpg" />
+        <media:content width="800" url="https://i.ds.at/FULZVQ/rs:fill:800:0/plain/lido-images/2026/12/22/cd09358e-2701-4188-8ec9-c18db7ad3361.jpg" />
+        <media:credit>Apple TV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Dr8ijQ/rs:fill:150:0/plain/lido-images/2026/12/22/cd09358e-2701-4188-8ec9-c18db7ad3361.jpg" />
+      <media:credit>Apple TV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355661/rapper-50-cent-f252r-drogenvergehen-begnadigt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355661/rapper-50-cent-f252r-drogenvergehen-begnadigt?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3dymug/rs:fill:150:0/plain/lido-images/2026/12/03/c9beb686-c3ee-40a3-a310-fea6e9a82631.jpg" />
       <media:credit>IMAGO/Danylo Antoniuk</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352393/jubel-fuer-anna-netrebko-und-herzog-blaubarts-burg-im-konzerthaus?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352393/jubel-fuer-anna-netrebko-und-herzog-blaubarts-burg-im-konzerthaus?ref=rss</link>
-      <title>Jubel für Anna Netrebko und "Herzog Blaubarts Burg" im Konzerthaus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3oxLAg/rs:fill:150:0/plain/lido-images/2026/12/03/2645fb58-4cb1-4d2b-b4e9-29dc4dde350b.jpg"&gt;Mit dem Ungarischen Rundfunk-Sinfonieorchester und Alexander Köpeczi erlebte die Starsopranistin Schauriges</description>
-      <pubDate>Thu, 03 Dec 2026 13:55:40 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3oxLAg/rs:fill:150:0/plain/lido-images/2026/12/03/2645fb58-4cb1-4d2b-b4e9-29dc4dde350b.jpg" />
-        <media:content width="800" url="https://i.ds.at/qLuxxg/rs:fill:800:0/plain/lido-images/2026/12/03/2645fb58-4cb1-4d2b-b4e9-29dc4dde350b.jpg" />
-        <media:credit>© Wiener Konzerthaus / Andrea Humer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3oxLAg/rs:fill:150:0/plain/lido-images/2026/12/03/2645fb58-4cb1-4d2b-b4e9-29dc4dde350b.jpg" />
-      <media:credit>© Wiener Konzerthaus / Andrea Humer</media:credit>
     </item>
   </channel>
 </rss>
