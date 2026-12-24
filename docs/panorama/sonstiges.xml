@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355868/abgeblasen-web-gibt-plaene-fuer-windraeder-in-wien-vorlaeufig-auf?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355868/abgeblasen-web-gibt-plaene-fuer-windraeder-in-wien-vorlaeufig-auf?ref=rss</link>
+      <title>Abgeblasen: WEB gibt Pläne für Windräder in Wien vorläufig auf</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/kLUq6g/rs:fill:150:0/plain/lido-images/2026/04/13/6a473781-e2aa-471e-8d3c-cc1ec0f2c0de.jpg"&gt;Der Windparkbetreiber WEB überlegte, auf der Wiener Seite des Bisambergs bis zu vier Anlagen zu bauen. Man konzentriere sich auf andere Projekte, heißt es nun</description>
+      <pubDate>Thu, 24 Dec 2026 14:15:11 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/kLUq6g/rs:fill:150:0/plain/lido-images/2026/04/13/6a473781-e2aa-471e-8d3c-cc1ec0f2c0de.jpg" />
+        <media:content width="800" url="https://i.ds.at/lWCk-A/rs:fill:800:0/plain/lido-images/2026/04/13/6a473781-e2aa-471e-8d3c-cc1ec0f2c0de.jpg" />
+        <media:credit>WEB/Astrid Knie</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/kLUq6g/rs:fill:150:0/plain/lido-images/2026/04/13/6a473781-e2aa-471e-8d3c-cc1ec0f2c0de.jpg" />
+      <media:credit>WEB/Astrid Knie</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355702/ist-es-keine-vergewaltigung-wenn-man-sich-nicht-gewehrt-hat-kritik-an-sexualstrafrechtsreform?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355702/ist-es-keine-vergewaltigung-wenn-man-sich-nicht-gewehrt-hat-kritik-an-sexualstrafrechtsreform?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
       <media:credit>IMAGO/Sven Simon</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353930/in-salzburg-steht-oesterreichs-erstes-gastarbeiterdenkmal?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353930/in-salzburg-steht-oesterreichs-erstes-gastarbeiterdenkmal?ref=rss</link>
-      <title>In Salzburg steht Österreichs erstes "Gastarbeiterdenkmal"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg"&gt;Sitzbänke und Koffer am Julius-Raab-Platz symbolisieren die Geschichte der Arbeitsmigration</description>
-      <pubDate>Tue, 15 Dec 2026 07:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
-        <media:content width="800" url="https://i.ds.at/d0bPXw/rs:fill:800:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
-        <media:credit>Thomas Neuhold</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/75p2wg/rs:fill:150:0/plain/lido-images/2026/12/14/6823e503-0a8c-49e8-8fa2-d86cd733d462.jpg" />
-      <media:credit>Thomas Neuhold</media:credit>
     </item>
   </channel>
 </rss>

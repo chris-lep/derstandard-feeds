@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355877/unwetter-beeintraechtigt-flugverkehr-an-der-us-ostkueste?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355877/unwetter-beeintraechtigt-flugverkehr-an-der-us-ostkueste?ref=rss</link>
+      <title>Unwetter beeinträchtigt Flugverkehr an der US-Ostküste</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/R7FZFw/rs:fill:150:0/plain/lido-images/2026/12/24/aa077651-d4cd-43c7-9955-2079126164c4.jpg"&gt;Auf den Flughäfen John F. Kennedy und Newark wurden teilweise Startverbote erlassen</description>
+      <pubDate>Thu, 24 Dec 2026 19:17:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/R7FZFw/rs:fill:150:0/plain/lido-images/2026/12/24/aa077651-d4cd-43c7-9955-2079126164c4.jpg" />
+        <media:content width="800" url="https://i.ds.at/jgdldA/rs:fill:800:0/plain/lido-images/2026/12/24/aa077651-d4cd-43c7-9955-2079126164c4.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/ADAM</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/R7FZFw/rs:fill:150:0/plain/lido-images/2026/12/24/aa077651-d4cd-43c7-9955-2079126164c4.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/ADAM</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355838/17-j228hriger-f228hrt-in-deutschland-150-kilometer-auf-zug-kupplung-mit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355838/17-j228hriger-f228hrt-in-deutschland-150-kilometer-auf-zug-kupplung-mit?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/MDhdWg/rs:fill:150:0/plain/lido-images/2026/12/08/d22b2cba-02df-4161-bfc0-59a7983e7a08.jpg" />
       <media:credit>APA/dpa/Julian Stratenschulte</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353098/erdrutsche-und-ueberschwemmungen-in-ecuador-mindestens-neun-tote?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353098/erdrutsche-und-ueberschwemmungen-in-ecuador-mindestens-neun-tote?ref=rss</link>
-      <title>Erdrutsche und Überschwemmungen in Ecuador, mindestens neun Tote</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/cJ4zeg/rs:fill:150:0/plain/lido-images/2026/12/08/de4f86af-efd5-4ecf-92f5-6e1cf0255c4c.jpg"&gt;Nach heftigen Regenfällen stehen weite Teile von Ecuadors Westküste unter Wasser. Behörden melden mindestens neun Tote. Experten sehen das Klimaphänomen El Niño als Auslöser</description>
-      <pubDate>Tue, 08 Dec 2026 09:13:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/cJ4zeg/rs:fill:150:0/plain/lido-images/2026/12/08/de4f86af-efd5-4ecf-92f5-6e1cf0255c4c.jpg" />
-        <media:content width="800" url="https://i.ds.at/1ScxFw/rs:fill:800:0/plain/lido-images/2026/12/08/de4f86af-efd5-4ecf-92f5-6e1cf0255c4c.jpg" />
-        <media:credit>IMAGO/Mauricio Torres</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/cJ4zeg/rs:fill:150:0/plain/lido-images/2026/12/08/de4f86af-efd5-4ecf-92f5-6e1cf0255c4c.jpg" />
-      <media:credit>IMAGO/Mauricio Torres</media:credit>
     </item>
   </channel>
 </rss>

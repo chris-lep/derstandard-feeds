@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355580/boox-palma-3-ein-e-book-lesegeraet-fuer-die-sakkotasche?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355580/boox-palma-3-ein-e-book-lesegeraet-fuer-die-sakkotasche?ref=rss</link>
+      <title>Boox Palma 3: Ein E-Book-Lesegerät für die Sakkotasche</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Z3gP2g/rs:fill:150:0/plain/lido-images/2026/12/22/afb50c44-9866-49b9-94f1-ab8fc9b3a265.jpg"&gt;Ein handlicher Zugang zum Thema E-Book-Reader. Außergewöhnlich gut und flexibel, aber zu einem exzeptionellen Preis</description>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Z3gP2g/rs:fill:150:0/plain/lido-images/2026/12/22/afb50c44-9866-49b9-94f1-ab8fc9b3a265.jpg" />
+        <media:content width="800" url="https://i.ds.at/U07Mpg/rs:fill:800:0/plain/lido-images/2026/12/22/afb50c44-9866-49b9-94f1-ab8fc9b3a265.jpg" />
+        <media:credit>Putzendopler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Z3gP2g/rs:fill:150:0/plain/lido-images/2026/12/22/afb50c44-9866-49b9-94f1-ab8fc9b3a265.jpg" />
+      <media:credit>Putzendopler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354504/weihnachtsmenue-vom-gasgrill-dank-smarter-funktionen-gar-nicht-deppert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354504/weihnachtsmenue-vom-gasgrill-dank-smarter-funktionen-gar-nicht-deppert?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/SlOYqQ/rs:fill:150:0/plain/lido-images/2026/12/02/7813c1c2-98f9-435b-9bb9-84a600e5718d.png" />
       <media:credit>Urevo</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352576/musk-verspricht-wieder-was-teslas-sollen-2027-weltweit-autonom-fahren-koennen?ref=rss</link>
-      <title>Musk verspricht wieder was: Teslas sollen 2027 weltweit autonom fahren können</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg"&gt;Ob die Regulatoren da zustimmen, ist allerdings mehr als unsicher. Bisher beschränkt sich der Einsatz von Cyber-Taxis auf ein paar US-Städte.</description>
-      <pubDate>Fri, 04 Dec 2026 09:30:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
-        <media:content width="800" url="https://i.ds.at/qoC7TQ/rs:fill:800:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
-        <media:credit>REUTERS/Brendan McDermid</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/AbOsrA/rs:fill:150:0/plain/lido-images/2026/08/18/7525370a-32e8-4119-90bc-cf6bbaadbda4.jpg" />
-      <media:credit>REUTERS/Brendan McDermid</media:credit>
     </item>
   </channel>
 </rss>

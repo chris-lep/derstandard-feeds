@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Community.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/community.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:43 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355759/erstes-weihnachten-nach-einem-tragischen-tod-eines-familienmitglieds?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355759/erstes-weihnachten-nach-einem-tragischen-tod-eines-familienmitglieds?ref=rss</link>
+      <title>Erstes Weihnachten nach einem tragischen Tod eines Familienmitglieds</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+        <media:content width="800" url="https://i.ds.at/UACIKQ/rs:fill:800:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+        <media:credit>DREIDREIEINS Foto - stock.adobe.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+      <media:credit>DREIDREIEINS Foto - stock.adobe.</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355715/wer-sind-eure-lieblingsphilosophen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355715/wer-sind-eure-lieblingsphilosophen?ref=rss</link>
+      <title>Wer sind eure Lieblingsphilosophen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XEBKCA/rs:fill:150:0/plain/lido-images/2025/05/30/9d3ef92f-b683-4b0e-8947-f13aca5ab2a9.jpeg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XEBKCA/rs:fill:150:0/plain/lido-images/2025/05/30/9d3ef92f-b683-4b0e-8947-f13aca5ab2a9.jpeg" />
+        <media:content width="800" url="https://i.ds.at/7zN6vQ/rs:fill:800:0/plain/lido-images/2025/05/30/9d3ef92f-b683-4b0e-8947-f13aca5ab2a9.jpeg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XEBKCA/rs:fill:150:0/plain/lido-images/2025/05/30/9d3ef92f-b683-4b0e-8947-f13aca5ab2a9.jpeg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355548/welche-produkte-halten-ein-leben-lang?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355548/welche-produkte-halten-ein-leben-lang?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/qLSN6A/rs:fill:150:0/plain/lido-images/2025/06/17/009831c1-487c-4ca1-a809-501dd5f4786e.jpeg" />
       <media:credit>Getty Images</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354219/was-haltet-ihr-von-ki-plakaten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354219/was-haltet-ihr-von-ki-plakaten?ref=rss</link>
-      <title>Was haltet ihr von KI-Plakaten?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/BGlTQA/rs:fill:150:0/plain/lido-images/2026/11/11/2229ac8b-39d3-4ee4-a9ba-9daf9cf42513.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/BGlTQA/rs:fill:150:0/plain/lido-images/2026/11/11/2229ac8b-39d3-4ee4-a9ba-9daf9cf42513.jpg" />
-        <media:content width="800" url="https://i.ds.at/OxuxkA/rs:fill:800:0/plain/lido-images/2026/11/11/2229ac8b-39d3-4ee4-a9ba-9daf9cf42513.jpg" />
-        <media:credit>Getty Images</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/BGlTQA/rs:fill:150:0/plain/lido-images/2026/11/11/2229ac8b-39d3-4ee4-a9ba-9daf9cf42513.jpg" />
-      <media:credit>Getty Images</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354363/bester-film-des-jahres?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354363/bester-film-des-jahres?ref=rss</link>
-      <title>Bester Film des Jahres?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/zXvQ6g/rs:fill:150:0/plain/lido-images/2026/06/15/4a7cb739-1fc1-4a76-bb35-88186d7d6438.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/zXvQ6g/rs:fill:150:0/plain/lido-images/2026/06/15/4a7cb739-1fc1-4a76-bb35-88186d7d6438.jpg" />
-        <media:content width="800" url="https://i.ds.at/jzZJvw/rs:fill:800:0/plain/lido-images/2026/06/15/4a7cb739-1fc1-4a76-bb35-88186d7d6438.jpg" />
-        <media:credit>IMAGO/Landmark Media</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/zXvQ6g/rs:fill:150:0/plain/lido-images/2026/06/15/4a7cb739-1fc1-4a76-bb35-88186d7d6438.jpg" />
-      <media:credit>IMAGO/Landmark Media</media:credit>
     </item>
   </channel>
 </rss>

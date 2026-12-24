@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355867/wetter-nach-turbulenten-weihnachtstagen-zunehmend-freundlicher?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355867/wetter-nach-turbulenten-weihnachtstagen-zunehmend-freundlicher?ref=rss</link>
+      <title>Wetter nach turbulenten Weihnachtstagen zunehmend freundlicher</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/uyk90g/rs:fill:150:0/plain/lido-images/2026/12/20/de1fcbf8-7b9f-4bbf-a20e-693b60faaf70.jpg"&gt;Die Temperaturen klettern auf zweistellige Werte. Auch die Wolkendecke lockert auf</description>
+      <pubDate>Thu, 24 Dec 2026 12:47:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/uyk90g/rs:fill:150:0/plain/lido-images/2026/12/20/de1fcbf8-7b9f-4bbf-a20e-693b60faaf70.jpg" />
+        <media:content width="800" url="https://i.ds.at/Xf1siA/rs:fill:800:0/plain/lido-images/2026/12/20/de1fcbf8-7b9f-4bbf-a20e-693b60faaf70.jpg" />
+        <media:credit>AFP/INA FASSBENDER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/uyk90g/rs:fill:150:0/plain/lido-images/2026/12/20/de1fcbf8-7b9f-4bbf-a20e-693b60faaf70.jpg" />
+      <media:credit>AFP/INA FASSBENDER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355861/14-j228hriger-betrieb-in-wien-professionellen-verkauf-illegaler-b246ller?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355861/14-j228hriger-betrieb-in-wien-professionellen-verkauf-illegaler-b246ller?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/63SDNA/rs:fill:150:0/plain/lido-images/2025/04/03/2299ac7c-f1e8-4e06-a44c-d45e8ba7ee3d.jpeg" />
       <media:credit>Getty Images</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353462/prozess-gegen-42-jaehrigen-der-nacktbild-der-ex-samt-telefonnummer-postete?ref=rss</link>
-      <title>Prozess gegen 42-Jährigen, der Nacktbild der Ex samt Telefonnummer postete</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg"&gt;Ein unbescholtener Angestellter war über den Abgang seiner Partnerin so erbost, dass er sich betrank, sie öffentlich demütigte und bedrohte</description>
-      <pubDate>Thu, 10 Dec 2026 16:44:25 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
-        <media:content width="800" url="https://i.ds.at/Sjbgsw/rs:fill:800:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/mn5v7g/rs:fill:150:0/plain/lido-images/2026/12/10/86c28074-7f7e-40ee-aec7-4c1781cf932a.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
     </item>
   </channel>
 </rss>

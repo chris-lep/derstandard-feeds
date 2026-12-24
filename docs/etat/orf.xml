@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355874/oe3-sammelte-mit-weihnachtswunder-in-steyr-71-millionen-euro-fuer-familien-in-not?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355874/oe3-sammelte-mit-weihnachtswunder-in-steyr-71-millionen-euro-fuer-familien-in-not?ref=rss</link>
+      <title>Ö3 sammelte mit "Weihnachtswunder" in Steyr 7,1 Millionen Euro für Familien in Not</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg"&gt;Ö3-Wundertüte brachte bisher 500.000 Euro - Nächstes Jahr findet Aktion in Leoben statt</description>
+      <pubDate>Thu, 24 Dec 2026 15:42:26 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+        <media:content width="800" url="https://i.ds.at/ti72Rg/rs:fill:800:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+        <media:credit>ORF/Ö3/Mila Zytka</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eYQ1uQ/rs:fill:150:0/plain/lido-images/2026/12/11/76cfa871-660a-4778-a123-a8f06e755c27.jpg" />
+      <media:credit>ORF/Ö3/Mila Zytka</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355857/irritation-im-orf-stiftungsrat-ueber-freistellung-der-magazinchefin-vor-weihnachten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355857/irritation-im-orf-stiftungsrat-ueber-freistellung-der-magazinchefin-vor-weihnachten?ref=rss</link>

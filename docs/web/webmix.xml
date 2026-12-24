@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Webmix.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/webmix.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355502/ganz-schlechte-idee-ein-sexbot-imperium-mit-der-eigenen-familie-starten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355502/ganz-schlechte-idee-ein-sexbot-imperium-mit-der-eigenen-familie-starten?ref=rss</link>
+      <title>Ganz schlechte Idee: Ein Sexbot-Imperium mit der eigenen Familie starten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fotOkw/rs:fill:150:0/plain/lido-images/2026/10/22/09ba5fae-9987-43db-989a-dadc6decfc7c.jpg"&gt;Sechs Millionen Dollar aus dem Familientrust, angebliche OnlyFans-Chatbots und schwer bewaffnete Helfer – ein Fall in den USA zeigt, wie man den KI-Hype missbrauchen kann</description>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fotOkw/rs:fill:150:0/plain/lido-images/2026/10/22/09ba5fae-9987-43db-989a-dadc6decfc7c.jpg" />
+        <media:content width="800" url="https://i.ds.at/X7sqyQ/rs:fill:800:0/plain/lido-images/2026/10/22/09ba5fae-9987-43db-989a-dadc6decfc7c.jpg" />
+        <media:credit>Candy.ai/Screenshot</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fotOkw/rs:fill:150:0/plain/lido-images/2026/10/22/09ba5fae-9987-43db-989a-dadc6decfc7c.jpg" />
+      <media:credit>Candy.ai/Screenshot</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355541/tiny-vienna-wien-erkunden-im-taubenflug?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355541/tiny-vienna-wien-erkunden-im-taubenflug?ref=rss</link>

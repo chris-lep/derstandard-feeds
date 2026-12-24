@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Literatur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/literatur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355714/was-wissen-wir-sicher-ueber-jesus-und-buddha-vor-allem-die-wirkungsgeschichte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355714/was-wissen-wir-sicher-ueber-jesus-und-buddha-vor-allem-die-wirkungsgeschichte?ref=rss</link>
+      <title>Was wissen wir sicher über Jesus und Buddha? Vor allem die Wirkungsgeschichte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/2veanA/rs:fill:150:0/plain/lido-images/2026/12/23/ff10c62e-077c-405c-8d0f-6b2afd786aa3.jpg"&gt;Eve-Marie Becker und Helwig Schmidt-Glintzer schreiben in aktuellen Büchern auf einem schmalen Grat zwischen Historizität und Hagiografie. Das aber akribisch und detailreich</description>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/2veanA/rs:fill:150:0/plain/lido-images/2026/12/23/ff10c62e-077c-405c-8d0f-6b2afd786aa3.jpg" />
+        <media:content width="800" url="https://i.ds.at/93fx6g/rs:fill:800:0/plain/lido-images/2026/12/23/ff10c62e-077c-405c-8d0f-6b2afd786aa3.jpg" />
+        <media:credit>REUTERS/Francesco Fotia</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/2veanA/rs:fill:150:0/plain/lido-images/2026/12/23/ff10c62e-077c-405c-8d0f-6b2afd786aa3.jpg" />
+      <media:credit>REUTERS/Francesco Fotia</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355742/bachmann-preis-2027-mit-neuem-prozedere-bei-der-textauswahl?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355742/bachmann-preis-2027-mit-neuem-prozedere-bei-der-textauswahl?ref=rss</link>

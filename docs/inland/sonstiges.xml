@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354141/perfektion-vom-ersten-augenblick-an-warum-schwangere-heute-mehr-unter-druck-stehen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354141/perfektion-vom-ersten-augenblick-an-warum-schwangere-heute-mehr-unter-druck-stehen?ref=rss</link>
+      <title>Perfektion vom ersten Augenblick an: Warum Schwangere heute mehr unter Druck stehen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-sTkDw/rs:fill:150:0/plain/lido-images/2026/12/17/b29dd3fe-b639-42e3-8a83-ee5aa8f8e47a.jpg"&gt;Amelie Zitny hat als Hebamme rund 4000 Geburten begleitet. Schwangere seien heute oft sehr verkopft und verunsichert. Wie können sie trotzdem loslassen?</description>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-sTkDw/rs:fill:150:0/plain/lido-images/2026/12/17/b29dd3fe-b639-42e3-8a83-ee5aa8f8e47a.jpg" />
+        <media:content width="800" url="https://i.ds.at/4nZMqw/rs:fill:800:0/plain/lido-images/2026/12/17/b29dd3fe-b639-42e3-8a83-ee5aa8f8e47a.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-sTkDw/rs:fill:150:0/plain/lido-images/2026/12/17/b29dd3fe-b639-42e3-8a83-ee5aa8f8e47a.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355873/flugpolizei-bekommt-zehn-airbus-hubschrauber?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355873/flugpolizei-bekommt-zehn-airbus-hubschrauber?ref=rss</link>
+      <title>Flugpolizei bekommt zehn Airbus-Hubschrauber</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5XvSvw/rs:fill:150:0/plain/lido-images/2026/12/24/82729f75-187d-47f7-a38d-f19f151671aa.jpg"&gt;Die Airbus Helicopters H140 ersetzen die alten H135-Maschinen</description>
+      <pubDate>Thu, 24 Dec 2026 15:28:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5XvSvw/rs:fill:150:0/plain/lido-images/2026/12/24/82729f75-187d-47f7-a38d-f19f151671aa.jpg" />
+        <media:content width="800" url="https://i.ds.at/7DUzqA/rs:fill:800:0/plain/lido-images/2026/12/24/82729f75-187d-47f7-a38d-f19f151671aa.jpg" />
+        <media:credit>IMAGO/Bernhard Herrmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5XvSvw/rs:fill:150:0/plain/lido-images/2026/12/24/82729f75-187d-47f7-a38d-f19f151671aa.jpg" />
+      <media:credit>IMAGO/Bernhard Herrmann</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355695/fpoe-naher-netzwerker-lgbtiq-von-russland-zurecht-als-terroristische-gruppe-eingestuft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355695/fpoe-naher-netzwerker-lgbtiq-von-russland-zurecht-als-terroristische-gruppe-eingestuft?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/JvpPVg/rs:fill:150:0/plain/lido-images/2026/11/24/b841cedb-4509-4418-ab9e-bc723e6fc241.jpg" />
       <media:credit>Christian Fischer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353877/tausende-menschen-demonstrierten-in-graz-gegen-blau-schwarze-sparpolitik?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353877/tausende-menschen-demonstrierten-in-graz-gegen-blau-schwarze-sparpolitik?ref=rss</link>
-      <title>Tausende Menschen demonstrierten in Graz gegen blau-schwarze Sparpolitik</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/6e66VA/rs:fill:150:0/plain/lido-images/2026/12/12/214666d7-3e53-48f3-9b19-6cc58e274907.jpg"&gt;Initiativen aus den Bereichen Kultur und Soziales hatten zum Protest aufgerufen, auch die Landesopposition war dabei. Kritik an Kürzungen, die kommende Woche beschlossen werden sollen</description>
-      <pubDate>Sat, 12 Dec 2026 13:36:16 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/6e66VA/rs:fill:150:0/plain/lido-images/2026/12/12/214666d7-3e53-48f3-9b19-6cc58e274907.jpg" />
-        <media:content width="800" url="https://i.ds.at/ma31Qg/rs:fill:800:0/plain/lido-images/2026/12/12/214666d7-3e53-48f3-9b19-6cc58e274907.jpg" />
-        <media:credit>Kranzelbinder</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/6e66VA/rs:fill:150:0/plain/lido-images/2026/12/12/214666d7-3e53-48f3-9b19-6cc58e274907.jpg" />
-      <media:credit>Kranzelbinder</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353229/die-fuenf-grossen-sorgen-der-spionage-abwehr-in-oesterreich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353229/die-fuenf-grossen-sorgen-der-spionage-abwehr-in-oesterreich?ref=rss</link>
-      <title>Die fünf großen Sorgen der Spionageabwehr in Österreich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3Uicjg/rs:fill:150:0/plain/lido-images/2026/12/11/d840476d-7411-4bd0-a62e-e2dd1686dedb.png"&gt;Russische Spione, iranische "Wegwerfagenten", Wirtschaftsspionage aus China: Die Bedrohungen für Österreichs Sicherheit haben sich verändert. Sie werden mehr, vielfältiger und unmittelbarer. Und Wien bleibt eine Hochburg der Agenten – zumindest vorerst</description>
-      <pubDate>Sat, 12 Dec 2026 10:35:43 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3Uicjg/rs:fill:150:0/plain/lido-images/2026/12/11/d840476d-7411-4bd0-a62e-e2dd1686dedb.png" />
-        <media:content width="800" url="https://i.ds.at/y8Sh0A/rs:fill:800:0/plain/lido-images/2026/12/11/d840476d-7411-4bd0-a62e-e2dd1686dedb.png" />
-        <media:credit>Foto: Getty Images/iStockphoto/cyano66</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3Uicjg/rs:fill:150:0/plain/lido-images/2026/12/11/d840476d-7411-4bd0-a62e-e2dd1686dedb.png" />
-      <media:credit>Foto: Getty Images/iStockphoto/cyano66</media:credit>
     </item>
   </channel>
 </rss>
