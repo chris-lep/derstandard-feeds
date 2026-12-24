@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354797/designhighlights-2026-die-finger-die-uebung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354797/designhighlights-2026-die-finger-die-uebung?ref=rss</link>
+      <title>Designhighlights 2026: Die Finger, die Übung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/J1k3cQ/rs:fill:150:0/plain/lido-images/2026/12/17/91037076-dae7-4607-aab2-217879b41493.jpg"&gt;Showcars sind Effektheischer. Sie verraten mal ganz konkrete Serienpläne, mal verfolgen sie ganz andere Zwecke. Rückblick auf ein aufregendes Studienjahr</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/J1k3cQ/rs:fill:150:0/plain/lido-images/2026/12/17/91037076-dae7-4607-aab2-217879b41493.jpg" />
+        <media:content width="800" url="https://i.ds.at/J0Y5rA/rs:fill:800:0/plain/lido-images/2026/12/17/91037076-dae7-4607-aab2-217879b41493.jpg" />
+        <media:credit>BMW</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/J1k3cQ/rs:fill:150:0/plain/lido-images/2026/12/17/91037076-dae7-4607-aab2-217879b41493.jpg" />
+      <media:credit>BMW</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353138/bmw-x7-mit-platz-fuer-sieben-und-es-kommt-doch-auf-die-groesse-an?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353138/bmw-x7-mit-platz-fuer-sieben-und-es-kommt-doch-auf-die-groesse-an?ref=rss</link>

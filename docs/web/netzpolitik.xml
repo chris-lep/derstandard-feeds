@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss</link>
+      <title>Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MurpBA/rs:fill:150:0/plain/lido-images/2026/12/24/c4b3085c-9ccd-4ee0-bddf-73c2ab8d7bfa.jpg"&gt;Das Bezirksgericht Amsterdam untersagt dem Facebook- und Instagram-Konzern auch, Aufnahmen von Menschen in den Niederlanden für das Training von KI-Modellen zu nutzen</description>
+      <pubDate>Thu, 24 Dec 2026 11:49:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MurpBA/rs:fill:150:0/plain/lido-images/2026/12/24/c4b3085c-9ccd-4ee0-bddf-73c2ab8d7bfa.jpg" />
+        <media:content width="800" url="https://i.ds.at/xwTUrQ/rs:fill:800:0/plain/lido-images/2026/12/24/c4b3085c-9ccd-4ee0-bddf-73c2ab8d7bfa.jpg" />
+        <media:credit>REUTERS/Carlos Barria</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MurpBA/rs:fill:150:0/plain/lido-images/2026/12/24/c4b3085c-9ccd-4ee0-bddf-73c2ab8d7bfa.jpg" />
+      <media:credit>REUTERS/Carlos Barria</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/2YUQLQ/rs:fill:150:0/plain/lido-images/2026/12/05/736622c9-ca9a-4a1a-8069-5e393342be83.jpg" />
       <media:credit>REUTERS/Jonathan Ernst</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352669/laermbelaestigung-anwohner-verklagen-microsoft-wegen-rechenzentrum-in-den-usa?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352669/laermbelaestigung-anwohner-verklagen-microsoft-wegen-rechenzentrum-in-den-usa?ref=rss</link>
-      <title>Lärmbelästigung: Anwohner verklagen Microsoft wegen Rechenzentrum in den USA</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/WT2-gQ/rs:fill:150:0/plain/lido-images/2026/12/04/55b1afde-7641-453c-82a1-eebba60aaad8.jpg"&gt;Der andauernde Lärm der Anlage führe laut den Klägern zu gesundheitlichen Problemen und einer Wertminderung ihrer Grundstücke</description>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/WT2-gQ/rs:fill:150:0/plain/lido-images/2026/12/04/55b1afde-7641-453c-82a1-eebba60aaad8.jpg" />
-        <media:content width="800" url="https://i.ds.at/5uffVA/rs:fill:800:0/plain/lido-images/2026/12/04/55b1afde-7641-453c-82a1-eebba60aaad8.jpg" />
-        <media:credit>REUTERS/Clodagh Kilcoyne</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/WT2-gQ/rs:fill:150:0/plain/lido-images/2026/12/04/55b1afde-7641-453c-82a1-eebba60aaad8.jpg" />
-      <media:credit>REUTERS/Clodagh Kilcoyne</media:credit>
     </item>
   </channel>
 </rss>

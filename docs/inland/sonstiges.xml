@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355695/fpoe-naher-netzwerker-lgbtiq-von-russland-zurecht-als-terroristische-gruppe-eingestuft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355695/fpoe-naher-netzwerker-lgbtiq-von-russland-zurecht-als-terroristische-gruppe-eingestuft?ref=rss</link>
+      <title>FPÖ-naher Netzwerker: LGBTIQ von Russland "zurecht" als "terroristische" Gruppe eingestuft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ALUE5w/rs:fill:150:0/plain/lido-images/2026/12/23/c851f495-2ca8-422c-9a83-19269500dddd.jpg"&gt;Der Antiquar Ronald Schwarzer reiste mit der FPÖ zu den Taliban und veranstaltet den "Barockgitarristen" Walter Rosenkranz. Ein Interview offenbart, wie extrem er tickt</description>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ALUE5w/rs:fill:150:0/plain/lido-images/2026/12/23/c851f495-2ca8-422c-9a83-19269500dddd.jpg" />
+        <media:content width="800" url="https://i.ds.at/6ebREQ/rs:fill:800:0/plain/lido-images/2026/12/23/c851f495-2ca8-422c-9a83-19269500dddd.jpg" />
+        <media:credit>Samuel Winter</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ALUE5w/rs:fill:150:0/plain/lido-images/2026/12/23/c851f495-2ca8-422c-9a83-19269500dddd.jpg" />
+      <media:credit>Samuel Winter</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355584/einsperrplaene-fuer-kriminelle-kinder-gesetzesentwurf-offenbar-entschaerft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355584/einsperrplaene-fuer-kriminelle-kinder-gesetzesentwurf-offenbar-entschaerft?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3Uicjg/rs:fill:150:0/plain/lido-images/2026/12/11/d840476d-7411-4bd0-a62e-e2dd1686dedb.png" />
       <media:credit>Foto: Getty Images/iStockphoto/cyano66</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353843/231000-pflegende-angeh246rige-sind-pensionisten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353843/231000-pflegende-angeh246rige-sind-pensionisten?ref=rss</link>
-      <title>Frauen leisten Gros der häuslichen Pflege von Angehörigen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/VZzX6w/rs:fill:150:0/plain/lido-images/2026/12/09/6085058e-f530-4a53-b82d-7b1366861756.jpg"&gt;Bei Frauen liegen laut ÖGB-Zahlen mit 73 Prozent fast drei Viertel der häuslichen Pflege. Rund die Hälfte aller Bezieher werden von einer Pensionistin, einem Pensionisten betreut</description>
-      <pubDate>Sat, 12 Dec 2026 07:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/VZzX6w/rs:fill:150:0/plain/lido-images/2026/12/09/6085058e-f530-4a53-b82d-7b1366861756.jpg" />
-        <media:content width="800" url="https://i.ds.at/cWNbug/rs:fill:800:0/plain/lido-images/2026/12/09/6085058e-f530-4a53-b82d-7b1366861756.jpg" />
-        <media:credit>IMAGO/Zoonar.com/Robert Kneschke</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/VZzX6w/rs:fill:150:0/plain/lido-images/2026/12/09/6085058e-f530-4a53-b82d-7b1366861756.jpg" />
-      <media:credit>IMAGO/Zoonar.com/Robert Kneschke</media:credit>
     </item>
   </channel>
 </rss>

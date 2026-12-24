@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Psyche.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/psyche.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000348971/hormonexpertin-wir-muessen-viel-mehr-ueber-jede-art-von-gewalterfahrung-sprechen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000348971/hormonexpertin-wir-muessen-viel-mehr-ueber-jede-art-von-gewalterfahrung-sprechen?ref=rss</link>
@@ -132,6 +132,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/m4WVfg/rs:fill:150:0/plain/lido-images/2026/11/27/27c20877-9ed3-4acc-83c4-aa91a24366fd.jpg" />
       <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000332279/wie-man-mit-einem-simplen-trick-aus-dem-gruebeln-rauskommt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000332279/wie-man-mit-einem-simplen-trick-aus-dem-gruebeln-rauskommt?ref=rss</link>
+      <title>Wie man mit einem simplen Trick aus dem Grübeln herauskommt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Afc-mQ/rs:fill:150:0/plain/lido-images/2026/07/21/da87b966-e0bb-4b21-ac41-52a21782f655.jpg"&gt;Wer grübelt, verliert sich oft in einer Spirale aus Sorgen und Selbstzweifeln. Eine auf den ersten Blick ungewöhnliche Technik kann helfen, innerlich Abstand zu gewinnen</description>
+      <pubDate>Mon, 27 Jul 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Afc-mQ/rs:fill:150:0/plain/lido-images/2026/07/21/da87b966-e0bb-4b21-ac41-52a21782f655.jpg" />
+        <media:content width="800" url="https://i.ds.at/IgwMmA/rs:fill:800:0/plain/lido-images/2026/07/21/da87b966-e0bb-4b21-ac41-52a21782f655.jpg" />
+        <media:credit>Iryna Danyliuk - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Afc-mQ/rs:fill:150:0/plain/lido-images/2026/07/21/da87b966-e0bb-4b21-ac41-52a21782f655.jpg" />
+      <media:credit>Iryna Danyliuk - stock.adobe.com</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000315798/therapeutin-man-kann-einen-narzissten-nicht-gesund-lieben?ref=rss</guid>

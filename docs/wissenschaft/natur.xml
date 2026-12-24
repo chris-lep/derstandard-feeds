@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354990/in-diesem-christbaum-ist-der-wurm-drin?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354990/in-diesem-christbaum-ist-der-wurm-drin?ref=rss</link>
+      <title>In diesem Christbaum ist der Wurm drin</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Kbko4A/rs:fill:150:0/plain/lido-images/2026/12/21/e102355a-b7e0-41a4-a6c1-f3159dccb93e.jpg"&gt;Warum der Weihnachtsbaumwurm heißt, wie er heißt, ist klar ersichtlich. Doch der kleine Meeresbewohner hat noch einige Überraschungen auf Lager</description>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Kbko4A/rs:fill:150:0/plain/lido-images/2026/12/21/e102355a-b7e0-41a4-a6c1-f3159dccb93e.jpg" />
+        <media:content width="800" url="https://i.ds.at/6WU4XQ/rs:fill:800:0/plain/lido-images/2026/12/21/e102355a-b7e0-41a4-a6c1-f3159dccb93e.jpg" />
+        <media:credit>AdobeStock/Jack</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Kbko4A/rs:fill:150:0/plain/lido-images/2026/12/21/e102355a-b7e0-41a4-a6c1-f3159dccb93e.jpg" />
+      <media:credit>AdobeStock/Jack</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355808/triceratops-willard-war-selbst-fuer-t-rex-eine-riskante-beute?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355808/triceratops-willard-war-selbst-fuer-t-rex-eine-riskante-beute?ref=rss</link>

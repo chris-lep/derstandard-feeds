@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355035/woran-die-koalition-leidet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355035/woran-die-koalition-leidet?ref=rss</link>
+      <title>Woran die Koalition leidet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg"&gt;Der Feind in den eigenen Reihen untergräbt die Regierungsarbeit und erledigt den Job der FPÖ</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+        <media:content width="800" url="https://i.ds.at/WK-X3g/rs:fill:800:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IHfmTA/rs:fill:150:0/plain/lido-images/2026/12/09/5b67dd54-f21f-4378-aa36-0767eec7463a.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355801/bei-foerderungen-gehoert-an-den-richtigen-schrauben-gedreht-auch-am-dieselprivileg?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355801/bei-foerderungen-gehoert-an-den-richtigen-schrauben-gedreht-auch-am-dieselprivileg?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/j3u0Rg/rs:fill:150:0/plain/lido-images/2026/12/08/5111887f-b466-4d5d-bdb9-837f047d9df9.jpg" />
       <media:credit>AFP/GIL COHEN-MAGEN</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353130/nach-wahl-des-ersten-afd-ministerpraesidenten-panik-oder-depression-helfen-nicht-weiter?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353130/nach-wahl-des-ersten-afd-ministerpraesidenten-panik-oder-depression-helfen-nicht-weiter?ref=rss</link>
-      <title>Nach Wahl des ersten AfD-Ministerpräsidenten: Panik oder Depression helfen nicht weiter</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/V8gJBQ/rs:fill:150:0/plain/lido-images/2026/12/08/6f1b2f90-0196-4255-a157-e276505bc989.jpg"&gt;Diese Zäsur für Deutschland ist keine gute – daher muss die Regierungsarbeit von Ulrich Siegmund genau kontrolliert werden</description>
-      <pubDate>Tue, 08 Dec 2026 13:05:25 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/V8gJBQ/rs:fill:150:0/plain/lido-images/2026/12/08/6f1b2f90-0196-4255-a157-e276505bc989.jpg" />
-        <media:content width="800" url="https://i.ds.at/WWdyMQ/rs:fill:800:0/plain/lido-images/2026/12/08/6f1b2f90-0196-4255-a157-e276505bc989.jpg" />
-        <media:credit>via REUTERS/Markus Schreiber</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/V8gJBQ/rs:fill:150:0/plain/lido-images/2026/12/08/6f1b2f90-0196-4255-a157-e276505bc989.jpg" />
-      <media:credit>via REUTERS/Markus Schreiber</media:credit>
     </item>
   </channel>
 </rss>

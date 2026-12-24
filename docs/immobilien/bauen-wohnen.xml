@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355585/spielzeughaendlerin-es-waere-mein-feuchter-traum-im-dezember-hausfrau-zu-sein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355585/spielzeughaendlerin-es-waere-mein-feuchter-traum-im-dezember-hausfrau-zu-sein?ref=rss</link>
+      <title>Spielzeughändlerin: "Es wäre mein feuchter Traum, im Dezember Hausfrau zu sein"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9NYf5g/rs:fill:150:0/plain/lido-images/2026/12/22/848a9e9a-2f48-45d9-9730-bd2906c39f37.jpg"&gt;Rafaela Kathan-Kupfner lebt mit ihrer Familie in Wien-Brigittenau und führt das Spielzeuggeschäft Wildes Böckle im Nordbahnviertel</description>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9NYf5g/rs:fill:150:0/plain/lido-images/2026/12/22/848a9e9a-2f48-45d9-9730-bd2906c39f37.jpg" />
+        <media:content width="800" url="https://i.ds.at/6OAzSA/rs:fill:800:0/plain/lido-images/2026/12/22/848a9e9a-2f48-45d9-9730-bd2906c39f37.jpg" />
+        <media:credit>Lisi Specht</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9NYf5g/rs:fill:150:0/plain/lido-images/2026/12/22/848a9e9a-2f48-45d9-9730-bd2906c39f37.jpg" />
+      <media:credit>Lisi Specht</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355701/buwog-deutschland-wird-abgewickelt-in-oesterreich-wird-weitergebaut?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355701/buwog-deutschland-wird-abgewickelt-in-oesterreich-wird-weitergebaut?ref=rss</link>

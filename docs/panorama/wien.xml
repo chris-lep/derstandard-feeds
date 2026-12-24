@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355862/mann-schubste-frau-vor-wiener-stra223enbahn?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355862/mann-schubste-frau-vor-wiener-stra223enbahn?ref=rss</link>
+      <title>Mann stieß Frau in Wien vor einfahrende Straßenbahn</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Die Frau stürzte und blieb im Gleisbereich liegen. Die Straßenbahn-Fahrerin konnte durch rechtzeitiges Bremsen einen Zusammenstoß verhindern</description>
+      <pubDate>Thu, 24 Dec 2026 11:22:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354791/traditions-oder-bobo-cafe-im-central-servieren-wir-kein-gschloder?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354791/traditions-oder-bobo-cafe-im-central-servieren-wir-kein-gschloder?ref=rss</link>

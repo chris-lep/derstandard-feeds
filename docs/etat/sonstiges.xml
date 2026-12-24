@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355275/der-neue-general-clemens-pig-muss-den-orf-2027-rasch-neu-aufstellen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355275/der-neue-general-clemens-pig-muss-den-orf-2027-rasch-neu-aufstellen?ref=rss</link>
@@ -20,6 +20,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/DAKF8A/rs:fill:150:0/plain/lido-images/2026/12/21/484cf8aa-932b-47ab-bc86-07642c6e65af.jpg" />
       <media:credit>Heribert Corn, Serienlogo STANDARD Visuals</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355539/ein-medieneigentuemer-muss-den-papst-2027-um-seine-pensionierung-ersuchen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355539/ein-medieneigentuemer-muss-den-papst-2027-um-seine-pensionierung-ersuchen?ref=rss</link>
+      <title>Ein Medieneigentümer muss den Papst 2027 um seine Pensionierung ersuchen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/edHcbQ/rs:fill:150:0/plain/lido-images/2026/12/22/8cb99e30-eddd-4f55-9e95-7a7dca905b12.jpg"&gt;Medienmenschen 2027, Teil 3 – Der St. Pöltener Bischof Alois Schwarz wird 75. Vor seinem obligaten Pensionsgesuch könnte er versuchen, das Niederösterreichische Pressehaus neu aufzustellen</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/edHcbQ/rs:fill:150:0/plain/lido-images/2026/12/22/8cb99e30-eddd-4f55-9e95-7a7dca905b12.jpg" />
+        <media:content width="800" url="https://i.ds.at/J_KtFw/rs:fill:800:0/plain/lido-images/2026/12/22/8cb99e30-eddd-4f55-9e95-7a7dca905b12.jpg" />
+        <media:credit>Diözese St. Pölten / Logo: STANDARD Visual</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/edHcbQ/rs:fill:150:0/plain/lido-images/2026/12/22/8cb99e30-eddd-4f55-9e95-7a7dca905b12.jpg" />
+      <media:credit>Diözese St. Pölten / Logo: STANDARD Visual</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354538/medienmenschen-von-denen-man-2027-hoert-johanna-dichand-geht-gegen-krone-deal-vor?ref=rss</guid>

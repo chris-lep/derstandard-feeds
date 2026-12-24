@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bundesländer.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bundeslaender.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355864/warnung-vor-gro223er-lawinengefahr-und-220berschwemmungen-in-tirol?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355864/warnung-vor-gro223er-lawinengefahr-und-220berschwemmungen-in-tirol?ref=rss</link>
+      <title>Warnung vor großer Lawinengefahr und Überschwemmungen in Tirol</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/u4biBA/rs:fill:150:0/plain/lido-images/2026/01/19/9ac532fb-0c1a-41a5-a900-47ebc0ca3e01.jpg"&gt;In weiten Teilen des Landes wird für die höher gelegenen Regionen mehr als ein Meter Neuschnee prognostiziert</description>
+      <pubDate>Thu, 24 Dec 2026 11:58:29 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/u4biBA/rs:fill:150:0/plain/lido-images/2026/01/19/9ac532fb-0c1a-41a5-a900-47ebc0ca3e01.jpg" />
+        <media:content width="800" url="https://i.ds.at/kv3r3w/rs:fill:800:0/plain/lido-images/2026/01/19/9ac532fb-0c1a-41a5-a900-47ebc0ca3e01.jpg" />
+        <media:credit>Thomas Neuhold</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/u4biBA/rs:fill:150:0/plain/lido-images/2026/01/19/9ac532fb-0c1a-41a5-a900-47ebc0ca3e01.jpg" />
+      <media:credit>Thomas Neuhold</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355776/lochau-sued-soll-bregenz-nord-werden-initiative-will-gemeindegrenzen-verschieben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355776/lochau-sued-soll-bregenz-nord-werden-initiative-will-gemeindegrenzen-verschieben?ref=rss</link>
