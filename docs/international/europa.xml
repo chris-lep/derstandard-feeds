@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Europa.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/europa.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355527/shoppen-jagen-feiern-was-die-briten-zu-weihnachten-so-treiben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355527/shoppen-jagen-feiern-was-die-briten-zu-weihnachten-so-treiben?ref=rss</link>
+      <title>Shoppen, Jagen, Feiern: Was die Briten zu Weihnachten so treiben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Utd5rQ/rs:fill:150:0/plain/lido-images/2026/12/22/11573e61-5740-41a9-ae4f-b7b769c03139.jpg"&gt;Am 25.12. stehen im säkularen Großbritannien alle Räder still. Schon am zweiten Weihnachtsfeiertag aber, auf der Insel Boxing Day genannt, laufen die Briten vor der Familienidylle davon</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Utd5rQ/rs:fill:150:0/plain/lido-images/2026/12/22/11573e61-5740-41a9-ae4f-b7b769c03139.jpg" />
+        <media:content width="800" url="https://i.ds.at/F2D3uA/rs:fill:800:0/plain/lido-images/2026/12/22/11573e61-5740-41a9-ae4f-b7b769c03139.jpg" />
+        <media:credit>REUTERS/Isabel Infantes</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Utd5rQ/rs:fill:150:0/plain/lido-images/2026/12/22/11573e61-5740-41a9-ae4f-b7b769c03139.jpg" />
+      <media:credit>REUTERS/Isabel Infantes</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355875/tuerkei-muss-lgbt-aktivisten-und-journalistin-freilassen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355875/tuerkei-muss-lgbt-aktivisten-und-journalistin-freilassen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/iz6HIQ/rs:fill:150:0/plain/lido-images/2026/12/18/10488495-919a-474c-8f56-27c18e6ec8b4.jpg" />
       <media:credit>EPA/QUIQUE GARCIA</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355054/deutschland-zus228tzliche-geheimdienst-befugnisse-abgesegnet?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355054/deutschland-zus228tzliche-geheimdienst-befugnisse-abgesegnet?ref=rss</link>
-      <title>Deutscher Geheimdienst darf künftig heimlich in Wohnungen eindringen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/8mbjuw/rs:fill:150:0/plain/lido-images/2026/12/18/5bd3eb85-e58d-40c8-87f9-698ee71d839c.jpg"&gt;Die Nachrichtendienste bekommen mehr Befugnisse für die Abwehr von Spionage, Terrorismus und Sabotage. Unter bestimmten Bedingungen ist das Eindringen in Wohnungen erlaubt</description>
-      <pubDate>Fri, 18 Dec 2026 13:33:38 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/8mbjuw/rs:fill:150:0/plain/lido-images/2026/12/18/5bd3eb85-e58d-40c8-87f9-698ee71d839c.jpg" />
-        <media:content width="800" url="https://i.ds.at/-LWw1g/rs:fill:800:0/plain/lido-images/2026/12/18/5bd3eb85-e58d-40c8-87f9-698ee71d839c.jpg" />
-        <media:credit>IMAGO/dts Nachrichtenagentur</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/8mbjuw/rs:fill:150:0/plain/lido-images/2026/12/18/5bd3eb85-e58d-40c8-87f9-698ee71d839c.jpg" />
-      <media:credit>IMAGO/dts Nachrichtenagentur</media:credit>
     </item>
   </channel>
 </rss>

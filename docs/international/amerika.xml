@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Amerika.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/amerika.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss</link>
+      <title>Trotz ungelöstem Iran-Krieg: Trump erwägt US-Militäreinsatz gegen Kuba</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/k3FD-g/rs:fill:150:0/plain/lido-images/2026/12/25/2431c40e-56bf-45d8-8829-00f4b388d9d8.jpg"&gt;In den "kommenden Wochen" werde es laut dem US-Präsidenten "Klarheit" geben. Man werde sehen, "was passiert"</description>
+      <pubDate>Fri, 25 Dec 2026 06:19:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/k3FD-g/rs:fill:150:0/plain/lido-images/2026/12/25/2431c40e-56bf-45d8-8829-00f4b388d9d8.jpg" />
+        <media:content width="800" url="https://i.ds.at/bCuJ1A/rs:fill:800:0/plain/lido-images/2026/12/25/2431c40e-56bf-45d8-8829-00f4b388d9d8.jpg" />
+        <media:credit>REUTERS/Nathan Howard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/k3FD-g/rs:fill:150:0/plain/lido-images/2026/12/25/2431c40e-56bf-45d8-8829-00f4b388d9d8.jpg" />
+      <media:credit>REUTERS/Nathan Howard</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355692/2026-das-jahr-in-dem-amerika-nein-sagte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355692/2026-das-jahr-in-dem-amerika-nein-sagte?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3JhbUA/rs:fill:150:0/plain/lido-images/2026/12/17/bc6dd623-1d48-44c0-9ea4-06d60aac0c8d.jpg" />
       <media:credit>via REUTERS/House Oversight Comm</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354716/vier-minuten-vom-ruhigen-flug-zum-einschlag-ermittler-veroeffentlichen-ersten-bericht-zu-learjet-crash-in-florida?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354716/vier-minuten-vom-ruhigen-flug-zum-einschlag-ermittler-veroeffentlichen-ersten-bericht-zu-learjet-crash-in-florida?ref=rss</link>
-      <title>Vier Minuten vom ruhigen Flug zum Einschlag: Ermittler veröffentlichen ersten Bericht zu Learjet-Crash in Florida</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/x6TPNw/rs:fill:150:0/plain/lido-images/2026/12/17/2e51491f-7fb6-4ff5-a1ab-95a73d2914d4.jpg"&gt;Die US-Unfalluntersuchungsstelle NTSB lässt in einem ersten Bericht die genau Ursache für den Unfall offen, schildert aber deutlich den vorangehenden schnellen Flug in schlechtes Wetter</description>
-      <pubDate>Thu, 17 Dec 2026 11:10:33 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/x6TPNw/rs:fill:150:0/plain/lido-images/2026/12/17/2e51491f-7fb6-4ff5-a1ab-95a73d2914d4.jpg" />
-        <media:content width="800" url="https://i.ds.at/knRp1w/rs:fill:800:0/plain/lido-images/2026/12/17/2e51491f-7fb6-4ff5-a1ab-95a73d2914d4.jpg" />
-        <media:credit>Aki Kuusisto via REUTERS</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/x6TPNw/rs:fill:150:0/plain/lido-images/2026/12/17/2e51491f-7fb6-4ff5-a1ab-95a73d2914d4.jpg" />
-      <media:credit>Aki Kuusisto via REUTERS</media:credit>
     </item>
   </channel>
 </rss>

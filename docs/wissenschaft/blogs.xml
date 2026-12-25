@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352842/wiener-erkundungen-fuer-fortgeschrittene-bimfahren-und-tierbetrachtungen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352842/wiener-erkundungen-fuer-fortgeschrittene-bimfahren-und-tierbetrachtungen?ref=rss</link>
+      <title>Wiener Erkundungen für Fortgeschrittene: Bimfahren und Tierbetrachtungen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg"&gt;Wer meint in Wien alles zu kennen, möge sich mit Straßenbahnen auf Entdeckungsreisen nach Tierskulpturen begeben</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+        <media:content width="800" url="https://i.ds.at/Yl1Q3g/rs:fill:800:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+        <media:credit>Thomas Hofmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+      <media:credit>Thomas Hofmann</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351652/die-habitable-zone-der-menschen-eng-begrenzt-in-raum-und-zeit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351652/die-habitable-zone-der-menschen-eng-begrenzt-in-raum-und-zeit?ref=rss</link>

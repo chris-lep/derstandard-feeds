@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Diskurs, die in keinem anderen Diskurs-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352842/wiener-erkundungen-fuer-fortgeschrittene-bimfahren-und-tierbetrachtungen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352842/wiener-erkundungen-fuer-fortgeschrittene-bimfahren-und-tierbetrachtungen?ref=rss</link>
+      <title>Wiener Erkundungen für Fortgeschrittene: Bimfahren und Tierbetrachtungen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg"&gt;Wer meint in Wien alles zu kennen, möge sich mit Straßenbahnen auf Entdeckungsreisen nach Tierskulpturen begeben</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+        <media:content width="800" url="https://i.ds.at/Yl1Q3g/rs:fill:800:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+        <media:credit>Thomas Hofmann</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/igTCzw/rs:fill:150:0/plain/lido-images/2026/12/06/fd8e904d-f6d8-4151-a6a5-26a881ddbf7f.jpg" />
+      <media:credit>Thomas Hofmann</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355610/woran-erkennt-ihr-ob-euer-partner-ein-gutes-elternteil-waere?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355610/woran-erkennt-ihr-ob-euer-partner-ein-gutes-elternteil-waere?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/w6Eycg/rs:fill:150:0/plain/lido-images/2026/02/12/b98d765e-5e66-43f4-8dde-f6b6c887c0e4.jpg" />
       <media:credit>IMAGO/photothek.de</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352664/weihnachten-mit-freundinnen-anstatt-der-familie-feiern-wie-sehen-sie-das?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352664/weihnachten-mit-freundinnen-anstatt-der-familie-feiern-wie-sehen-sie-das?ref=rss</link>
-      <title>Weihnachten mit Freund:innen anstatt der Familie feiern – wie sehen Sie das?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/HGAddw/rs:fill:150:0/plain/lido-images/2026/12/04/d57981e3-c4b2-4e18-b64b-a5b0dfb0bc3e.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Wed, 09 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/HGAddw/rs:fill:150:0/plain/lido-images/2026/12/04/d57981e3-c4b2-4e18-b64b-a5b0dfb0bc3e.jpg" />
-        <media:content width="800" url="https://i.ds.at/Eo-4XA/rs:fill:800:0/plain/lido-images/2026/12/04/d57981e3-c4b2-4e18-b64b-a5b0dfb0bc3e.jpg" />
-        <media:credit>Getty Images/iStockphoto</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/HGAddw/rs:fill:150:0/plain/lido-images/2026/12/04/d57981e3-c4b2-4e18-b64b-a5b0dfb0bc3e.jpg" />
-      <media:credit>Getty Images/iStockphoto</media:credit>
     </item>
   </channel>
 </rss>

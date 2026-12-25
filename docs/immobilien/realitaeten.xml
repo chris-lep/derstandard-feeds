@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Realitäten.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/realitaeten.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355583/kevin-allein-zu-haus-wem-gehoert-eigentlich-kevins-haus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355583/kevin-allein-zu-haus-wem-gehoert-eigentlich-kevins-haus?ref=rss</link>
+      <title>"Kevin – Allein zu Haus": Wem gehört eigentlich Kevins Haus?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_iud8g/rs:fill:150:0/plain/lido-images/2026/12/22/fa4045c4-e916-4cf3-9cea-9d6fc604d508.jpg"&gt;Der Lieblingsweihnachtsfilm unseres Autors hat mit einer Immobilie zu tun. Was ist aus dem echten Haus aus den "Kevin"-Filmen geworden?</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_iud8g/rs:fill:150:0/plain/lido-images/2026/12/22/fa4045c4-e916-4cf3-9cea-9d6fc604d508.jpg" />
+        <media:content width="800" url="https://i.ds.at/Zbz2Ug/rs:fill:800:0/plain/lido-images/2026/12/22/fa4045c4-e916-4cf3-9cea-9d6fc604d508.jpg" />
+        <media:credit>IMAGO/Anadolu Agency</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_iud8g/rs:fill:150:0/plain/lido-images/2026/12/22/fa4045c4-e916-4cf3-9cea-9d6fc604d508.jpg" />
+      <media:credit>IMAGO/Anadolu Agency</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354836/mehr-glitzer-die-discokugel-erobert-das-wohnzimmer?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354836/mehr-glitzer-die-discokugel-erobert-das-wohnzimmer?ref=rss</link>

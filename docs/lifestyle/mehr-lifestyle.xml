@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351757/wie-fuehlt-es-sich-an-ueber-nacht-zur-online-beruehmtheit-zu-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351757/wie-fuehlt-es-sich-an-ueber-nacht-zur-online-beruehmtheit-zu-werden?ref=rss</link>
+      <title>Wie fühlt es sich an, über Nacht zur Online-Berühmtheit zu werden?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/V7FXvg/rs:fill:150:0/plain/lido-images/2026/12/01/56a391eb-387b-42de-97be-acf29c266397.jpg"&gt;Eine oberöstereichische Influencerin, eine junge Austropop-Band und ein Münchner Unternehmensberater sind in den sozialen Medien viral gegangen. Wie hat das ihr Leben verändert?</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/V7FXvg/rs:fill:150:0/plain/lido-images/2026/12/01/56a391eb-387b-42de-97be-acf29c266397.jpg" />
+        <media:content width="800" url="https://i.ds.at/joPCtw/rs:fill:800:0/plain/lido-images/2026/12/01/56a391eb-387b-42de-97be-acf29c266397.jpg" />
+        <media:credit>Sarah Katharina Hochmayer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/V7FXvg/rs:fill:150:0/plain/lido-images/2026/12/01/56a391eb-387b-42de-97be-acf29c266397.jpg" />
+      <media:credit>Sarah Katharina Hochmayer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354260/warum-new-york-ueber-den-apfelstrudel-von-modedesignerin-nina-hollein-sprach?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354260/warum-new-york-ueber-den-apfelstrudel-von-modedesignerin-nina-hollein-sprach?ref=rss</link>

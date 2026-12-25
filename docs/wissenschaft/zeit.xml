@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Sonstiges.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353773/die-wiederauferstehung-der-christlichen-linken-amerikas?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353773/die-wiederauferstehung-der-christlichen-linken-amerikas?ref=rss</link>
+      <title>Die Wiederauferstehung der christlichen Linken Amerikas</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg"&gt;Demokraten wie James Talarico widersetzten sich in den Midterms erfolgreich der Vereinnahmung des Christentums durch den rechten Rand der USA. Sie folgen dabei historischen Vorbildern</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+        <media:content width="800" url="https://i.ds.at/ACb_Mw/rs:fill:800:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+        <media:credit>REUTERS/Mike Segar</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+      <media:credit>REUTERS/Mike Segar</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355233/laut-fruehchristlichem-text-wurde-jesus-fast-50-jahre-alt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355233/laut-fruehchristlichem-text-wurde-jesus-fast-50-jahre-alt?ref=rss</link>

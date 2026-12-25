@@ -6,7 +6,63 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:53 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss</link>
+      <title>Papst Leo warnt in Weihnachtspredigt vor KI-Gefahren</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Pf2oiA/rs:fill:150:0/plain/lido-images/2026/12/25/870be7ee-9701-4df5-ad52-d051cd02a2cb.jpg"&gt;Der Papst betonte, technologischer Fortschritt sei nur dann positiv, wenn er die Menschheit zum Maßstab der Entwicklung nehme</description>
+      <pubDate>Fri, 25 Dec 2026 11:15:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Pf2oiA/rs:fill:150:0/plain/lido-images/2026/12/25/870be7ee-9701-4df5-ad52-d051cd02a2cb.jpg" />
+        <media:content width="800" url="https://i.ds.at/dxP0tA/rs:fill:800:0/plain/lido-images/2026/12/25/870be7ee-9701-4df5-ad52-d051cd02a2cb.jpg" />
+        <media:credit>AFP/ANDREAS SOLARO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Pf2oiA/rs:fill:150:0/plain/lido-images/2026/12/25/870be7ee-9701-4df5-ad52-d051cd02a2cb.jpg" />
+      <media:credit>AFP/ANDREAS SOLARO</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355345/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355345/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs?ref=rss</link>
+      <title>Dog owners want to ban fireworks. Maybe it’s time to ban dogs?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/R1ffrQ/rs:fill:150:0/plain/lido-images/2026/12/21/fe5f15dd-3659-4af3-8a40-fdcf040e4849.jpg"&gt;Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/R1ffrQ/rs:fill:150:0/plain/lido-images/2026/12/21/fe5f15dd-3659-4af3-8a40-fdcf040e4849.jpg" />
+        <media:content width="800" url="https://i.ds.at/KCpekQ/rs:fill:800:0/plain/lido-images/2026/12/21/fe5f15dd-3659-4af3-8a40-fdcf040e4849.jpg" />
+        <media:credit>Masarik - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/R1ffrQ/rs:fill:150:0/plain/lido-images/2026/12/21/fe5f15dd-3659-4af3-8a40-fdcf040e4849.jpg" />
+      <media:credit>Masarik - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355760/ebola-epidemie-im-kongo-als-krise-in-der-krise-die-den-peak-noch-nicht-erreicht-hat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355760/ebola-epidemie-im-kongo-als-krise-in-der-krise-die-den-peak-noch-nicht-erreicht-hat?ref=rss</link>
+      <title>Ebola-Epidemie im Kongo als "Krise in der Krise", die den "Peak noch nicht erreicht" hat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Qdyhgg/rs:fill:150:0/plain/lido-images/2026/12/23/a4a74411-72ee-437d-a0fe-ab9653c6df7a.jpg"&gt;Auch sieben Monate nach dem Ausbruch breitet sich das Virus rasant aus. Roland Suttner von "Ärzte ohne Grenzen" über die Lage vor Ort, fehlende Testkapazitäten und zusätzliche Gefahren</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Qdyhgg/rs:fill:150:0/plain/lido-images/2026/12/23/a4a74411-72ee-437d-a0fe-ab9653c6df7a.jpg" />
+        <media:content width="800" url="https://i.ds.at/uesjKw/rs:fill:800:0/plain/lido-images/2026/12/23/a4a74411-72ee-437d-a0fe-ab9653c6df7a.jpg" />
+        <media:credit>REUTERS/Gradel Muyisa Mumbere</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Qdyhgg/rs:fill:150:0/plain/lido-images/2026/12/23/a4a74411-72ee-437d-a0fe-ab9653c6df7a.jpg" />
+      <media:credit>REUTERS/Gradel Muyisa Mumbere</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355344/warum-2027-fuer-die-ukraine-das-jahr-der-entscheidung-werden-koennte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355344/warum-2027-fuer-die-ukraine-das-jahr-der-entscheidung-werden-koennte?ref=rss</link>
+      <title>Warum 2027 für die Ukraine das Jahr der Entscheidung werden könnte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8f7lNg/rs:fill:150:0/plain/lido-images/2026/12/23/d493427d-4044-4bde-a8fc-e18b061dadfa.jpg"&gt;Wenn Russland weiter so hohe Verluste erleidet, Europa der Ukraine hilft und die USA wieder auf Kurs kommen, könnte es für Putin im neuen Jahr eng werden. Aber auch für Kyjiw gibt es große Risiken</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8f7lNg/rs:fill:150:0/plain/lido-images/2026/12/23/d493427d-4044-4bde-a8fc-e18b061dadfa.jpg" />
+        <media:content width="800" url="https://i.ds.at/fec8EQ/rs:fill:800:0/plain/lido-images/2026/12/23/d493427d-4044-4bde-a8fc-e18b061dadfa.jpg" />
+        <media:credit>REUTERS/Stringer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8f7lNg/rs:fill:150:0/plain/lido-images/2026/12/23/d493427d-4044-4bde-a8fc-e18b061dadfa.jpg" />
+      <media:credit>REUTERS/Stringer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355872/zitterpartie-um-naechsten-osze-vorsitz-steht-vor-entscheidendem-moment?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355872/zitterpartie-um-naechsten-osze-vorsitz-steht-vor-entscheidendem-moment?ref=rss</link>
@@ -650,62 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/y9NPaQ/rs:fill:150:0/plain/lido-images/2026/12/11/0797128c-fa0d-47e1-9f18-6fdf48b971b0.jpg" />
       <media:credit>REUTERS/Stevo Vasiljevic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353604/debatte-um-afd-verbot-schutzwall-oder-eigentor?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353604/debatte-um-afd-verbot-schutzwall-oder-eigentor?ref=rss</link>
-      <title>Debatte um AfD-Verbot: Schutzwall oder Eigentor</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/WLsUzA/rs:fill:150:0/plain/lido-images/2026/12/10/8bf182ca-460e-4bda-a06b-003d21cc5252.jpg"&gt;Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten in Deutschland flammt die Diskussion um ein AfD-Verbot wieder auf. Befürworter wollen es zum Schutz der Demokratie, Skeptiker befürchten im Falle eines Scheiterns einen Märtyrereffekt für die radikale Partei</description>
-      <pubDate>Fri, 11 Dec 2026 16:00:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/WLsUzA/rs:fill:150:0/plain/lido-images/2026/12/10/8bf182ca-460e-4bda-a06b-003d21cc5252.jpg" />
-        <media:content width="800" url="https://i.ds.at/SJiU2g/rs:fill:800:0/plain/lido-images/2026/12/10/8bf182ca-460e-4bda-a06b-003d21cc5252.jpg" />
-        <media:credit>IMAGO/Ardan Fuessmann</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/WLsUzA/rs:fill:150:0/plain/lido-images/2026/12/10/8bf182ca-460e-4bda-a06b-003d21cc5252.jpg" />
-      <media:credit>IMAGO/Ardan Fuessmann</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353704/von-der-leyen-sorgt-mit-ankuendigung-ihres-rueckzugs-fuer-unruhe?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353704/von-der-leyen-sorgt-mit-ankuendigung-ihres-rueckzugs-fuer-unruhe?ref=rss</link>
-      <title>Von der Leyen sorgt mit Ankündigung ihres Rückzugs für Unruhe</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/dOFhMg/rs:fill:150:0/plain/lido-images/2026/12/10/612065a1-5c29-4c91-a739-8d6a9b621f28.jpg"&gt;EU-Kommissionspräsidentin kandidiert 2029 nicht für dritte Amtszeit. Sanchez-Boykott des EU-Gipfels zu Budget bringt Regierungschefs in Zeitnot und Turbulenzen</description>
-      <pubDate>Fri, 11 Dec 2026 11:44:26 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/dOFhMg/rs:fill:150:0/plain/lido-images/2026/12/10/612065a1-5c29-4c91-a739-8d6a9b621f28.jpg" />
-        <media:content width="800" url="https://i.ds.at/v1angg/rs:fill:800:0/plain/lido-images/2026/12/10/612065a1-5c29-4c91-a739-8d6a9b621f28.jpg" />
-        <media:credit>EPA/OLIVIER HOSLET</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/dOFhMg/rs:fill:150:0/plain/lido-images/2026/12/10/612065a1-5c29-4c91-a739-8d6a9b621f28.jpg" />
-      <media:credit>EPA/OLIVIER HOSLET</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353338/niemand-weiss-so-recht-wer-kuenftig-die-uno-fuehren-soll?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353338/niemand-weiss-so-recht-wer-kuenftig-die-uno-fuehren-soll?ref=rss</link>
-      <title>Niemand weiß so recht, wer künftig die Uno führen soll</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/X3Gjig/rs:fill:150:0/plain/lido-images/2026/12/09/41e71712-01c8-47c9-b569-e88d96932c13.jpg"&gt;Lana Nusseibeh aus den Vereinigten Arabischen Emiraten gilt nach wie vor als Favoritin fürs Amt der Generalsekretärin. Doch die USA könnten noch einen Trump-Günstling aus dem Hut zaubern</description>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/X3Gjig/rs:fill:150:0/plain/lido-images/2026/12/09/41e71712-01c8-47c9-b569-e88d96932c13.jpg" />
-        <media:content width="800" url="https://i.ds.at/nnEE8Q/rs:fill:800:0/plain/lido-images/2026/12/09/41e71712-01c8-47c9-b569-e88d96932c13.jpg" />
-        <media:credit>AFP/CHARLY TRIBALLEAU</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/X3Gjig/rs:fill:150:0/plain/lido-images/2026/12/09/41e71712-01c8-47c9-b569-e88d96932c13.jpg" />
-      <media:credit>AFP/CHARLY TRIBALLEAU</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353646/umsetzer-bewerten-ruanda-als-sicher-fuer-fluechtlinge?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353646/umsetzer-bewerten-ruanda-als-sicher-fuer-fluechtlinge?ref=rss</link>
-      <title>"Umsetzer" bewerten Ruanda als sicher für Flüchtlinge</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/KNvAww/rs:fill:150:0/plain/lido-images/2026/12/11/aca1f6ca-cadb-4aee-b6b1-976711249a0a.jpg"&gt;Die "Gruppe der Umsetzer" bewertet allerdings den Umgang mit der Opposition in dem afrikanischen Land als kritisch</description>
-      <pubDate>Fri, 11 Dec 2026 05:57:29 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/KNvAww/rs:fill:150:0/plain/lido-images/2026/12/11/aca1f6ca-cadb-4aee-b6b1-976711249a0a.jpg" />
-        <media:content width="800" url="https://i.ds.at/U1h8jA/rs:fill:800:0/plain/lido-images/2026/12/11/aca1f6ca-cadb-4aee-b6b1-976711249a0a.jpg" />
-        <media:credit>AFP/RADEK MICA</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/KNvAww/rs:fill:150:0/plain/lido-images/2026/12/11/aca1f6ca-cadb-4aee-b6b1-976711249a0a.jpg" />
-      <media:credit>AFP/RADEK MICA</media:credit>
     </item>
   </channel>
 </rss>

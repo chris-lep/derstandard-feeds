@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355555/von-tina-turner-bis-jane-goodall-zehn-weitere-strassen-in-der-seestadt-bekommen-frauennamen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355555/von-tina-turner-bis-jane-goodall-zehn-weitere-strassen-in-der-seestadt-bekommen-frauennamen?ref=rss</link>
+      <title>Von Tina Turner bis Jane Goodall: Zehn weitere Straßen in der Seestadt bekommen Frauennamen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg"&gt;Haben Sie genug von schlechten Nachrichten? In dieser STANDARD-Kolumne widmen wir uns allem, was gut läuft</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
+        <media:content width="800" url="https://i.ds.at/a-WAnA/rs:fill:800:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
+        <media:credit>Der Standard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
+      <media:credit>Der Standard</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355890/schnee-und-wind-lie223en-lawinengefahr-in-214sterreich-stark-ansteigen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355890/schnee-und-wind-lie223en-lawinengefahr-in-214sterreich-stark-ansteigen?ref=rss</link>
+      <title>Schnee und Wind ließen Lawinengefahr in Österreich stark ansteigen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg"&gt;In mehreren Bundesländern wurde die Stufe 4 ausgerufen. Spontane Lawinenabgänge sind möglich</description>
+      <pubDate>Fri, 25 Dec 2026 09:33:23 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+        <media:content width="800" url="https://i.ds.at/Q05FzQ/rs:fill:800:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+        <media:credit>IMAGO/Jan Eifert</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
+      <media:credit>IMAGO/Jan Eifert</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355880/18-j228hriger-bei-verkehrsunfall-am-heiligen-abend-get246tet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355880/18-j228hriger-bei-verkehrsunfall-am-heiligen-abend-get246tet?ref=rss</link>
+      <title>18-Jähriger bei Verkehrsunfall am Heiligen Abend getötet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8x3uKQ/rs:fill:150:0/plain/lido-images/2026/12/25/85a27e22-7333-4265-b1e6-5fc6b22f031a.jpg"&gt;Ein 20-Jähriger geriet auf schneeglatter Fahrbahn ins Schleudern. Er kollidierte mit einem entgegenkommenden Auto. Der Beifahrer, sein Bruder, starb</description>
+      <pubDate>Fri, 25 Dec 2026 06:25:43 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8x3uKQ/rs:fill:150:0/plain/lido-images/2026/12/25/85a27e22-7333-4265-b1e6-5fc6b22f031a.jpg" />
+        <media:content width="800" url="https://i.ds.at/lmOOgw/rs:fill:800:0/plain/lido-images/2026/12/25/85a27e22-7333-4265-b1e6-5fc6b22f031a.jpg" />
+        <media:credit>APA/BARBARA GINDL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8x3uKQ/rs:fill:150:0/plain/lido-images/2026/12/25/85a27e22-7333-4265-b1e6-5fc6b22f031a.jpg" />
+      <media:credit>APA/BARBARA GINDL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355868/abgeblasen-web-gibt-plaene-fuer-windraeder-in-wien-vorlaeufig-auf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355868/abgeblasen-web-gibt-plaene-fuer-windraeder-in-wien-vorlaeufig-auf?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
       <media:credit>IMAGO/Jan Eifert</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353151/rutschpartie-im-wasserpark?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353151/rutschpartie-im-wasserpark?ref=rss</link>
-      <title>Rutschpartie im Wasserpark</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/6zX5jQ/rs:fill:150:0/plain/lido-images/2026/12/10/83da107e-afd7-4878-8e73-efa3992e6d9f.jpg"&gt;Wenn ihr Lebensraum zufriert, haben es Wasservögel nicht leicht</description>
-      <pubDate>Wed, 16 Dec 2026 07:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/6zX5jQ/rs:fill:150:0/plain/lido-images/2026/12/10/83da107e-afd7-4878-8e73-efa3992e6d9f.jpg" />
-        <media:content width="800" url="https://i.ds.at/8UuhQw/rs:fill:800:0/plain/lido-images/2026/12/10/83da107e-afd7-4878-8e73-efa3992e6d9f.jpg" />
-        <media:credit>Michael Simoner</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/6zX5jQ/rs:fill:150:0/plain/lido-images/2026/12/10/83da107e-afd7-4878-8e73-efa3992e6d9f.jpg" />
-      <media:credit>Michael Simoner</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354408/mutma223licher-mafioso-in-wiener-neustadt-zu-14-jahren-haft-verurteilt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354408/mutma223licher-mafioso-in-wiener-neustadt-zu-14-jahren-haft-verurteilt?ref=rss</link>
-      <title>Mutmaßliches Mafia-Mitglied in Wiener Neustadt zu 14 Jahren Haft verurteilt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg"&gt;Der 28-Jährige wurde wegen Drogenhandels und Schlepperei schuldig gesprochen. Von der ebenfalls inkriminierten Luftpiraterie wurde der Mann freigesprochen. Das Urteil ist nicht rechtskräftig</description>
-      <pubDate>Tue, 15 Dec 2026 15:12:16 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
-        <media:content width="800" url="https://i.ds.at/GgsVXQ/rs:fill:800:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
-        <media:credit>APA/ROLAND SCHLAGER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/xEYRWA/rs:fill:150:0/plain/lido-images/2026/05/21/46fc7dea-26a4-4e3d-897d-ce54715290e3.jpg" />
-      <media:credit>APA/ROLAND SCHLAGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354393/sechs-festnahmen-nach-sexuellem-missbrauch-von-sch252lerinnen-in-bayern?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354393/sechs-festnahmen-nach-sexuellem-missbrauch-von-sch252lerinnen-in-bayern?ref=rss</link>
-      <title>Sechs Jugendliche wegen sexuellen Missbrauchs von Schülerinnen in Bayern festgenommen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg"&gt;Eine Gruppe von von 16- bis 18-Jährigen soll insgesamt vier Mädchen missbraucht haben. Die Ermittlungen zum Fall einer 13-Jährigen hatten die Behörden zu drei weiteren Opfern geführt</description>
-      <pubDate>Tue, 15 Dec 2026 13:54:59 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-        <media:content width="800" url="https://i.ds.at/W-O-Sw/rs:fill:800:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-        <media:credit>IMAGO/Sven Simon</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/sMiEPw/rs:fill:150:0/plain/lido-images/2025/04/05/20759bb7-07ba-4f1c-a9c3-e4efc4b40958.jpeg" />
-      <media:credit>IMAGO/Sven Simon</media:credit>
     </item>
   </channel>
 </rss>

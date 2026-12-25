@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 21:56:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355340/what-a-chimp-war-reveals-about-humans?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355340/what-a-chimp-war-reveals-about-humans?ref=rss</link>
@@ -258,6 +258,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/bcuUeg/rs:fill:150:0/plain/lido-images/2026/11/06/f7d38683-bcae-4424-a626-2d926182e0c9.png" />
       <media:credit>Dhatfield (https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg), „Schrodingers cat“, https://creativecommons.org/licenses/by-sa/3.0/legalcode</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000343175/diese-fuenf-erfahrungen-in-der-kindheit-machen-spaeter-zufriedener-und-stabiler?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000343175/diese-fuenf-erfahrungen-in-der-kindheit-machen-spaeter-zufriedener-und-stabiler?ref=rss</link>
+      <title>Diese fünf Erfahrungen in der Kindheit machen später zufriedener und stabiler</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lBgfhQ/rs:fill:150:0/plain/lido-images/2026/05/04/b6c8296a-53e3-4489-9e5e-7ae7148272ec.jpg"&gt;Welche Bedingungen in der Kindheit beeinflussen das weitere Leben in einem positiven Sinn? Eine Studie zeigt, was es mit dem "evolutionären Nest" auf sich hat</description>
+      <pubDate>Fri, 09 Oct 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lBgfhQ/rs:fill:150:0/plain/lido-images/2026/05/04/b6c8296a-53e3-4489-9e5e-7ae7148272ec.jpg" />
+        <media:content width="800" url="https://i.ds.at/VrsQyw/rs:fill:800:0/plain/lido-images/2026/05/04/b6c8296a-53e3-4489-9e5e-7ae7148272ec.jpg" />
+        <media:credit>natalialeb - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lBgfhQ/rs:fill:150:0/plain/lido-images/2026/05/04/b6c8296a-53e3-4489-9e5e-7ae7148272ec.jpg" />
+      <media:credit>natalialeb - stock.adobe.com</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355602/frohes-fest-nein-frohes-schaffen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355602/frohes-fest-nein-frohes-schaffen?ref=rss</link>
+      <title>Frohes Fest? Nein, frohes Schaffen!</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hUydSw/rs:fill:150:0/plain/lido-images/2026/12/22/908fad5c-cece-456d-a37e-d969374ac7e9.jpg"&gt;Bildgestützt und selbstverstöpselt haben wir uns dem vorweihnachtlichen Straßenkampf ergeben. Die ruhigere Zeit nutzen wir dann als unbezahlte Heimarbeiter für Google und Co – brav im Dienste der größten Ausbeuter unserer Zeit</description>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hUydSw/rs:fill:150:0/plain/lido-images/2026/12/22/908fad5c-cece-456d-a37e-d969374ac7e9.jpg" />
+        <media:content width="800" url="https://i.ds.at/H4B_0g/rs:fill:800:0/plain/lido-images/2026/12/22/908fad5c-cece-456d-a37e-d969374ac7e9.jpg" />
+        <media:credit>AdobeStcok/jovannig</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hUydSw/rs:fill:150:0/plain/lido-images/2026/12/22/908fad5c-cece-456d-a37e-d969374ac7e9.jpg" />
+      <media:credit>AdobeStcok/jovannig</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355543/reform-des-sexualstrafrechts-wenn-die-politik-dem-sachverstand-vorgreift?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355543/reform-des-sexualstrafrechts-wenn-die-politik-dem-sachverstand-vorgreift?ref=rss</link>

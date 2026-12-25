@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355894/comedie-francaise-als-hommage-an-das-pariser-theater?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355894/comedie-francaise-als-hommage-an-das-pariser-theater?ref=rss</link>
+      <title>"Comédie française" als Hommage an das Pariser Theater</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/11RprA/rs:fill:150:0/plain/lido-images/2026/12/25/bc4c291b-3e95-4ec9-998c-ca6f28bfe4d1.jpg"&gt;Der französische Publikumserfolg fegt rasant durch die pannenreichen Stunden kurz vor der großen Premiere. Eine Boulevard-Komödie für Fans von Pariser Folklore</description>
+      <pubDate>Fri, 25 Dec 2026 11:58:38 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/11RprA/rs:fill:150:0/plain/lido-images/2026/12/25/bc4c291b-3e95-4ec9-998c-ca6f28bfe4d1.jpg" />
+        <media:content width="800" url="https://i.ds.at/crsEUg/rs:fill:800:0/plain/lido-images/2026/12/25/bc4c291b-3e95-4ec9-998c-ca6f28bfe4d1.jpg" />
+        <media:credit>Atelier de Production</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/11RprA/rs:fill:150:0/plain/lido-images/2026/12/25/bc4c291b-3e95-4ec9-998c-ca6f28bfe4d1.jpg" />
+      <media:credit>Atelier de Production</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354616/weihnachtsfilmtipps-von-papst-leo-und-aus-der-filmredaktion?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354616/weihnachtsfilmtipps-von-papst-leo-und-aus-der-filmredaktion?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
       <media:credit>AFP/TIZIANA FABI</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351926/trailer-zeigt-ryan-gosling-als-raumpilot-in-neuem-star-wars?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000351926/trailer-zeigt-ryan-gosling-als-raumpilot-in-neuem-star-wars?ref=rss</link>
-      <title>Trailer zeigt Ryan Gosling als Raumpilot in neuem "Star Wars"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kUcS-w/rs:fill:150:0/plain/lido-images/2026/12/01/91fe4782-3214-4f8c-871b-b2fd07efada2.jpg"&gt;Der Film "Star Wars: Starfighter" soll laut Disney am 28. Mai 2027 in die Kinos kommen</description>
-      <pubDate>Tue, 01 Dec 2026 08:43:08 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/kUcS-w/rs:fill:150:0/plain/lido-images/2026/12/01/91fe4782-3214-4f8c-871b-b2fd07efada2.jpg" />
-        <media:content width="800" url="https://i.ds.at/EBvyTQ/rs:fill:800:0/plain/lido-images/2026/12/01/91fe4782-3214-4f8c-871b-b2fd07efada2.jpg" />
-        <media:credit>AFP/CHRIS DELMAS</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/kUcS-w/rs:fill:150:0/plain/lido-images/2026/12/01/91fe4782-3214-4f8c-871b-b2fd07efada2.jpg" />
-      <media:credit>AFP/CHRIS DELMAS</media:credit>
     </item>
   </channel>
 </rss>

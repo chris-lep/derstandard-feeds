@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354030/silvester-veganuary-und-ein-rezept-fuer-cremige-erdnussbutter-curry-suppe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354030/silvester-veganuary-und-ein-rezept-fuer-cremige-erdnussbutter-curry-suppe?ref=rss</link>
+      <title>Silvester &amp; Veganuary und ein Rezept für cremige Erdnussbutter-Curry-Suppe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/h0QZ1g/rs:fill:150:0/plain/lido-images/2026/12/14/e75f5a9f-6183-41fd-b5dd-89485fba9823.jpg"&gt;Von pflanzlichen Genüssen, umsichtigem Feiern und einem positiven Start ins neue Jahr</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/h0QZ1g/rs:fill:150:0/plain/lido-images/2026/12/14/e75f5a9f-6183-41fd-b5dd-89485fba9823.jpg" />
+        <media:content width="800" url="https://i.ds.at/m1GPLg/rs:fill:800:0/plain/lido-images/2026/12/14/e75f5a9f-6183-41fd-b5dd-89485fba9823.jpg" />
+        <media:credit>veganevibes.de</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/h0QZ1g/rs:fill:150:0/plain/lido-images/2026/12/14/e75f5a9f-6183-41fd-b5dd-89485fba9823.jpg" />
+      <media:credit>veganevibes.de</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352885/nicht-jede-geldanlage-passt-zu-jedem-lebensziel?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352885/nicht-jede-geldanlage-passt-zu-jedem-lebensziel?ref=rss</link>
