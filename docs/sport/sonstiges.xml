@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren?ref=rss</link>
+      <title>Südafrikanischer Sprinter starb mit 28 Jahren</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sHb56Q/rs:fill:150:0/plain/lido-images/2026/12/25/bf0f3213-ab3b-426a-ae35-d18676ec7b9d.jpg"&gt;Clarence Munyai nahm zweimal an den Olympischen Spielen und heuer bei den umstrittenen "Enhanced Games" teil</description>
+      <pubDate>Fri, 25 Dec 2026 18:33:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sHb56Q/rs:fill:150:0/plain/lido-images/2026/12/25/bf0f3213-ab3b-426a-ae35-d18676ec7b9d.jpg" />
+        <media:content width="800" url="https://i.ds.at/zVxt6A/rs:fill:800:0/plain/lido-images/2026/12/25/bf0f3213-ab3b-426a-ae35-d18676ec7b9d.jpg" />
+        <media:credit>AFP/SAEED KHAN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sHb56Q/rs:fill:150:0/plain/lido-images/2026/12/25/bf0f3213-ab3b-426a-ae35-d18676ec7b9d.jpg" />
+      <media:credit>AFP/SAEED KHAN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355315/sabitzer-statt-kalajdzic-austria-statt-rapid-das-waren-unsere-sporthighlights-2026?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355315/sabitzer-statt-kalajdzic-austria-statt-rapid-das-waren-unsere-sporthighlights-2026?ref=rss</link>
+      <title>Sabitzer statt Kalajdžić, Austria statt Rapid: Das waren unsere Sporthighlights 2026</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6UV1Bw/rs:fill:150:0/plain/lido-images/2026/12/22/f6daa840-22a1-4076-ac52-94c8a64d8756.jpg"&gt;Von Kansas City über die Verdonschlucht bis nach Cortina und Favoriten: Fünf persönliche Erinnerungen aus der STANDARD-Sportredaktion</description>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6UV1Bw/rs:fill:150:0/plain/lido-images/2026/12/22/f6daa840-22a1-4076-ac52-94c8a64d8756.jpg" />
+        <media:content width="800" url="https://i.ds.at/ydf7MA/rs:fill:800:0/plain/lido-images/2026/12/22/f6daa840-22a1-4076-ac52-94c8a64d8756.jpg" />
+        <media:credit>IMAGN IMAGES via Reuters/JAY BIG</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6UV1Bw/rs:fill:150:0/plain/lido-images/2026/12/22/f6daa840-22a1-4076-ac52-94c8a64d8756.jpg" />
+      <media:credit>IMAGN IMAGES via Reuters/JAY BIG</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355891/der-boxende-influencer-jake-paul-kassierte-eine-erneute-ko-niederlage?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355891/der-boxende-influencer-jake-paul-kassierte-eine-erneute-ko-niederlage?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/kyXcuA/rs:fill:150:0/plain/lido-images/2026/12/10/5e044c22-b1af-4925-95e9-6cf3b59e8337.jpg" />
       <media:credit>Action Images via Reuters/Andrew</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353081/wie-ein-wiener-die-philippinen-ins-rollen-brachte?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353081/wie-ein-wiener-die-philippinen-ins-rollen-brachte?ref=rss</link>
-      <title>Wie ein Wiener die Philippinen ins Rollen brachte</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg"&gt;Ex-Shorttrack-Staatsmeister Matthias Stelzmüller versorgt die lokale Skate-Community mit Sportausrüstung. Aus seiner Initiative ging im Inselstaat sogar ein eigener Marathon hervor</description>
-      <pubDate>Wed, 09 Dec 2026 04:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
-        <media:content width="800" url="https://i.ds.at/68qyAQ/rs:fill:800:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
-        <media:credit>Skate the World</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/xT416w/rs:fill:150:0/plain/lido-images/2026/12/07/69e23418-e9b4-4d33-a303-18f1f240360e.jpg" />
-      <media:credit>Skate the World</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353153/oesterreichs-handballerinnen-verlieren-bei-em-gegen-tschechien-und-verpassen-hauptrunde?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353153/oesterreichs-handballerinnen-verlieren-bei-em-gegen-tschechien-und-verpassen-hauptrunde?ref=rss</link>
-      <title>Österreichs Handballerinnen verlieren bei EM gegen Tschechien und verpassen Hauptrunde</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/beHMCw/rs:fill:150:0/plain/lido-images/2026/12/08/db0b485f-6425-48f7-8692-25d25caa9514.jpg"&gt;Nach der Sensation gegen die Niederlande setzt es gegen den Co-Gastgeber eine knappe Niederlage. Die ÖHB-Frauen fielen noch auf den letzten Gruppenrang zurück</description>
-      <pubDate>Tue, 08 Dec 2026 18:30:46 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/beHMCw/rs:fill:150:0/plain/lido-images/2026/12/08/db0b485f-6425-48f7-8692-25d25caa9514.jpg" />
-        <media:content width="800" url="https://i.ds.at/Y-beVA/rs:fill:800:0/plain/lido-images/2026/12/08/db0b485f-6425-48f7-8692-25d25caa9514.jpg" />
-        <media:credit>IMAGO/Patrik Uhlir</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/beHMCw/rs:fill:150:0/plain/lido-images/2026/12/08/db0b485f-6425-48f7-8692-25d25caa9514.jpg" />
-      <media:credit>IMAGO/Patrik Uhlir</media:credit>
     </item>
   </channel>
 </rss>

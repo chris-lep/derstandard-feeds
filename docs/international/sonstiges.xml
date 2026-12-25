@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:55:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355901/tote-bei-gedr228nge-in-nigeria-nach-falscher-info-252ber-reisausgabe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355901/tote-bei-gedr228nge-in-nigeria-nach-falscher-info-252ber-reisausgabe?ref=rss</link>
+      <title>Tote bei Gedränge in Nigeria nach falscher Info über Reisausgabe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/C6OxAg/rs:fill:150:0/plain/lido-images/2026/12/25/f1e40633-2396-4a59-94f9-0330991bcc01.jpg"&gt;Auch eine Minderjährige soll unter den Opfern sein. Wie es zu der Falschinformation ist, ist noch Gegenstand von Ermittlungen</description>
+      <pubDate>Fri, 25 Dec 2026 14:46:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/C6OxAg/rs:fill:150:0/plain/lido-images/2026/12/25/f1e40633-2396-4a59-94f9-0330991bcc01.jpg" />
+        <media:content width="800" url="https://i.ds.at/5JjEug/rs:fill:800:0/plain/lido-images/2026/12/25/f1e40633-2396-4a59-94f9-0330991bcc01.jpg" />
+        <media:credit>REUTERS/Stringer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/C6OxAg/rs:fill:150:0/plain/lido-images/2026/12/25/f1e40633-2396-4a59-94f9-0330991bcc01.jpg" />
+      <media:credit>REUTERS/Stringer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355887/keine-weihnachtsruhe-im-ki-wettruesten-china-droht-bei-neuen-us-beschraenkungen-fuer-chips-mit-gegenmassnahmen-und-chaos?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355887/keine-weihnachtsruhe-im-ki-wettruesten-china-droht-bei-neuen-us-beschraenkungen-fuer-chips-mit-gegenmassnahmen-und-chaos?ref=rss</link>
+      <title>Keine Weihnachtsruhe im KI-Wettstreit: China droht bei neuen US-Beschränkungen für Chips mit Gegenmaßnahmen und Chaos</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/yCGBGw/rs:fill:150:0/plain/lido-images/2026/12/25/aae8ff38-1e76-4763-94de-02aefc4b8ee4.jpg"&gt;Der US-Präsident will die vom Kongress beschlossenen Einschränkungen für Chipexporte nach China nun doch unterschreiben. Peking droht mit Gegenmaßnahmen</description>
+      <pubDate>Fri, 25 Dec 2026 13:36:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/yCGBGw/rs:fill:150:0/plain/lido-images/2026/12/25/aae8ff38-1e76-4763-94de-02aefc4b8ee4.jpg" />
+        <media:content width="800" url="https://i.ds.at/2iJEag/rs:fill:800:0/plain/lido-images/2026/12/25/aae8ff38-1e76-4763-94de-02aefc4b8ee4.jpg" />
+        <media:credit>REUTERS/Nathan Howard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/yCGBGw/rs:fill:150:0/plain/lido-images/2026/12/25/aae8ff38-1e76-4763-94de-02aefc4b8ee4.jpg" />
+      <media:credit>REUTERS/Nathan Howard</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss</link>
@@ -20,6 +48,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Pf2oiA/rs:fill:150:0/plain/lido-images/2026/12/25/870be7ee-9701-4df5-ad52-d051cd02a2cb.jpg" />
       <media:credit>AFP/ANDREAS SOLARO</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353773/die-wiederauferstehung-der-christlichen-linken-amerikas?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353773/die-wiederauferstehung-der-christlichen-linken-amerikas?ref=rss</link>
+      <title>Die Wiederauferstehung der christlichen Linken Amerikas</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg"&gt;Demokraten wie James Talarico widersetzten sich in den Midterms erfolgreich der Vereinnahmung des Christentums durch den rechten Rand der USA. Sie folgen dabei historischen Vorbildern</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+        <media:content width="800" url="https://i.ds.at/ACb_Mw/rs:fill:800:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+        <media:credit>REUTERS/Mike Segar</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/raxJBg/rs:fill:150:0/plain/lido-images/2026/12/11/747b798b-423f-462c-ac65-f6183a0382ea.jpg" />
+      <media:credit>REUTERS/Mike Segar</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355345/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs?ref=rss</guid>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/aWO76A/rs:fill:150:0/plain/lido-images/2026/12/10/0a654e2f-fcf8-434d-9df7-24bc048c1a4d.jpg" />
       <media:credit>REUTERS/Alexander Manzyuk</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353844/eu-staaten-erzielten-keine-einigung-252ber-reform-des-emissionshandels?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353844/eu-staaten-erzielten-keine-einigung-252ber-reform-des-emissionshandels?ref=rss</link>
-      <title>EU-Staaten erzielten keine Einigung über Reform des Emissionshandels</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/9wUa7w/rs:fill:150:0/plain/lido-images/2026/12/12/355fd4f5-0994-4c43-963d-71ec428a9516.jpg"&gt;Umweltminister Totschnig bedauert das Scheitern einer Einigung. Österreich forderte unter anderem einen Ausgleich für exportierende Unternehmen</description>
-      <pubDate>Sat, 12 Dec 2026 07:50:04 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/9wUa7w/rs:fill:150:0/plain/lido-images/2026/12/12/355fd4f5-0994-4c43-963d-71ec428a9516.jpg" />
-        <media:content width="800" url="https://i.ds.at/cHkYnA/rs:fill:800:0/plain/lido-images/2026/12/12/355fd4f5-0994-4c43-963d-71ec428a9516.jpg" />
-        <media:credit>IMAGO/Michael Indra</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/9wUa7w/rs:fill:150:0/plain/lido-images/2026/12/12/355fd4f5-0994-4c43-963d-71ec428a9516.jpg" />
-      <media:credit>IMAGO/Michael Indra</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353332/wo-siegmunds-fans-sich-freuten-bei-einem-terrorprozess-und-in-oesterreich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353332/wo-siegmunds-fans-sich-freuten-bei-einem-terrorprozess-und-in-oesterreich?ref=rss</link>
-      <title>Wo Siegmunds Fans sich freuten: Bei einem Terrorprozess – und in Österreich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/l3xfHw/rs:fill:150:0/plain/lido-images/2026/01/29/5e770510-e0a4-4d8e-9fb8-3a004d1820c6.jpg"&gt;Auf der Anklagebank in Dresden wurde am Dienstag der Livestream aus Magdeburg beglückt mitverfolgt. Drei der Angeklagten kommen aus der AfD. Siegmund selbst dankte auch einem Steirer.</description>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/l3xfHw/rs:fill:150:0/plain/lido-images/2026/01/29/5e770510-e0a4-4d8e-9fb8-3a004d1820c6.jpg" />
-        <media:content width="800" url="https://i.ds.at/andP6Q/rs:fill:800:0/plain/lido-images/2026/01/29/5e770510-e0a4-4d8e-9fb8-3a004d1820c6.jpg" />
-        <media:credit>APA/dpa Pool/Sebastian Kahnert</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/l3xfHw/rs:fill:150:0/plain/lido-images/2026/01/29/5e770510-e0a4-4d8e-9fb8-3a004d1820c6.jpg" />
-      <media:credit>APA/dpa Pool/Sebastian Kahnert</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353823/paris-berlin-und-den-haag-wollen-15-jahre-veto-verbot-fuer-montenegro-bei-eu-beitritt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353823/paris-berlin-und-den-haag-wollen-15-jahre-veto-verbot-fuer-montenegro-bei-eu-beitritt?ref=rss</link>
-      <title>Paris, Berlin und Den Haag wollen 15-Jahre-Veto-Verbot für Montenegro bei EU-Beitritt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/y9NPaQ/rs:fill:150:0/plain/lido-images/2026/12/11/0797128c-fa0d-47e1-9f18-6fdf48b971b0.jpg"&gt;Kritiker des Vorhabens sagen, es dürfe zu keiner Zwei-Klassen-Mitgliedschaft kommen. Frage der Schutzmechanismen könnte Beitritt verzögern</description>
-      <pubDate>Fri, 11 Dec 2026 17:31:06 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/y9NPaQ/rs:fill:150:0/plain/lido-images/2026/12/11/0797128c-fa0d-47e1-9f18-6fdf48b971b0.jpg" />
-        <media:content width="800" url="https://i.ds.at/owmWQA/rs:fill:800:0/plain/lido-images/2026/12/11/0797128c-fa0d-47e1-9f18-6fdf48b971b0.jpg" />
-        <media:credit>REUTERS/Stevo Vasiljevic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/y9NPaQ/rs:fill:150:0/plain/lido-images/2026/12/11/0797128c-fa0d-47e1-9f18-6fdf48b971b0.jpg" />
-      <media:credit>REUTERS/Stevo Vasiljevic</media:credit>
     </item>
   </channel>
 </rss>

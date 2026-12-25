@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350856/wovon-traeumst-du-neue-tv-kindersendung-mit-esc-maskottchen-auri-startet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000350856/wovon-traeumst-du-neue-tv-kindersendung-mit-esc-maskottchen-auri-startet?ref=rss</link>
+      <title>Wovon träumst du? Neue TV-Kindersendung mit ESC-Maskottchen Auri startet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iQx5KA/rs:fill:150:0/plain/lido-images/2026/11/24/c691acee-9b96-4e72-8013-0bc6cfa8d4c6.jpg"&gt;Das bunte Wesen kennen wohl viele von seinen Auftritten beim Eurovision Song Contest. Nun will Auri im ORF Kindern beim Verfolgen ihrer Träume helfen</description>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iQx5KA/rs:fill:150:0/plain/lido-images/2026/11/24/c691acee-9b96-4e72-8013-0bc6cfa8d4c6.jpg" />
+        <media:content width="800" url="https://i.ds.at/aA6UsA/rs:fill:800:0/plain/lido-images/2026/11/24/c691acee-9b96-4e72-8013-0bc6cfa8d4c6.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iQx5KA/rs:fill:150:0/plain/lido-images/2026/11/24/c691acee-9b96-4e72-8013-0bc6cfa8d4c6.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355892/j-d-vance-reist-wohl-zu-breitbart-news-european-summit-nach-athen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355892/j-d-vance-reist-wohl-zu-breitbart-news-european-summit-nach-athen?ref=rss</link>

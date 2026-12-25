@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Blogs.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:55:44 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354254/quiz-von-sts-bis-jugendwort?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354254/quiz-von-sts-bis-jugendwort?ref=rss</link>
+      <title>Quiz: Von S.T.S bis Jugendwort</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YvgMSw/rs:fill:150:0/plain/lido-images/2026/09/23/11acb387-ff82-40da-9724-33f5fcb27568.jpg"&gt;Testen Sie Ihr Wissen über Sport, Geografie und Lifestyle</description>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YvgMSw/rs:fill:150:0/plain/lido-images/2026/09/23/11acb387-ff82-40da-9724-33f5fcb27568.jpg" />
+        <media:content width="800" url="https://i.ds.at/pY3bKQ/rs:fill:800:0/plain/lido-images/2026/09/23/11acb387-ff82-40da-9724-33f5fcb27568.jpg" />
+        <media:credit>IMAGO/Isabelle Ouvrard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YvgMSw/rs:fill:150:0/plain/lido-images/2026/09/23/11acb387-ff82-40da-9724-33f5fcb27568.jpg" />
+      <media:credit>IMAGO/Isabelle Ouvrard</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354030/silvester-veganuary-und-ein-rezept-fuer-cremige-erdnussbutter-curry-suppe?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354030/silvester-veganuary-und-ein-rezept-fuer-cremige-erdnussbutter-curry-suppe?ref=rss</link>

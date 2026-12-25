@@ -1154,6 +1154,11 @@
   "path": "etat/tv/switchlist",
   "section": "TV-Tipps: Switchlist"
  },
+ "3000000350856": {
+  "last_seen": "2026-12-25",
+  "path": "etat",
+  "section": "Etat"
+ },
  "3000000350896": {
   "last_seen": "2026-12-25",
   "path": "diestandard/geschlechterpolitik/gewaltanfrauen",
@@ -1925,6 +1930,16 @@
   "section": "Sudoku"
  },
  "3000000351631": {
+  "last_seen": "2026-12-25",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351632": {
+  "last_seen": "2026-12-25",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351634": {
   "last_seen": "2026-12-25",
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
@@ -11209,6 +11224,11 @@
   "path": "diskurs/kommentare/thomasmayer",
   "section": "Thomas Mayer"
  },
+ "3000000354254": {
+  "last_seen": "2026-12-25",
+  "path": "diskurs/blogs/blog-quizkultur",
+  "section": "Blog: Quizkultur"
+ },
  "3000000354259": {
   "last_seen": "2026-12-22",
   "path": "web/innovationen/ki",
@@ -11383,6 +11403,11 @@
   "last_seen": "2026-12-22",
   "path": "kultur",
   "section": "Kultur"
+ },
+ "3000000354308": {
+  "last_seen": "2026-12-25",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000354310": {
   "last_seen": "2026-12-18",
@@ -12064,6 +12089,11 @@
   "path": "sport",
   "section": "Sport"
  },
+ "3000000354510": {
+  "last_seen": "2026-12-25",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
+ },
  "3000000354512": {
   "last_seen": "2026-12-18",
   "path": "sport",
@@ -12268,6 +12298,11 @@
   "last_seen": "2026-12-25",
   "path": "kultur/film",
   "section": "Film"
+ },
+ "3000000354590": {
+  "last_seen": "2026-12-25",
+  "path": "web/webmix",
+  "section": "Webmix"
  },
  "3000000354591": {
   "last_seen": "2026-12-17",
@@ -12613,6 +12648,11 @@
   "last_seen": "2026-12-21",
   "path": "kultur/literatur",
   "section": "Literatur"
+ },
+ "3000000354687": {
+  "last_seen": "2026-12-25",
+  "path": "inland",
+  "section": "Inland"
  },
  "3000000354689": {
   "last_seen": "2026-12-18",
@@ -13633,6 +13673,11 @@
   "last_seen": "2026-12-25",
   "path": "diestandard/debatte/ueberdieverhaeltnisse",
   "section": "Kolumne: Über die Verhältnisse"
+ },
+ "3000000355002": {
+  "last_seen": "2026-12-25",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000355003": {
   "last_seen": "2026-12-21",
@@ -14809,6 +14854,11 @@
   "path": "lifestyle/essentrinken",
   "section": "Essen & Trinken"
  },
+ "3000000355303": {
+  "last_seen": "2026-12-25",
+  "path": "diskurs/kommentare/neuhold",
+  "section": "Thomas Neuhold"
+ },
  "3000000355304": {
   "last_seen": "2026-12-25",
   "path": "web/netzpolitik/debatten-im-netz",
@@ -14848,6 +14898,11 @@
   "last_seen": "2026-12-25",
   "path": "inland",
   "section": "Inland"
+ },
+ "3000000355315": {
+  "last_seen": "2026-12-25",
+  "path": "sport",
+  "section": "Sport"
  },
  "3000000355316": {
   "last_seen": "2026-12-25",
@@ -14903,6 +14958,11 @@
   "last_seen": "2026-12-22",
   "path": "international/europa/serbien",
   "section": "Serbien"
+ },
+ "3000000355335": {
+  "last_seen": "2026-12-25",
+  "path": "lifestyle/beziehungen",
+  "section": "Beziehungen"
  },
  "3000000355338": {
   "last_seen": "2026-12-22",
@@ -15245,7 +15305,7 @@
   "section": "USA"
  },
  "3000000355449": {
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "path": "sport/wintersport/ski",
   "section": "Skisport"
  },
@@ -15400,7 +15460,7 @@
   "section": "Bauen & Wohnen"
  },
  "3000000355496": {
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "path": "kultur/kunst",
   "section": "Kunst"
  },
@@ -16059,6 +16119,11 @@
   "path": "etat/medien",
   "section": "Medien"
  },
+ "3000000355723": {
+  "last_seen": "2026-12-25",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000355728": {
   "last_seen": "2026-12-25",
   "path": "panorama/weltchronik/deutschlandchronik",
@@ -16169,6 +16234,11 @@
   "path": "international/europa/ukraine",
   "section": "Ukraine"
  },
+ "3000000355770": {
+  "last_seen": "2026-12-25",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000355772": {
   "last_seen": "2026-12-25",
   "path": "wissenschaft/natur",
@@ -16200,7 +16270,7 @@
   "section": "Panorama"
  },
  "3000000355784": {
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
  },
@@ -16564,6 +16634,16 @@
   "path": "web/innovationen/ki",
   "section": "KI"
  },
+ "3000000355887": {
+  "last_seen": "2026-12-25",
+  "path": "international",
+  "section": "International"
+ },
+ "3000000355888": {
+  "last_seen": "2026-12-25",
+  "path": "web/webmix",
+  "section": "Webmix"
+ },
  "3000000355889": {
   "last_seen": "2026-12-25",
   "path": "inland/bildung",
@@ -16593,5 +16673,40 @@
   "last_seen": "2026-12-25",
   "path": "kultur/film",
   "section": "Film"
+ },
+ "3000000355895": {
+  "last_seen": "2026-12-25",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355896": {
+  "last_seen": "2026-12-25",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000355897": {
+  "last_seen": "2026-12-25",
+  "path": "international/amerika/cuba",
+  "section": "Kuba"
+ },
+ "3000000355898": {
+  "last_seen": "2026-12-25",
+  "path": "international/europa",
+  "section": "Europa"
+ },
+ "3000000355901": {
+  "last_seen": "2026-12-25",
+  "path": "international/afrika/nigeria",
+  "section": "Nigeria"
+ },
+ "3000000355902": {
+  "last_seen": "2026-12-25",
+  "path": "international/europa/tuerkei",
+  "section": "Türkei"
+ },
+ "3000000355903": {
+  "last_seen": "2026-12-25",
+  "path": "sport",
+  "section": "Sport"
  }
 }

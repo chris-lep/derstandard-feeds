@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Amerika.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/amerika.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:55:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355897/was-hat-trump-in-kuba-vor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355897/was-hat-trump-in-kuba-vor?ref=rss</link>
+      <title>Was hat Trump in Kuba vor?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7SWbew/rs:fill:150:0/plain/lido-images/2026/12/25/6b2d5cb9-d664-435a-9f35-fcf35f129f90.jpg"&gt;Ein Einmalschlag wie in Venezuela? Ein Krieg wie gegen den Iran? Eine Invasion? Niemand weiß es, und das bisher Bekannte hat aus strategischer Sicht wenig Sinn</description>
+      <pubDate>Fri, 25 Dec 2026 15:02:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7SWbew/rs:fill:150:0/plain/lido-images/2026/12/25/6b2d5cb9-d664-435a-9f35-fcf35f129f90.jpg" />
+        <media:content width="800" url="https://i.ds.at/NWYstA/rs:fill:800:0/plain/lido-images/2026/12/25/6b2d5cb9-d664-435a-9f35-fcf35f129f90.jpg" />
+        <media:credit>Everett Collection(BSLOC_2011_6_</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7SWbew/rs:fill:150:0/plain/lido-images/2026/12/25/6b2d5cb9-d664-435a-9f35-fcf35f129f90.jpg" />
+      <media:credit>Everett Collection(BSLOC_2011_6_</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss</link>
@@ -80,16 +94,16 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355845/zahl-der-toten-duschlammlawine-in-peru-steigt-auf-61?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355845/zahl-der-toten-duschlammlawine-in-peru-steigt-auf-61?ref=rss</link>
-      <title>Zahl der Toten durch Schlammlawine in Peru steigt auf 61</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EPlYGg/rs:fill:150:0/plain/lido-images/2026/12/24/4d1da4aa-6947-46f4-9bd2-91a8cfe5b9a2.jpg"&gt;60 Menschen werden laut Zivilschutzbehörden vermisst. Demnach wurden auch zwei Busse mit dutzenden Fahrgästen von den Schlammmassen mitgerissen</description>
+      <title>Schwere Unwetter in Südamerika</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CXtq-Q/rs:fill:150:0/plain/lido-images/2026/12/25/e3978e0a-e57a-4373-ae58-74bd70b505ce.jpg"&gt;In Paraguay sind 200.000 Menschen von  Überschwemmungen betroffen. In einer Schlammlawine kamen in Peru 70 Menschen ums Leben</description>
       <pubDate>Thu, 24 Dec 2026 06:49:49 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/EPlYGg/rs:fill:150:0/plain/lido-images/2026/12/24/4d1da4aa-6947-46f4-9bd2-91a8cfe5b9a2.jpg" />
-        <media:content width="800" url="https://i.ds.at/wCk_jg/rs:fill:800:0/plain/lido-images/2026/12/24/4d1da4aa-6947-46f4-9bd2-91a8cfe5b9a2.jpg" />
-        <media:credit>AFP/PAVEL MARTIARENA</media:credit>
+        <media:content width="150" url="https://i.ds.at/CXtq-Q/rs:fill:150:0/plain/lido-images/2026/12/25/e3978e0a-e57a-4373-ae58-74bd70b505ce.jpg" />
+        <media:content width="800" url="https://i.ds.at/pCkfFw/rs:fill:800:0/plain/lido-images/2026/12/25/e3978e0a-e57a-4373-ae58-74bd70b505ce.jpg" />
+        <media:credit>AFP/DANIEL DUARTE</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/EPlYGg/rs:fill:150:0/plain/lido-images/2026/12/24/4d1da4aa-6947-46f4-9bd2-91a8cfe5b9a2.jpg" />
-      <media:credit>AFP/PAVEL MARTIARENA</media:credit>
+      <media:content width="150" url="https://i.ds.at/CXtq-Q/rs:fill:150:0/plain/lido-images/2026/12/25/e3978e0a-e57a-4373-ae58-74bd70b505ce.jpg" />
+      <media:credit>AFP/DANIEL DUARTE</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355842/usa-schneest252rme-durchkreuzen-an-weihnachten-die-reisepl228ne?ref=rss</guid>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/cHpJww/rs:fill:150:0/plain/lido-images/2026/12/17/69bd6d66-fde3-4da8-8f6d-b54743e93c64.jpg" />
       <media:credit>EPA/MIGUEL GUTIERREZ</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354788/vom-faden-thema-ueber-hexenjagd-bis-zum-veto-trump-wird-die-epstein-affaere-nicht-los?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354788/vom-faden-thema-ueber-hexenjagd-bis-zum-veto-trump-wird-die-epstein-affaere-nicht-los?ref=rss</link>
-      <title>Vom "faden Thema" über "Hexenjagd" bis zum Veto: Trump wird die Epstein-Affäre nicht los</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3JhbUA/rs:fill:150:0/plain/lido-images/2026/12/17/bc6dd623-1d48-44c0-9ea4-06d60aac0c8d.jpg"&gt;Ein Veto gegen ein neues Transparenzgesetz zur Epstein-Affäre bringt auch die Republikaner gegen Trump auf. Der Kongress will das Veto überstimmen. Trump kündigt ein "weiteres Veto" an, das die Verfassung aber nicht vorsieht</description>
-      <pubDate>Thu, 17 Dec 2026 12:29:37 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3JhbUA/rs:fill:150:0/plain/lido-images/2026/12/17/bc6dd623-1d48-44c0-9ea4-06d60aac0c8d.jpg" />
-        <media:content width="800" url="https://i.ds.at/rMc-sg/rs:fill:800:0/plain/lido-images/2026/12/17/bc6dd623-1d48-44c0-9ea4-06d60aac0c8d.jpg" />
-        <media:credit>via REUTERS/House Oversight Comm</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3JhbUA/rs:fill:150:0/plain/lido-images/2026/12/17/bc6dd623-1d48-44c0-9ea4-06d60aac0c8d.jpg" />
-      <media:credit>via REUTERS/House Oversight Comm</media:credit>
     </item>
   </channel>
 </rss>
