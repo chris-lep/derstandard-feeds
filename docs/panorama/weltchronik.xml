@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355909/unwetter-in-den-usa-viele-haushalte-ohne-strom-warnung-vor-kuestensturm?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355909/unwetter-in-den-usa-viele-haushalte-ohne-strom-warnung-vor-kuestensturm?ref=rss</link>
+      <title>Unwetter in den USA: Viele Haushalte ohne Strom, Warnung vor Küstensturm</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Hl-Etg/rs:fill:150:0/plain/lido-images/2026/12/26/e8298893-92eb-4e3a-a05d-1391e57ed8c1.jpg"&gt;Am späten Freitagnachmittag waren 1000 Flüge abgesagt worden. Der Nationale Wetterdienst warnt vor einem "schweren Küstensturm" mit heftigem Regen, starkem Wind und Schneefällen</description>
+      <pubDate>Sat, 26 Dec 2026 07:56:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Hl-Etg/rs:fill:150:0/plain/lido-images/2026/12/26/e8298893-92eb-4e3a-a05d-1391e57ed8c1.jpg" />
+        <media:content width="800" url="https://i.ds.at/8x_z7Q/rs:fill:800:0/plain/lido-images/2026/12/26/e8298893-92eb-4e3a-a05d-1391e57ed8c1.jpg" />
+        <media:credit>AFP/DAVID SWANSON</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Hl-Etg/rs:fill:150:0/plain/lido-images/2026/12/26/e8298893-92eb-4e3a-a05d-1391e57ed8c1.jpg" />
+      <media:credit>AFP/DAVID SWANSON</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355895/saugroboter-in-deutschland-l246ste-zu-weihnachten-polizeieinsatz-aus?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355895/saugroboter-in-deutschland-l246ste-zu-weihnachten-polizeieinsatz-aus?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/XddsFA/rs:fill:150:0/plain/lido-images/2026/12/09/31fdbd5d-d5c7-41a8-a755-ea88c259e7d1.jpg" />
       <media:credit>AFP/WEST POMERANIAN NATURAL HIST</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353170/mehr-polizeipr228senz-nach-t246dlichem-angriff-in-new-yorker-u-bahn?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353170/mehr-polizeipr228senz-nach-t246dlichem-angriff-in-new-yorker-u-bahn?ref=rss</link>
-      <title>Mehr Polizeipräsenz nach tödlichem Angriff in New Yorker U-Bahn</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kYqz8w/rs:fill:150:0/plain/lido-images/2026/12/08/dca5df48-f004-4ee6-adad-dede1ac25457.jpg"&gt;Die Präsenz von Polizei und Nationalgarde soll aufgestockt werden. Außerdem sollen 100 zusätzliche Mitarbeiter eingesetzt werden</description>
-      <pubDate>Tue, 08 Dec 2026 20:26:06 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/kYqz8w/rs:fill:150:0/plain/lido-images/2026/12/08/dca5df48-f004-4ee6-adad-dede1ac25457.jpg" />
-        <media:content width="800" url="https://i.ds.at/HimCnQ/rs:fill:800:0/plain/lido-images/2026/12/08/dca5df48-f004-4ee6-adad-dede1ac25457.jpg" />
-        <media:credit>REUTERS/Brendan McDermid</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/kYqz8w/rs:fill:150:0/plain/lido-images/2026/12/08/dca5df48-f004-4ee6-adad-dede1ac25457.jpg" />
-      <media:credit>REUTERS/Brendan McDermid</media:credit>
     </item>
   </channel>
 </rss>

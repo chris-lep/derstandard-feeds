@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355810/gibt-es-eine-sanierungspflicht-die-einfach-nicht-befolgt-wird?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355810/gibt-es-eine-sanierungspflicht-die-einfach-nicht-befolgt-wird?ref=rss</link>
+      <title>Gibt es eine Sanierungspflicht, die einfach nicht befolgt wird?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/sN_mLw/rs:fill:150:0/plain/lido-images/2026/12/23/51bae1dd-3df0-49d2-95e9-4c7c4e32b43c.jpg"&gt;Hausbesitzer würden ihrer bestehenden Sanierungspflicht nicht nachkommen, kritisiert die AK. In der Immobilienwirtschaft verweist man auf unklare rechtliche Vorgaben</description>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/sN_mLw/rs:fill:150:0/plain/lido-images/2026/12/23/51bae1dd-3df0-49d2-95e9-4c7c4e32b43c.jpg" />
+        <media:content width="800" url="https://i.ds.at/vHwHBA/rs:fill:800:0/plain/lido-images/2026/12/23/51bae1dd-3df0-49d2-95e9-4c7c4e32b43c.jpg" />
+        <media:credit>AdobeStock/Britta Kromand</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/sN_mLw/rs:fill:150:0/plain/lido-images/2026/12/23/51bae1dd-3df0-49d2-95e9-4c7c4e32b43c.jpg" />
+      <media:credit>AdobeStock/Britta Kromand</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355585/spielzeughaendlerin-es-waere-mein-feuchter-traum-im-dezember-hausfrau-zu-sein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355585/spielzeughaendlerin-es-waere-mein-feuchter-traum-im-dezember-hausfrau-zu-sein?ref=rss</link>

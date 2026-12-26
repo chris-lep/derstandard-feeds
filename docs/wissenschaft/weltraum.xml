@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354233/haben-ausserirdische-die-erde-entdeckt-seti-prueft-25-verdaechtige-signale?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354233/haben-ausserirdische-die-erde-entdeckt-seti-prueft-25-verdaechtige-signale?ref=rss</link>
+      <title>Haben Außerirdische die Erde entdeckt? SETI prüft 25 verdächtige Signale</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/I1XSxg/rs:fill:150:0/plain/lido-images/2026/12/15/a843f519-097b-45d6-9c63-c42628064bf9.jpg"&gt;Am sogenannten Gegensonnenpunkt könnten ferne Intelligenzen die Erde vor der Sonne vorbeiziehen sehen. Eine Suche ergab nun 25 vielversprechende Signalkandidaten</description>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/I1XSxg/rs:fill:150:0/plain/lido-images/2026/12/15/a843f519-097b-45d6-9c63-c42628064bf9.jpg" />
+        <media:content width="800" url="https://i.ds.at/fC1Pyw/rs:fill:800:0/plain/lido-images/2026/12/15/a843f519-097b-45d6-9c63-c42628064bf9.jpg" />
+        <media:credit>NASA, ESA, red</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/I1XSxg/rs:fill:150:0/plain/lido-images/2026/12/15/a843f519-097b-45d6-9c63-c42628064bf9.jpg" />
+      <media:credit>NASA, ESA, red</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355735/webb-teleskop-erspaeht-sterne-aus-dem-urstoff-des-kosmos?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355735/webb-teleskop-erspaeht-sterne-aus-dem-urstoff-des-kosmos?ref=rss</link>

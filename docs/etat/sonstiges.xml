@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355396/die-neue-audiencedirektorin-soll-dem-orf-klarmachen-was-sein-publikum-will?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355396/die-neue-audiencedirektorin-soll-dem-orf-klarmachen-was-sein-publikum-will?ref=rss</link>
+      <title>Die neue Audiencedirektorin soll dem ORF klarmachen, was sein Publikum will</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Mg-TFw/rs:fill:150:0/plain/lido-images/2026/12/21/08f1ae54-4a31-48eb-a181-77013c923612.jpg"&gt;Angelika Simma-Wallinger übernimmt 2027 die neue Direktion für Audience und Plattformen</description>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Mg-TFw/rs:fill:150:0/plain/lido-images/2026/12/21/08f1ae54-4a31-48eb-a181-77013c923612.jpg" />
+        <media:content width="800" url="https://i.ds.at/fjGZXA/rs:fill:800:0/plain/lido-images/2026/12/21/08f1ae54-4a31-48eb-a181-77013c923612.jpg" />
+        <media:credit>Heribert Corn, Logo STANDARD Visuals</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Mg-TFw/rs:fill:150:0/plain/lido-images/2026/12/21/08f1ae54-4a31-48eb-a181-77013c923612.jpg" />
+      <media:credit>Heribert Corn, Logo STANDARD Visuals</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350856/wovon-traeumst-du-neue-tv-kindersendung-mit-esc-maskottchen-auri-startet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350856/wovon-traeumst-du-neue-tv-kindersendung-mit-esc-maskottchen-auri-startet?ref=rss</link>

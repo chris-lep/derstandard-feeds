@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Wintersport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/wintersport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355916/aleksander-aamodt-kilde-die-laengste-abfahrt-seines-lebens?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355916/aleksander-aamodt-kilde-die-laengste-abfahrt-seines-lebens?ref=rss</link>
+      <title>Aleksander Aamodt Kilde: Die längste Abfahrt seines Lebens</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ctZaUQ/rs:fill:150:0/plain/lido-images/2026/10/15/448abe54-867c-44b9-a1c5-995204bd975a.jpg"&gt;Wie die "zwei besten Frauen" im Leben des norwegischen Skiprofis den Comeback-Weg unterstützen</description>
+      <pubDate>Sat, 26 Dec 2026 10:43:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ctZaUQ/rs:fill:150:0/plain/lido-images/2026/10/15/448abe54-867c-44b9-a1c5-995204bd975a.jpg" />
+        <media:content width="800" url="https://i.ds.at/wPOuDQ/rs:fill:800:0/plain/lido-images/2026/10/15/448abe54-867c-44b9-a1c5-995204bd975a.jpg" />
+        <media:credit>IMAGO/BEAUTIFUL SPORTS/Rainer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ctZaUQ/rs:fill:150:0/plain/lido-images/2026/10/15/448abe54-867c-44b9-a1c5-995204bd975a.jpg" />
+      <media:credit>IMAGO/BEAUTIFUL SPORTS/Rainer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355829/wiener-austria-verpflichtet-slowakischen-mstuermer-griger?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355829/wiener-austria-verpflichtet-slowakischen-mstuermer-griger?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/J466Aw/rs:fill:150:0/plain/lido-images/2026/12/13/b47117d9-35ed-4e29-9c34-459876a97836.jpg" />
       <media:credit>REUTERS/Christian Hartmann</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353915/rossi-schiesst-vancouver-zu-nhl-sieg-bei-los-angeles-kings?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353915/rossi-schiesst-vancouver-zu-nhl-sieg-bei-los-angeles-kings?ref=rss</link>
-      <title>Rossi schießt Vancouver zu NHL-Sieg bei Los Angeles Kings</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/mxhDWw/rs:fill:150:0/plain/lido-images/2026/12/13/a778a565-0f07-444f-b700-9d64a3e92608.jpg"&gt;Es ist der erste Erfolg nach zuletzt neun Niederlagen in Folge. Je ein Assist von Reinbacher bei 5:2-Erfolg von Montreal und von Kasper bei 4:5-Niederlage von Detroit</description>
-      <pubDate>Sun, 13 Dec 2026 08:28:10 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/mxhDWw/rs:fill:150:0/plain/lido-images/2026/12/13/a778a565-0f07-444f-b700-9d64a3e92608.jpg" />
-        <media:content width="800" url="https://i.ds.at/QUx3xg/rs:fill:800:0/plain/lido-images/2026/12/13/a778a565-0f07-444f-b700-9d64a3e92608.jpg" />
-        <media:credit>GETTY IMAGES NORTH AMERICA/HARRY</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/mxhDWw/rs:fill:150:0/plain/lido-images/2026/12/13/a778a565-0f07-444f-b700-9d64a3e92608.jpg" />
-      <media:credit>GETTY IMAGES NORTH AMERICA/HARRY</media:credit>
     </item>
   </channel>
 </rss>

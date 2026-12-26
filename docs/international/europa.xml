@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Europa.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/europa.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:44 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung?ref=rss</link>
+      <title>Finnland meldete nach Abschuss von Marschflugkörper erneute russische Luftraumverletzung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KLJ37Q/rs:fill:150:0/plain/lido-images/2026/12/23/716b39ff-ead7-4ff4-b9e6-3f739dc7b207.jpg"&gt;Ein russischer Militärjet hat am Freitag laut Finnland mutmaßlich den Luftraum des EU- und NATO-Landes verletzt</description>
+      <pubDate>Sat, 26 Dec 2026 11:16:57 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KLJ37Q/rs:fill:150:0/plain/lido-images/2026/12/23/716b39ff-ead7-4ff4-b9e6-3f739dc7b207.jpg" />
+        <media:content width="800" url="https://i.ds.at/tFwCOA/rs:fill:800:0/plain/lido-images/2026/12/23/716b39ff-ead7-4ff4-b9e6-3f739dc7b207.jpg" />
+        <media:credit>AFP/Lehtikuva/JARNO VUORINEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KLJ37Q/rs:fill:150:0/plain/lido-images/2026/12/23/716b39ff-ead7-4ff4-b9e6-3f739dc7b207.jpg" />
+      <media:credit>AFP/Lehtikuva/JARNO VUORINEN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischem-marschflugkoerperskeinen-gezielten-angriff-noch-nicht?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355898/finnland-sieht-hinter-russischem-marschflugkoerperskeinen-gezielten-angriff-noch-nicht?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/hgzFcQ/rs:fill:150:0/plain/lido-images/2026/12/18/6fd57573-9724-4192-9713-ccaf24117d7d.jpg" />
       <media:credit>IMAGO/Lafargue Raphael/ABACA</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355097/explosion-in-serbischer-fabrik-zahl-der-toten-steigt-auf-16?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355097/explosion-in-serbischer-fabrik-zahl-der-toten-steigt-auf-16?ref=rss</link>
-      <title>Explosion in serbischer Fabrik: Zahl der Toten steigt auf 16</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/KqvTCw/rs:fill:150:0/plain/lido-images/2026/12/18/bc51fd18-d959-4f51-a6fe-ec7ccdda3c3e.jpg"&gt;Unter den Opfern sind auch ein Feuerwehrmann und ein Polizist, wie serbische Medien berichteten. Mehr als 1700 wurden bei dem Unglück verletzt</description>
-      <pubDate>Fri, 18 Dec 2026 17:13:07 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/KqvTCw/rs:fill:150:0/plain/lido-images/2026/12/18/bc51fd18-d959-4f51-a6fe-ec7ccdda3c3e.jpg" />
-        <media:content width="800" url="https://i.ds.at/nFg8Lg/rs:fill:800:0/plain/lido-images/2026/12/18/bc51fd18-d959-4f51-a6fe-ec7ccdda3c3e.jpg" />
-        <media:credit>AFP/DJORDJE KOSTIC</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/KqvTCw/rs:fill:150:0/plain/lido-images/2026/12/18/bc51fd18-d959-4f51-a6fe-ec7ccdda3c3e.jpg" />
-      <media:credit>AFP/DJORDJE KOSTIC</media:credit>
     </item>
   </channel>
 </rss>

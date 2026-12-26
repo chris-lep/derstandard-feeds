@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352265/woher-pflanzen-wissen-in-welche-richtung-sie-wachsen-muessen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352265/woher-pflanzen-wissen-in-welche-richtung-sie-wachsen-muessen?ref=rss</link>
+      <title>Woher Pflanzen wissen, in welche Richtung sie wachsen müssen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/RrTgTg/rs:fill:150:0/plain/lido-images/2026/12/04/a35d2265-12ee-4889-83d4-3f9b4403b25c.jpg"&gt;Blaues Licht steuert die erste Zellteilung bei Lebermoosen und gibt die Wachstumsrichtung vor. Dieses Wissen könnte der Landwirtschaft zu höheren Erträgen verhelfen</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/RrTgTg/rs:fill:150:0/plain/lido-images/2026/12/04/a35d2265-12ee-4889-83d4-3f9b4403b25c.jpg" />
+        <media:content width="800" url="https://i.ds.at/WjuBOQ/rs:fill:800:0/plain/lido-images/2026/12/04/a35d2265-12ee-4889-83d4-3f9b4403b25c.jpg" />
+        <media:credit>IMAGO/BEAUTIFUL SPORTS/Raphael S</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/RrTgTg/rs:fill:150:0/plain/lido-images/2026/12/04/a35d2265-12ee-4889-83d4-3f9b4403b25c.jpg" />
+      <media:credit>IMAGO/BEAUTIFUL SPORTS/Raphael S</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354510/was-das-rekordteleskop-james-webb-in-fuenf-jahren-enthuellt-hat?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354510/was-das-rekordteleskop-james-webb-in-fuenf-jahren-enthuellt-hat?ref=rss</link>

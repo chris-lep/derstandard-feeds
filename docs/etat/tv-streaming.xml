@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355391/auf-das-traumschiff-ist-wie-immer-verlass?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355391/auf-das-traumschiff-ist-wie-immer-verlass?ref=rss</link>
+      <title>Auf das "Traumschiff" ist wie immer Verlass</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mRjQsg/rs:fill:150:0/plain/lido-images/2026/12/21/2ecef726-2b12-4b33-a3d4-e55611e2ae61.jpg"&gt;Die Sehnsucht nach der einfachen Welt reist am Stefanitag nach Ägypten, am Neujahrstag geht es dann in Richtung Vietnam</description>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mRjQsg/rs:fill:150:0/plain/lido-images/2026/12/21/2ecef726-2b12-4b33-a3d4-e55611e2ae61.jpg" />
+        <media:content width="800" url="https://i.ds.at/yzQGHg/rs:fill:800:0/plain/lido-images/2026/12/21/2ecef726-2b12-4b33-a3d4-e55611e2ae61.jpg" />
+        <media:credit>ORF</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mRjQsg/rs:fill:150:0/plain/lido-images/2026/12/21/2ecef726-2b12-4b33-a3d4-e55611e2ae61.jpg" />
+      <media:credit>ORF</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354497/konklave-nightmare-alley-emily-in-paris-streaming-und-tv-tipps-fuer-samstag?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354497/konklave-nightmare-alley-emily-in-paris-streaming-und-tv-tipps-fuer-samstag?ref=rss</link>
+      <title>"Konklave", "Nightmare Alley", "Emily in Paris": Streaming- und TV-Tipps für Samstag</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/228nAQ/rs:fill:150:0/plain/lido-images/2026/12/18/756c7212-0e46-4ebe-aa5c-f8ab113f3d6b.jpg"&gt;"The Trust", "The Brigade – Spezialeinsatz in Paris", "The Lowdown"</description>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/228nAQ/rs:fill:150:0/plain/lido-images/2026/12/18/756c7212-0e46-4ebe-aa5c-f8ab113f3d6b.jpg" />
+        <media:content width="800" url="https://i.ds.at/iU1bcg/rs:fill:800:0/plain/lido-images/2026/12/18/756c7212-0e46-4ebe-aa5c-f8ab113f3d6b.jpg" />
+        <media:credit>COURTESY OF NETFLIX</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/228nAQ/rs:fill:150:0/plain/lido-images/2026/12/18/756c7212-0e46-4ebe-aa5c-f8ab113f3d6b.jpg" />
+      <media:credit>COURTESY OF NETFLIX</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355002/harry-potter-und-der-stein-der-weisen-das-macht-richtig-spass?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355002/harry-potter-und-der-stein-der-weisen-das-macht-richtig-spass?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/lCaBEQ/rs:fill:150:0/plain/lido-images/2026/12/18/975d5707-8270-4d2d-91b9-843a08183c71.jpg" />
       <media:credit>Screenshot: ORF On</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353552/james-bond-ein-einfacher-plan-gute-nacht-oesterreich-tv-tipps-fuer-freitag?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353552/james-bond-ein-einfacher-plan-gute-nacht-oesterreich-tv-tipps-fuer-freitag?ref=rss</link>
-      <title>James Bond, "Ein einfacher Plan", "Gute Nacht Österreich": TV-Tipps für Freitag</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ldOj9w/rs:fill:150:0/plain/lido-images/2026/12/10/7483eb5b-dd30-4d9d-a6f4-0eccbe47d880.jpg"&gt;Außerdem eine Reportage über den Exportschlager Weihnachten und eine Dokumentation über Zarah Leanders Songwriter Balz &amp; Jary</description>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ldOj9w/rs:fill:150:0/plain/lido-images/2026/12/10/7483eb5b-dd30-4d9d-a6f4-0eccbe47d880.jpg" />
-        <media:content width="800" url="https://i.ds.at/AR9VDw/rs:fill:800:0/plain/lido-images/2026/12/10/7483eb5b-dd30-4d9d-a6f4-0eccbe47d880.jpg" />
-        <media:credit>ZDF und © 1981 Danjaq, LLC and M</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ldOj9w/rs:fill:150:0/plain/lido-images/2026/12/10/7483eb5b-dd30-4d9d-a6f4-0eccbe47d880.jpg" />
-      <media:credit>ZDF und © 1981 Danjaq, LLC and M</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354293/investigativdoku-breitscheidplatz-undercover-haette-er-den-anschlag-verhindern-koennen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354293/investigativdoku-breitscheidplatz-undercover-haette-er-den-anschlag-verhindern-koennen?ref=rss</link>
-      <title>Investigativdoku "Breitscheidplatz Undercover – Hätte er den Anschlag verhindern können?"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/trDKbQ/rs:fill:150:0/plain/lido-images/2026/12/15/2150f4f7-0d7e-4371-b8da-eb7836fc0c8e.jpg"&gt;Murat Cem warnte als V-Mann die Polizei mehrmals vor dem Anschlag am 19. Dezember 2016. Diese Warnungen wurden ignoriert. Die Sky-Doku deckt auf, was passiert ist</description>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/trDKbQ/rs:fill:150:0/plain/lido-images/2026/12/15/2150f4f7-0d7e-4371-b8da-eb7836fc0c8e.jpg" />
-        <media:content width="800" url="https://i.ds.at/eKfo3A/rs:fill:800:0/plain/lido-images/2026/12/15/2150f4f7-0d7e-4371-b8da-eb7836fc0c8e.jpg" />
-        <media:credit>Sky</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/trDKbQ/rs:fill:150:0/plain/lido-images/2026/12/15/2150f4f7-0d7e-4371-b8da-eb7836fc0c8e.jpg" />
-      <media:credit>Sky</media:credit>
     </item>
   </channel>
 </rss>

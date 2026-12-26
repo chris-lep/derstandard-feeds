@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Basketball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/basketball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:44 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355915/lebron-james-gewinnt-gegen-sohn-und-ex-team?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355915/lebron-james-gewinnt-gegen-sohn-und-ex-team?ref=rss</link>
+      <title>LeBron James gewinnt gegen Sohn und Ex-Team</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/n03AIA/rs:fill:150:0/plain/lido-images/2026/12/26/a59d2589-b025-48fd-8d7e-e85572509104.jpg"&gt;Philadelphia setzt sich gegen die Lakers durch. Die New York Knicks verlieren bereits ihr 16. Saisonspiel</description>
+      <pubDate>Sat, 26 Dec 2026 10:33:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/n03AIA/rs:fill:150:0/plain/lido-images/2026/12/26/a59d2589-b025-48fd-8d7e-e85572509104.jpg" />
+        <media:content width="800" url="https://i.ds.at/yALrSA/rs:fill:800:0/plain/lido-images/2026/12/26/a59d2589-b025-48fd-8d7e-e85572509104.jpg" />
+        <media:credit>IMAGN IMAGES via Reuters Connect</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/n03AIA/rs:fill:150:0/plain/lido-images/2026/12/26/a59d2589-b025-48fd-8d7e-e85572509104.jpg" />
+      <media:credit>IMAGN IMAGES via Reuters Connect</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355709/basketball-las-vegas-bekommt-ein-nba-team?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355709/basketball-las-vegas-bekommt-ein-nba-team?ref=rss</link>

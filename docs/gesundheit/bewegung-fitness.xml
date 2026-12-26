@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Bewegung &amp; Fitness.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/bewegung-fitness.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 16:54:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352006/ankommen-atmen-bewegen-auch-mit-60-plus-ist-yoga-eine-gute-idee?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352006/ankommen-atmen-bewegen-auch-mit-60-plus-ist-yoga-eine-gute-idee?ref=rss</link>
@@ -34,6 +34,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/83C1bg/rs:fill:150:0/plain/lido-images/2026/11/27/b38a4b4a-3e55-40fd-92c6-0a0ecddf87cf.jpg" />
       <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000307779/paid-wie-gelingt-muskelaufbau-mit-50?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000307779/paid-wie-gelingt-muskelaufbau-mit-50?ref=rss</link>
+      <title>Wie gelingt Muskelaufbau mit 50+?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FEy4Uw/rs:fill:150:0/plain/lido-images/2026/02/23/edff7471-6caf-4a12-b076-6469c2d59f44.jpg"&gt;Muskelaufbau ist grundsätzlich keine Frage des Alters. Aber mit den Jahren verändert sich der Stoffwechsel. Wer jenseits der 50 stärker werden will, muss deshalb anders trainieren als mit 30. Worauf es dabei ankommt</description>
+      <pubDate>Tue, 24 Feb 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FEy4Uw/rs:fill:150:0/plain/lido-images/2026/02/23/edff7471-6caf-4a12-b076-6469c2d59f44.jpg" />
+        <media:content width="800" url="https://i.ds.at/Q8Uw2Q/rs:fill:800:0/plain/lido-images/2026/02/23/edff7471-6caf-4a12-b076-6469c2d59f44.jpg" />
+        <media:credit>Getty Images/Frazao Studio Latino</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FEy4Uw/rs:fill:150:0/plain/lido-images/2026/02/23/edff7471-6caf-4a12-b076-6469c2d59f44.jpg" />
+      <media:credit>Getty Images/Frazao Studio Latino</media:credit>
     </item>
   </channel>
 </rss>
