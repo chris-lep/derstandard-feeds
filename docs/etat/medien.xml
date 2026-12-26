@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355921/al-jazeera-kritisiert-schliessung-von-buero-in-pakistan-durch-behoerden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355921/al-jazeera-kritisiert-schliessung-von-buero-in-pakistan-durch-behoerden?ref=rss</link>
+      <title>Al-Jazeera kritisiert Schließung von Büro in Pakistan durch Behörden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AFs3tw/rs:fill:150:0/plain/lido-images/2026/12/26/259cc721-35c5-45b7-879f-c342cdf90692.jpg"&gt;Die Regierung wirft dem Sender vor, Vorschriften missachtet und Terroristen als „Kämpfer“ bezeichnet zu haben. Al-Jazeera kritisiert die Schließung in Islamabad</description>
+      <pubDate>Sat, 26 Dec 2026 12:03:21 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AFs3tw/rs:fill:150:0/plain/lido-images/2026/12/26/259cc721-35c5-45b7-879f-c342cdf90692.jpg" />
+        <media:content width="800" url="https://i.ds.at/hhCnhA/rs:fill:800:0/plain/lido-images/2026/12/26/259cc721-35c5-45b7-879f-c342cdf90692.jpg" />
+        <media:credit>AFP/STR</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AFs3tw/rs:fill:150:0/plain/lido-images/2026/12/26/259cc721-35c5-45b7-879f-c342cdf90692.jpg" />
+      <media:credit>AFP/STR</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355722/schuetz-und-schuetz-reduzierten-anteile-am-exxpress-nius-stockt-weiter-auf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355722/schuetz-und-schuetz-reduzierten-anteile-am-exxpress-nius-stockt-weiter-auf?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3D7yCw/rs:fill:150:0/plain/lido-images/2026/12/07/67c76027-02e0-4809-b943-c47e053b3e24.jpg" />
       <media:credit>IMAGO/K.Piles</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352644/dornauer-plant-comeback-ein-papst-mit-schorsch-karte?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352644/dornauer-plant-comeback-ein-papst-mit-schorsch-karte?ref=rss</link>
-      <title>Dornauer plant Comeback: Ein Papst mit Schorsch-Karte</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/uZndhA/rs:fill:150:0/plain/lido-images/2026/04/20/1ba951b9-350e-4ff6-bad9-32da398c46ae.jpg"&gt;"Schorsch, du bist da durchgegangen wie der Papst", soll ein Kollege zum SPÖ-Rebellen gesagt haben. Und die "Krone" übt sich derweil in Kickl-Anpreisung</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/uZndhA/rs:fill:150:0/plain/lido-images/2026/04/20/1ba951b9-350e-4ff6-bad9-32da398c46ae.jpg" />
-        <media:content width="800" url="https://i.ds.at/KYjrsQ/rs:fill:800:0/plain/lido-images/2026/04/20/1ba951b9-350e-4ff6-bad9-32da398c46ae.jpg" />
-        <media:credit>APA/EXPA/ JOHANN GRODER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/uZndhA/rs:fill:150:0/plain/lido-images/2026/04/20/1ba951b9-350e-4ff6-bad9-32da398c46ae.jpg" />
-      <media:credit>APA/EXPA/ JOHANN GRODER</media:credit>
     </item>
   </channel>
 </rss>

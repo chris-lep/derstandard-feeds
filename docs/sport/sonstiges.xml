@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355944/radstar-tadej-pogacar-ist-europas-sportler-des-jahres?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355944/radstar-tadej-pogacar-ist-europas-sportler-des-jahres?ref=rss</link>
+      <title>Radstar Tadej Pogačar ist Europas Sportler des Jahres</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/38z8sA/rs:fill:150:0/plain/lido-images/2026/12/26/5d93420c-1506-4785-af92-da83e7c4f337.jpg"&gt;Der slowenische Tour-de-France-Sieger gewinnt Abstimmung vor Kläbo und Antonelli. Die Auszeichnung würdigt seine herausragende Saison im Profiradsport</description>
+      <pubDate>Sat, 26 Dec 2026 17:10:18 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/38z8sA/rs:fill:150:0/plain/lido-images/2026/12/26/5d93420c-1506-4785-af92-da83e7c4f337.jpg" />
+        <media:content width="800" url="https://i.ds.at/9kW-4A/rs:fill:800:0/plain/lido-images/2026/12/26/5d93420c-1506-4785-af92-da83e7c4f337.jpg" />
+        <media:credit>IMAGO/DIRK WAEM</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/38z8sA/rs:fill:150:0/plain/lido-images/2026/12/26/5d93420c-1506-4785-af92-da83e7c4f337.jpg" />
+      <media:credit>IMAGO/DIRK WAEM</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/8L1G_g/rs:fill:150:0/plain/lido-images/2026/12/07/1e218f16-6eac-4421-b30e-eff2c90f331c.jpg" />
       <media:credit>Stefan Strassenburg</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353577/fury-vs-joshua-ein-kampf-auf-den-viele-gewartet-haben?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353577/fury-vs-joshua-ein-kampf-auf-den-viele-gewartet-haben?ref=rss</link>
-      <title>Fury vs. Joshua – ein Kampf, auf den viele gewartet haben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kyXcuA/rs:fill:150:0/plain/lido-images/2026/12/10/5e044c22-b1af-4925-95e9-6cf3b59e8337.jpg"&gt;Joshua fordert ein Jahr nach Autounfall seinen Landsmann und langjährigen Erzrivalen. Im Vorfeld kam es naturgemäß zu einem verbalen Schlagabtausch</description>
-      <pubDate>Fri, 11 Dec 2026 08:03:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/kyXcuA/rs:fill:150:0/plain/lido-images/2026/12/10/5e044c22-b1af-4925-95e9-6cf3b59e8337.jpg" />
-        <media:content width="800" url="https://i.ds.at/38o8sw/rs:fill:800:0/plain/lido-images/2026/12/10/5e044c22-b1af-4925-95e9-6cf3b59e8337.jpg" />
-        <media:credit>Action Images via Reuters/Andrew</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/kyXcuA/rs:fill:150:0/plain/lido-images/2026/12/10/5e044c22-b1af-4925-95e9-6cf3b59e8337.jpg" />
-      <media:credit>Action Images via Reuters/Andrew</media:credit>
     </item>
   </channel>
 </rss>

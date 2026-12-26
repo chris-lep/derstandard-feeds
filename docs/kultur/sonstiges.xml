@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354533/ueber-ki-oder-das-ende-der-arbeitsgesellschaft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354533/ueber-ki-oder-das-ende-der-arbeitsgesellschaft?ref=rss</link>
+      <title>Über KI – oder das Ende der Arbeitsgesellschaft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7PL7oQ/rs:fill:150:0/plain/lido-images/2026/01/19/53c689dc-f76e-4e07-807e-30b25266318b.jpg"&gt;Der Autor Leopold Federmair macht sich Gedanken, was passiert, wenn die Künstliche Intelligenz Millionen Menschen arbeitslos macht. Eine Abhandlung zu einigen ungelösten Fragen</description>
+      <pubDate>Sat, 26 Dec 2026 18:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7PL7oQ/rs:fill:150:0/plain/lido-images/2026/01/19/53c689dc-f76e-4e07-807e-30b25266318b.jpg" />
+        <media:content width="800" url="https://i.ds.at/x9-kUw/rs:fill:800:0/plain/lido-images/2026/01/19/53c689dc-f76e-4e07-807e-30b25266318b.jpg" />
+        <media:credit>IMAGO/Michael Gstettenbauer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7PL7oQ/rs:fill:150:0/plain/lido-images/2026/01/19/53c689dc-f76e-4e07-807e-30b25266318b.jpg" />
+      <media:credit>IMAGO/Michael Gstettenbauer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355924/neujahrskonzert-russischer-dirigent-sorgt-f252r-kritik-und-boykott?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355924/neujahrskonzert-russischer-dirigent-sorgt-f252r-kritik-und-boykott?ref=rss</link>
+      <title>Neujahrskonzert: Russischer Dirigent sorgt für Kritik und Boykott</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aYQHfw/rs:fill:150:0/plain/lido-images/2026/12/26/efe1b5a6-56af-4f65-ab93-05b9dab99273.jpg"&gt;Der ukrainische Botschafter fordert eine "Stellungnahme" der Wiener Philharmoniker. Der öffentlich-rechtliche ukrainische Sender will das Konzert erstmals seit 2014 nicht ausstrahlen</description>
+      <pubDate>Sat, 26 Dec 2026 12:57:06 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aYQHfw/rs:fill:150:0/plain/lido-images/2026/12/26/efe1b5a6-56af-4f65-ab93-05b9dab99273.jpg" />
+        <media:content width="800" url="https://i.ds.at/iCDWxA/rs:fill:800:0/plain/lido-images/2026/12/26/efe1b5a6-56af-4f65-ab93-05b9dab99273.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aYQHfw/rs:fill:150:0/plain/lido-images/2026/12/26/efe1b5a6-56af-4f65-ab93-05b9dab99273.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350798/album-adventkalender-tuer-24-reisen-fuer-lange-dunkle-tage?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350798/album-adventkalender-tuer-24-reisen-fuer-lange-dunkle-tage?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/pJEv3A/rs:fill:150:0/plain/lido-images/2026/12/09/993aaaa3-ab9d-432f-9b06-c2fc760cca07.jpg" />
       <media:credit>REUTERS/Heiko Becker</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353703/die-kunst-der-beziehung-ist-im-wiener-mumok-zu-erforschen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353703/die-kunst-der-beziehung-ist-im-wiener-mumok-zu-erforschen?ref=rss</link>
-      <title>Die Kunst der Beziehung ist im Wiener Mumok zu erforschen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kwnPKA/rs:fill:150:0/plain/lido-images/2026/12/11/66d70c56-4355-465e-8206-fb9318bbef93.jpg"&gt;Einen speziellen Blick auf die menschliche Wahrnehmung erlauben derzeit drei Ausstellungen: "Exuviae", "Push and Pull. A Furniture Comedy" und "Terminal Piece"</description>
-      <pubDate>Fri, 11 Dec 2026 10:00:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/kwnPKA/rs:fill:150:0/plain/lido-images/2026/12/11/66d70c56-4355-465e-8206-fb9318bbef93.jpg" />
-        <media:content width="800" url="https://i.ds.at/jpxAsQ/rs:fill:800:0/plain/lido-images/2026/12/11/66d70c56-4355-465e-8206-fb9318bbef93.jpg" />
-        <media:credit>kunst-dokumentation.com / Manuel</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/kwnPKA/rs:fill:150:0/plain/lido-images/2026/12/11/66d70c56-4355-465e-8206-fb9318bbef93.jpg" />
-      <media:credit>kunst-dokumentation.com / Manuel</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353481/wie-philosophin-neiman-das-boese-beim-namen-nennt-und-hoffnung-weckt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353481/wie-philosophin-neiman-das-boese-beim-namen-nennt-und-hoffnung-weckt?ref=rss</link>
-      <title>Wie Philosophin Neiman "Das Böse" beim Namen nennt und Hoffnung weckt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/6A1QcQ/rs:fill:150:0/plain/lido-images/2026/12/10/7d16bef0-b658-44a9-a8d5-d2b636759d1c.jpg"&gt;US-Denkerin Susan Neiman unternimmt in ihrem neuen Buch nicht nur eine Wesensbestimmung des Prinzips Trump. Sie spricht einem "neuen" Sozialismus das Wort</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/6A1QcQ/rs:fill:150:0/plain/lido-images/2026/12/10/7d16bef0-b658-44a9-a8d5-d2b636759d1c.jpg" />
-        <media:content width="800" url="https://i.ds.at/XVKfTw/rs:fill:800:0/plain/lido-images/2026/12/10/7d16bef0-b658-44a9-a8d5-d2b636759d1c.jpg" />
-        <media:credit>IMAGO/Metodi Popow</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/6A1QcQ/rs:fill:150:0/plain/lido-images/2026/12/10/7d16bef0-b658-44a9-a8d5-d2b636759d1c.jpg" />
-      <media:credit>IMAGO/Metodi Popow</media:credit>
     </item>
   </channel>
 </rss>

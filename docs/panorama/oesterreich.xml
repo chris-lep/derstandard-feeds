@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355934/mann-in-niederoesterreich-mit-messer-schwer-verletzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355934/mann-in-niederoesterreich-mit-messer-schwer-verletzt?ref=rss</link>
+      <title>Mann in Niederösterreich mit Messer schwer verletzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hwwqOg/rs:fill:150:0/plain/lido-images/2026/05/20/41e81adb-a48b-4887-aada-995ab888372a.jpg"&gt;Ein 22-Jähriger wurde Freitagabend schwer verletzt, soll aber außer Lebensgefahr sein. Ein 24-jähriger Verdächtiger wurde festgenommen und schweigt bisher</description>
+      <pubDate>Sat, 26 Dec 2026 15:19:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hwwqOg/rs:fill:150:0/plain/lido-images/2026/05/20/41e81adb-a48b-4887-aada-995ab888372a.jpg" />
+        <media:content width="800" url="https://i.ds.at/mem-sQ/rs:fill:800:0/plain/lido-images/2026/05/20/41e81adb-a48b-4887-aada-995ab888372a.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hwwqOg/rs:fill:150:0/plain/lido-images/2026/05/20/41e81adb-a48b-4887-aada-995ab888372a.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355931/mure-in-tirol-hinter-wohnhaus-abgegangen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355931/mure-in-tirol-hinter-wohnhaus-abgegangen?ref=rss</link>
+      <title>Mure in Tirol hinter Wohnhaus abgegangen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9ghFog/rs:fill:150:0/plain/lido-images/2026/08/07/35bff720-8e3b-46a8-9bb2-d9039b9272f3.jpg"&gt;Nach dem Murenabgang in Pill können die Bewohner von sechs Häusern noch nicht zurück. Ein verlegtes Geschiebebecken ließ Wasser in die Siedlung rinnen.</description>
+      <pubDate>Sat, 26 Dec 2026 15:06:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9ghFog/rs:fill:150:0/plain/lido-images/2026/08/07/35bff720-8e3b-46a8-9bb2-d9039b9272f3.jpg" />
+        <media:content width="800" url="https://i.ds.at/VDBPiw/rs:fill:800:0/plain/lido-images/2026/08/07/35bff720-8e3b-46a8-9bb2-d9039b9272f3.jpg" />
+        <media:credit>APA/LAND TIROL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9ghFog/rs:fill:150:0/plain/lido-images/2026/08/07/35bff720-8e3b-46a8-9bb2-d9039b9272f3.jpg" />
+      <media:credit>APA/LAND TIROL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355600/raubprozess-gegen-vorbestraften-der-alte-opfer-ueber-treppen-stiess-und-teils-schwer-verletzte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355600/raubprozess-gegen-vorbestraften-der-alte-opfer-ueber-treppen-stiess-und-teils-schwer-verletzte?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ndF-YQ/rs:fill:150:0/plain/lido-images/2025/03/24/19cdb156-d2e4-4d1d-b0a3-bf557d66c140.jpeg" />
       <media:credit>DER STANDARD / moe</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353759/grosse-lawinengefahr-in-tirol-und-vorarlberg-oberhalb-der-waldgrenze?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353759/grosse-lawinengefahr-in-tirol-und-vorarlberg-oberhalb-der-waldgrenze?ref=rss</link>
-      <title>Große Lawinengefahr in Tirol und Vorarlberg oberhalb der Waldgrenze</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg"&gt;Oberhalb der Waldgrenze wird für manche Teile Vorarlbergs und Tirols bis zu 50 Zentimeter Neuschnee vorhergesagt</description>
-      <pubDate>Fri, 11 Dec 2026 11:53:54 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
-        <media:content width="800" url="https://i.ds.at/Q05FzQ/rs:fill:800:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
-        <media:credit>IMAGO/Jan Eifert</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/JFs-JQ/rs:fill:150:0/plain/lido-images/2026/12/06/7c37013c-9bad-4196-aa0f-e970f0e3ee89.jpg" />
-      <media:credit>IMAGO/Jan Eifert</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353670/brand-in-m246dling-60-personen-mussten-geb228ude-verlassen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353670/brand-in-m246dling-60-personen-mussten-geb228ude-verlassen?ref=rss</link>
-      <title>60 Personen mussten wegen Brand in Mödling Gebäude verlassen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg"&gt;Zwei Menschen wurden leicht verletzt. Der Brand war kurz vor 3 Uhr ausgebrochen und konnte laut Feuerwehr rasch unter Kontrolle gebracht werden</description>
-      <pubDate>Fri, 11 Dec 2026 08:00:23 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
-        <media:content width="800" url="https://i.ds.at/Ua97aA/rs:fill:800:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
-        <media:credit>Alexander - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/gyKzrg/rs:fill:150:0/plain/lido-images/2026/01/23/c6e6d685-1188-4b59-8f26-5a04f6b04f1b.jpg" />
-      <media:credit>Alexander - stock.adobe.com</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 21:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355945/40-bei-fulham-brighton-bleibt-englands-team-der-stunde?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355945/40-bei-fulham-brighton-bleibt-englands-team-der-stunde?ref=rss</link>
+      <title>4:0 bei Fulham: Brighton bleibt Englands Team der Stunde</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pCdfrw/rs:fill:150:0/plain/lido-images/2026/12/26/511eaace-3193-4dfb-86f0-8348633103b7.jpg"&gt;Südengländer sind vorerst Tabellenzweiter, Affengrubers Fulham steckt weiter in der Krise. Danso gewinnt mit Sunderland bei Everton</description>
+      <pubDate>Sat, 26 Dec 2026 17:32:21 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pCdfrw/rs:fill:150:0/plain/lido-images/2026/12/26/511eaace-3193-4dfb-86f0-8348633103b7.jpg" />
+        <media:content width="800" url="https://i.ds.at/CpVAdg/rs:fill:800:0/plain/lido-images/2026/12/26/511eaace-3193-4dfb-86f0-8348633103b7.jpg" />
+        <media:credit>REUTERS/TONY O BRIEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pCdfrw/rs:fill:150:0/plain/lido-images/2026/12/26/511eaace-3193-4dfb-86f0-8348633103b7.jpg" />
+      <media:credit>REUTERS/TONY O BRIEN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355794/wm-play-off-der-oefb-frauen-gegen-el-salvador-in-rabat?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355794/wm-play-off-der-oefb-frauen-gegen-el-salvador-in-rabat?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/bFJCwQ/rs:fill:150:0/plain/lido-images/2026/12/13/dc202c54-9b0d-44aa-8dcf-a9cb15692ddc.jpg" />
       <media:credit>APA/EXPA/ REINHARD EISENBAUER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353974/fu223ball-leader-arsenal-kann-noch-gewinnen-41-gegen-bournemouth?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353974/fu223ball-leader-arsenal-kann-noch-gewinnen-41-gegen-bournemouth?ref=rss</link>
-      <title>Manchester United verliert beim Tabellenletzten: "Wir waren deutlich besser"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/HuRljA/rs:fill:150:0/plain/lido-images/2026/12/13/0a11b68f-e0b6-4076-9756-5ac8b15588d6.jpg"&gt;Bei Crystal Palace unterliegen die Red Devils mit 1:2. Nur die bessere Tordifferenz rettet sie vor dem Abrutschen ans Tabellenende. Arsenal siegt wieder</description>
-      <pubDate>Sun, 13 Dec 2026 16:17:50 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/HuRljA/rs:fill:150:0/plain/lido-images/2026/12/13/0a11b68f-e0b6-4076-9756-5ac8b15588d6.jpg" />
-        <media:content width="800" url="https://i.ds.at/pO7b3Q/rs:fill:800:0/plain/lido-images/2026/12/13/0a11b68f-e0b6-4076-9756-5ac8b15588d6.jpg" />
-        <media:credit>IMAGO/Jacques Feeney / Offside</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/HuRljA/rs:fill:150:0/plain/lido-images/2026/12/13/0a11b68f-e0b6-4076-9756-5ac8b15588d6.jpg" />
-      <media:credit>IMAGO/Jacques Feeney / Offside</media:credit>
     </item>
   </channel>
 </rss>

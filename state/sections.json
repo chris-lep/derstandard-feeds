@@ -1954,6 +1954,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000351635": {
+  "last_seen": "2026-12-26",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351636": {
+  "last_seen": "2026-12-26",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000351652": {
   "last_seen": "2026-12-26",
   "path": "wissenschaft/wissensblogs/sciencefictionblog",
@@ -8415,7 +8425,7 @@
   "section": "Cortis Restaurantkritik"
  },
  "3000000353503": {
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "path": "web",
   "section": "Web"
  },
@@ -11400,7 +11410,7 @@
   "section": "Serien"
  },
  "3000000354294": {
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "path": "diskurs/blogs/quizblog-eurasia",
   "section": "Quizblog: EurAsia"
  },
@@ -12169,6 +12179,11 @@
   "path": "panorama/weltchronik",
   "section": "Weltchronik"
  },
+ "3000000354533": {
+  "last_seen": "2026-12-26",
+  "path": "kultur",
+  "section": "Kultur"
+ },
  "3000000354535": {
   "last_seen": "2026-12-18",
   "path": "diskurs/community/meinforum",
@@ -12928,6 +12943,11 @@
   "last_seen": "2026-12-18",
   "path": "international",
   "section": "International"
+ },
+ "3000000354757": {
+  "last_seen": "2026-12-26",
+  "path": "web/games",
+  "section": "Games"
  },
  "3000000354758": {
   "last_seen": "2026-12-22",
@@ -15014,6 +15034,11 @@
   "path": "international/europa/serbien",
   "section": "Serbien"
  },
+ "3000000355334": {
+  "last_seen": "2026-12-26",
+  "path": "kultur/literatur",
+  "section": "Literatur"
+ },
  "3000000355335": {
   "last_seen": "2026-12-26",
   "path": "lifestyle/beziehungen",
@@ -15324,6 +15349,11 @@
   "path": "international/nahost/libanon",
   "section": "Libanon"
  },
+ "3000000355432": {
+  "last_seen": "2026-12-26",
+  "path": "immobilien/architekturundstadt",
+  "section": "Architektur & Stadt"
+ },
  "3000000355434": {
   "last_seen": "2026-12-23",
   "path": "diskurs/kolumnen/rauscher",
@@ -15543,6 +15573,11 @@
   "last_seen": "2026-12-24",
   "path": "panorama/oesterreich",
   "section": "Österreich"
+ },
+ "3000000355500": {
+  "last_seen": "2026-12-26",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000355501": {
   "last_seen": "2026-12-26",
@@ -15888,6 +15923,11 @@
   "last_seen": "2026-12-26",
   "path": "sport/wintersport/ski",
   "section": "Skisport"
+ },
+ "3000000355627": {
+  "last_seen": "2026-12-26",
+  "path": "international/amerika/usa",
+  "section": "USA"
  },
  "3000000355629": {
   "last_seen": "2026-12-26",
@@ -16249,6 +16289,11 @@
   "path": "lifestyle/familie/erziehungsforum",
   "section": "Mein Leben mit Kind"
  },
+ "3000000355739": {
+  "last_seen": "2026-12-26",
+  "path": "international",
+  "section": "International"
+ },
  "3000000355742": {
   "last_seen": "2026-12-26",
   "path": "kultur/literatur",
@@ -16298,6 +16343,11 @@
   "last_seen": "2026-12-26",
   "path": "sport/fussball",
   "section": "Fußball"
+ },
+ "3000000355757": {
+  "last_seen": "2026-12-26",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
  },
  "3000000355758": {
   "last_seen": "2026-12-26",
@@ -16353,6 +16403,11 @@
   "last_seen": "2026-12-26",
   "path": "inland/bundeslaender/vorarlberg",
   "section": "Vorarlberg"
+ },
+ "3000000355777": {
+  "last_seen": "2026-12-26",
+  "path": "wissenschaft/zeit/archaeologie",
+  "section": "Archäologie"
  },
  "3000000355779": {
   "last_seen": "2026-12-24",
@@ -16794,6 +16849,11 @@
   "path": "international/europa",
   "section": "Europa"
  },
+ "3000000355900": {
+  "last_seen": "2026-12-26",
+  "path": "web/itbusiness",
+  "section": "IT-Business"
+ },
  "3000000355901": {
   "last_seen": "2026-12-26",
   "path": "international/afrika/nigeria",
@@ -16849,6 +16909,11 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000355913": {
+  "last_seen": "2026-12-26",
+  "path": "etat/tv/serien",
+  "section": "Serien"
+ },
  "3000000355914": {
   "last_seen": "2026-12-26",
   "path": "international/afrika/kongo",
@@ -16873,5 +16938,135 @@
   "last_seen": "2026-12-26",
   "path": "international/europa",
   "section": "Europa"
+ },
+ "3000000355920": {
+  "last_seen": "2026-12-26",
+  "path": "international/kirche",
+  "section": "Kirche"
+ },
+ "3000000355921": {
+  "last_seen": "2026-12-26",
+  "path": "etat/medien",
+  "section": "Medien"
+ },
+ "3000000355922": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000355924": {
+  "last_seen": "2026-12-26",
+  "path": "kultur",
+  "section": "Kultur"
+ },
+ "3000000355925": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/wien",
+  "section": "Wien"
+ },
+ "3000000355926": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/iran",
+  "section": "Iran"
+ },
+ "3000000355929": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355930": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355931": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/oesterreich/wetter",
+  "section": "Wetter"
+ },
+ "3000000355932": {
+  "last_seen": "2026-12-26",
+  "path": "international/europa/ukraine",
+  "section": "Ukraine"
+ },
+ "3000000355933": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/libanon",
+  "section": "Libanon"
+ },
+ "3000000355934": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/oesterreich/kriminalitaet",
+  "section": "Kriminalität"
+ },
+ "3000000355935": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000355936": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/jemen",
+  "section": "Jemen"
+ },
+ "3000000355937": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355938": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/irak",
+  "section": "Irak"
+ },
+ "3000000355942": {
+  "last_seen": "2026-12-26",
+  "path": "international/afrika/nigeria",
+  "section": "Nigeria"
+ },
+ "3000000355943": {
+  "last_seen": "2026-12-26",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000355944": {
+  "last_seen": "2026-12-26",
+  "path": "sport",
+  "section": "Sport"
+ },
+ "3000000355945": {
+  "last_seen": "2026-12-26",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000355946": {
+  "last_seen": "2026-12-26",
+  "path": "international/afrika/sudan",
+  "section": "Sudan"
+ },
+ "3000000355947": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355948": {
+  "last_seen": "2026-12-26",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355949": {
+  "last_seen": "2026-12-26",
+  "path": "international",
+  "section": "International"
+ },
+ "3000000355950": {
+  "last_seen": "2026-12-26",
+  "path": "international/nahost/libanon",
+  "section": "Libanon"
+ },
+ "3000000355951": {
+  "last_seen": "2026-12-26",
+  "path": "international/amerika/cuba",
+  "section": "Kuba"
  }
 }

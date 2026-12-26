@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Europa.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/europa.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355932/weihnachten-in-der-ukraine-massive-russische-angriffe-und-zwei-tote-nur-stunden-nach-waffenruhe?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355932/weihnachten-in-der-ukraine-massive-russische-angriffe-und-zwei-tote-nur-stunden-nach-waffenruhe?ref=rss</link>
+      <title>Weihnachten in der Ukraine: Massive russische Angriffe und zwei Tote nur Stunden nach Waffenruhe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AhZQFg/rs:fill:150:0/plain/lido-images/2026/12/26/48cd639d-9251-4b92-aa77-6efa69f951c3.jpg"&gt;Präsident Selenskyj wirft Kremlchef Putin vor, die US-Diplomatiebemühungen gezielt zu diskreditieren und das Leben der Zivilbevölkerung zu erschweren</description>
+      <pubDate>Sat, 26 Dec 2026 15:29:18 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AhZQFg/rs:fill:150:0/plain/lido-images/2026/12/26/48cd639d-9251-4b92-aa77-6efa69f951c3.jpg" />
+        <media:content width="800" url="https://i.ds.at/wsua-Q/rs:fill:800:0/plain/lido-images/2026/12/26/48cd639d-9251-4b92-aa77-6efa69f951c3.jpg" />
+        <media:credit>AFP/IVAN SAMOILOV</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AhZQFg/rs:fill:150:0/plain/lido-images/2026/12/26/48cd639d-9251-4b92-aa77-6efa69f951c3.jpg" />
+      <media:credit>AFP/IVAN SAMOILOV</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/o8dKmg/rs:fill:150:0/plain/lido-images/2026/12/17/88a13e48-f320-4531-92c0-5092e3da691d.jpg" />
       <media:credit>REUTERS/Marko Djurica</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355107/franz246sische-regierung-verabschiedet-haushalt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355107/franz246sische-regierung-verabschiedet-haushalt?ref=rss</link>
-      <title>Französische Regierung verabschiedet Haushalt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/hgzFcQ/rs:fill:150:0/plain/lido-images/2026/12/18/6fd57573-9724-4192-9713-ccaf24117d7d.jpg"&gt;Zuvor hatte die Regierung mehrere Misstrauensanträge überstanden. Der Haushaltsentscheid ist ein positives Signal an die Wirtschaft</description>
-      <pubDate>Fri, 18 Dec 2026 21:00:44 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/hgzFcQ/rs:fill:150:0/plain/lido-images/2026/12/18/6fd57573-9724-4192-9713-ccaf24117d7d.jpg" />
-        <media:content width="800" url="https://i.ds.at/mO9Hbw/rs:fill:800:0/plain/lido-images/2026/12/18/6fd57573-9724-4192-9713-ccaf24117d7d.jpg" />
-        <media:credit>IMAGO/Lafargue Raphael/ABACA</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/hgzFcQ/rs:fill:150:0/plain/lido-images/2026/12/18/6fd57573-9724-4192-9713-ccaf24117d7d.jpg" />
-      <media:credit>IMAGO/Lafargue Raphael/ABACA</media:credit>
     </item>
   </channel>
 </rss>

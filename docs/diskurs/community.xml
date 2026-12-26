@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Community.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/community.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:46:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355757/sollte-es-getrennte-wohnanlagen-fuer-menschen-mit-und-ohne-haustiere-geben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355757/sollte-es-getrennte-wohnanlagen-fuer-menschen-mit-und-ohne-haustiere-geben?ref=rss</link>
+      <title>Sollte es getrennte Wohnanlagen für Menschen mit und ohne Haustiere geben?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jcblpQ/rs:fill:150:0/plain/lido-images/2026/01/12/b58aa895-8ddd-427c-a352-e270651adba4.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jcblpQ/rs:fill:150:0/plain/lido-images/2026/01/12/b58aa895-8ddd-427c-a352-e270651adba4.jpg" />
+        <media:content width="800" url="https://i.ds.at/yvuNlA/rs:fill:800:0/plain/lido-images/2026/01/12/b58aa895-8ddd-427c-a352-e270651adba4.jpg" />
+        <media:credit>VK Studio - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jcblpQ/rs:fill:150:0/plain/lido-images/2026/01/12/b58aa895-8ddd-427c-a352-e270651adba4.jpg" />
+      <media:credit>VK Studio - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355297/wie-viel-zeit-habt-ihr-im-alltag-tatsaechlich-fuer-den-hund?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355297/wie-viel-zeit-habt-ihr-im-alltag-tatsaechlich-fuer-den-hund?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/l9Xt3g/rs:fill:150:0/plain/lido-images/2026/12/16/e6ccc0bf-7725-4007-a028-ceb17133e17b.jpg" />
       <media:credit>Florian Sulzer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354476/was-sind-eure-erfahrungen-mit-film-marathons?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354476/was-sind-eure-erfahrungen-mit-film-marathons?ref=rss</link>
-      <title>Was sind eure Erfahrungen mit Film-Marathons?</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ICWzQg/rs:fill:150:0/plain/lido-images/2026/12/16/94f00590-9328-46da-9848-931a041761f6.jpg"&gt;Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community</description>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ICWzQg/rs:fill:150:0/plain/lido-images/2026/12/16/94f00590-9328-46da-9848-931a041761f6.jpg" />
-        <media:content width="800" url="https://i.ds.at/Ksf5ng/rs:fill:800:0/plain/lido-images/2026/12/16/94f00590-9328-46da-9848-931a041761f6.jpg" />
-        <media:credit>IMAGO/EntertainmentPictures</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ICWzQg/rs:fill:150:0/plain/lido-images/2026/12/16/94f00590-9328-46da-9848-931a041761f6.jpg" />
-      <media:credit>IMAGO/EntertainmentPictures</media:credit>
     </item>
   </channel>
 </rss>
