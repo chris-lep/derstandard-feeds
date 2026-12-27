@@ -5,6 +5,13 @@ interface are the feed URLs: removing or renaming one is a major version, new fe
 and features are a minor one, fixes a patch. The automatic feed updates have no
 version.
 
+## [1.1.1] - 2026-12-27
+
+### Fixed
+
+- Recht › Blogs also takes Mit Recht gegen Gewalt, Rechtsblog: Pichler Rechtsanwalt,
+  Steuerblog voraus and Zivilrechtsblog, which were in Recht › Sonstiges.
+
 ## [1.1.0] - 2026-12-27
 
 ### Added
@@ -34,4 +41,5 @@ version.
 
 - Feeds for the sections of derStandard Wissenschaft.
 
+[1.1.1]: https://github.com/chris-lep/derstandard-feeds/releases/tag/v1.1.1
 [1.1.0]: https://github.com/chris-lep/derstandard-feeds/releases/tag/v1.1.0

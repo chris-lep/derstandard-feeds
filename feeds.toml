@@ -593,9 +593,13 @@ path = [
   "recht/blog-alles-was-recht-ist",
   "recht/blog-it-recht-entschluesselt",
   "recht/blog-medizinrecht",
+  "recht/blog-mit-recht-gegen-gewalt",
   "recht/blog-recht-unkompliziert",
   "recht/blog-rechte-in-der-familie",
+  "recht/blog-rechtsblog-pichler-rechtsanwalt",
   "recht/blog-tierisch-recht",
+  "recht/steuerblog-voraus",
+  "recht/zivilrechtsblog",
 ]
 link = "https://www.derstandard.at/recht"
 

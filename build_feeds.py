@@ -38,7 +38,7 @@ from pathlib import Path
 
 log = logging.getLogger("build_feeds")
 
-VERSION = "1.1.0"  # also in pyproject.toml; see "Releases" in README.md
+VERSION = "1.1.1"  # also in pyproject.toml; see "Releases" in README.md
 REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
 SITE = "https://www.derstandard.at"
 NEWSROOM = f"{SITE}/rss"  # derStandard's feed of all departments

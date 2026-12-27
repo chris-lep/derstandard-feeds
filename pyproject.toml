@@ -1,6 +1,6 @@
 [project]
 name = "derstandard-feeds"
-version = "1.1.0"  # also in build_feeds.py; see "Releases" in README.md
+version = "1.1.1"  # also in build_feeds.py; see "Releases" in README.md
 description = "Unofficial section-filtered RSS feeds for derStandard.at"
 readme = "README.md"
 license = "MIT"
