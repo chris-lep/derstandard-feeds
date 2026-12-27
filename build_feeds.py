@@ -22,6 +22,7 @@ import copy
 import datetime as dt
 import email.utils
 import html
+import http.client
 import json
 import logging
 import re
@@ -46,8 +47,12 @@ RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
 RETRY_BACKOFF_SECONDS = 5.0  # doubled after every failed attempt
 PAUSE_SECONDS = 1.0  # between article page requests, to be polite
 MAX_LOOKUP_ATTEMPTS = 3  # runs in which an article's section may fail before we give up
-FORGET_AFTER_DAYS = 30  # forget articles that left all source feeds this long ago
+FORGET_AFTER_DAYS = 30  # forget articles that left the source feeds this long ago (see forget_old)
+MIN_LOOKUPS_TO_JUDGE = 3  # with fewer lookups, all of them failing may be chance
 MAX_ITEMS = 50  # per feed
+
+EXIT_NOTHING_SAVED = 1
+EXIT_DEPARTMENTS_SKIPPED = 3  # the rest is up to date; see update-feeds.yml
 
 UNSPLIT_ANCHOR = "weitere"  # landing page section of the departments without feeds
 UNSPLIT_HEADING = "Weitere Ressorts"
@@ -87,6 +92,10 @@ GERMAN_MONTHS = [
     "November",
     "Dezember",
 ]
+
+# What a request can raise: URLError, HTTPError, timeouts and connection resets are
+# OSErrors; a response cut short (IncompleteRead) is an HTTPException.
+NETWORK_ERRORS = (OSError, http.client.HTTPException)
 
 State = dict[str, dict]
 
@@ -268,10 +277,10 @@ def fetch(url: str) -> bytes:
             if error.code < 500 or attempt == RETRIES:
                 raise
             log.warning("%s: HTTP %s, retrying in %.0f s", url, error.code, delay)
-        except (urllib.error.URLError, TimeoutError) as error:
+        except NETWORK_ERRORS as error:
             if attempt == RETRIES:
                 raise
-            log.warning("%s: %s, retrying in %.0f s", url, error, delay)
+            log.warning("%s: %r, retrying in %.0f s", url, error, delay)
         time.sleep(delay)
         delay *= 2
     raise AssertionError("unreachable")
@@ -347,12 +356,14 @@ def save_state(path: Path, state: State) -> None:
     path.write_text(text + "\n", "utf-8")
 
 
-def update_sections(state: State, items: list[ET.Element], today: dt.date) -> None:
+def update_sections(state: State, items: list[ET.Element], today: dt.date) -> tuple[int, int]:
     """Look up and remember the section path of every article not seen before.
 
-    Raises LookupFailedError if several lookups ran and all of them failed.
+    Returns the number of first-time lookups and how many of them failed. Retries of
+    earlier failures don't count: a few odd articles failing again don't mean that
+    derStandard changed its pages.
     """
-    lookups = failures = 0
+    lookups = retries = failures = 0
     for item in items:
         aid = article_id(item)
         if aid is None:
@@ -361,34 +372,42 @@ def update_sections(state: State, items: list[ET.Element], today: dt.date) -> No
         entry["last_seen"] = today.isoformat()
         if "path" in entry or entry.get("attempts", 0) >= MAX_LOOKUP_ATTEMPTS:
             continue
-        if lookups:
+        if lookups or retries:
             time.sleep(PAUSE_SECONDS)
-        lookups += 1
+        is_retry = "attempts" in entry
+        if is_retry:
+            retries += 1
+        else:
+            lookups += 1
         url = article_url(item)
         try:
             result = parse_article(fetch(url).decode("utf-8", errors="replace"))
-        except (urllib.error.URLError, TimeoutError) as error:
-            log.warning("%s: %s", url, error)
+        except NETWORK_ERRORS as error:
+            log.warning("%s: %r", url, error)
             result = None
         else:
             if result is None:
                 log.warning("%s: page names no section path", url)
         if result is None:
             entry["attempts"] = entry.get("attempts", 0) + 1
-            failures += 1
+            if not is_retry:
+                failures += 1
         else:
             entry.pop("attempts", None)
             entry.pop("ressort", None)  # stored by earlier versions
             entry["path"], entry["section"] = result
-    log.info("Looked up %d new article(s), %d failed", lookups, failures)
-    if lookups >= 3 and failures == lookups:
-        raise LookupFailedError(f"all {lookups} article lookups failed")
+    log.info("Looked up %d new article(s), %d failed; retried %d", lookups, failures, retries)
+    return lookups, failures
 
 
-def forget_old(state: State, today: dt.date) -> None:
+def forget_old(state: State, today: dt.date, keep: frozenset[str]) -> None:
+    """Forget articles that left the source feeds long ago, except those in `keep`:
+    the articles still in a published feed, whose section path is needed to move
+    them out when another feed takes their section (see taken_elsewhere)."""
     cutoff = (today - dt.timedelta(days=FORGET_AFTER_DAYS)).isoformat()
     for aid in [aid for aid, entry in state.items() if entry["last_seen"] < cutoff]:
-        del state[aid]
+        if aid not in keep:
+            del state[aid]
 
 
 # --- feed output -------------------------------------------------------------
@@ -477,6 +496,13 @@ def last_build(xml: bytes) -> dt.datetime | None:
         )
     except (TypeError, ValueError):
         return None
+
+
+def published_articles(feeds: list[Feed], docs: Path) -> frozenset[str]:
+    """The IDs of all articles in the feed files as they are now."""
+    files = [docs / f"{feed.slug}.xml" for feed in feeds]
+    items = [item for file in files if file.exists() for item in parse_items(file.read_bytes())]
+    return frozenset(aid for item in items if (aid := article_id(item)))
 
 
 def update_feed(
@@ -701,21 +727,47 @@ def update_pages(config: Config, docs: Path, template: str, list_changed: dt.dat
 # --- main --------------------------------------------------------------------
 
 
-def run(paths: Paths, today: dt.date) -> None:
+def read_source(url: str) -> list[ET.Element] | None:
+    """The items of an official feed, or None if it can't be read."""
+    log.info("Reading %s", url)
+    try:
+        return parse_items(fetch(url))
+    except (*NETWORK_ERRORS, ET.ParseError, ValueError) as error:
+        log.error("%s: %r; its feeds stay as they are", url, error)
+        return None
+
+
+def run(paths: Paths, today: dt.date) -> list[str]:
+    """Update everything. Returns the official feeds that could not be read; the
+    feeds built from them stay as they are.
+
+    Raises LookupFailedError, before anything is written, if several new articles were
+    looked up in all departments together and every lookup failed.
+    """
     config = load_config(paths.config)
     feeds = config.feeds
     state = load_state(paths.state)
 
     sources: dict[str, list[ET.Element]] = {}
-    for feed in feeds:
-        if feed.source not in sources:
-            log.info("Reading %s", feed.source)
-            sources[feed.source] = parse_items(fetch(feed.source))
-            update_sections(state, sources[feed.source], today)
+    unreadable: list[str] = []
+    lookups = failures = 0
+    for url in dict.fromkeys(feed.source for feed in feeds):
+        items = read_source(url)
+        if items is None:
+            unreadable.append(url)
+            continue
+        sources[url] = items
+        looked_up, failed = update_sections(state, items, today)
+        lookups += looked_up
+        failures += failed
+    if lookups >= MIN_LOOKUPS_TO_JUDGE and failures == lookups:
+        raise LookupFailedError(f"all {lookups} article lookups failed")
 
-    forget_old(state, today)
+    forget_old(state, today, keep=published_articles(feeds, paths.docs))
     save_state(paths.state, state)
     for feed in feeds:
+        if feed.source not in sources:
+            continue
         matching = select_items(feed, feeds, sources[feed.source], state)
         if feed.other:
             log_uncovered(feed, matching, state)
@@ -723,15 +775,19 @@ def run(paths: Paths, today: dt.date) -> None:
         update_feed(feed, config.site_url, matching, paths.docs, drop)
     list_changed = update_feed_list(paths.feed_list, config, today)
     update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"), list_changed)
+    return unreadable
 
 
 def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     try:
-        run(Paths.under(Path(__file__).resolve().parent), dt.date.today())
+        unreadable = run(Paths.under(Path(__file__).resolve().parent), dt.date.today())
     except LookupFailedError as error:
         log.error("%s; nothing saved. Has derStandard changed its pages?", error)
-        return 1
+        return EXIT_NOTHING_SAVED
+    if unreadable:
+        log.error("Not updated, official feed unreadable: %s", ", ".join(unreadable))
+        return EXIT_DEPARTMENTS_SKIPPED
     return 0
 
 

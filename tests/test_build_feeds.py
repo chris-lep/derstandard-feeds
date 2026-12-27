@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import dataclasses
 import datetime as dt
+import http.client
+import logging
 import tempfile
 import unittest
 import urllib.error
@@ -161,19 +163,62 @@ class UpdateSectionsTest(unittest.TestCase):
         self.assertEqual(fetch.call_count, bf.MAX_LOOKUP_ATTEMPTS)
         self.assertNotIn("path", state["1"])
 
-    def test_all_lookups_failing_raises(self) -> None:
+    def test_counts_lookups_and_failures(self) -> None:
+        pages = [page("w/ki"), http.client.IncompleteRead(b""), page(None)]
         with (
-            mock.patch.object(bf, "fetch", return_value=page(None, "derStandard.at")),
+            mock.patch.object(bf, "fetch", side_effect=pages),
             self.assertLogs(bf.log, "WARNING") as logs,
-            self.assertRaises(bf.LookupFailedError),
         ):
-            bf.update_sections({}, items(ITEM_A, ITEM_B, ITEM_C), TODAY)
-        self.assertEqual(len(logs.records), 3)
+            counts = bf.update_sections({}, items(ITEM_A, ITEM_B, ITEM_C), TODAY)
+        self.assertEqual(counts, (3, 2))
+        self.assertEqual(len(logs.records), 2)
 
     def test_forget_old(self) -> None:
-        state: bf.State = {"1": {"last_seen": "2026-10-01"}, "2": {"last_seen": "2026-11-20"}}
-        bf.forget_old(state, TODAY)
-        self.assertEqual(list(state), ["2"])
+        old = {"last_seen": "2026-10-01"}
+        state: bf.State = {"1": dict(old), "2": {"last_seen": "2026-11-20"}, "3": dict(old)}
+        bf.forget_old(state, TODAY, keep=frozenset({"3"}))
+        self.assertEqual(list(state), ["2", "3"])
+
+
+class FetchTest(unittest.TestCase):
+    def setUp(self) -> None:
+        patcher = mock.patch.object(bf, "RETRY_BACKOFF_SECONDS", 0)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def fetch(self, *outcomes: object) -> tuple[bytes | Exception, int]:
+        """Fetch with the given outcomes of the attempts; return the result or the
+        exception, and the number of attempts."""
+        response = mock.MagicMock()
+        response.__enter__.return_value.read.side_effect = outcomes
+        with mock.patch.object(bf.urllib.request, "urlopen", return_value=response) as urlopen:
+            try:
+                return bf.fetch("https://x.io"), urlopen.call_count
+            except Exception as error:
+                return error, urlopen.call_count
+
+    def test_retries_transient_errors(self) -> None:
+        for error in (
+            urllib.error.URLError("down"),
+            TimeoutError(),
+            ConnectionResetError(),
+            http.client.RemoteDisconnected(),
+            http.client.IncompleteRead(b"abc"),
+            urllib.error.HTTPError("https://x.io", 503, "busy", {}, None),
+        ):
+            with self.subTest(error=error), self.assertLogs(bf.log, "WARNING"):
+                self.assertEqual(self.fetch(error, b"ok"), (b"ok", 2))
+
+    def test_gives_up_after_the_last_attempt(self) -> None:
+        with self.assertLogs(bf.log, "WARNING"):
+            error, attempts = self.fetch(*[ConnectionResetError()] * (bf.RETRIES + 1))
+        self.assertIsInstance(error, ConnectionResetError)
+        self.assertEqual(attempts, bf.RETRIES)
+
+    def test_does_not_retry_client_errors(self) -> None:
+        error, attempts = self.fetch(urllib.error.HTTPError("https://x.io", 404, "", {}, None))
+        self.assertIsInstance(error, urllib.error.HTTPError)
+        self.assertEqual(attempts, 1)
 
 
 def feed(**overrides: object) -> bf.Feed:
@@ -539,6 +584,106 @@ class RunTest(unittest.TestCase):
         self.assertIn("zuletzt geändert am 28. November 2026", index)
         self.assertTrue((paths.docs / bf.OPML_FILE).exists())
         self.assertTrue(paths.feed_list.exists())
+
+
+class RunFailureTest(unittest.TestCase):
+    """Two departments, W (articles 1 and 2) and V (articles 11 to 13)."""
+
+    def setUp(self) -> None:
+        self.paths = bf.Paths.under(Path(self.enterContext(tempfile.TemporaryDirectory())))
+        self.configure("")
+        broken = [item_xml(i, "V", "Fri, 27 Nov 2026 10:00:00 Z") for i in (11, 12, 13)]
+        self.pages = {
+            "https://w": source_xml(ITEM_A, ITEM_B),
+            "https://v": source_xml(*broken),
+            **{self.url(i): page("w/zeit/alt") for i in (1, 2)},
+            **{self.url(i): page(None) for i in (11, 12, 13)},
+        }
+        self.enterContext(mock.patch.object(bf, "PAUSE_SECONDS", 0))
+        self.enterContext(mock.patch.object(bf, "fetch", side_effect=self.fetch))
+        logging.disable(logging.CRITICAL)
+        self.addCleanup(logging.disable, logging.NOTSET)
+
+    def url(self, story_id: int) -> str:
+        return f"https://www.derstandard.at/story/{story_id}/slug"
+
+    def fetch(self, url: str) -> bytes:
+        if url not in self.pages:
+            raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+        return self.pages[url]
+
+    def configure(self, extra: str) -> None:
+        text = 'site_url = "https://x.io"\n'
+        for key in ("w", "v"):
+            text += f'[departments.{key}]\nname = "{key}"\nsource = "https://{key}"\n'
+        for key in ("w", "v"):
+            text += f'[[feed]]\nslug = "{key}/other"\nname = "O"\nother = true\n'
+        self.paths.config.write_text(text + extra, "utf-8")
+
+    def feed_ids(self, slug: str) -> list[str | None]:
+        return [
+            bf.article_id(i) for i in bf.parse_items((self.paths.docs / f"{slug}.xml").read_bytes())
+        ]
+
+    def test_failing_lookups_of_one_department_do_not_stop_the_run(self) -> None:
+        for story_id in range(1, bf.MAX_LOOKUP_ATTEMPTS + 1):  # W has news in every run
+            news = item_xml(story_id, "W", "Sat, 28 Nov 2026 10:00:00 Z")
+            self.pages["https://w"] = source_xml(news)
+            self.pages[self.url(story_id)] = page("w/zeit/alt")
+            self.assertEqual(bf.run(self.paths, TODAY), [])
+        self.assertCountEqual(self.feed_ids("w/other"), ["1", "2", "3"])
+        # Given up: V's articles go to its catch-all feed.
+        self.assertCountEqual(self.feed_ids("v/other"), ["11", "12", "13"])
+
+    def test_failing_retries_alone_do_not_stop_the_run(self) -> None:
+        for _ in range(bf.MAX_LOOKUP_ATTEMPTS):  # no news after the first run
+            bf.run(self.paths, TODAY)
+        self.assertCountEqual(self.feed_ids("v/other"), ["11", "12", "13"])
+
+    def test_all_lookups_failing_saves_nothing(self) -> None:
+        for i in (1, 2):
+            self.pages[self.url(i)] = page(None)
+        with self.assertRaises(bf.LookupFailedError):
+            bf.run(self.paths, TODAY)
+        self.assertFalse(self.paths.state.exists())
+        self.assertFalse(self.paths.docs.exists())
+
+    def test_unreadable_source_skips_only_its_department(self) -> None:
+        bf.run(self.paths, TODAY)
+        before = (self.paths.docs / "v/other.xml").read_bytes()
+        news = item_xml(3, "W", "Sat, 28 Nov 2026 11:00:00 Z")
+        self.pages.update({"https://w": source_xml(news), self.url(3): page("w/x")})
+        for label, broken in (("404", None), ("no XML", b"<html>"), ("no RSS", b"<rss/>")):
+            with self.subTest(label):
+                self.pages.pop("https://v", None)
+                if broken is not None:
+                    self.pages["https://v"] = broken
+                self.assertEqual(bf.run(self.paths, TODAY), ["https://v"])
+                self.assertEqual((self.paths.docs / "v/other.xml").read_bytes(), before)
+                self.assertEqual(self.feed_ids("w/other"), ["3", "2", "1"])
+
+    def test_exit_codes(self) -> None:
+        for outcome, code in (
+            ([], 0),
+            (["https://v"], bf.EXIT_DEPARTMENTS_SKIPPED),
+            (bf.LookupFailedError("x"), bf.EXIT_NOTHING_SAVED),
+        ):
+            with (
+                self.subTest(code=code),
+                mock.patch.object(bf, "run", side_effect=[outcome]),
+                mock.patch.object(bf.logging, "basicConfig"),
+            ):
+                self.assertEqual(bf.main(), code)
+
+    def test_new_feed_takes_long_published_articles_out_of_the_catch_all(self) -> None:
+        bf.run(self.paths, TODAY)
+        self.pages["https://w"] = source_xml()  # articles 1 and 2 left the source
+        later = TODAY + dt.timedelta(days=bf.FORGET_AFTER_DAYS + 10)
+        bf.run(self.paths, later)
+        self.assertCountEqual(self.feed_ids("w/other"), ["1", "2"])
+        self.configure('[[feed]]\nslug = "w/zeit"\nname = "Z"\npath = "w/zeit"\n')
+        bf.run(self.paths, later)
+        self.assertEqual(self.feed_ids("w/other"), [])
 
 
 if __name__ == "__main__":

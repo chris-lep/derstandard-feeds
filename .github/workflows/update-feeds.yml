@@ -28,8 +28,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Exit code 3: some official feeds could not be read, all other feeds are up to
+      # date. Commit those, then let the run fail so that somebody notices.
       - name: Build feeds
-        run: python build_feeds.py
+        id: build
+        run: |
+          code=0
+          python build_feeds.py || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -ne 3 ]; then exit "$code"; fi
 
       - name: Commit changes
         run: |
@@ -43,3 +50,9 @@ jobs:
           git commit -m "Update feeds"
           git pull --rebase
           git push
+
+      - name: Fail if departments were skipped
+        if: steps.build.outputs.code == '3'
+        run: |
+          echo "::error::Some official feeds could not be read; see the log of 'Build feeds'."
+          exit 1

@@ -8,8 +8,9 @@ that have no feed of their own. Not affiliated with derStandard.
 The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and
 offers them as an OPML file to import into a feed reader, all at once or a selection.
 
-The feeds are updated twice a day (06:07 and 18:07 Vienna time) by a GitHub
-Actions workflow.
+A GitHub Actions workflow updates the feeds twice a day. It is scheduled for 06:07
+and 18:07 Vienna time, but GitHub usually starts it several hours late and sometimes
+skips a run.
 
 ## How it works
 
@@ -27,11 +28,12 @@ Every article page names its section path in a meta tag:
 2. requests each article page once to read its section path, and remembers it in
    [`state/sections.json`](state/sections.json),
 3. copies the items of each feed's sections (and the sections below them)
-   unchanged into `docs/<slug>.xml`, keeping the newest 50. Each article goes
-   to one feed only: the one with the most specific path, so Archäologie
-   (`wissenschaft/zeit/archaeologie`) is not also in Zeit. Each department's
-   catch-all feed (`other = true`) gets every article its other feeds don't
-   take. Live blogs and forums (`/jetzt/livebericht/...`) go to no feed: their
+   unchanged into `docs/<slug>.xml`, keeping the newest 50. Within a
+   department, each article goes to one feed only: the one with the most
+   specific path, so Archäologie (`wissenschaft/zeit/archaeologie`) is not also
+   in Zeit. An article that derStandard lists in the official feeds of several
+   departments is in one feed of each. Each department's catch-all feed
+   (`other = true`) gets every article its other feeds don't take. Live blogs and forums (`/jetzt/livebericht/...`) go to no feed: their
    title changes with every update. The landing page points to the official
    Live feed instead,
 4. writes the landing page `docs/index.html` (from
@@ -49,8 +51,12 @@ GitHub Pages serves `docs/`. Only new articles are requested, one per second,
 with a user agent that identifies this project. The workflow commits only when
 something changed.
 
-An article in the official feed stays there for a few days, so a missed run
-(GitHub's scheduler occasionally skips or delays runs) loses nothing.
+The official feeds hold a limited number of articles, at least the last day and a
+half or so in the busiest departments (Panorama, Sport) and much more in others. A
+single missed run therefore loses nothing, but two days without a run could.
+
+If an official feed can't be read, the feeds of that department stay as they are, the
+others are updated, and the workflow run is marked as failed.
 
 ## Adding a feed
 
