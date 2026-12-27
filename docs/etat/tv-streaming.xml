@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355503/franzoesischer-actionthriller-the-brigade-im-einsatz-gegen-kriminalisiertes-verbrechen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355503/franzoesischer-actionthriller-the-brigade-im-einsatz-gegen-kriminalisiertes-verbrechen?ref=rss</link>
+      <title>Französischer Actionthriller: "The Brigade" im Einsatz gegen kriminalisiertes Verbrechen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/OdiCgA/rs:fill:150:0/plain/lido-images/2026/12/17/aa606266-25b4-4066-8d9c-b01045fbf807.jpg"&gt;Als ein Bandenkrieg droht, die Stadt zu erschüttern, geraten die Ermittler zunehmend unter Druck – zu sehen auf Canal+</description>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/OdiCgA/rs:fill:150:0/plain/lido-images/2026/12/17/aa606266-25b4-4066-8d9c-b01045fbf807.jpg" />
+        <media:content width="800" url="https://i.ds.at/QX2t5Q/rs:fill:800:0/plain/lido-images/2026/12/17/aa606266-25b4-4066-8d9c-b01045fbf807.jpg" />
+        <media:credit>Canal+</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/OdiCgA/rs:fill:150:0/plain/lido-images/2026/12/17/aa606266-25b4-4066-8d9c-b01045fbf807.jpg" />
+      <media:credit>Canal+</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355285/tatort-abschied-von-bibi-und-moritz-ein-abgang-der-sich-gewaschen-hat?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355285/tatort-abschied-von-bibi-und-moritz-ein-abgang-der-sich-gewaschen-hat?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/O3uwEg/rs:fill:150:0/plain/lido-images/2026/12/19/1b118774-6ece-4d99-adae-19ac30efac98.jpg" />
       <media:credit>ZDF Magazin Royale Screenshot</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354039/fremde-erde-ray-gunn-frisco-king-streaming-und-tv-tipps-fuer-samstag?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354039/fremde-erde-ray-gunn-frisco-king-streaming-und-tv-tipps-fuer-samstag?ref=rss</link>
-      <title>"Fremde Erde", "Ray Gunn", "Frisco King": Streaming- und TV-Tipps für Samstag</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/pMvIAQ/rs:fill:150:0/plain/lido-images/2026/12/17/806fd2c2-0fb8-4ead-9488-f32000973b4c.jpg"&gt;Außerdem die dystopische Serie "Quiztopia", der Thriller "Greta", die Satire "Die Glücksritter" und Dokus über die Ozeane und ein Recycling-Orchester</description>
-      <pubDate>Sat, 19 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/pMvIAQ/rs:fill:150:0/plain/lido-images/2026/12/17/806fd2c2-0fb8-4ead-9488-f32000973b4c.jpg" />
-        <media:content width="800" url="https://i.ds.at/xbwmpA/rs:fill:800:0/plain/lido-images/2026/12/17/806fd2c2-0fb8-4ead-9488-f32000973b4c.jpg" />
-        <media:credit>KAROLINA WOJTASIK/Netflix</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/pMvIAQ/rs:fill:150:0/plain/lido-images/2026/12/17/806fd2c2-0fb8-4ead-9488-f32000973b4c.jpg" />
-      <media:credit>KAROLINA WOJTASIK/Netflix</media:credit>
     </item>
   </channel>
 </rss>

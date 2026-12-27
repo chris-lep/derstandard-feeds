@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356003/kaltfront-erreicht-zu-silvester-oesterreich-schneefall-bis-ins-alpenvorland-moeglich?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356003/kaltfront-erreicht-zu-silvester-oesterreich-schneefall-bis-ins-alpenvorland-moeglich?ref=rss</link>
+      <title>Kaltfront erreicht zu Silvester Österreich, Schneefall bis ins Alpenvorland möglich</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EqhaCw/rs:fill:150:0/plain/lido-images/2026/10/22/a1cd5ff8-2b28-4480-95c0-6a1327a61298.jpg"&gt;Es stehen weitere wechselhafte und unbeständige Tage bevor. Genau zum Jahreswechsel wird das Eintreffen einer Kaltfront erwartet</description>
+      <pubDate>Sun, 27 Dec 2026 15:30:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EqhaCw/rs:fill:150:0/plain/lido-images/2026/10/22/a1cd5ff8-2b28-4480-95c0-6a1327a61298.jpg" />
+        <media:content width="800" url="https://i.ds.at/JhoNJw/rs:fill:800:0/plain/lido-images/2026/10/22/a1cd5ff8-2b28-4480-95c0-6a1327a61298.jpg" />
+        <media:credit>IMAGO/Maria Maar</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EqhaCw/rs:fill:150:0/plain/lido-images/2026/10/22/a1cd5ff8-2b28-4480-95c0-6a1327a61298.jpg" />
+      <media:credit>IMAGO/Maria Maar</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355381/arbeitsforscher-wer-hofft-macht-sich-an-die-arbeit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355381/arbeitsforscher-wer-hofft-macht-sich-an-die-arbeit?ref=rss</link>
+      <title>Arbeitsforscher: "Wer hofft, macht sich an die Arbeit"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg"&gt;Warum wir uns im Job ruhig mehr zutrauen dürfen, wie Chefs Freude im Job fördern können und wo sich die Stellensuche lohnt, verrät Arbeitsforscher Hans Rusinek</description>
+      <pubDate>Sun, 27 Dec 2026 13:27:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
+        <media:content width="800" url="https://i.ds.at/N0maOg/rs:fill:800:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
+        <media:credit>Heinrich Holtgreve</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
+      <media:credit>Heinrich Holtgreve</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355991/verkehrsunfaelle-in-wien-und-niederoesterreich-ein-toter?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355991/verkehrsunfaelle-in-wien-und-niederoesterreich-ein-toter?ref=rss</link>
+      <title>Verkehrsunfälle in Wien und Niederösterreich, ein Toter</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/pr_QuQ/rs:fill:150:0/plain/lido-images/2026/09/11/a48cd20c-1a40-4f2c-8fe0-7571daa4cb14.jpg"&gt;En 83-Jähriger starb in Viehdorf nach einem Aufprall gegen einen Baum. In Wien-Favoriten wurden ein Polizist und ein 17-Jähriger in einem Hochzeitskorso verletzt</description>
+      <pubDate>Sun, 27 Dec 2026 13:05:06 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/pr_QuQ/rs:fill:150:0/plain/lido-images/2026/09/11/a48cd20c-1a40-4f2c-8fe0-7571daa4cb14.jpg" />
+        <media:content width="800" url="https://i.ds.at/Mb_YyQ/rs:fill:800:0/plain/lido-images/2026/09/11/a48cd20c-1a40-4f2c-8fe0-7571daa4cb14.jpg" />
+        <media:credit>APA/MAX SLOVENCIK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/pr_QuQ/rs:fill:150:0/plain/lido-images/2026/09/11/a48cd20c-1a40-4f2c-8fe0-7571daa4cb14.jpg" />
+      <media:credit>APA/MAX SLOVENCIK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355943/zwei-kinder-bei-verkehrsunfall-in-vorarlberg-verletzt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355943/zwei-kinder-bei-verkehrsunfall-in-vorarlberg-verletzt?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/lqZHfg/rs:fill:150:0/plain/lido-images/2026/12/17/66d023ac-0757-4810-9285-4c77c192d952.jpg" />
       <media:credit>APA/BARBARA FELDMANN</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354750/nach-feuer-im-dachbereich-von-grazer-caf233-ursache-war-brandstiftung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354750/nach-feuer-im-dachbereich-von-grazer-caf233-ursache-war-brandstiftung?ref=rss</link>
-      <title>Ursache von Feuer im Dachbereich von Grazer Café war Brandstiftung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/l6VooQ/rs:fill:150:0/plain/lido-images/2026/12/17/3fd761c6-b7ed-41be-b3f6-cd0e73ffa091.jpg"&gt;Ermittler prüfen, ob es einen Zusammenhang mit den Ermittlungen gegen den 40-jährigen Geschäftsführer wegen des Verdachts von Suchtgiftdelikten gibt</description>
-      <pubDate>Thu, 17 Dec 2026 10:10:55 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/l6VooQ/rs:fill:150:0/plain/lido-images/2026/12/17/3fd761c6-b7ed-41be-b3f6-cd0e73ffa091.jpg" />
-        <media:content width="800" url="https://i.ds.at/8VsAvQ/rs:fill:800:0/plain/lido-images/2026/12/17/3fd761c6-b7ed-41be-b3f6-cd0e73ffa091.jpg" />
-        <media:credit>DER STANDARD/Martin Putschögl</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/l6VooQ/rs:fill:150:0/plain/lido-images/2026/12/17/3fd761c6-b7ed-41be-b3f6-cd0e73ffa091.jpg" />
-      <media:credit>DER STANDARD/Martin Putschögl</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354732/migration-sterblichkeitsrate-im-mittelmeer-gestiegen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354732/migration-sterblichkeitsrate-im-mittelmeer-gestiegen?ref=rss</link>
-      <title>Migration: Mehr als 1180 Tote und Vermisste 2026 im Mittelmeer</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Me-1XA/rs:fill:150:0/plain/lido-images/2026/12/17/9b6f9896-498d-4a8e-9e0e-a54132d53b74.jpg"&gt;Seenotretter beklagen mehr Gewalt und Behinderungen bei ihren Rettungsaktionen</description>
-      <pubDate>Thu, 17 Dec 2026 09:22:27 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Me-1XA/rs:fill:150:0/plain/lido-images/2026/12/17/9b6f9896-498d-4a8e-9e0e-a54132d53b74.jpg" />
-        <media:content width="800" url="https://i.ds.at/zKbm5g/rs:fill:800:0/plain/lido-images/2026/12/17/9b6f9896-498d-4a8e-9e0e-a54132d53b74.jpg" />
-        <media:credit>REUTERS/Louisa Gouliamaki</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Me-1XA/rs:fill:150:0/plain/lido-images/2026/12/17/9b6f9896-498d-4a8e-9e0e-a54132d53b74.jpg" />
-      <media:credit>REUTERS/Louisa Gouliamaki</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353477/psychisch-erkrankt-was-vom-berufsleben-bleibt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353477/psychisch-erkrankt-was-vom-berufsleben-bleibt?ref=rss</link>
-      <title>Psychisch erkrankt: Was vom Berufsleben bleibt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ArkOAg/rs:fill:150:0/plain/lido-images/2026/12/10/d35561b2-bf58-4c80-a09d-a605962876df.jpg"&gt;Andi E. war einst Führungskraft, Frau Mörk arbeitete als Journalistin. Heute sind beide in einer Tagesstätte der Caritas beschäftigt. Die Rückkehr auf den ersten Arbeitsmarkt gestaltet sich schwierig</description>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ArkOAg/rs:fill:150:0/plain/lido-images/2026/12/10/d35561b2-bf58-4c80-a09d-a605962876df.jpg" />
-        <media:content width="800" url="https://i.ds.at/L20X1g/rs:fill:800:0/plain/lido-images/2026/12/10/d35561b2-bf58-4c80-a09d-a605962876df.jpg" />
-        <media:credit>Lenny Steinhauer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ArkOAg/rs:fill:150:0/plain/lido-images/2026/12/10/d35561b2-bf58-4c80-a09d-a605962876df.jpg" />
-      <media:credit>Lenny Steinhauer</media:credit>
     </item>
   </channel>
 </rss>

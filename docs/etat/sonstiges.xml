@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355986/tatort-finale-mit-krassnitzer-und-neuhauser-schoener-gehts-nicht-oder-fehlt-der-saft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355986/tatort-finale-mit-krassnitzer-und-neuhauser-schoener-gehts-nicht-oder-fehlt-der-saft?ref=rss</link>
+      <title>Mitdiskutieren beim Wiener "Tatort"-Finale: Schöner geht's nicht – oder fehlt der Saft?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/P18K4A/rs:fill:150:0/plain/lido-images/2026/12/27/17643e6d-6373-426c-a7a9-67c943b95b6f.jpg"&gt;"Dann sind wir Helden": Wie sehen Sie den letzten "Tatort"-Sonntagskrimi mit den Wiener Ermittlern Bibi Fellner und Moritz Eisner?</description>
+      <pubDate>Sun, 27 Dec 2026 16:13:05 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/P18K4A/rs:fill:150:0/plain/lido-images/2026/12/27/17643e6d-6373-426c-a7a9-67c943b95b6f.jpg" />
+        <media:content width="800" url="https://i.ds.at/hkoFUQ/rs:fill:800:0/plain/lido-images/2026/12/27/17643e6d-6373-426c-a7a9-67c943b95b6f.jpg" />
+        <media:credit>Foto: ORF/Hubert Mican</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/P18K4A/rs:fill:150:0/plain/lido-images/2026/12/27/17643e6d-6373-426c-a7a9-67c943b95b6f.jpg" />
+      <media:credit>Foto: ORF/Hubert Mican</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354456/white-lotus-erfinder-mike-white-checkt-2027-in-cannes-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354456/white-lotus-erfinder-mike-white-checkt-2027-in-cannes-ein?ref=rss</link>
+      <title>"White Lotus"-Erfinder Mike White checkt 2027 in Cannes ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KDXCYw/rs:fill:150:0/plain/lido-images/2026/12/22/4ab97961-a847-4003-9091-e612c9245f36.jpg"&gt;In der vierten Staffel nimmt sich Mike White das Stargetümmel beim Filmfestival in Cannes vor. HBO plant den Start für die erste Jahreshälfte 2027</description>
+      <pubDate>Sun, 27 Dec 2026 14:40:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KDXCYw/rs:fill:150:0/plain/lido-images/2026/12/22/4ab97961-a847-4003-9091-e612c9245f36.jpg" />
+        <media:content width="800" url="https://i.ds.at/aMsIKw/rs:fill:800:0/plain/lido-images/2026/12/22/4ab97961-a847-4003-9091-e612c9245f36.jpg" />
+        <media:credit>AFP/MICHAEL TRAN, Logo STANDARD Visual</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KDXCYw/rs:fill:150:0/plain/lido-images/2026/12/22/4ab97961-a847-4003-9091-e612c9245f36.jpg" />
+      <media:credit>AFP/MICHAEL TRAN, Logo STANDARD Visual</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355396/die-neue-audiencedirektorin-soll-dem-orf-klarmachen-was-sein-publikum-will?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355396/die-neue-audiencedirektorin-soll-dem-orf-klarmachen-was-sein-publikum-will?ref=rss</link>

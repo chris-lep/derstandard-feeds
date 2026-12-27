@@ -499,6 +499,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000348505": {
+  "last_seen": "2026-12-27",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000348506": {
+  "last_seen": "2026-12-27",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000348565": {
   "last_seen": "2026-11-29",
   "ressort": "Wissenschaft",
@@ -1393,6 +1403,11 @@
   "last_seen": "2026-12-03",
   "path": "panorama/oesterreich/gerichtsreportagen",
   "section": "Gerichtsreportagen"
+ },
+ "3000000351168": {
+  "last_seen": "2026-12-27",
+  "path": "wissenschaft/kuenstlicheintelligenz",
+  "section": "Künstliche Intelligenz"
  },
  "3000000351174": {
   "last_seen": "2026-12-17",
@@ -8784,6 +8799,11 @@
   "path": "web/innovationen",
   "section": "Innovationen"
  },
+ "3000000353592": {
+  "last_seen": "2026-12-27",
+  "path": "kultur/kunst",
+  "section": "Kunst"
+ },
  "3000000353594": {
   "last_seen": "2026-12-19",
   "path": "wissenschaft",
@@ -10564,6 +10584,11 @@
   "path": "sport/motorsport/formel1",
   "section": "Formel 1"
  },
+ "3000000354042": {
+  "last_seen": "2026-12-27",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
+ },
  "3000000354043": {
   "last_seen": "2026-12-16",
   "path": "international/nahost/jemen",
@@ -11499,6 +11524,11 @@
   "path": "international/europa/deutschland",
   "section": "Deutschland"
  },
+ "3000000354316": {
+  "last_seen": "2026-12-27",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
  "3000000354317": {
   "last_seen": "2026-12-16",
   "path": "international/europa/spanien",
@@ -11928,6 +11958,11 @@
   "last_seen": "2026-12-17",
   "path": "etat/tv/tvtagebuch",
   "section": "TV-Tagebuch"
+ },
+ "3000000354456": {
+  "last_seen": "2026-12-27",
+  "path": "etat/menschen",
+  "section": "Medienmenschen"
  },
  "3000000354457": {
   "last_seen": "2026-12-21",
@@ -13259,6 +13294,11 @@
   "path": "wissenschaft/klima",
   "section": "Klima"
  },
+ "3000000354822": {
+  "last_seen": "2026-12-27",
+  "path": "lifestyle/reisen",
+  "section": "Reisen"
+ },
  "3000000354823": {
   "last_seen": "2026-12-18",
   "path": "international/amerika",
@@ -14043,6 +14083,11 @@
   "last_seen": "2026-12-27",
   "path": "etat/tv/serien",
   "section": "Serien"
+ },
+ "3000000355074": {
+  "last_seen": "2026-12-27",
+  "path": "diskurs/kommentare/niederndorfer",
+  "section": "Florian Niederndorfer"
  },
  "3000000355075": {
   "last_seen": "2026-12-19",
@@ -15190,7 +15235,7 @@
   "section": "SK Sturm Graz"
  },
  "3000000355357": {
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "path": "inland",
   "section": "Inland"
  },
@@ -15284,6 +15329,11 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000355381": {
+  "last_seen": "2026-12-27",
+  "path": "karriere",
+  "section": "Karriere"
+ },
  "3000000355382": {
   "last_seen": "2026-12-22",
   "path": "kultur/kunst/kunstmarkt",
@@ -15308,6 +15358,11 @@
   "last_seen": "2026-12-22",
   "path": "international/europa/italien",
   "section": "Italien"
+ },
+ "3000000355390": {
+  "last_seen": "2026-12-27",
+  "path": "kultur",
+  "section": "Kultur"
  },
  "3000000355391": {
   "last_seen": "2026-12-27",
@@ -15664,6 +15719,11 @@
   "path": "web/webmix",
   "section": "Webmix"
  },
+ "3000000355503": {
+  "last_seen": "2026-12-27",
+  "path": "etat/tv/serien",
+  "section": "Serien"
+ },
  "3000000355504": {
   "last_seen": "2026-12-27",
   "path": "diskurs/community/meinforum",
@@ -15898,6 +15958,11 @@
   "last_seen": "2026-12-27",
   "path": "inland/bildung",
   "section": "Bildung"
+ },
+ "3000000355589": {
+  "last_seen": "2026-12-27",
+  "path": "web/netzpolitik/itsecurity",
+  "section": "IT-Security"
  },
  "3000000355591": {
   "last_seen": "2026-12-27",
@@ -16339,6 +16404,11 @@
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
  },
+ "3000000355726": {
+  "last_seen": "2026-12-27",
+  "path": "diskurs/kommentare/raidl",
+  "section": "Melanie Raidl"
+ },
  "3000000355728": {
   "last_seen": "2026-12-25",
   "path": "panorama/weltchronik/deutschlandchronik",
@@ -16383,6 +16453,11 @@
   "last_seen": "2026-12-27",
   "path": "international",
   "section": "International"
+ },
+ "3000000355741": {
+  "last_seen": "2026-12-27",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
  },
  "3000000355742": {
   "last_seen": "2026-12-27",
@@ -17269,10 +17344,20 @@
   "path": "panorama/oesterreich",
   "section": "Österreich"
  },
+ "3000000355979": {
+  "last_seen": "2026-12-27",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
  "3000000355980": {
   "last_seen": "2026-12-27",
   "path": "international/europa/schweiz",
   "section": "Schweiz"
+ },
+ "3000000355981": {
+  "last_seen": "2026-12-27",
+  "path": "kultur",
+  "section": "Kultur"
  },
  "3000000355982": {
   "last_seen": "2026-12-27",
@@ -17288,5 +17373,115 @@
   "last_seen": "2026-12-27",
   "path": "sport/radsport",
   "section": "Radsport"
+ },
+ "3000000355985": {
+  "last_seen": "2026-12-27",
+  "path": "panorama/weltchronik/deutschlandchronik",
+  "section": "Deutschland-Chronik"
+ },
+ "3000000355986": {
+  "last_seen": "2026-12-27",
+  "path": "etat",
+  "section": "Etat"
+ },
+ "3000000355990": {
+  "last_seen": "2026-12-27",
+  "path": "international/afrika",
+  "section": "Afrika"
+ },
+ "3000000355991": {
+  "last_seen": "2026-12-27",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000355993": {
+  "last_seen": "2026-12-27",
+  "path": "sport/tennis",
+  "section": "Tennis"
+ },
+ "3000000355994": {
+  "last_seen": "2026-12-27",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000355996": {
+  "last_seen": "2026-12-27",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000355997": {
+  "last_seen": "2026-12-27",
+  "path": "web/netzpolitik/debatten-im-netz",
+  "section": "Debatten im Netz"
+ },
+ "3000000355999": {
+  "last_seen": "2026-12-27",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000356000": {
+  "last_seen": "2026-12-27",
+  "path": "international/nahost/iran",
+  "section": "Iran"
+ },
+ "3000000356003": {
+  "last_seen": "2026-12-27",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000356004": {
+  "last_seen": "2026-12-27",
+  "path": "web/netzpolitik/itsecurity",
+  "section": "IT-Security"
+ },
+ "3000000356005": {
+  "last_seen": "2026-12-27",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000356006": {
+  "last_seen": "2026-12-27",
+  "path": "international/europa/daenemark",
+  "section": "Dänemark"
+ },
+ "3000000356007": {
+  "last_seen": "2026-12-27",
+  "path": "sport/wintersport/eishockey",
+  "section": "Eishockey"
+ },
+ "3000000356009": {
+  "last_seen": "2026-12-27",
+  "path": "international/europa/deutschland",
+  "section": "Deutschland"
+ },
+ "3000000356011": {
+  "last_seen": "2026-12-27",
+  "path": "international/europa/frankreich",
+  "section": "Frankreich"
+ },
+ "3000000356012": {
+  "last_seen": "2026-12-27",
+  "path": "web/netzpolitik/itsecurity",
+  "section": "IT-Security"
+ },
+ "3000000356014": {
+  "last_seen": "2026-12-27",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000356015": {
+  "last_seen": "2026-12-27",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000356017": {
+  "last_seen": "2026-12-27",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000356018": {
+  "last_seen": "2026-12-27",
+  "path": "international/europa/serbien",
+  "section": "Serbien"
  }
 }

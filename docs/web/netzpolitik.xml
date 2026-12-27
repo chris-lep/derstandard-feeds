@@ -6,7 +6,63 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:22:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355589/zwei-tu-studierende-hackten-erstmals-starlink-satellitenantennen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355589/zwei-tu-studierende-hackten-erstmals-starlink-satellitenantennen?ref=rss</link>
+      <title>Zwei TU-Studierende hackten erstmals Starlink-Satellitenantennen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fmdShQ/rs:fill:150:0/plain/lido-images/2026/12/22/437bc553-173c-41f0-a4aa-e5064ebc9dd4.jpg"&gt;Georg Felber und Johannes Berndorfer wurden von SpaceX in die USA eingeladen</description>
+      <pubDate>Sun, 27 Dec 2026 19:01:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fmdShQ/rs:fill:150:0/plain/lido-images/2026/12/22/437bc553-173c-41f0-a4aa-e5064ebc9dd4.jpg" />
+        <media:content width="800" url="https://i.ds.at/k8zh8g/rs:fill:800:0/plain/lido-images/2026/12/22/437bc553-173c-41f0-a4aa-e5064ebc9dd4.jpg" />
+        <media:credit>CySec TU Wien</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fmdShQ/rs:fill:150:0/plain/lido-images/2026/12/22/437bc553-173c-41f0-a4aa-e5064ebc9dd4.jpg" />
+      <media:credit>CySec TU Wien</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356012/vodafone-vor-weihnachten-von-cyberangriff-getroffen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356012/vodafone-vor-weihnachten-von-cyberangriff-getroffen?ref=rss</link>
+      <title>Vodafone vor Weihnachten von Cyberangriff getroffen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/nwKx1A/rs:fill:150:0/plain/lido-images/2026/12/27/45e800cd-ffd7-4bda-8e56-9e895365f526.jpg"&gt;Angreifer bekamen Zugang zu Informationen über einige Kunden</description>
+      <pubDate>Sun, 27 Dec 2026 17:49:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/nwKx1A/rs:fill:150:0/plain/lido-images/2026/12/27/45e800cd-ffd7-4bda-8e56-9e895365f526.jpg" />
+        <media:content width="800" url="https://i.ds.at/SsMGlg/rs:fill:800:0/plain/lido-images/2026/12/27/45e800cd-ffd7-4bda-8e56-9e895365f526.jpg" />
+        <media:credit>IMAGO/Zoonar.com/SandraAlkado</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/nwKx1A/rs:fill:150:0/plain/lido-images/2026/12/27/45e800cd-ffd7-4bda-8e56-9e895365f526.jpg" />
+      <media:credit>IMAGO/Zoonar.com/SandraAlkado</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356004/fpoe-wurde-indirekt-opfer-von-hacker-angriff?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356004/fpoe-wurde-indirekt-opfer-von-hacker-angriff?ref=rss</link>
+      <title>FPÖ wurde indirekt Opfer von Hacker-Angriff</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/c2AfiQ/rs:fill:150:0/plain/lido-images/2026/09/21/bcbd53bb-fea8-483c-935c-60c6b709b035.jpg"&gt;Hackerangriff trifft FPÖ-Newsletter: Bei einem Cloud-Anbieter könnten E-Mail-Adressen von Abonnenten abgeflossen sein. Passwörter laut Partei sicher</description>
+      <pubDate>Sun, 27 Dec 2026 15:25:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/c2AfiQ/rs:fill:150:0/plain/lido-images/2026/09/21/bcbd53bb-fea8-483c-935c-60c6b709b035.jpg" />
+        <media:content width="800" url="https://i.ds.at/D-jRYg/rs:fill:800:0/plain/lido-images/2026/09/21/bcbd53bb-fea8-483c-935c-60c6b709b035.jpg" />
+        <media:credit>APA/HELMUT FOHRINGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/c2AfiQ/rs:fill:150:0/plain/lido-images/2026/09/21/bcbd53bb-fea8-483c-935c-60c6b709b035.jpg" />
+      <media:credit>APA/HELMUT FOHRINGER</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355997/japans-wort-des-jahres-den-job-an-die-ki-verlieren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355997/japans-wort-des-jahres-den-job-an-die-ki-verlieren?ref=rss</link>
+      <title>Japans Wort des Jahres: "Den Job an die KI verlieren"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ljkfXQ/rs:fill:150:0/plain/lido-images/2026/12/27/a8b65d70-cb7f-421a-b679-33e9dd180f86.jpg"&gt;Der Wörterbuchherausgeber Sanseido kürte das erst 2025 aufgetauchte Verb "gyurareru" zum Sieger. Die Entscheidung zeigt wachsende Ängste auf</description>
+      <pubDate>Sun, 27 Dec 2026 13:44:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ljkfXQ/rs:fill:150:0/plain/lido-images/2026/12/27/a8b65d70-cb7f-421a-b679-33e9dd180f86.jpg" />
+        <media:content width="800" url="https://i.ds.at/Nsq4fA/rs:fill:800:0/plain/lido-images/2026/12/27/a8b65d70-cb7f-421a-b679-33e9dd180f86.jpg" />
+        <media:credit>AFP/CHRISTOPHER JUE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ljkfXQ/rs:fill:150:0/plain/lido-images/2026/12/27/a8b65d70-cb7f-421a-b679-33e9dd180f86.jpg" />
+      <media:credit>AFP/CHRISTOPHER JUE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355593/warum-russland-neue-panzer-einlagert-statt-sie-an-die-front-zu-schicken?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355593/warum-russland-neue-panzer-einlagert-statt-sie-an-die-front-zu-schicken?ref=rss</link>
@@ -650,62 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ue37XQ/rs:fill:150:0/plain/lido-images/2026/05/18/58324f18-eff4-42cb-961a-5f38752fbfae.jpg" />
       <media:credit>Getty Images</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353007/mexikanische-drohnenkartelle-nehmen-gegner-vermehrt-mit-bewaffneten-drohnen-ins-visier?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353007/mexikanische-drohnenkartelle-nehmen-gegner-vermehrt-mit-bewaffneten-drohnen-ins-visier?ref=rss</link>
-      <title>Mexikanische Drogenkartelle nehmen Gegner vermehrt mit bewaffneten Drohnen ins Visier</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg"&gt;Bei einem Vorfall Ende November wurde ein Video des Angriffs aus der Perspektive der Drohne sichergestellt. Ziel war eine Protestgruppe um einen Priester</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
-        <media:content width="800" url="https://i.ds.at/3BQDqA/rs:fill:800:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
-        <media:credit>REUTERS/Stringer</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/j8dJaA/rs:fill:150:0/plain/lido-images/2026/12/07/16706093-de91-4dd9-b4c1-8ce785140027.jpg" />
-      <media:credit>REUTERS/Stringer</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353066/deutsche-finanzaufsicht-warnt-vor-risiken-durch-quantencomputer?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353066/deutsche-finanzaufsicht-warnt-vor-risiken-durch-quantencomputer?ref=rss</link>
-      <title>Deutsche Finanzaufsicht warnt vor Risiken durch Quantencomputer</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/-uxFBg/rs:fill:150:0/plain/lido-images/2026/12/07/736f040c-4b72-4157-b639-776c60644d75.jpg"&gt;Finanzbranche soll auf neue Verschlüsselungstechniken umsteigen</description>
-      <pubDate>Mon, 07 Dec 2026 16:16:13 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/-uxFBg/rs:fill:150:0/plain/lido-images/2026/12/07/736f040c-4b72-4157-b639-776c60644d75.jpg" />
-        <media:content width="800" url="https://i.ds.at/2Xl8EQ/rs:fill:800:0/plain/lido-images/2026/12/07/736f040c-4b72-4157-b639-776c60644d75.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/-uxFBg/rs:fill:150:0/plain/lido-images/2026/12/07/736f040c-4b72-4157-b639-776c60644d75.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352815/nora-neuer-ki-chatbot-laesst-verschwoerungserzaehler-alex-jones-abblitzen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352815/nora-neuer-ki-chatbot-laesst-verschwoerungserzaehler-alex-jones-abblitzen?ref=rss</link>
-      <title>Nora: Neuer KI-Chatbot lässt Verschwörungserzähler Alex Jones abblitzen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg"&gt;Nach Wutrede: "Tut mir leid, aber ich muss unseren Call jetzt beenden". Die Avatare rufen allerdings auch Besorgnis aufgrund ihres Realismus hervor</description>
-      <pubDate>Sun, 06 Dec 2026 13:51:52 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
-        <media:content width="800" url="https://i.ds.at/NYrshA/rs:fill:800:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
-        <media:credit>Screenshot/Infowars</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/TZBNIQ/rs:fill:150:0/plain/lido-images/2026/04/21/0cede328-4df0-40d0-949a-79d68523c8f7.jpg" />
-      <media:credit>Screenshot/Infowars</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352836/youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352836/youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor?ref=rss</link>
-      <title>YouTube geht gegen KI-Klonstimmen und Musik-Spam vor</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg"&gt;Erkennungstool und keine Abo-Einnahmen mehr für reine KI-Songs</description>
-      <pubDate>Sun, 06 Dec 2026 11:59:31 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
-        <media:content width="800" url="https://i.ds.at/DH5Pzw/rs:fill:800:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
-        <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
-      <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
     </item>
   </channel>
 </rss>
