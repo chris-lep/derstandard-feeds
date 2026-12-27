@@ -87,6 +87,17 @@ ruff format .        # format
 python build_feeds.py  # live run: updates docs/ and state/
 ```
 
+## Releases
+
+[`CHANGELOG.md`](CHANGELOG.md) lists the versions and says what counts as major, minor
+and patch. For a new version, add it there, set it in `pyproject.toml` and as `VERSION`
+in `build_feeds.py` (a test checks that all three agree), commit, and tag the commit:
+
+```sh
+git tag -a v1.2.3 -m "v1.2.3"
+git push --follow-tags
+```
+
 ## Notes
 
 - Feed items (titles, teasers, image links) are copied from derStandard's own

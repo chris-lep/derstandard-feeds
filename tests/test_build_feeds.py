@@ -6,7 +6,9 @@ import dataclasses
 import datetime as dt
 import http.client
 import logging
+import re
 import tempfile
+import tomllib
 import unittest
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -64,6 +66,15 @@ FEED = bf.Feed(
 
 def items(*xml: str) -> list[ET.Element]:
     return bf.parse_items(source_xml(*xml))
+
+
+class VersionTest(unittest.TestCase):
+    def test_version_is_the_same_everywhere(self) -> None:
+        root = Path(bf.__file__).parent
+        project = tomllib.loads((root / "pyproject.toml").read_text("utf-8"))["project"]
+        self.assertEqual(project["version"], bf.VERSION)
+        latest = re.search(r"^## \[([^\]]+)\]", (root / "CHANGELOG.md").read_text("utf-8"), re.M)
+        self.assertEqual(latest.group(1), bf.VERSION)
 
 
 class ParseArticleTest(unittest.TestCase):

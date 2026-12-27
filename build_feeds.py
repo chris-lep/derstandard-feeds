@@ -38,10 +38,11 @@ from pathlib import Path
 
 log = logging.getLogger("build_feeds")
 
+VERSION = "1.1.0"  # also in pyproject.toml; see "Releases" in README.md
 REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
 SITE = "https://www.derstandard.at"
 NEWSROOM = f"{SITE}/rss"  # derStandard's feed of all departments
-USER_AGENT = f"derstandard-feeds/1.0 (+{REPO_URL})"
+USER_AGENT = f"derstandard-feeds/{VERSION} (+{REPO_URL})"
 TIMEOUT_SECONDS = 30
 RETRIES = 3  # attempts per request for transient errors (network, HTTP 5xx)
 RETRY_BACKOFF_SECONDS = 5.0  # doubled after every failed attempt
