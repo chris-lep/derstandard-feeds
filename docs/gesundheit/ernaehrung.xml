@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Gesundheit › Ernährung.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/ernaehrung.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 18:50:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354325/wie-das-jod-ins-salz-kam-und-warum-das-so-wichtig-ist?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354325/wie-das-jod-ins-salz-kam-und-warum-das-so-wichtig-ist?ref=rss</link>
+      <title>Wie das Jod ins Salz kam – und warum das so wichtig ist</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/i2qRcQ/rs:fill:150:0/plain/lido-images/2026/12/22/cec02efe-e1e1-41fb-9cfd-12a8eaaa8f31.jpg"&gt;Missbildungen und Kretinismus waren in Teilen Österreichs weitverbreitet. Das hat sich mit der Jodierung von Salz geändert. Doch langsam gerät in Vergessenheit, wie wichtig Jod für die Gesundheit ist</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/i2qRcQ/rs:fill:150:0/plain/lido-images/2026/12/22/cec02efe-e1e1-41fb-9cfd-12a8eaaa8f31.jpg" />
+        <media:content width="800" url="https://i.ds.at/eL4RKg/rs:fill:800:0/plain/lido-images/2026/12/22/cec02efe-e1e1-41fb-9cfd-12a8eaaa8f31.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/i2qRcQ/rs:fill:150:0/plain/lido-images/2026/12/22/cec02efe-e1e1-41fb-9cfd-12a8eaaa8f31.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352950/ernaehrungsoekonom-essen-ist-heute-eine-ganztagesbeschaeftigung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352950/ernaehrungsoekonom-essen-ist-heute-eine-ganztagesbeschaeftigung?ref=rss</link>

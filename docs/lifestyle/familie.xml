@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Familie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/familie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</link>
+      <title>Wann ist es Zeit, eine Freundschaft zu beenden?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QMMpcQ/rs:fill:150:0/plain/lido-images/2026/12/16/fc65fda7-f123-436c-a5bf-dd512272aaf0.jpg"&gt;Manche waren zehn, andere sogar zwanzig Jahre lang eng befreundet, heute sprechen sie kaum noch miteinander. Drei Menschen erzählen, woran ihre Freundschaften zerbrochen sind</description>
+      <pubDate>Sun, 27 Dec 2026 11:07:58 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QMMpcQ/rs:fill:150:0/plain/lido-images/2026/12/16/fc65fda7-f123-436c-a5bf-dd512272aaf0.jpg" />
+        <media:content width="800" url="https://i.ds.at/OjNTJA/rs:fill:800:0/plain/lido-images/2026/12/16/fc65fda7-f123-436c-a5bf-dd512272aaf0.jpg" />
+        <media:credit>dikushin - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QMMpcQ/rs:fill:150:0/plain/lido-images/2026/12/16/fc65fda7-f123-436c-a5bf-dd512272aaf0.jpg" />
+      <media:credit>dikushin - stock.adobe.com</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355738/wird-von-uns-gesellschaftlich-erwartet-dass-wir-alle-kinder-liebenswert-finden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355738/wird-von-uns-gesellschaftlich-erwartet-dass-wir-alle-kinder-liebenswert-finden?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Radsport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/radsport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355984/radsport-pionier-ernesto-colnago-mit-94-jahren-gestorben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355984/radsport-pionier-ernesto-colnago-mit-94-jahren-gestorben?ref=rss</link>
+      <title>Radsport: Pionier Ernesto Colnago mit 94 Jahren gestorben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-YbRrw/rs:fill:150:0/plain/lido-images/2026/12/27/9e96e7bc-3b3b-4cd7-a578-1c4e8353a95f.jpg"&gt;Eddy Merckx und Tadej Pogacar feierten auf den Rädern des Italieners größte Erfolge. Colnago eröffnete 1954 sein eigenes Geschäft und prägte den Radsport über Jahrzehnte</description>
+      <pubDate>Sun, 27 Dec 2026 11:31:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-YbRrw/rs:fill:150:0/plain/lido-images/2026/12/27/9e96e7bc-3b3b-4cd7-a578-1c4e8353a95f.jpg" />
+        <media:content width="800" url="https://i.ds.at/0OmmDQ/rs:fill:800:0/plain/lido-images/2026/12/27/9e96e7bc-3b3b-4cd7-a578-1c4e8353a95f.jpg" />
+        <media:credit>imago sportfotodienst</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-YbRrw/rs:fill:150:0/plain/lido-images/2026/12/27/9e96e7bc-3b3b-4cd7-a578-1c4e8353a95f.jpg" />
+      <media:credit>imago sportfotodienst</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355183/pogacar-bam-berg-schneller-als-die-polizei-erlaubt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355183/pogacar-bam-berg-schneller-als-die-polizei-erlaubt?ref=rss</link>

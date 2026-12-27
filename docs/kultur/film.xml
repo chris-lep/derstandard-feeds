@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:03:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355359/courage-und-eigensinn-die-frau-die-sich-marlene-dietrich-nannte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355359/courage-und-eigensinn-die-frau-die-sich-marlene-dietrich-nannte?ref=rss</link>
+      <title>Courage und Eigensinn: Die Frau, die sich Marlene Dietrich nannte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MmpgAg/rs:fill:150:0/plain/lido-images/2026/12/21/c188b9b8-909b-4acb-a42f-3dd68d618524.jpg"&gt;Als fesche Lola in "Der blaue Engel" gelang ihr 1930 der Durchbruch. Am 27. Dezember wäre die 1992 in Paris verstorbene Filmdiva 125 Jahre alt geworden</description>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MmpgAg/rs:fill:150:0/plain/lido-images/2026/12/21/c188b9b8-909b-4acb-a42f-3dd68d618524.jpg" />
+        <media:content width="800" url="https://i.ds.at/QEnWZg/rs:fill:800:0/plain/lido-images/2026/12/21/c188b9b8-909b-4acb-a42f-3dd68d618524.jpg" />
+        <media:credit>Paramount Pictures</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MmpgAg/rs:fill:150:0/plain/lido-images/2026/12/21/c188b9b8-909b-4acb-a42f-3dd68d618524.jpg" />
+      <media:credit>Paramount Pictures</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355894/comedie-francaise-als-hommage-an-das-pariser-theater?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355894/comedie-francaise-als-hommage-an-das-pariser-theater?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/7P9OFg/rs:fill:150:0/plain/lido-images/2026/12/01/3543ea92-0a2b-424a-8f9a-ca98c3bf37e2.jpg" />
       <media:credit>EPA/DANIEL DEME</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352021/77-berlinale-hollywoodstar-willem-dafoe-wird-jurypr228sident?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352021/77-berlinale-hollywoodstar-willem-dafoe-wird-jurypr228sident?ref=rss</link>
-      <title>77. Berlinale: Hollywoodstar Willem Dafoe wird Jurypräsident</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg"&gt;Das Filmfestival findet von 10. bis 21. Februar in der deutschen Hauptstadt statt</description>
-      <pubDate>Tue, 01 Dec 2026 12:15:02 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
-        <media:content width="800" url="https://i.ds.at/NuZktQ/rs:fill:800:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
-        <media:credit>AFP/TIZIANA FABI</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/-VIi5A/rs:fill:150:0/plain/lido-images/2026/12/01/c77e57d5-fef9-4788-bf0d-1ecc1d226084.jpg" />
-      <media:credit>AFP/TIZIANA FABI</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mobilität.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mobilitaet.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353951/mercedes-c-400-4matic-weisst-du-wieviel-sternlein-stehen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353951/mercedes-c-400-4matic-weisst-du-wieviel-sternlein-stehen?ref=rss</link>
+      <title>Mercedes C 400 4matic: Weißt du wieviel Sternlein stehen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7O8Tkw/rs:fill:150:0/plain/lido-images/2026/12/13/9b10f3d8-d4a4-42bb-baae-415d1445986c.jpg"&gt;Die Modelloffensive zeigt: Mercedes ist technologisch wieder top. Ob die elektrische C-Klasse den fulminanten Lauf prolongieren kann? Viel ja und ein wenig nein</description>
+      <pubDate>Sun, 27 Dec 2026 09:10:08 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7O8Tkw/rs:fill:150:0/plain/lido-images/2026/12/13/9b10f3d8-d4a4-42bb-baae-415d1445986c.jpg" />
+        <media:content width="800" url="https://i.ds.at/p5SMOA/rs:fill:800:0/plain/lido-images/2026/12/13/9b10f3d8-d4a4-42bb-baae-415d1445986c.jpg" />
+        <media:credit>Andreas Stockinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7O8Tkw/rs:fill:150:0/plain/lido-images/2026/12/13/9b10f3d8-d4a4-42bb-baae-415d1445986c.jpg" />
+      <media:credit>Andreas Stockinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354797/designhighlights-2026-die-finger-die-uebung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354797/designhighlights-2026-die-finger-die-uebung?ref=rss</link>

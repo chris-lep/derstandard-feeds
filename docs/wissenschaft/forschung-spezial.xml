@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353364/wie-kinder-auf-den-geschmack-von-gemuese-kommen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353364/wie-kinder-auf-den-geschmack-von-gemuese-kommen?ref=rss</link>
+      <title>Wie Kinder auf den Geschmack von Gemüse kommen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wSYpAA/rs:fill:150:0/plain/lido-images/2026/09/08/fe789977-abd3-4315-b9fa-294a74a1cda5.jpg"&gt;Ein Forschungsprojekt zeigt, wie Kinder durch Neugier und Experimente Lust auf ausgewogene Ernährung entwickeln können</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wSYpAA/rs:fill:150:0/plain/lido-images/2026/09/08/fe789977-abd3-4315-b9fa-294a74a1cda5.jpg" />
+        <media:content width="800" url="https://i.ds.at/Dnd0Vw/rs:fill:800:0/plain/lido-images/2026/09/08/fe789977-abd3-4315-b9fa-294a74a1cda5.jpg" />
+        <media:credit>IMAGO/Rainer Berg</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wSYpAA/rs:fill:150:0/plain/lido-images/2026/09/08/fe789977-abd3-4315-b9fa-294a74a1cda5.jpg" />
+      <media:credit>IMAGO/Rainer Berg</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352265/woher-pflanzen-wissen-in-welche-richtung-sie-wachsen-muessen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352265/woher-pflanzen-wissen-in-welche-richtung-sie-wachsen-muessen?ref=rss</link>

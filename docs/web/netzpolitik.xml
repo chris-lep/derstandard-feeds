@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:30 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355593/warum-russland-neue-panzer-einlagert-statt-sie-an-die-front-zu-schicken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355593/warum-russland-neue-panzer-einlagert-statt-sie-an-die-front-zu-schicken?ref=rss</link>
+      <title>Warum Russland neue Panzer einlagert, statt sie an die Front zu schicken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Ce0Ksg/rs:fill:150:0/plain/lido-images/2026/08/23/2ca5f273-ae0e-41b6-8cef-e474d83e910d.jpg"&gt;Satellitenbilder zeigen volle russische Depots, während Angriffe in der Ukraine im Schlamm und Drohnenfeuer stecken bleiben. Dahinter steckt ein Taktikwechsel</description>
+      <pubDate>Sun, 27 Dec 2026 09:10:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Ce0Ksg/rs:fill:150:0/plain/lido-images/2026/08/23/2ca5f273-ae0e-41b6-8cef-e474d83e910d.jpg" />
+        <media:content width="800" url="https://i.ds.at/VTJtRw/rs:fill:800:0/plain/lido-images/2026/08/23/2ca5f273-ae0e-41b6-8cef-e474d83e910d.jpg" />
+        <media:credit>REUTERS/Sergey Pivovarov</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Ce0Ksg/rs:fill:150:0/plain/lido-images/2026/08/23/2ca5f273-ae0e-41b6-8cef-e474d83e910d.jpg" />
+      <media:credit>REUTERS/Sergey Pivovarov</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/l44BAw/rs:fill:150:0/plain/lido-images/2026/06/08/bacc68da-a124-451a-8fe7-1ba9fc4b5776.jpg" />
       <media:credit>AFP/KIRILL KUDRYAVTSEV</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung?ref=rss</link>
-      <title>Nvidia-Chef Huang versagte vor US-Kongress 138 Mal die Erinnerung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/2YUQLQ/rs:fill:150:0/plain/lido-images/2026/12/05/736622c9-ca9a-4a1a-8069-5e393342be83.jpg"&gt;Bei der Befragung im US-Kongress sagte Jensen Huang 138 Mal: "Ich kann mich nicht erinnern." Der Satz "Ich weiß nicht" fiel ebenfalls über 100 Mal</description>
-      <pubDate>Sat, 05 Dec 2026 08:28:52 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/2YUQLQ/rs:fill:150:0/plain/lido-images/2026/12/05/736622c9-ca9a-4a1a-8069-5e393342be83.jpg" />
-        <media:content width="800" url="https://i.ds.at/_gFcaw/rs:fill:800:0/plain/lido-images/2026/12/05/736622c9-ca9a-4a1a-8069-5e393342be83.jpg" />
-        <media:credit>REUTERS/Jonathan Ernst</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/2YUQLQ/rs:fill:150:0/plain/lido-images/2026/12/05/736622c9-ca9a-4a1a-8069-5e393342be83.jpg" />
-      <media:credit>REUTERS/Jonathan Ernst</media:credit>
     </item>
   </channel>
 </rss>

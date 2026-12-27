@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354532/endzeitstimmung-jeder-fuer-sich-im-bunker?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354532/endzeitstimmung-jeder-fuer-sich-im-bunker?ref=rss</link>
+      <title>Endzeitstimmung: Jeder für sich – im Bunker</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_y7HtQ/rs:fill:150:0/plain/lido-images/2026/12/18/897222d9-3e02-45c4-a4c4-01452adae571.jpg"&gt;Superreiche bauen gerade überall auf der Welt hochgesicherte Zufluchtsorte. Doch auch sonst ist eine "Verbunkerung" der Gesellschaft zu beobachten. Ein Essay von Peter Truschner</description>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_y7HtQ/rs:fill:150:0/plain/lido-images/2026/12/18/897222d9-3e02-45c4-a4c4-01452adae571.jpg" />
+        <media:content width="800" url="https://i.ds.at/p0g0CA/rs:fill:800:0/plain/lido-images/2026/12/18/897222d9-3e02-45c4-a4c4-01452adae571.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_y7HtQ/rs:fill:150:0/plain/lido-images/2026/12/18/897222d9-3e02-45c4-a4c4-01452adae571.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354309/buchtipps-der-woche-die-bachmann-rauhnaechte-und-eine-basilika?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354309/buchtipps-der-woche-die-bachmann-rauhnaechte-und-eine-basilika?ref=rss</link>
+      <title>Buchtipps der Woche: Die Bachmann, Rauhnächte und eine Basilika</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/wGUvoQ/rs:fill:150:0/plain/lido-images/2026/12/21/d6590ee2-f1c0-4bf9-9e14-a5115cf12c59.jpg"&gt;Von der illustrierten Biografie über den Krimi bis zur Lyrik, vom Kinderbuch bis zum Bildband: die aktuellen Empfehlungen der ALBUM-Redaktion</description>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/wGUvoQ/rs:fill:150:0/plain/lido-images/2026/12/21/d6590ee2-f1c0-4bf9-9e14-a5115cf12c59.jpg" />
+        <media:content width="800" url="https://i.ds.at/vk4meg/rs:fill:800:0/plain/lido-images/2026/12/21/d6590ee2-f1c0-4bf9-9e14-a5115cf12c59.jpg" />
+        <media:credit>Jacoby &amp; Stuart</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/wGUvoQ/rs:fill:150:0/plain/lido-images/2026/12/21/d6590ee2-f1c0-4bf9-9e14-a5115cf12c59.jpg" />
+      <media:credit>Jacoby &amp; Stuart</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354570/bedeuten-textnachrichten-ki-und-rechtschreibprogramme-das-ende-der-rechtschreibung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354570/bedeuten-textnachrichten-ki-und-rechtschreibprogramme-das-ende-der-rechtschreibung?ref=rss</link>
+      <title>Bedeuten Textnachrichten, KI und Rechtschreibprogramme das Ende der Rechtschreibung?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AB1zMQ/rs:fill:150:0/plain/lido-images/2026/12/16/60a5fe45-7f06-4bfb-9cdd-f38cc7a111a1.jpg"&gt;Von der Herausforderung, die Verschriftung der Sprache zu regeln. Eine persönliche Bilanz nach 22 Jahren Rechtschreibrat von Ludwig Laher</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AB1zMQ/rs:fill:150:0/plain/lido-images/2026/12/16/60a5fe45-7f06-4bfb-9cdd-f38cc7a111a1.jpg" />
+        <media:content width="800" url="https://i.ds.at/hDDUNg/rs:fill:800:0/plain/lido-images/2026/12/16/60a5fe45-7f06-4bfb-9cdd-f38cc7a111a1.jpg" />
+        <media:credit>via www.imago-images.de</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AB1zMQ/rs:fill:150:0/plain/lido-images/2026/12/16/60a5fe45-7f06-4bfb-9cdd-f38cc7a111a1.jpg" />
+      <media:credit>via www.imago-images.de</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354533/ueber-ki-oder-das-ende-der-arbeitsgesellschaft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354533/ueber-ki-oder-das-ende-der-arbeitsgesellschaft?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ZAFdHg/rs:fill:150:0/plain/lido-images/2026/12/08/330bb1cb-be93-4ce0-a396-c6d635060f09.jpg" />
       <media:credit>Ishan Fürlinger</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000350650/album-adventkalender-tuer-12-vom-fremdsein-jenseits-der-armut?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000350650/album-adventkalender-tuer-12-vom-fremdsein-jenseits-der-armut?ref=rss</link>
-      <title>ALBUM-Adventkalender, Tür 12: Vom Fremdsein jenseits der Armut</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Z7BKMA/rs:fill:150:0/plain/lido-images/2026/11/30/1a8bb10e-fa7e-4ee5-b831-40f05c688637.jpg"&gt;Hala Alyans Roman "Häuser aus Sand" ist eine bewegende Familiengeschichte über Vertreibung und Heimatlosigkeit abseits von prekären Lebensumständen</description>
-      <pubDate>Sat, 12 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Z7BKMA/rs:fill:150:0/plain/lido-images/2026/11/30/1a8bb10e-fa7e-4ee5-b831-40f05c688637.jpg" />
-        <media:content width="800" url="https://i.ds.at/Uk7cCg/rs:fill:800:0/plain/lido-images/2026/11/30/1a8bb10e-fa7e-4ee5-b831-40f05c688637.jpg" />
-        <media:credit>Der Standard / Machado</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Z7BKMA/rs:fill:150:0/plain/lido-images/2026/11/30/1a8bb10e-fa7e-4ee5-b831-40f05c688637.jpg" />
-      <media:credit>Der Standard / Machado</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353585/salzburger-festspielzentrum-wird-eine-ganzjahresspielstaette?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353585/salzburger-festspielzentrum-wird-eine-ganzjahresspielstaette?ref=rss</link>
-      <title>Salzburger Festspielzentrum wird eine Ganzjahresspielstätte</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/YN1MBw/rs:fill:150:0/plain/lido-images/2026/12/11/2da61e15-575d-4a3e-8a01-174c00d38dcb.jpg"&gt;Privatspende von zwölf Millionen Euro ermöglichte innovatives Architekturprojekt in der Altstadt. Festspiele wollen sich damit auch für Einheimische öffnen</description>
-      <pubDate>Fri, 11 Dec 2026 14:30:49 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/YN1MBw/rs:fill:150:0/plain/lido-images/2026/12/11/2da61e15-575d-4a3e-8a01-174c00d38dcb.jpg" />
-        <media:content width="800" url="https://i.ds.at/o_cusQ/rs:fill:800:0/plain/lido-images/2026/12/11/2da61e15-575d-4a3e-8a01-174c00d38dcb.jpg" />
-        <media:credit>SF/Stefan Zauner</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/YN1MBw/rs:fill:150:0/plain/lido-images/2026/12/11/2da61e15-575d-4a3e-8a01-174c00d38dcb.jpg" />
-      <media:credit>SF/Stefan Zauner</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353379/voliere-im-boerserl-oder-beethoven-streicheln-sympathietraeger-fuer-den-euro?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353379/voliere-im-boerserl-oder-beethoven-streicheln-sympathietraeger-fuer-den-euro?ref=rss</link>
-      <title>Voliere im Börserl oder Beethoven streicheln? Sympathieträger für den Euro</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/pJEv3A/rs:fill:150:0/plain/lido-images/2026/12/09/993aaaa3-ab9d-432f-9b06-c2fc760cca07.jpg"&gt;Die EZB will bis Jahresende über das Design ihrer Banknoten entscheiden. Kultur oder Natur? Es gibt für beides (nicht ernst gemeinte) gute Gründe</description>
-      <pubDate>Fri, 11 Dec 2026 11:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/pJEv3A/rs:fill:150:0/plain/lido-images/2026/12/09/993aaaa3-ab9d-432f-9b06-c2fc760cca07.jpg" />
-        <media:content width="800" url="https://i.ds.at/FnDsdA/rs:fill:800:0/plain/lido-images/2026/12/09/993aaaa3-ab9d-432f-9b06-c2fc760cca07.jpg" />
-        <media:credit>REUTERS/Heiko Becker</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/pJEv3A/rs:fill:150:0/plain/lido-images/2026/12/09/993aaaa3-ab9d-432f-9b06-c2fc760cca07.jpg" />
-      <media:credit>REUTERS/Heiko Becker</media:credit>
     </item>
   </channel>
 </rss>

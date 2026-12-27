@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355285/tatort-abschied-von-bibi-und-moritz-ein-abgang-der-sich-gewaschen-hat?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355285/tatort-abschied-von-bibi-und-moritz-ein-abgang-der-sich-gewaschen-hat?ref=rss</link>
+      <title>"Tatort"-Abschied von Bibi und Moritz: Ein Abgang, der sich gewaschen hat</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/o-LSow/rs:fill:150:0/plain/lido-images/2026/12/21/60007d78-ac3e-4554-88a7-cbb27bc48ea0.jpg"&gt;Eine "stille Geschichte, die berührt", habe man gewollt, sagen Neuhauser und Krassnitzer über ihren letzten Fall. Das ist halbgut gelungen, praktisch fehlt es "Dann sind wir Helden" an Saft – Sonntag in ORF und ARD</description>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/o-LSow/rs:fill:150:0/plain/lido-images/2026/12/21/60007d78-ac3e-4554-88a7-cbb27bc48ea0.jpg" />
+        <media:content width="800" url="https://i.ds.at/s6VPzg/rs:fill:800:0/plain/lido-images/2026/12/21/60007d78-ac3e-4554-88a7-cbb27bc48ea0.jpg" />
+        <media:credit>ORF/Petro Domenigg</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/o-LSow/rs:fill:150:0/plain/lido-images/2026/12/21/60007d78-ac3e-4554-88a7-cbb27bc48ea0.jpg" />
+      <media:credit>ORF/Petro Domenigg</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355306/der-neue-harry-potter-dominic-mclaughlin-tritt-ein-schweres-erbe-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355306/der-neue-harry-potter-dominic-mclaughlin-tritt-ein-schweres-erbe-an?ref=rss</link>
+      <title>Der neue "Harry Potter": Dominic McLaughlin tritt ein schweres Erbe an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ne3Wsw/rs:fill:150:0/plain/lido-images/2026/12/21/22b5dd4f-73fd-4744-82bf-8d44326f3ef3.jpg"&gt;Der zwölfjährige Schotte folgt in der HBO-Serie auf Daniel Radcliffe. Mit Rundbrille, Blitznarbe und den hohen Erwartungen von Millionen Fans</description>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ne3Wsw/rs:fill:150:0/plain/lido-images/2026/12/21/22b5dd4f-73fd-4744-82bf-8d44326f3ef3.jpg" />
+        <media:content width="800" url="https://i.ds.at/qk_WLg/rs:fill:800:0/plain/lido-images/2026/12/21/22b5dd4f-73fd-4744-82bf-8d44326f3ef3.jpg" />
+        <media:credit>AFP/TOBY SHEPHEARD</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ne3Wsw/rs:fill:150:0/plain/lido-images/2026/12/21/22b5dd4f-73fd-4744-82bf-8d44326f3ef3.jpg" />
+      <media:credit>AFP/TOBY SHEPHEARD</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354530/fernsehgeschichten-mit-krassnitzer-und-fellner-independence-day-tv-tipps-fuer-sonntag?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354530/fernsehgeschichten-mit-krassnitzer-und-fellner-independence-day-tv-tipps-fuer-sonntag?ref=rss</link>
+      <title>"Fernsehgeschichte(n)" mit Krassnitzer und Fellner, "Independence Day": TV-Tipps für Sonntag</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/BzZwMw/rs:fill:150:0/plain/lido-images/2026/12/16/bb375204-9616-4b19-8df9-37df67a14114.jpg"&gt;"Der Schuh des Manitu – Extra Large", "Die Hochzeit meines besten Freundes" – Mit Radiotipps</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/BzZwMw/rs:fill:150:0/plain/lido-images/2026/12/16/bb375204-9616-4b19-8df9-37df67a14114.jpg" />
+        <media:content width="800" url="https://i.ds.at/VfOkXg/rs:fill:800:0/plain/lido-images/2026/12/16/bb375204-9616-4b19-8df9-37df67a14114.jpg" />
+        <media:credit>ORF</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/BzZwMw/rs:fill:150:0/plain/lido-images/2026/12/16/bb375204-9616-4b19-8df9-37df67a14114.jpg" />
+      <media:credit>ORF</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355500/der-koenig-und-der-gaukler-worueber-charles-iii-und-idris-elba-in-balmoral-redeten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355500/der-koenig-und-der-gaukler-worueber-charles-iii-und-idris-elba-in-balmoral-redeten?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/pMvIAQ/rs:fill:150:0/plain/lido-images/2026/12/17/806fd2c2-0fb8-4ead-9488-f32000973b4c.jpg" />
       <media:credit>KAROLINA WOJTASIK/Netflix</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354302/was-nach-dem-flugzeugabsturz-in-den-anden-passierte-netflix-doku-jenseits-der-gesellschaft?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354302/was-nach-dem-flugzeugabsturz-in-den-anden-passierte-netflix-doku-jenseits-der-gesellschaft?ref=rss</link>
-      <title>Was nach dem Flugzeugabsturz in den Anden passierte: Netflix-Doku "Jenseits der Gesellschaft"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/n_46DQ/rs:fill:150:0/plain/lido-images/2026/12/10/85796573-9f2b-433e-9a7b-8245a4dd1de0.jpg"&gt;Heute streamen: 72 Tage überlebten die Insassen eines 1972 in den Anden abgestürzten Flugzeugs unter extremen Bedingungen. Die Doku fragt, was nach der Rettung passierte</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/n_46DQ/rs:fill:150:0/plain/lido-images/2026/12/10/85796573-9f2b-433e-9a7b-8245a4dd1de0.jpg" />
-        <media:content width="800" url="https://i.ds.at/RdYngA/rs:fill:800:0/plain/lido-images/2026/12/10/85796573-9f2b-433e-9a7b-8245a4dd1de0.jpg" />
-        <media:credit>Netflix</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/n_46DQ/rs:fill:150:0/plain/lido-images/2026/12/10/85796573-9f2b-433e-9a7b-8245a4dd1de0.jpg" />
-      <media:credit>Netflix</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354713/schweinsteiger-bei-minigolfshow-zlatan-ibrahimovic-koennte-ich-mir-gut-vorstellen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354713/schweinsteiger-bei-minigolfshow-zlatan-ibrahimovic-koennte-ich-mir-gut-vorstellen?ref=rss</link>
-      <title>Schweinsteiger bei Minigolfshow: "Zlatan Ibrahimović könnte ich mir gut vorstellen"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/farnbA/rs:fill:150:0/plain/lido-images/2026/12/17/676300fb-44e8-4702-99bd-42bcade8ae94.jpg"&gt;Der ARD-Fußballexperte wechselt kurzzeitig das Genre, um auf Amazon Prime "Holey Moley – Minigolf Extreme" zu hosten. Er spricht über Fußball, Skifahren und Golf</description>
-      <pubDate>Fri, 18 Dec 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/farnbA/rs:fill:150:0/plain/lido-images/2026/12/17/676300fb-44e8-4702-99bd-42bcade8ae94.jpg" />
-        <media:content width="800" url="https://i.ds.at/Q018xQ/rs:fill:800:0/plain/lido-images/2026/12/17/676300fb-44e8-4702-99bd-42bcade8ae94.jpg" />
-        <media:credit>Amazon Prime</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/farnbA/rs:fill:150:0/plain/lido-images/2026/12/17/676300fb-44e8-4702-99bd-42bcade8ae94.jpg" />
-      <media:credit>Amazon Prime</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354957/popstar-justin-timberlake-in-doku-serie-ich-wurde-missbraucht?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354957/popstar-justin-timberlake-in-doku-serie-ich-wurde-missbraucht?ref=rss</link>
-      <title>Popstar Justin Timberlake in Doku-Serie: "Ich wurde missbraucht"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/nIuf7A/rs:fill:150:0/plain/lido-images/2026/12/18/4cb5bda1-92cb-4139-8cf6-cae145c0e57e.jpg"&gt;Vater des 45-Jährigen berichtet von Vorfall in baptistischer Kindertagesstätte</description>
-      <pubDate>Fri, 18 Dec 2026 08:57:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/nIuf7A/rs:fill:150:0/plain/lido-images/2026/12/18/4cb5bda1-92cb-4139-8cf6-cae145c0e57e.jpg" />
-        <media:content width="800" url="https://i.ds.at/vr52LA/rs:fill:800:0/plain/lido-images/2026/12/18/4cb5bda1-92cb-4139-8cf6-cae145c0e57e.jpg" />
-        <media:credit>EPA/IAN LANGSDON</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/nIuf7A/rs:fill:150:0/plain/lido-images/2026/12/18/4cb5bda1-92cb-4139-8cf6-cae145c0e57e.jpg" />
-      <media:credit>EPA/IAN LANGSDON</media:credit>
     </item>
   </channel>
 </rss>

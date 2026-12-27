@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355554/was-tun-mit-donald?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355554/was-tun-mit-donald?ref=rss</link>
+      <title>Was tun mit Donald?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jVNUfw/rs:fill:150:0/plain/lido-images/2026/12/27/0c196f20-cc87-40a0-8638-9c5462a5986d.jpg"&gt;Die Verwendungsmöglichkeiten für lahme Enten sind limitiert und von überschaubarem Nutzen</description>
+      <pubDate>Sun, 27 Dec 2026 11:13:52 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jVNUfw/rs:fill:150:0/plain/lido-images/2026/12/27/0c196f20-cc87-40a0-8638-9c5462a5986d.jpg" />
+        <media:content width="800" url="https://i.ds.at/jjMalw/rs:fill:800:0/plain/lido-images/2026/12/27/0c196f20-cc87-40a0-8638-9c5462a5986d.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/JOE R</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jVNUfw/rs:fill:150:0/plain/lido-images/2026/12/27/0c196f20-cc87-40a0-8638-9c5462a5986d.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/JOE R</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355614/gerade-in-digitalen-zeiten-sind-die-weihnachtsfeiertage-sinnvoller-denn-je?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355614/gerade-in-digitalen-zeiten-sind-die-weihnachtsfeiertage-sinnvoller-denn-je?ref=rss</link>
