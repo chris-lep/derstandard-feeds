@@ -65,10 +65,10 @@ Add a `[[feed]]` block with `slug`, `name` and `path` to
 `[departments]`. `state/sections.json` lists the section path of every recent
 article, and each run logs the paths that ended up in the catch-all feeds, so
 sections that deserve a feed of their own show up in the workflow log. From then
-on, articles of that section go to the new feed instead of the catch-all feed,
-which also drops those it already has. The new feed starts with
-the matching articles still in the official feed, which covers the last few
-days. The landing page and the OPML file pick up the new feed on the next run.
+on, articles of that section go to the new feed instead of the catch-all feed.
+Those the catch-all feed has at that time (the newest 50 articles, about the last
+ten days in the busiest departments) move over too. The landing page and the OPML
+file pick up the new feed on the next run.
 
 Slugs are public URLs: changing one breaks existing subscriptions.
 

@@ -5,6 +5,13 @@ interface are the feed URLs: removing or renaming one is a major version, new fe
 and features are a minor one, fixes a patch. The automatic feed updates have no
 version.
 
+## [1.2.0] - 2026-12-27
+
+### Changed
+
+- A new feed starts with the matching articles that other feeds of the department have
+  published so far, not only with those still in the official feed.
+
 ## [1.1.1] - 2026-12-27
 
 ### Fixed
@@ -41,5 +48,6 @@ version.
 
 - Feeds for the sections of derStandard Wissenschaft.
 
+[1.2.0]: https://github.com/chris-lep/derstandard-feeds/releases/tag/v1.2.0
 [1.1.1]: https://github.com/chris-lep/derstandard-feeds/releases/tag/v1.1.1
 [1.1.0]: https://github.com/chris-lep/derstandard-feeds/releases/tag/v1.1.0

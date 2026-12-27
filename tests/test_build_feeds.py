@@ -366,7 +366,7 @@ class UpdateFeedTest(unittest.TestCase):
 
     def test_drops_old_articles_taken_by_another_feed(self) -> None:
         bf.update_feed(FEED, "https://x.io", items(ITEM_A, ITEM_C), self.docs)
-        bf.update_feed(FEED, "https://x.io", items(ITEM_B), self.docs, frozenset({"1"}))
+        bf.update_feed(FEED, "https://x.io", items(ITEM_B), self.docs, drop=frozenset({"1"}))
         self.assertEqual(self.feed_ids(), ["2", "3"])
 
     def test_keeps_articles_that_left_the_source(self) -> None:
@@ -686,7 +686,7 @@ class RunFailureTest(unittest.TestCase):
             ):
                 self.assertEqual(bf.main(), code)
 
-    def test_new_feed_takes_long_published_articles_out_of_the_catch_all(self) -> None:
+    def test_new_feed_takes_over_long_published_articles(self) -> None:
         bf.run(self.paths, TODAY)
         self.pages["https://w"] = source_xml()  # articles 1 and 2 left the source
         later = TODAY + dt.timedelta(days=bf.FORGET_AFTER_DAYS + 10)
@@ -695,6 +695,19 @@ class RunFailureTest(unittest.TestCase):
         self.configure('[[feed]]\nslug = "w/zeit"\nname = "Z"\npath = "w/zeit"\n')
         bf.run(self.paths, later)
         self.assertEqual(self.feed_ids("w/other"), [])
+        self.assertCountEqual(self.feed_ids("w/zeit"), ["1", "2"])
+        before = (self.paths.docs / "w/zeit.xml").read_bytes()
+        bf.run(self.paths, later)
+        self.assertEqual((self.paths.docs / "w/zeit.xml").read_bytes(), before)
+
+    def test_current_version_of_a_moved_article_wins(self) -> None:
+        bf.run(self.paths, TODAY)
+        self.pages["https://w"] = source_xml(ITEM_A.replace("Teaser 1", "Edited teaser"))
+        self.configure('[[feed]]\nslug = "w/zeit"\nname = "Z"\npath = "w/zeit"\n')
+        bf.run(self.paths, TODAY)
+        moved = bf.parse_items((self.paths.docs / "w/zeit.xml").read_bytes())
+        teasers = {bf.article_id(item): item.findtext("description") for item in moved}
+        self.assertEqual(teasers, {"1": "Edited teaser", "2": "Teaser 2"})
 
 
 if __name__ == "__main__":

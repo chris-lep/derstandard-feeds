@@ -33,12 +33,13 @@ import tomllib
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
 log = logging.getLogger("build_feeds")
 
-VERSION = "1.1.1"  # also in pyproject.toml; see "Releases" in README.md
+VERSION = "1.2.0"  # also in pyproject.toml; see "Releases" in README.md
 REPO_URL = "https://github.com/chris-lep/derstandard-feeds"
 SITE = "https://www.derstandard.at"
 NEWSROOM = f"{SITE}/rss"  # derStandard's feed of all departments
@@ -470,8 +471,8 @@ def select_items(
 
 def taken_elsewhere(feed: Feed, feeds: list[Feed], state: State) -> frozenset[str]:
     """The articles with a known section path that another feed takes now, e.g.
-    after a feed for a more specific section was added. They leave `feed` too, not
-    only the articles still in the source."""
+    after a feed for a more specific section was added. They leave `feed`, also those
+    no longer in the source; the other feed takes them over (see moved_here)."""
     mine = None if feed.other else feed
     return frozenset(
         aid
@@ -499,11 +500,23 @@ def last_build(xml: bytes) -> dt.datetime | None:
         return None
 
 
-def published_articles(feeds: list[Feed], docs: Path) -> frozenset[str]:
-    """The IDs of all articles in the feed files as they are now."""
-    files = [docs / f"{feed.slug}.xml" for feed in feeds]
-    items = [item for file in files if file.exists() for item in parse_items(file.read_bytes())]
-    return frozenset(aid for item in items if (aid := article_id(item)))
+def published_items(feeds: list[Feed], docs: Path) -> dict[str, list[ET.Element]]:
+    """The items in the feed files as they are now, by slug."""
+    files = {feed.slug: docs / f"{feed.slug}.xml" for feed in feeds}
+    return {
+        slug: parse_items(file.read_bytes()) if file.exists() else []
+        for slug, file in files.items()
+    }
+
+
+def moved_here(
+    feed: Feed, feeds: list[Feed], published: dict[str, list[ET.Element]], state: State
+) -> list[ET.Element]:
+    """The articles in other feeds of the same source that belong in `feed` now, so
+    that a new feed starts with the articles published so far."""
+    others = [other for other in feeds if other.source == feed.source and other is not feed]
+    items = [item for other in others for item in published[other.slug]]
+    return select_items(feed, feeds, items, state)
 
 
 def update_feed(
@@ -511,24 +524,26 @@ def update_feed(
     site_url: str,
     matching: list[ET.Element],
     docs: Path,
+    moved: Sequence[ET.Element] = (),
     drop: frozenset[str] = frozenset(),
 ) -> bool:
     """Merge `matching` into docs/<slug>.xml if that changes it. Returns True if written.
 
-    Articles in `drop` are removed from the old items. Changes to the feed's
-    settings (title, description, ...) count as changes, a different
-    lastBuildDate alone does not.
+    Old items are those in the file, without the articles in `drop`, and those `moved`
+    from other feeds. Changes to the feed's settings (title, description, ...) count as
+    changes, a different lastBuildDate alone does not.
     """
     path = docs / f"{feed.slug}.xml"
     old_xml = path.read_bytes() if path.exists() else b""
     old = [item for item in parse_items(old_xml) if article_id(item) not in drop] if old_xml else []
-    new = merge_items(old, matching, feed.max_items)
+    new = merge_items([*moved, *old], matching, feed.max_items)
     built = last_build(old_xml) if old_xml else None
     changed = built is None or render_feed(feed, site_url, new, built) != old_xml
     log.info(
-        "%s: %d matching in source, %d in feed%s",
+        "%s: %d matching in source, %d from other feeds, %d in feed%s",
         feed.slug,
         len(matching),
+        len(moved),
         len(new),
         "" if changed else ", unchanged",
     )
@@ -764,7 +779,9 @@ def run(paths: Paths, today: dt.date) -> list[str]:
     if lookups >= MIN_LOOKUPS_TO_JUDGE and failures == lookups:
         raise LookupFailedError(f"all {lookups} article lookups failed")
 
-    forget_old(state, today, keep=published_articles(feeds, paths.docs))
+    published = published_items(feeds, paths.docs)
+    in_feeds = frozenset(article_id(item) or "" for items in published.values() for item in items)
+    forget_old(state, today, keep=in_feeds)
     save_state(paths.state, state)
     for feed in feeds:
         if feed.source not in sources:
@@ -772,8 +789,9 @@ def run(paths: Paths, today: dt.date) -> list[str]:
         matching = select_items(feed, feeds, sources[feed.source], state)
         if feed.other:
             log_uncovered(feed, matching, state)
+        moved = moved_here(feed, feeds, published, state)
         drop = taken_elsewhere(feed, feeds, state)
-        update_feed(feed, config.site_url, matching, paths.docs, drop)
+        update_feed(feed, config.site_url, matching, paths.docs, moved, drop)
     list_changed = update_feed_list(paths.feed_list, config, today)
     update_pages(config, paths.docs, INDEX_TEMPLATE.read_text("utf-8"), list_changed)
     return unreadable
