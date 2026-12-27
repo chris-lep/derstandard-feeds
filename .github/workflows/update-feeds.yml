@@ -2,9 +2,10 @@ name: Update feeds
 
 on:
   schedule:
-    # Twice a day, Vienna time. Minute 7 avoids the top-of-hour load peak,
-    # which GitHub documents as a cause of delayed scheduled runs.
-    - cron: "7 6,18 * * *"
+    # Every six hours, Vienna time. GitHub starts most runs hours late and drops
+    # some; with four a day, a dropped run matters little. Minute 7 avoids the
+    # top-of-hour load peak, which GitHub documents as a cause of delays.
+    - cron: "7 0,6,12,18 * * *"
       timezone: "Europe/Vienna"
   workflow_dispatch: # manual run from the Actions tab
 

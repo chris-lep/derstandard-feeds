@@ -8,9 +8,9 @@ that have no feed of their own. Not affiliated with derStandard.
 The [landing page](https://chris-lep.github.io/derstandard-feeds/) lists every feed and
 offers them as an OPML file to import into a feed reader, all at once or a selection.
 
-A GitHub Actions workflow updates the feeds twice a day. It is scheduled for 06:07
-and 18:07 Vienna time, but GitHub usually starts it several hours late and sometimes
-skips a run.
+A GitHub Actions workflow updates the feeds up to four times a day. It is scheduled
+for 00:07, 06:07, 12:07 and 18:07 Vienna time, but GitHub often starts it several
+hours late and sometimes skips a run.
 
 ## How it works
 
@@ -53,7 +53,7 @@ something changed.
 
 The official feeds hold a limited number of articles, at least the last day and a
 half or so in the busiest departments (Panorama, Sport) and much more in others. A
-single missed run therefore loses nothing, but two days without a run could.
+few missed runs therefore lose nothing, but two days without a run could.
 
 If an official feed can't be read, the feeds of that department stay as they are, the
 others are updated, and the workflow run is marked as failed.
