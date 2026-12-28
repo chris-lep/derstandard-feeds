@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356134/20-kilogramm-feuerwerksk246rper-bei-jugendlichen-in-wien-sichergestellt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356134/20-kilogramm-feuerwerksk246rper-bei-jugendlichen-in-wien-sichergestellt?ref=rss</link>
+      <title>20 Kilogramm Feuerwerkskörper bei Jugendlichen in Wien sichergestellt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/h_EtRg/rs:fill:150:0/plain/lido-images/2026/12/28/5b4b7c79-81fb-43c5-a133-6580f14df5f6.jpg"&gt;Ein 13-Jähriger und ein 16-Jähriger sowie ihre Erziehungsberechtigte wurden angezeigt. In Kärnten zog sich ein Jugendlicher mit einem Böller eine schwere Handverletzung zu</description>
+      <pubDate>Mon, 28 Dec 2026 12:52:54 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/h_EtRg/rs:fill:150:0/plain/lido-images/2026/12/28/5b4b7c79-81fb-43c5-a133-6580f14df5f6.jpg" />
+        <media:content width="800" url="https://i.ds.at/qcskEw/rs:fill:800:0/plain/lido-images/2026/12/28/5b4b7c79-81fb-43c5-a133-6580f14df5f6.jpg" />
+        <media:credit>APA/LPD WIEN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/h_EtRg/rs:fill:150:0/plain/lido-images/2026/12/28/5b4b7c79-81fb-43c5-a133-6580f14df5f6.jpg" />
+      <media:credit>APA/LPD WIEN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356120/nach-zw246lf-stunden-25-j228hriger-aus-wiener-kanalisation-gerettet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356120/nach-zw246lf-stunden-25-j228hriger-aus-wiener-kanalisation-gerettet?ref=rss</link>
+      <title>Wusste nicht, wie er dort hinkam: 25-Jähriger nach zwölf Stunden aus Wiener Kanalisation gerettet</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg"&gt;Der Mann kann sich nicht daran erinnern, wie er nach einem Lokalbesuch in der Kanalisation landete. Die Einsatzkosten muss er selbst zahlen</description>
+      <pubDate>Mon, 28 Dec 2026 12:24:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:content width="800" url="https://i.ds.at/_paL5Q/rs:fill:800:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+        <media:credit>Christian Fischer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg" />
+      <media:credit>Christian Fischer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355925/grosseinsatz-in-wohnhausanlage-in-wien-floridsdorf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355925/grosseinsatz-in-wohnhausanlage-in-wien-floridsdorf?ref=rss</link>

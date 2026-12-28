@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354573/ermittlungen-gegen-orf-mitarbeiterin-koennten-2027-abgeschlossen-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354573/ermittlungen-gegen-orf-mitarbeiterin-koennten-2027-abgeschlossen-werden?ref=rss</link>
+      <title>Ermittlungen gegen ORF-Mitarbeiterin könnten 2027 abgeschlossen werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1yim_Q/rs:fill:150:0/plain/lido-images/2026/12/23/7ac69b38-0f0f-498a-80b2-efda6f460e33.jpg"&gt;Medienmenschen 2027, Teil 7 – Eine ORF-Mitarbeiterin brachte im März 2026 den amtierenden ORF-General Roland Weißmann zum Rücktritt. Er brachte eine Sachverhaltsdarstellung gegen sie ein</description>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1yim_Q/rs:fill:150:0/plain/lido-images/2026/12/23/7ac69b38-0f0f-498a-80b2-efda6f460e33.jpg" />
+        <media:content width="800" url="https://i.ds.at/1CJzwg/rs:fill:800:0/plain/lido-images/2026/12/23/7ac69b38-0f0f-498a-80b2-efda6f460e33.jpg" />
+        <media:credit>Symbolhafte Illustration erstellt mit Microsoft Copilot / Logo: STANDARD Visuals</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1yim_Q/rs:fill:150:0/plain/lido-images/2026/12/23/7ac69b38-0f0f-498a-80b2-efda6f460e33.jpg" />
+      <media:credit>Symbolhafte Illustration erstellt mit Microsoft Copilot / Logo: STANDARD Visuals</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355995/moelzers-zur-zeit-laesst-russischen-botschafter-ueber-oesterreich-wettern?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355995/moelzers-zur-zeit-laesst-russischen-botschafter-ueber-oesterreich-wettern?ref=rss</link>
+      <title>Mölzers "Zur Zeit" lässt russischen Botschafter über Österreich wettern</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GyNEng/rs:fill:150:0/plain/lido-images/2026/12/27/6a6b7337-bd8e-492d-b60c-3168004998a1.jpg"&gt;Im Interview mit FPÖ-Urgestein Andreas Mölzer sieht Botschafter Andrej Grosow eine "tiefe Krise" mit Österreich. Kreml-Propagandist Patrick Poppel war beim Gespräch dabei</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GyNEng/rs:fill:150:0/plain/lido-images/2026/12/27/6a6b7337-bd8e-492d-b60c-3168004998a1.jpg" />
+        <media:content width="800" url="https://i.ds.at/rep_Zg/rs:fill:800:0/plain/lido-images/2026/12/27/6a6b7337-bd8e-492d-b60c-3168004998a1.jpg" />
+        <media:credit>APA/MAX SLOVENCIK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GyNEng/rs:fill:150:0/plain/lido-images/2026/12/27/6a6b7337-bd8e-492d-b60c-3168004998a1.jpg" />
+      <media:credit>APA/MAX SLOVENCIK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355986/tatort-finale-mit-krassnitzer-und-neuhauser-schoener-gehts-nicht-oder-fehlt-der-saft?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355986/tatort-finale-mit-krassnitzer-und-neuhauser-schoener-gehts-nicht-oder-fehlt-der-saft?ref=rss</link>

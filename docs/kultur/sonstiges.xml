@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354638/man-spricht-von-geistesklarheit-am-ende-des-lebens?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354638/man-spricht-von-geistesklarheit-am-ende-des-lebens?ref=rss</link>
+      <title>Man spricht von "Geistesklarheit am Ende des Lebens"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/U5jOlA/rs:fill:150:0/plain/lido-images/2026/12/18/c0e04d08-269b-4bb7-a945-1b4283447c66.jpg"&gt;Der Wiener Kognitionsforscher Alexander Batthyány wurde durch die zuletzt sehr luziden Phasen seiner dementen Großmutter auf sein Forschungsthema gebracht</description>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/U5jOlA/rs:fill:150:0/plain/lido-images/2026/12/18/c0e04d08-269b-4bb7-a945-1b4283447c66.jpg" />
+        <media:content width="800" url="https://i.ds.at/xcXPKQ/rs:fill:800:0/plain/lido-images/2026/12/18/c0e04d08-269b-4bb7-a945-1b4283447c66.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/U5jOlA/rs:fill:150:0/plain/lido-images/2026/12/18/c0e04d08-269b-4bb7-a945-1b4283447c66.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356033/neujahrskonzert-sokhiev-wir-musiker-k246nnen-keinen-krieg-wollen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356033/neujahrskonzert-sokhiev-wir-musiker-k246nnen-keinen-krieg-wollen?ref=rss</link>
+      <title>Neujahrskonzert-Dirigent Sokhiev: "Wir Musiker können keinen Krieg wollen"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/CK0yhg/rs:fill:150:0/plain/lido-images/2026/12/28/0b0aa6d8-dccf-49ea-8dc1-3906c85dc697.jpg"&gt;Der russische Künstler sprach sich nach Kritik gegen den Krieg aus: "Politiker sollen sich Musiker zum Vorbild nehmen und uns nicht für ihre Fehler büßen lassen"</description>
+      <pubDate>Mon, 28 Dec 2026 07:27:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/CK0yhg/rs:fill:150:0/plain/lido-images/2026/12/28/0b0aa6d8-dccf-49ea-8dc1-3906c85dc697.jpg" />
+        <media:content width="800" url="https://i.ds.at/Z_IXOw/rs:fill:800:0/plain/lido-images/2026/12/28/0b0aa6d8-dccf-49ea-8dc1-3906c85dc697.jpg" />
+        <media:credit>Marc Brenner/Warner Classics</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/CK0yhg/rs:fill:150:0/plain/lido-images/2026/12/28/0b0aa6d8-dccf-49ea-8dc1-3906c85dc697.jpg" />
+      <media:credit>Marc Brenner/Warner Classics</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355390/zum-ende-des-jahres-einige-gedanken-zum-ende-der-welt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355390/zum-ende-des-jahres-einige-gedanken-zum-ende-der-welt?ref=rss</link>
@@ -677,34 +705,6 @@
         <media:credit>Campus Verlag</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/RGZQaQ/rs:fill:150:0/plain/lido-images/2026/12/08/02659547-48db-4d15-b46d-eed5632103ff.jpg" />
-      <media:credit>Campus Verlag</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353287/die-gormenghast-saga-duester-und-unvergesslich?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353287/die-gormenghast-saga-duester-und-unvergesslich?ref=rss</link>
-      <title>Die Gormenghast-Saga: Düster und unvergesslich</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/2ILjdg/rs:fill:150:0/plain/lido-images/2026/12/09/b79b4291-06ec-491a-aa54-06156be9b982.jpg"&gt;Vor 80 Jahren erschien Mervyn Peakes erster Teil der Saga, heute ist sie ein Fall für Kenner. Die verschrobene Fantasy-Saga würde mehr Fans verdienen, vor allem in der dunklen Jahreszeit</description>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/2ILjdg/rs:fill:150:0/plain/lido-images/2026/12/09/b79b4291-06ec-491a-aa54-06156be9b982.jpg" />
-        <media:content width="800" url="https://i.ds.at/7YKzhw/rs:fill:800:0/plain/lido-images/2026/12/09/b79b4291-06ec-491a-aa54-06156be9b982.jpg" />
-        <media:credit>danielegay - stock.adobe.com</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/2ILjdg/rs:fill:150:0/plain/lido-images/2026/12/09/b79b4291-06ec-491a-aa54-06156be9b982.jpg" />
-      <media:credit>danielegay - stock.adobe.com</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353410/buchtipps-der-woche-eine-femtopie-eine-bienenfrau-und-ein-mutiger-hahn?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353410/buchtipps-der-woche-eine-femtopie-eine-bienenfrau-und-ein-mutiger-hahn?ref=rss</link>
-      <title>Buchtipps der Woche: Eine "Femtopie", eine Bienenfrau und ein mutiger Hahn</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/5raheA/rs:fill:150:0/plain/lido-images/2026/12/10/b8b37c87-2f79-4af8-bc2c-5e17ccc88233.jpg"&gt;Vom Jugendroman über den Krimi bis zur Lyrik, vom Kinderbuch bis zum Bildband: die aktuellen Empfehlungen der ALBUM-Redaktion</description>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/5raheA/rs:fill:150:0/plain/lido-images/2026/12/10/b8b37c87-2f79-4af8-bc2c-5e17ccc88233.jpg" />
-        <media:content width="800" url="https://i.ds.at/WgmmJw/rs:fill:800:0/plain/lido-images/2026/12/10/b8b37c87-2f79-4af8-bc2c-5e17ccc88233.jpg" />
-        <media:credit>Campus Verlag</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/5raheA/rs:fill:150:0/plain/lido-images/2026/12/10/b8b37c87-2f79-4af8-bc2c-5e17ccc88233.jpg" />
       <media:credit>Campus Verlag</media:credit>
     </item>
   </channel>

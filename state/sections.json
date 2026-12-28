@@ -119,6 +119,16 @@
   "path": "etat/tv/serienreif",
   "section": "Podcast Serienreif"
  },
+ "3000000333150": {
+  "last_seen": "2026-12-28",
+  "path": "gesundheit/psyche",
+  "section": "Psyche"
+ },
+ "3000000334250": {
+  "last_seen": "2026-12-28",
+  "path": "lifestyle/beziehungen",
+  "section": "Beziehungen"
+ },
  "3000000337785": {
   "last_seen": "2026-12-28",
   "path": "diskurs/offtopic",
@@ -251,6 +261,11 @@
  },
  "3000000347490": {
   "last_seen": "2026-12-17",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
+ },
+ "3000000347521": {
+  "last_seen": "2026-12-28",
   "path": "wissenschaft/forschungspezial",
   "section": "Forschung Spezial"
  },
@@ -663,6 +678,11 @@
   "last_seen": "2026-12-09",
   "path": "immobilien/leben",
   "section": "Leben"
+ },
+ "3000000349653": {
+  "last_seen": "2026-12-28",
+  "path": "inland/parlament",
+  "section": "Parlament"
  },
  "3000000349690": {
   "last_seen": "2026-12-28",
@@ -1363,6 +1383,11 @@
   "last_seen": "2026-12-10",
   "path": "gesundheit/psyche/psychoblog",
   "section": "Psycho-Blog"
+ },
+ "3000000351076": {
+  "last_seen": "2026-12-28",
+  "path": "inland/politische-umfragen",
+  "section": "Politische Umfragen"
  },
  "3000000351080": {
   "last_seen": "2026-12-03",
@@ -2259,6 +2284,11 @@
   "path": "kultur",
   "section": "Kultur"
  },
+ "3000000351824": {
+  "last_seen": "2026-12-28",
+  "path": "lifestyle/uhren",
+  "section": "Uhren & Schmuck"
+ },
  "3000000351825": {
   "last_seen": "2026-12-09",
   "path": "kultur/musik",
@@ -2613,6 +2643,11 @@
   "last_seen": "2026-12-03",
   "path": "panorama/oesterreich/wetter",
   "section": "Wetter"
+ },
+ "3000000351978": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
  },
  "3000000351981": {
   "last_seen": "2026-12-06",
@@ -5988,6 +6023,11 @@
   "last_seen": "2026-12-07",
   "path": "international/europa/italien",
   "section": "Italien"
+ },
+ "3000000352880": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/blogs/blog-geldanlage-und-oekonomie",
+  "section": "Blog: Geldanlage und Ökonomie"
  },
  "3000000352881": {
   "last_seen": "2026-12-08",
@@ -10454,6 +10494,11 @@
   "path": "lifestyle/familie/erziehungsforum",
   "section": "Mein Leben mit Kind"
  },
+ "3000000354007": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000354008": {
   "last_seen": "2026-12-27",
   "path": "diskurs/community/meinforum",
@@ -11204,6 +11249,11 @@
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
  },
+ "3000000354226": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
  "3000000354228": {
   "last_seen": "2026-12-16",
   "path": "etat/werbung/adstandard",
@@ -11574,6 +11624,11 @@
   "path": "panorama/oesterreich",
   "section": "Österreich"
  },
+ "3000000354329": {
+  "last_seen": "2026-12-28",
+  "path": "gesundheit/ernaehrung",
+  "section": "Ernährung"
+ },
  "3000000354330": {
   "last_seen": "2026-12-16",
   "path": "international/europa/slowakei",
@@ -11739,6 +11794,11 @@
   "path": "panorama",
   "section": "Panorama"
  },
+ "3000000354387": {
+  "last_seen": "2026-12-28",
+  "path": "wissenschaft/zeit/archaeologie",
+  "section": "Archäologie"
+ },
  "3000000354388": {
   "last_seen": "2026-12-28",
   "path": "lifestyle/modebeauty",
@@ -11748,6 +11808,11 @@
   "last_seen": "2026-12-17",
   "path": "diskurs/kolumnen/rauscher",
   "section": "Hans Rauscher"
+ },
+ "3000000354391": {
+  "last_seen": "2026-12-28",
+  "path": "web/webmix",
+  "section": "Webmix"
  },
  "3000000354393": {
   "last_seen": "2026-12-17",
@@ -12279,6 +12344,11 @@
   "path": "international/europa/deutschland",
   "section": "Deutschland"
  },
+ "3000000354537": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv/switchlist",
+  "section": "TV-Tipps: Switchlist"
+ },
  "3000000354538": {
   "last_seen": "2026-12-24",
   "path": "etat/menschen",
@@ -12389,6 +12459,11 @@
   "path": "sport/wintersport/ski",
   "section": "Skisport"
  },
+ "3000000354573": {
+  "last_seen": "2026-12-28",
+  "path": "etat/menschen",
+  "section": "Medienmenschen"
+ },
  "3000000354574": {
   "last_seen": "2026-12-18",
   "path": "diskurs/kommentare/schubert",
@@ -12418,6 +12493,11 @@
   "last_seen": "2026-12-17",
   "path": "international/asien/nordkorea",
   "section": "Nordkorea"
+ },
+ "3000000354581": {
+  "last_seen": "2026-12-28",
+  "path": "inland",
+  "section": "Inland"
  },
  "3000000354583": {
   "last_seen": "2026-12-19",
@@ -12643,6 +12723,11 @@
   "last_seen": "2026-12-25",
   "path": "etat/tv/switchlist",
   "section": "TV-Tipps: Switchlist"
+ },
+ "3000000354638": {
+  "last_seen": "2026-12-28",
+  "path": "kultur",
+  "section": "Kultur"
  },
  "3000000354640": {
   "last_seen": "2026-12-18",
@@ -13329,6 +13414,11 @@
   "path": "kultur/kunst",
   "section": "Kunst"
  },
+ "3000000354831": {
+  "last_seen": "2026-12-28",
+  "path": "international",
+  "section": "International"
+ },
  "3000000354832": {
   "last_seen": "2026-12-18",
   "path": "international/europa/frankreich",
@@ -13353,6 +13443,11 @@
   "last_seen": "2026-12-28",
   "path": "immobilien/realitaeten",
   "section": "Kolumne: Realitäten"
+ },
+ "3000000354837": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/kommentare/stepan",
+  "section": "Max Stepan"
  },
  "3000000354838": {
   "last_seen": "2026-12-23",
@@ -13491,6 +13586,11 @@
  },
  "3000000354883": {
   "last_seen": "2026-12-19",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000354886": {
+  "last_seen": "2026-12-28",
   "path": "kultur/musik",
   "section": "Musik"
  },
@@ -13713,6 +13813,11 @@
   "last_seen": "2026-12-20",
   "path": "kultur/buehne/tanz",
   "section": "Tanz & Performance"
+ },
+ "3000000354963": {
+  "last_seen": "2026-12-28",
+  "path": "lifestyle/raetsel-sudoku/schieberaetsel",
+  "section": "Schieberätsel"
  },
  "3000000354966": {
   "last_seen": "2026-12-20",
@@ -14193,6 +14298,11 @@
   "last_seen": "2026-12-19",
   "path": "international/nahost",
   "section": "Nahost"
+ },
+ "3000000355101": {
+  "last_seen": "2026-12-28",
+  "path": "sport",
+  "section": "Sport"
  },
  "3000000355102": {
   "last_seen": "2026-12-19",
@@ -14924,6 +15034,11 @@
   "path": "kultur/kunst",
   "section": "Kunst"
  },
+ "3000000355272": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv/tvtagebuch",
+  "section": "TV-Tagebuch"
+ },
  "3000000355273": {
   "last_seen": "2026-12-26",
   "path": "wissenschaft/kuenstlicheintelligenz",
@@ -15020,6 +15135,11 @@
   "section": "SK Sturm Graz"
  },
  "3000000355297": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
+ "3000000355298": {
   "last_seen": "2026-12-28",
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
@@ -15283,6 +15403,11 @@
   "last_seen": "2026-12-26",
   "path": "etat/tv/serien",
   "section": "Serien"
+ },
+ "3000000355370": {
+  "last_seen": "2026-12-28",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
  },
  "3000000355371": {
   "last_seen": "2026-12-28",
@@ -15679,6 +15804,11 @@
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
  },
+ "3000000355486": {
+  "last_seen": "2026-12-28",
+  "path": "lifestyle/raetsel-sudoku/wortsuche",
+  "section": "Wortsuche"
+ },
  "3000000355491": {
   "last_seen": "2026-12-28",
   "path": "etat/tv/serien",
@@ -15688,6 +15818,11 @@
   "last_seen": "2026-12-28",
   "path": "immobilien/bauenwohnen",
   "section": "Bauen & Wohnen"
+ },
+ "3000000355495": {
+  "last_seen": "2026-12-28",
+  "path": "international/ub-eastblog",
+  "section": "Eastblog"
  },
  "3000000355496": {
   "last_seen": "2026-12-25",
@@ -15914,6 +16049,21 @@
   "path": "sport/fussball",
   "section": "Fußball"
  },
+ "3000000355563": {
+  "last_seen": "2026-12-28",
+  "path": "etat/orf",
+  "section": "ORF"
+ },
+ "3000000355567": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/debatten/kommentare-der-anderen",
+  "section": "Kommentare der anderen"
+ },
+ "3000000355568": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/kommentare",
+  "section": "Kommentare"
+ },
  "3000000355570": {
   "last_seen": "2026-12-23",
   "path": "international/diplomatie",
@@ -15933,6 +16083,11 @@
   "last_seen": "2026-12-28",
   "path": "web/innovationen",
   "section": "Innovationen"
+ },
+ "3000000355581": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000355583": {
   "last_seen": "2026-12-28",
@@ -15988,6 +16143,11 @@
   "last_seen": "2026-12-24",
   "path": "panorama/weltchronik",
   "section": "Weltchronik"
+ },
+ "3000000355597": {
+  "last_seen": "2026-12-28",
+  "path": "lifestyle/reisen/reiseaktuell",
+  "section": "Reisen aktuell"
  },
  "3000000355600": {
   "last_seen": "2026-12-28",
@@ -16359,6 +16519,11 @@
   "path": "sport/basketball",
   "section": "Basketball"
  },
+ "3000000355711": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/debatten/kommentare-der-anderen",
+  "section": "Kommentare der anderen"
+ },
  "3000000355712": {
   "last_seen": "2026-12-25",
   "path": "etat/tv",
@@ -16539,6 +16704,16 @@
   "path": "international/europa/deutschland",
   "section": "Deutschland"
  },
+ "3000000355764": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
+ "3000000355768": {
+  "last_seen": "2026-12-28",
+  "path": "international/uno",
+  "section": "UNO"
+ },
  "3000000355769": {
   "last_seen": "2026-12-25",
   "path": "international/europa/ukraine",
@@ -16593,6 +16768,11 @@
   "last_seen": "2026-12-24",
   "path": "international/europa/ungarn",
   "section": "Ungarn"
+ },
+ "3000000355789": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/kommentare",
+  "section": "Kommentare"
  },
  "3000000355790": {
   "last_seen": "2026-12-28",
@@ -16718,6 +16898,11 @@
   "last_seen": "2026-12-28",
   "path": "sport/wintersport/ski",
   "section": "Skisport"
+ },
+ "3000000355831": {
+  "last_seen": "2026-12-28",
+  "path": "diestandard/geschlechterpolitik",
+  "section": "Geschlechterpolitik"
  },
  "3000000355832": {
   "last_seen": "2026-12-24",
@@ -17284,6 +17469,11 @@
   "path": "international/europa/serbien",
   "section": "Serbien"
  },
+ "3000000355961": {
+  "last_seen": "2026-12-28",
+  "path": "kultur/film",
+  "section": "Film"
+ },
  "3000000355962": {
   "last_seen": "2026-12-28",
   "path": "panorama/oesterreich",
@@ -17414,6 +17604,11 @@
   "path": "sport/wintersport/ski",
   "section": "Skisport"
  },
+ "3000000355995": {
+  "last_seen": "2026-12-28",
+  "path": "inland",
+  "section": "Inland"
+ },
  "3000000355996": {
   "last_seen": "2026-12-28",
   "path": "panorama/weltchronik",
@@ -17423,6 +17618,11 @@
   "last_seen": "2026-12-28",
   "path": "web/netzpolitik/debatten-im-netz",
   "section": "Debatten im Netz"
+ },
+ "3000000355998": {
+  "last_seen": "2026-12-28",
+  "path": "web/webmix",
+  "section": "Webmix"
  },
  "3000000355999": {
   "last_seen": "2026-12-28",
@@ -17508,5 +17708,240 @@
   "last_seen": "2026-12-28",
   "path": "sport",
   "section": "Sport"
+ },
+ "3000000356022": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/weltchronik/deutschlandchronik",
+  "section": "Deutschland-Chronik"
+ },
+ "3000000356023": {
+  "last_seen": "2026-12-28",
+  "path": "wissenschaft",
+  "section": "Wissenschaft"
+ },
+ "3000000356024": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv/tvtagebuch",
+  "section": "TV-Tagebuch"
+ },
+ "3000000356025": {
+  "last_seen": "2026-12-28",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000356026": {
+  "last_seen": "2026-12-28",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000356027": {
+  "last_seen": "2026-12-28",
+  "path": "web/netzpolitik",
+  "section": "Netzpolitik"
+ },
+ "3000000356029": {
+  "last_seen": "2026-12-28",
+  "path": "etat/medien",
+  "section": "Medien"
+ },
+ "3000000356030": {
+  "last_seen": "2026-12-28",
+  "path": "international/nahost/libanon",
+  "section": "Libanon"
+ },
+ "3000000356031": {
+  "last_seen": "2026-12-28",
+  "path": "panorama",
+  "section": "Panorama"
+ },
+ "3000000356032": {
+  "last_seen": "2026-12-28",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000356033": {
+  "last_seen": "2026-12-28",
+  "path": "kultur",
+  "section": "Kultur"
+ },
+ "3000000356034": {
+  "last_seen": "2026-12-28",
+  "path": "inland/sachpolitik",
+  "section": "Sachpolitik"
+ },
+ "3000000356035": {
+  "last_seen": "2026-12-28",
+  "path": "wissenschaft/mensch",
+  "section": "Mensch"
+ },
+ "3000000356036": {
+  "last_seen": "2026-12-28",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000356038": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv",
+  "section": "Streaming & TV"
+ },
+ "3000000356039": {
+  "last_seen": "2026-12-28",
+  "path": "international/asien/japan",
+  "section": "Japan"
+ },
+ "3000000356052": {
+  "last_seen": "2026-12-28",
+  "path": "kultur/film",
+  "section": "Film"
+ },
+ "3000000356054": {
+  "last_seen": "2026-12-28",
+  "path": "web",
+  "section": "Web"
+ },
+ "3000000356055": {
+  "last_seen": "2026-12-28",
+  "path": "international/amerika",
+  "section": "Amerika"
+ },
+ "3000000356056": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/weltchronik",
+  "section": "Weltchronik"
+ },
+ "3000000356059": {
+  "last_seen": "2026-12-28",
+  "path": "international/amerika/usa",
+  "section": "USA"
+ },
+ "3000000356061": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356062": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356063": {
+  "last_seen": "2026-12-28",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000356064": {
+  "last_seen": "2026-12-28",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000356066": {
+  "last_seen": "2026-12-28",
+  "path": "web/netzpolitik",
+  "section": "Netzpolitik"
+ },
+ "3000000356067": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/kommentare/weiss",
+  "section": "Stefan Weiss"
+ },
+ "3000000356068": {
+  "last_seen": "2026-12-28",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000356071": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/weltchronik/deutschlandchronik",
+  "section": "Deutschland-Chronik"
+ },
+ "3000000356074": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/kolumnen/rauscher",
+  "section": "Hans Rauscher"
+ },
+ "3000000356080": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356088": {
+  "last_seen": "2026-12-28",
+  "path": "international",
+  "section": "International"
+ },
+ "3000000356090": {
+  "last_seen": "2026-12-28",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
+ },
+ "3000000356093": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356095": {
+  "last_seen": "2026-12-28",
+  "path": "sport/basketball",
+  "section": "Basketball"
+ },
+ "3000000356097": {
+  "last_seen": "2026-12-28",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000356105": {
+  "last_seen": "2026-12-28",
+  "path": "diskurs/community/meinforum",
+  "section": "meinForum"
+ },
+ "3000000356108": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356110": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv/tatort",
+  "section": "Tatort"
+ },
+ "3000000356116": {
+  "last_seen": "2026-12-28",
+  "path": "web/netzpolitik/itsecurity",
+  "section": "IT-Security"
+ },
+ "3000000356120": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/wien",
+  "section": "Wien"
+ },
+ "3000000356123": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356125": {
+  "last_seen": "2026-12-28",
+  "path": "sport",
+  "section": "Sport"
+ },
+ "3000000356133": {
+  "last_seen": "2026-12-28",
+  "path": "international/asien/taiwan",
+  "section": "Taiwan"
+ },
+ "3000000356134": {
+  "last_seen": "2026-12-28",
+  "path": "panorama/wien",
+  "section": "Wien"
+ },
+ "3000000356136": {
+  "last_seen": "2026-12-28",
+  "path": "etat/tv",
+  "section": "Streaming & TV"
+ },
+ "3000000356150": {
+  "last_seen": "2026-12-28",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
  }
 }

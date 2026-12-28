@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355563/orf-generalin-thurnher-auch-fans-der-fpoe-wuerden-vieles-am-orf-vermissen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355563/orf-generalin-thurnher-auch-fans-der-fpoe-wuerden-vieles-am-orf-vermissen?ref=rss</link>
+      <title>ORF-Generalin Thurnher: Auch Fans der FPÖ "würden vieles am ORF vermissen"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/TXZ_IQ/rs:fill:150:0/plain/lido-images/2026/12/22/c11b739a-a888-42b1-97ea-c84180c14c6d.jpg"&gt;Die scheidende ORF-Chefin über ihre schwerste Entscheidung, die Causa Weißmann, 90 fehlende Millionen, die Zukunft von Radiosymphonieorchester und ORF 3 sowie die Bundespräsidentschaft</description>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/TXZ_IQ/rs:fill:150:0/plain/lido-images/2026/12/22/c11b739a-a888-42b1-97ea-c84180c14c6d.jpg" />
+        <media:content width="800" url="https://i.ds.at/nvkn4A/rs:fill:800:0/plain/lido-images/2026/12/22/c11b739a-a888-42b1-97ea-c84180c14c6d.jpg" />
+        <media:credit>ORF Thomas Ramstorfer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/TXZ_IQ/rs:fill:150:0/plain/lido-images/2026/12/22/c11b739a-a888-42b1-97ea-c84180c14c6d.jpg" />
+      <media:credit>ORF Thomas Ramstorfer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355963/der-abgesetzte-orf-direktor-elmar-oberhauser-wird-80?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355963/der-abgesetzte-orf-direktor-elmar-oberhauser-wird-80?ref=rss</link>

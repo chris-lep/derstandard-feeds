@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356031/der-wwf-k252rte-die-tierischen-gewinner-und-verlierer-des-jahres-2026?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356031/der-wwf-k252rte-die-tierischen-gewinner-und-verlierer-des-jahres-2026?ref=rss</link>
+      <title>Der WWF kürte die tierischen Gewinner und Verlierer des Jahres 2026</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/p1l9Yw/rs:fill:150:0/plain/lido-images/2026/12/28/78820f04-55ee-4ea4-bcab-920b16f4668a.jpg"&gt;Besser steht es mittlerweile etwa um die österreichischen Seeadler. Stark gefährdet ist hingegen der antarktische Seebär. Die Tierwelt stand abermals vor großen Herausforderungen</description>
+      <pubDate>Mon, 28 Dec 2026 07:28:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/p1l9Yw/rs:fill:150:0/plain/lido-images/2026/12/28/78820f04-55ee-4ea4-bcab-920b16f4668a.jpg" />
+        <media:content width="800" url="https://i.ds.at/StQxng/rs:fill:800:0/plain/lido-images/2026/12/28/78820f04-55ee-4ea4-bcab-920b16f4668a.jpg" />
+        <media:credit>www.kurt-kracher.at</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/p1l9Yw/rs:fill:150:0/plain/lido-images/2026/12/28/78820f04-55ee-4ea4-bcab-920b16f4668a.jpg" />
+      <media:credit>www.kurt-kracher.at</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356003/kaltfront-erreicht-zu-silvester-oesterreich-schneefall-bis-ins-alpenvorland-moeglich?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356003/kaltfront-erreicht-zu-silvester-oesterreich-schneefall-bis-ins-alpenvorland-moeglich?ref=rss</link>
@@ -25,15 +39,15 @@
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355381/arbeitsforscher-wer-hofft-macht-sich-an-die-arbeit?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355381/arbeitsforscher-wer-hofft-macht-sich-an-die-arbeit?ref=rss</link>
       <title>Arbeitsforscher: "Wer hofft, macht sich an die Arbeit"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg"&gt;Warum wir uns im Job ruhig mehr zutrauen dürfen, wie Chefs Freude im Job fördern können und wo sich die Stellensuche lohnt, verrät Arbeitsforscher Hans Rusinek</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/a_W6wg/rs:fill:150:0/plain/lido-images/2026/12/28/0a060712-212a-445c-ae48-742c2b3b9d60.jpg"&gt;Warum wir uns im Job ruhig mehr zutrauen dürfen, wie Chefs Freude im Job fördern können und wo sich die Stellensuche lohnt, verrät Arbeitsforscher Hans Rusinek</description>
       <pubDate>Sun, 27 Dec 2026 13:27:54 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
-        <media:content width="800" url="https://i.ds.at/N0maOg/rs:fill:800:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
-        <media:credit>Heinrich Holtgreve</media:credit>
+        <media:content width="150" url="https://i.ds.at/a_W6wg/rs:fill:150:0/plain/lido-images/2026/12/28/0a060712-212a-445c-ae48-742c2b3b9d60.jpg" />
+        <media:content width="800" url="https://i.ds.at/CatLVw/rs:fill:800:0/plain/lido-images/2026/12/28/0a060712-212a-445c-ae48-742c2b3b9d60.jpg" />
+        <media:credit>Businessfotografie Düsseldorf</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/wfMFqA/rs:fill:150:0/plain/lido-images/2026/12/23/33118e79-d911-4731-bb19-942e595e9585.jpg" />
-      <media:credit>Heinrich Holtgreve</media:credit>
+      <media:content width="150" url="https://i.ds.at/a_W6wg/rs:fill:150:0/plain/lido-images/2026/12/28/0a060712-212a-445c-ae48-742c2b3b9d60.jpg" />
+      <media:credit>Businessfotografie Düsseldorf</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355991/verkehrsunfaelle-in-wien-und-niederoesterreich-ein-toter?ref=rss</guid>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ns3unA/rs:fill:150:0/plain/lido-images/2026/10/08/47be75cb-1223-4664-8863-4d4390b0598e.jpg" />
       <media:credit>ORF</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354762/keine-violetten-hans-krankl-wurde-cham228leonpate-im-wiener-tiergarten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354762/keine-violetten-hans-krankl-wurde-cham228leonpate-im-wiener-tiergarten?ref=rss</link>
-      <title>Keine Violetten: Hans Krankl wurde Chamäleonpate im Wiener Tiergarten</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/lqZHfg/rs:fill:150:0/plain/lido-images/2026/12/17/66d023ac-0757-4810-9285-4c77c192d952.jpg"&gt;Nach anfänglicher Skepsis ist Fußballlegende Hans Krankl langsam doch Fan des Matschie-Zweihornchamäleons geworden</description>
-      <pubDate>Thu, 17 Dec 2026 10:33:09 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/lqZHfg/rs:fill:150:0/plain/lido-images/2026/12/17/66d023ac-0757-4810-9285-4c77c192d952.jpg" />
-        <media:content width="800" url="https://i.ds.at/zVfoOg/rs:fill:800:0/plain/lido-images/2026/12/17/66d023ac-0757-4810-9285-4c77c192d952.jpg" />
-        <media:credit>APA/BARBARA FELDMANN</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/lqZHfg/rs:fill:150:0/plain/lido-images/2026/12/17/66d023ac-0757-4810-9285-4c77c192d952.jpg" />
-      <media:credit>APA/BARBARA FELDMANN</media:credit>
     </item>
   </channel>
 </rss>

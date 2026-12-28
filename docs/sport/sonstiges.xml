@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 02:45:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356125/segeln-tribeca-loyal-erneut-sieger-von-sydney-hobart?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356125/segeln-tribeca-loyal-erneut-sieger-von-sydney-hobart?ref=rss</link>
+      <title>Segeln: Tribeca Loyal erneut Sieger von Sydney-Hobart</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/30H8_w/rs:fill:150:0/plain/lido-images/2026/12/28/d0e93204-19f7-45d8-af72-b1c5fb9f418b.jpg"&gt;Die Jacht von Tom Slingsby feierte ihren sechsten Sieg bei der Regatta über 628 Seemeilen. Österreichs Boot Cockatoo hatte am Montag noch über 200 Seemeilen vor sich</description>
+      <pubDate>Mon, 28 Dec 2026 12:28:27 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/30H8_w/rs:fill:150:0/plain/lido-images/2026/12/28/d0e93204-19f7-45d8-af72-b1c5fb9f418b.jpg" />
+        <media:content width="800" url="https://i.ds.at/b0Y5JA/rs:fill:800:0/plain/lido-images/2026/12/28/d0e93204-19f7-45d8-af72-b1c5fb9f418b.jpg" />
+        <media:credit>IMAGO/Foto Olimpik</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/30H8_w/rs:fill:150:0/plain/lido-images/2026/12/28/d0e93204-19f7-45d8-af72-b1c5fb9f418b.jpg" />
+      <media:credit>IMAGO/Foto Olimpik</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355101/barbara-zangerl-alles-was-man-extrem-macht-ist-vielleicht-nicht-mehr-so-gesund?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355101/barbara-zangerl-alles-was-man-extrem-macht-ist-vielleicht-nicht-mehr-so-gesund?ref=rss</link>
+      <title>Barbara Zangerl: "Alles, was man extrem macht, ist vielleicht nicht mehr so gesund"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/BN96RA/rs:fill:150:0/plain/lido-images/2026/12/22/1909459b-12f8-45ff-a191-9a5eacd8a6fb.jpg"&gt;Die Tirolerin gehört zu den Weltbesten ihres Fachs, nach ihrem zweiten Bandscheibenvorfall geht es mit ihr wieder steil bergauf. Für ihre Leistungen ist sie mit dem renommierten Paul-Preuß-Preis ausgezeichnet worden</description>
+      <pubDate>Mon, 28 Dec 2026 11:31:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/BN96RA/rs:fill:150:0/plain/lido-images/2026/12/22/1909459b-12f8-45ff-a191-9a5eacd8a6fb.jpg" />
+        <media:content width="800" url="https://i.ds.at/_-DfjQ/rs:fill:800:0/plain/lido-images/2026/12/22/1909459b-12f8-45ff-a191-9a5eacd8a6fb.jpg" />
+        <media:credit>Jacopo Larcher</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/BN96RA/rs:fill:150:0/plain/lido-images/2026/12/22/1909459b-12f8-45ff-a191-9a5eacd8a6fb.jpg" />
+      <media:credit>Jacopo Larcher</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356021/beau-greaves-steht-als-erste-frau-im-achtelfinale-der-darts-wm?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356021/beau-greaves-steht-als-erste-frau-im-achtelfinale-der-darts-wm?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/3CwSCQ/rs:fill:150:0/plain/lido-images/2026/12/11/a9f530ea-b1b8-408e-9a39-9f18623be34b.jpg" />
       <media:credit>EPA/MARTIAL TREZZINI</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353839/titelverteidiger-littler-feiert-souveraenen-auftaktsieg-bei-darts-wm?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353839/titelverteidiger-littler-feiert-souveraenen-auftaktsieg-bei-darts-wm?ref=rss</link>
-      <title>Titelverteidiger Littler feiert souveränen Auftaktsieg bei Darts-WM</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/FsJY2Q/rs:fill:150:0/plain/lido-images/2026/12/11/ae569b52-d7ae-4e25-aed1-3e1510cd12de.jpg"&gt;Der 19-jährige Engländer setzte sich 3:0 gegen den Niederländer Kist durch</description>
-      <pubDate>Fri, 11 Dec 2026 22:17:35 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/FsJY2Q/rs:fill:150:0/plain/lido-images/2026/12/11/ae569b52-d7ae-4e25-aed1-3e1510cd12de.jpg" />
-        <media:content width="800" url="https://i.ds.at/o3CLtQ/rs:fill:800:0/plain/lido-images/2026/12/11/ae569b52-d7ae-4e25-aed1-3e1510cd12de.jpg" />
-        <media:credit>REUTERS/Peter Cziborra</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/FsJY2Q/rs:fill:150:0/plain/lido-images/2026/12/11/ae569b52-d7ae-4e25-aed1-3e1510cd12de.jpg" />
-      <media:credit>REUTERS/Peter Cziborra</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353822/sportpolitik-russische-teams-werden-von-wettbewerben-in-eu-verbannt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353822/sportpolitik-russische-teams-werden-von-wettbewerben-in-eu-verbannt?ref=rss</link>
-      <title>Russische Teams werden von Sport in EU verbannt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/BGjIEA/rs:fill:150:0/plain/lido-images/2026/12/11/11c13402-6869-41a2-8d5f-a6319810254a.jpg"&gt;Einzelsportler sollen als neutrale Athleten weiter antreten dürfen. Ein Urteil des Internationalen Sportgerichtshofs Cas hatte zuletzt für Wirbel gesorgt</description>
-      <pubDate>Fri, 11 Dec 2026 16:43:04 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/BGjIEA/rs:fill:150:0/plain/lido-images/2026/12/11/11c13402-6869-41a2-8d5f-a6319810254a.jpg" />
-        <media:content width="800" url="https://i.ds.at/pYwxqA/rs:fill:800:0/plain/lido-images/2026/12/11/11c13402-6869-41a2-8d5f-a6319810254a.jpg" />
-        <media:credit>REUTERS/Lisi Niesner</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/BGjIEA/rs:fill:150:0/plain/lido-images/2026/12/11/11c13402-6869-41a2-8d5f-a6319810254a.jpg" />
-      <media:credit>REUTERS/Lisi Niesner</media:credit>
     </item>
   </channel>
 </rss>

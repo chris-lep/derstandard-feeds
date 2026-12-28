@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Archäologie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/archaeologie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 20:46:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354387/mysterioeser-huegel-nahe-troja-koennte-das-antike-grab-des-helden-ajax-sein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354387/mysterioeser-huegel-nahe-troja-koennte-das-antike-grab-des-helden-ajax-sein?ref=rss</link>
+      <title>Mysteriöser Hügel nahe Troja könnte das antike Grab des Helden Ajax sein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/lpTIxA/rs:fill:150:0/plain/lido-images/2026/12/15/35133a3a-b7a8-45fd-8c14-cff97c95d148.jpg"&gt;Was lange als vom Meer zerstörtes Steinzeitdorf im Nordwesten der Türkei galt, ist ein Grabhügel. Er steht dort, wo antike Autoren das Grab des homerischen Helden verorteten</description>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/lpTIxA/rs:fill:150:0/plain/lido-images/2026/12/15/35133a3a-b7a8-45fd-8c14-cff97c95d148.jpg" />
+        <media:content width="800" url="https://i.ds.at/GhDtZQ/rs:fill:800:0/plain/lido-images/2026/12/15/35133a3a-b7a8-45fd-8c14-cff97c95d148.jpg" />
+        <media:credit>P. Jastrow/British Museum</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/lpTIxA/rs:fill:150:0/plain/lido-images/2026/12/15/35133a3a-b7a8-45fd-8c14-cff97c95d148.jpg" />
+      <media:credit>P. Jastrow/British Museum</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355777/segelten-wikinger-fuenf-jahrhunderte-vor-kolumbus-bis-nach-kuba?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355777/segelten-wikinger-fuenf-jahrhunderte-vor-kolumbus-bis-nach-kuba?ref=rss</link>

@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Beziehungen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/beziehungen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:55:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:38 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355335/alle-jahre-wieder-warum-meldet-sich-der-ex-immer-zu-weihnachten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355335/alle-jahre-wieder-warum-meldet-sich-der-ex-immer-zu-weihnachten?ref=rss</link>
@@ -62,6 +62,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/T7zkMA/rs:fill:150:0/plain/lido-images/2026/11/18/d524963f-b03d-4a78-b94e-012ac45aaabc.jpg" />
       <media:credit>Studio Romantic - stock.adobe.co</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000334250/wie-viel-sex-braucht-eine-glueckliche-beziehung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000334250/wie-viel-sex-braucht-eine-glueckliche-beziehung?ref=rss</link>
+      <title>Wie viel Sex braucht eine glückliche Beziehung?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mw-qNg/rs:fill:150:0/plain/lido-images/2026/08/05/ffc8f6a8-b290-480d-9b17-b03660a23d28.jpg"&gt;Wie bleibt man in einer Partnerschaft langfristig zufrieden? Wird Sex überbewertet? Wir haben mit Psychologin und Paarberaterin Caroline Erb gesprochen</description>
+      <pubDate>Mon, 17 Aug 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mw-qNg/rs:fill:150:0/plain/lido-images/2026/08/05/ffc8f6a8-b290-480d-9b17-b03660a23d28.jpg" />
+        <media:content width="800" url="https://i.ds.at/uizMbA/rs:fill:800:0/plain/lido-images/2026/08/05/ffc8f6a8-b290-480d-9b17-b03660a23d28.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mw-qNg/rs:fill:150:0/plain/lido-images/2026/08/05/ffc8f6a8-b290-480d-9b17-b03660a23d28.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000310853/therapeutin-fremdverlieben-hat-oft-mehr-mit-uns-zu-tun-als-mit-der-anderen-person?ref=rss</guid>

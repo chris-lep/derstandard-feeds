@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 21:56:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:05:36 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354007/sind-ki-sklaven-okay-weil-sie-keine-menschen-sind?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354007/sind-ki-sklaven-okay-weil-sie-keine-menschen-sind?ref=rss</link>
+      <title>Sind KI-"Sklaven" okay, weil sie keine Menschen sind?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LGDhAg/rs:fill:150:0/plain/lido-images/2026/09/25/22cb8c1c-aa1b-432b-a452-c1202dff563c.jpg"&gt;Alles KI oder was? Eine Mein Forum-Reihe rund um KI</description>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LGDhAg/rs:fill:150:0/plain/lido-images/2026/09/25/22cb8c1c-aa1b-432b-a452-c1202dff563c.jpg" />
+        <media:content width="800" url="https://i.ds.at/8DgzYg/rs:fill:800:0/plain/lido-images/2026/09/25/22cb8c1c-aa1b-432b-a452-c1202dff563c.jpg" />
+        <media:credit>VZ_Art - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LGDhAg/rs:fill:150:0/plain/lido-images/2026/09/25/22cb8c1c-aa1b-432b-a452-c1202dff563c.jpg" />
+      <media:credit>VZ_Art - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356054/singapur-klagt-fr252heren-nvidia-kunden-megaspeed-an?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356054/singapur-klagt-fr252heren-nvidia-kunden-megaspeed-an?ref=rss</link>
+      <title>Singapur klagt früheren Nvidia-Kunden Megaspeed an</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ykeYtg/rs:fill:150:0/plain/lido-images/2026/12/28/9938de3f-7210-4de9-9e81-03351a4edfbd.jpg"&gt;Grund soll der mutmaßliche Schmuggel von KI-Chips nach China sein</description>
+      <pubDate>Mon, 28 Dec 2026 09:01:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ykeYtg/rs:fill:150:0/plain/lido-images/2026/12/28/9938de3f-7210-4de9-9e81-03351a4edfbd.jpg" />
+        <media:content width="800" url="https://i.ds.at/h3LyOw/rs:fill:800:0/plain/lido-images/2026/12/28/9938de3f-7210-4de9-9e81-03351a4edfbd.jpg" />
+        <media:credit>AFP/TARYN NG</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ykeYtg/rs:fill:150:0/plain/lido-images/2026/12/28/9938de3f-7210-4de9-9e81-03351a4edfbd.jpg" />
+      <media:credit>AFP/TARYN NG</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355865/offenbar-kurzzeitige-stoerungen-bei-streamer-spotify?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355865/offenbar-kurzzeitige-stoerungen-bei-streamer-spotify?ref=rss</link>
