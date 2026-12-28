@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:45:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355989/bundesheer-ruestet-2027-weiter-auf-mehr-panzer-hubschrauber-und-luftabwehr?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355989/bundesheer-ruestet-2027-weiter-auf-mehr-panzer-hubschrauber-und-luftabwehr?ref=rss</link>
+      <title>Bundesheer rüstet 2027 weiter auf: Mehr Panzer, Hubschrauber und Luftabwehr</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/q1m3tQ/rs:fill:150:0/plain/lido-images/2026/10/23/0978fc30-21d1-4726-ad7f-41e40ce5d9f5.jpg"&gt;Das Heer investiert in neue Waffensysteme, Panzer und Luftfahrzeuge. Auch Kasernen und Truppenübungsplätze werden ausgebaut</description>
+      <pubDate>Sun, 27 Dec 2026 23:01:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/q1m3tQ/rs:fill:150:0/plain/lido-images/2026/10/23/0978fc30-21d1-4726-ad7f-41e40ce5d9f5.jpg" />
+        <media:content width="800" url="https://i.ds.at/py12_g/rs:fill:800:0/plain/lido-images/2026/10/23/0978fc30-21d1-4726-ad7f-41e40ce5d9f5.jpg" />
+        <media:credit>Florian Sulzer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/q1m3tQ/rs:fill:150:0/plain/lido-images/2026/10/23/0978fc30-21d1-4726-ad7f-41e40ce5d9f5.jpg" />
+      <media:credit>Florian Sulzer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355908/stocker-zweite-republik-verbessern-statt-zerst246ren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355908/stocker-zweite-republik-verbessern-statt-zerst246ren?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/5G30eQ/rs:fill:150:0/plain/lido-images/2026/12/14/20987bb0-a9f5-4cec-a8fb-e08accd8c65e.jpg" />
       <media:credit>APA/GEORG HOCHMUTH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354080/dienstzeitmanagement-einigung-zwischen-innenministerium-und-fcg?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354080/dienstzeitmanagement-einigung-zwischen-innenministerium-und-fcg?ref=rss</link>
-      <title>Springerstreifen und Überstundenpools: Neues Dienstzeitmanagement für Österreichs Polizei</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/HRad6Q/rs:fill:150:0/plain/lido-images/2026/07/12/3bca7e51-bc6e-49d4-a572-58f1f328ed53.jpg"&gt;Das Innenministerium und die Gewerkschaft konnten sich auf eine neue Regelung einigen. Ab April 2027 soll die organisatorische Umsetzung erfolgen</description>
-      <pubDate>Mon, 14 Dec 2026 10:50:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/HRad6Q/rs:fill:150:0/plain/lido-images/2026/07/12/3bca7e51-bc6e-49d4-a572-58f1f328ed53.jpg" />
-        <media:content width="800" url="https://i.ds.at/xP7kFA/rs:fill:800:0/plain/lido-images/2026/07/12/3bca7e51-bc6e-49d4-a572-58f1f328ed53.jpg" />
-        <media:credit>APA/HARALD SCHNEIDER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/HRad6Q/rs:fill:150:0/plain/lido-images/2026/07/12/3bca7e51-bc6e-49d4-a572-58f1f328ed53.jpg" />
-      <media:credit>APA/HARALD SCHNEIDER</media:credit>
     </item>
   </channel>
 </rss>
