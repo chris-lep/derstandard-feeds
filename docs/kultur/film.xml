@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Film.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/film.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:58:33 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356155/verschollenes-ende-von-fellinis-achteinhalb-wiederentdeckt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356155/verschollenes-ende-von-fellinis-achteinhalb-wiederentdeckt?ref=rss</link>
+      <title>Verschollenes Ende von Fellinis "Achteinhalb" wiederentdeckt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/WHqMNQ/rs:fill:150:0/plain/lido-images/2026/12/28/1ae359af-0794-4c04-bc2b-071e01b13969.jpg"&gt;Die rund zwei Minuten lange Sequenz unterscheidet sich deutlich von der endgültigen Version des berühmten Zirkusfinales</description>
+      <pubDate>Mon, 28 Dec 2026 14:17:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/WHqMNQ/rs:fill:150:0/plain/lido-images/2026/12/28/1ae359af-0794-4c04-bc2b-071e01b13969.jpg" />
+        <media:content width="800" url="https://i.ds.at/PbhZLw/rs:fill:800:0/plain/lido-images/2026/12/28/1ae359af-0794-4c04-bc2b-071e01b13969.jpg" />
+        <media:credit>Alamy Stock Photo; Filmarchiv Au</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/WHqMNQ/rs:fill:150:0/plain/lido-images/2026/12/28/1ae359af-0794-4c04-bc2b-071e01b13969.jpg" />
+      <media:credit>Alamy Stock Photo; Filmarchiv Au</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355961/kochschule-schwarz-oder-eiernockerl-fuer-den-fuehrer?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355961/kochschule-schwarz-oder-eiernockerl-fuer-den-fuehrer?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/FTrcFQ/rs:fill:150:0/plain/lido-images/2026/12/03/10b9aa02-10f4-4451-824f-c3f5580eafae.jpg" />
       <media:credit>GETTY IMAGES NORTH AMERICA/DIA D</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352329/us-filmverband-k252rte-sandra-h252ller-zur-besten-schauspielerin?ref=rss</link>
-      <title>US-Filmverband kürt Sandra Hüller zur besten Schauspielerin</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/uDFpEw/rs:fill:150:0/plain/lido-images/2026/12/03/5879628c-2306-4f1a-a7e0-d6e8107d744a.jpg"&gt;John Malkovich wurde in diesem Jahr bester Schauspieler – und "Der Astronaut – Project Hail Mary" ist der beste Film</description>
-      <pubDate>Thu, 03 Dec 2026 07:33:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/uDFpEw/rs:fill:150:0/plain/lido-images/2026/12/03/5879628c-2306-4f1a-a7e0-d6e8107d744a.jpg" />
-        <media:content width="800" url="https://i.ds.at/sjuTwg/rs:fill:800:0/plain/lido-images/2026/12/03/5879628c-2306-4f1a-a7e0-d6e8107d744a.jpg" />
-        <media:credit>AFP/VALERIE MACON</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/uDFpEw/rs:fill:150:0/plain/lido-images/2026/12/03/5879628c-2306-4f1a-a7e0-d6e8107d744a.jpg" />
-      <media:credit>AFP/VALERIE MACON</media:credit>
     </item>
   </channel>
 </rss>

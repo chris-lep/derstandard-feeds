@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › ORF.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/orf.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:58:33 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356166/weissmann-gegen-orf-im-jaenner-sind-gremienchefs-anwaelte-direktorin-geladen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356166/weissmann-gegen-orf-im-jaenner-sind-gremienchefs-anwaelte-direktorin-geladen?ref=rss</link>
+      <title>Weißmann gegen ORF: Im Jänner sind Gremienchefs, Anwälte, Direktorin geladen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YsEqkQ/rs:fill:150:0/plain/lido-images/2026/03/11/20b8ee4e-1706-4c19-b7a9-50792d5ac9c2.jpg"&gt;Arbeitsgericht hat drei Tage für Verhandlungen über die Klage des Exgenerals gegen den ORF angesetzt</description>
+      <pubDate>Mon, 28 Dec 2026 16:13:36 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YsEqkQ/rs:fill:150:0/plain/lido-images/2026/03/11/20b8ee4e-1706-4c19-b7a9-50792d5ac9c2.jpg" />
+        <media:content width="800" url="https://i.ds.at/xemNNQ/rs:fill:800:0/plain/lido-images/2026/03/11/20b8ee4e-1706-4c19-b7a9-50792d5ac9c2.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YsEqkQ/rs:fill:150:0/plain/lido-images/2026/03/11/20b8ee4e-1706-4c19-b7a9-50792d5ac9c2.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355563/orf-generalin-thurnher-auch-fans-der-fpoe-wuerden-vieles-am-orf-vermissen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355563/orf-generalin-thurnher-auch-fans-der-fpoe-wuerden-vieles-am-orf-vermissen?ref=rss</link>

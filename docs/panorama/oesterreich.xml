@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:58:33 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356157/150-jahre-alte-weide-in-mistelbach-in-brand-gesetzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356157/150-jahre-alte-weide-in-mistelbach-in-brand-gesetzt?ref=rss</link>
+      <title>150 Jahre alte Weide in Mistelbach in Brand gesetzt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/zgMaMw/rs:fill:150:0/plain/lido-images/2026/12/28/5f2975ff-0a47-4fe4-82d9-a1adcd057f11.jpg"&gt;Der Baum musste gefällt werden. Hinweise werden erbeten</description>
+      <pubDate>Mon, 28 Dec 2026 14:27:15 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/zgMaMw/rs:fill:150:0/plain/lido-images/2026/12/28/5f2975ff-0a47-4fe4-82d9-a1adcd057f11.jpg" />
+        <media:content width="800" url="https://i.ds.at/iKVtXA/rs:fill:800:0/plain/lido-images/2026/12/28/5f2975ff-0a47-4fe4-82d9-a1adcd057f11.jpg" />
+        <media:credit>Freiwillige Feuerwehr Mistelbach</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/zgMaMw/rs:fill:150:0/plain/lido-images/2026/12/28/5f2975ff-0a47-4fe4-82d9-a1adcd057f11.jpg" />
+      <media:credit>Freiwillige Feuerwehr Mistelbach</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356123/toter-kater-in-tirol-verwaltungsstrafen-verh228ngt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356123/toter-kater-in-tirol-verwaltungsstrafen-verh228ngt?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/HDokbA/rs:fill:150:0/plain/lido-images/2026/02/17/25f7dbf7-4b58-48fb-b1e9-d674d913131d.jpg" />
       <media:credit>APA/EXPA/JFK</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354097/vergewaltigungsprozess-gegen-mann-der-keine-erektion-bekommen-haben-soll?ref=rss</link>
-      <title>Vergewaltigungsprozess gegen Mann, der Frau mit Messer bedroht haben soll</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg"&gt;Ein eifersüchtiger 46-Jähriger soll seine Ex-Partnerin bedroht, erniedrigt und versucht haben, sie zum Oralsex zu zwingen, was an seiner erektilen Dysfunktion scheiterte</description>
-      <pubDate>Mon, 14 Dec 2026 15:31:30 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
-        <media:content width="800" url="https://i.ds.at/TlQ--w/rs:fill:800:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
-        <media:credit>DER STANDARD / moe</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/mpJh8Q/rs:fill:150:0/plain/lido-images/2025/01/15/0ada7a97-4741-4ebb-877d-076f09f9bca9.jpeg" />
-      <media:credit>DER STANDARD / moe</media:credit>
     </item>
   </channel>
 </rss>

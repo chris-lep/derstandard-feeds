@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:58:32 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356040/grundstuecksbesitzer-in-den-usa-sollen-fuer-rechenzentrums-stromleitungen-enteignet-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356040/grundstuecksbesitzer-in-den-usa-sollen-fuer-rechenzentrums-stromleitungen-enteignet-werden?ref=rss</link>
+      <title>Grundstücksbesitzer in den USA sollen für Rechenzentrums-Stromleitungen enteignet werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QCg9vQ/rs:fill:150:0/plain/lido-images/2026/12/28/93f82076-1713-4710-ba82-5896486ca508.jpg"&gt;Besonders um ein gigantisches Meta-Rechenzentrum in Louisiana hat sich ein Rechtsstreit entbrannt</description>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QCg9vQ/rs:fill:150:0/plain/lido-images/2026/12/28/93f82076-1713-4710-ba82-5896486ca508.jpg" />
+        <media:content width="800" url="https://i.ds.at/PUIx-Q/rs:fill:800:0/plain/lido-images/2026/12/28/93f82076-1713-4710-ba82-5896486ca508.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/JON C</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QCg9vQ/rs:fill:150:0/plain/lido-images/2026/12/28/93f82076-1713-4710-ba82-5896486ca508.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/JON C</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355968/ki-knickt-sogar-bei-medizinischen-notfaellen-bei-widerspruch-rasch-ein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355968/ki-knickt-sogar-bei-medizinischen-notfaellen-bei-widerspruch-rasch-ein?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/8hCHYw/rs:fill:150:0/plain/lido-images/2026/12/07/ed34dddf-4dc7-48b3-b936-bc70993e995f.jpg" />
       <media:credit>Universität Tokio</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352966/microsofts-ceo-fragt-sich-ob-wir-die-ganze-ki-eigentlich-brauchen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352966/microsofts-ceo-fragt-sich-ob-wir-die-ganze-ki-eigentlich-brauchen?ref=rss</link>
-      <title>Microsofts CEO fragt sich, ob wir die ganze KI eigentlich brauchen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EFHzFA/rs:fill:150:0/plain/lido-images/2026/12/07/def59c25-3e1e-45a8-bee8-611c01cac761.jpg"&gt;Anstatt Milliarden in Frontier-KI-Modelle zu pulvern, solle sich die Branche lieber fragen, wofür man welches Modell eigentlich braucht, mahnt Satya Nadella</description>
-      <pubDate>Mon, 07 Dec 2026 12:56:37 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EFHzFA/rs:fill:150:0/plain/lido-images/2026/12/07/def59c25-3e1e-45a8-bee8-611c01cac761.jpg" />
-        <media:content width="800" url="https://i.ds.at/A51diQ/rs:fill:800:0/plain/lido-images/2026/12/07/def59c25-3e1e-45a8-bee8-611c01cac761.jpg" />
-        <media:credit>REUTERS/Chalinee Thirasupa</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EFHzFA/rs:fill:150:0/plain/lido-images/2026/12/07/def59c25-3e1e-45a8-bee8-611c01cac761.jpg" />
-      <media:credit>REUTERS/Chalinee Thirasupa</media:credit>
     </item>
   </channel>
 </rss>
