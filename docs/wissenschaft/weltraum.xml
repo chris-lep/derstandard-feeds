@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:38 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss?ref=rss</link>
+      <title>Astronauten starteten dritten Außeneinsatz an Raumstation ISS</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9VIY-g/rs:fill:150:0/plain/lido-images/2026/12/29/9403ab54-175e-4129-ac90-d6edfbea62c6.jpg"&gt;Reparaturmission in der Erdumlaufbahn: Astronauten beheben Defekt am Kühlsystem der bemannten Raumstation ISS</description>
+      <pubDate>Tue, 29 Dec 2026 14:03:45 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9VIY-g/rs:fill:150:0/plain/lido-images/2026/12/29/9403ab54-175e-4129-ac90-d6edfbea62c6.jpg" />
+        <media:content width="800" url="https://i.ds.at/PXh6EA/rs:fill:800:0/plain/lido-images/2026/12/29/9403ab54-175e-4129-ac90-d6edfbea62c6.jpg" />
+        <media:credit>AFP/NASA/HANDOUT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9VIY-g/rs:fill:150:0/plain/lido-images/2026/12/29/9403ab54-175e-4129-ac90-d6edfbea62c6.jpg" />
+      <media:credit>AFP/NASA/HANDOUT</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356220/jahrhundert-sonnenfinsternis-und-asteroid-das-himmelsjahr-2027-gipfelt-im-august?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356220/jahrhundert-sonnenfinsternis-und-asteroid-das-himmelsjahr-2027-gipfelt-im-august?ref=rss</link>

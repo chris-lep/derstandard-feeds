@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354722/warum-wohnungen-immer-weniger-leistbar-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354722/warum-wohnungen-immer-weniger-leistbar-werden?ref=rss</link>
+      <title>Warum Wohnungen immer weniger leistbar werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MkBdaQ/rs:fill:150:0/plain/lido-images/2026/12/17/4c9c719d-07e1-4b71-9e54-a4dec9ce2e7b.jpg"&gt;Wohnungen können selbst dort unerschwinglich sein, wo viele leer stehen. Wien bietet mit seinem Wohnbaumodell einen Gegenentwurf, doch auch dieser gerät unter Druck</description>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MkBdaQ/rs:fill:150:0/plain/lido-images/2026/12/17/4c9c719d-07e1-4b71-9e54-a4dec9ce2e7b.jpg" />
+        <media:content width="800" url="https://i.ds.at/iPSK9w/rs:fill:800:0/plain/lido-images/2026/12/17/4c9c719d-07e1-4b71-9e54-a4dec9ce2e7b.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MkBdaQ/rs:fill:150:0/plain/lido-images/2026/12/17/4c9c719d-07e1-4b71-9e54-a4dec9ce2e7b.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351092/ein-kleiner-chip-zeigt-direkt-vor-ort-wie-es-um-gewaesser-steht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351092/ein-kleiner-chip-zeigt-direkt-vor-ort-wie-es-um-gewaesser-steht?ref=rss</link>
+      <title>Ein kleiner Chip zeigt direkt vor Ort, wie es um Gewässer steht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_zQTPw/rs:fill:150:0/plain/lido-images/2026/11/27/a623c00d-00e8-4308-85d7-797e6c7d4628.jpg"&gt;Die Wasserqualität und chemische Zusammensetzung von Flüssen, Seen aber auch Ozeanen zu untersuchen, ist aufwändig. Ein miniaturisiertes Messsystem aus Vorarlberg könnte Abhilfe schaffen</description>
+      <pubDate>Tue, 29 Dec 2026 17:25:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_zQTPw/rs:fill:150:0/plain/lido-images/2026/11/27/a623c00d-00e8-4308-85d7-797e6c7d4628.jpg" />
+        <media:content width="800" url="https://i.ds.at/GWrj9Q/rs:fill:800:0/plain/lido-images/2026/11/27/a623c00d-00e8-4308-85d7-797e6c7d4628.jpg" />
+        <media:credit>IMAGO/imageBROKER/Markus Keller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_zQTPw/rs:fill:150:0/plain/lido-images/2026/11/27/a623c00d-00e8-4308-85d7-797e6c7d4628.jpg" />
+      <media:credit>IMAGO/imageBROKER/Markus Keller</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355039/touristen-und-einheimische-wie-kann-gutes-miteinander-funktionieren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355039/touristen-und-einheimische-wie-kann-gutes-miteinander-funktionieren?ref=rss</link>

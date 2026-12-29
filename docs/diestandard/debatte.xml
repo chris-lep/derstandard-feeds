@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik dieStandard › Debatte.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diestandard/debatte.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:38 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355830/zum-jahresende-die-grosse-vertrauenskrise?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355830/zum-jahresende-die-grosse-vertrauenskrise?ref=rss</link>
+      <title>Zum Jahresende: Die große Vertrauenskrise</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg"&gt;Einsamkeit, Beziehungskrisen und die wachsende Distanz zwischen den Geschlechtern: Was diese Entwicklungen miteinander verbindet und warum vor allem Männer gefordert sind</description>
+      <pubDate>Tue, 29 Dec 2026 17:00:03 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+        <media:content width="800" url="https://i.ds.at/UACIKQ/rs:fill:800:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+        <media:credit>DREIDREIEINS Foto - stock.adobe.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/G31rWQ/rs:fill:150:0/plain/lido-images/2026/10/09/f90b4dd6-4b32-40b9-8916-662fd30e50ae.jpg" />
+      <media:credit>DREIDREIEINS Foto - stock.adobe.</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355001/wer-braucht-schon-frauenhaeuser-wenn-die-taeter-nur-die-anderen-sind?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355001/wer-braucht-schon-frauenhaeuser-wenn-die-taeter-nur-die-anderen-sind?ref=rss</link>

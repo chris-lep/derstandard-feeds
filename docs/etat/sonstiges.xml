@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356284/fuer-max-lerchers-spoe-verlag-leykam-startet-philipp-wilhelmer-die-neue-zeit-noch-einmal-neu?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356284/fuer-max-lerchers-spoe-verlag-leykam-startet-philipp-wilhelmer-die-neue-zeit-noch-einmal-neu?ref=rss</link>
+      <title>Für Max Lerchers SPÖ-Verlag Leykam startet Philipp Wilhelmer die "Neue Zeit" noch einmal neu</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ursIJQ/rs:fill:150:0/plain/lido-images/2026/12/29/553ee410-9b40-4a34-adcd-8ed37e5782b0.jpg"&gt;Medienmenschen 2027, Teil 9: Frühere Parteizeitung nimmt neuen Anlauf als digitales Regionalmedium</description>
+      <pubDate>Tue, 29 Dec 2026 14:27:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ursIJQ/rs:fill:150:0/plain/lido-images/2026/12/29/553ee410-9b40-4a34-adcd-8ed37e5782b0.jpg" />
+        <media:content width="800" url="https://i.ds.at/5H2cfA/rs:fill:800:0/plain/lido-images/2026/12/29/553ee410-9b40-4a34-adcd-8ed37e5782b0.jpg" />
+        <media:credit>Marco Florian für Leykam / Logo links: STANDARD Visual</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ursIJQ/rs:fill:150:0/plain/lido-images/2026/12/29/553ee410-9b40-4a34-adcd-8ed37e5782b0.jpg" />
+      <media:credit>Marco Florian für Leykam / Logo links: STANDARD Visual</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354573/ermittlungen-gegen-orf-mitarbeiterin-koennten-2027-abgeschlossen-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354573/ermittlungen-gegen-orf-mitarbeiterin-koennten-2027-abgeschlossen-werden?ref=rss</link>

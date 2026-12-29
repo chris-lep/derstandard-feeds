@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356158/karner-offen-fuer-schaerfere-strafen-bei-verstoessen-gegen-boeller-vorschriften?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356158/karner-offen-fuer-schaerfere-strafen-bei-verstoessen-gegen-boeller-vorschriften?ref=rss</link>
+      <title>Karner offen für schärfere Strafen bei Verstößen gegen Böller-Vorschriften</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dKpwGw/rs:fill:150:0/plain/lido-images/2026/12/29/8f7bdb4e-0c80-4ee2-97c3-0cbc3310818c.jpg"&gt;Das Pyrotechnikgesetz soll überarbeitet werden, kündigte der Innenminister an. Zu Silvester ist ein Großaufgebot der Polizei unterwegs – vor allem rund um den Wiener Silvesterpfad</description>
+      <pubDate>Tue, 29 Dec 2026 14:17:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dKpwGw/rs:fill:150:0/plain/lido-images/2026/12/29/8f7bdb4e-0c80-4ee2-97c3-0cbc3310818c.jpg" />
+        <media:content width="800" url="https://i.ds.at/nw30_w/rs:fill:800:0/plain/lido-images/2026/12/29/8f7bdb4e-0c80-4ee2-97c3-0cbc3310818c.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dKpwGw/rs:fill:150:0/plain/lido-images/2026/12/29/8f7bdb4e-0c80-4ee2-97c3-0cbc3310818c.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356255/mit-pkw-gegen-glast252r-von-gesch228ft-in-n214-gefahren-und-bares-gestohlen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356255/mit-pkw-gegen-glast252r-von-gesch228ft-in-n214-gefahren-und-bares-gestohlen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ZNUAQg/rs:fill:150:0/plain/lido-images/2026/02/05/3ee0a416-a62d-4ad3-8af5-2c313dcd079c.jpg" />
       <media:credit>APA-Images / Weingartner-Foto</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355033/drei-gute-minuten-niedliche-entdeckung-und-malariafreies-land?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355033/drei-gute-minuten-niedliche-entdeckung-und-malariafreies-land?ref=rss</link>
-      <title>Drei gute Minuten: Niedliche Entdeckung und malariafreies Land</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg"&gt;Haben Sie genug von schlechten Nachrichten? In dieser STANDARD-Kolumne widmen wir uns allem, was gut läuft</description>
-      <pubDate>Fri, 18 Dec 2026 13:37:59 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
-        <media:content width="800" url="https://i.ds.at/a-WAnA/rs:fill:800:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
-        <media:credit>Der Standard</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Ib3ykQ/rs:fill:150:0/plain/lido-images/2025/09/18/a953e037-342f-45de-b96c-b4a17059ffd2.jpeg" />
-      <media:credit>Der Standard</media:credit>
     </item>
   </channel>
 </rss>

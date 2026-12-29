@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:38 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356283/trump-muss-die-waehler-nicht-mehr-fuerchten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356283/trump-muss-die-waehler-nicht-mehr-fuerchten?ref=rss</link>
+      <title>Trump muss die Wähler nicht mehr fürchten. Nun fallen die letzten Hemmungen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bb0KOg/rs:fill:150:0/plain/lido-images/2026/12/29/c673346f-ea82-483f-918a-ce986b03f98c.jpg"&gt;Der Präsident hat seine Macht über viele Republikaner verloren. Nach Jänner 2029 wird er kaum noch eine große Rolle spielen. Leider ist es bis dahin noch eine ganze Weile</description>
+      <pubDate>Tue, 29 Dec 2026 15:02:56 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bb0KOg/rs:fill:150:0/plain/lido-images/2026/12/29/c673346f-ea82-483f-918a-ce986b03f98c.jpg" />
+        <media:content width="800" url="https://i.ds.at/Drv1_Q/rs:fill:800:0/plain/lido-images/2026/12/29/c673346f-ea82-483f-918a-ce986b03f98c.jpg" />
+        <media:credit>REUTERS/Eric Lee</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bb0KOg/rs:fill:150:0/plain/lido-images/2026/12/29/c673346f-ea82-483f-918a-ce986b03f98c.jpg" />
+      <media:credit>REUTERS/Eric Lee</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356225/das-us-vorgehen-gegen-kuba-ist-bullying-mit-kriegerischen-mitteln?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356225/das-us-vorgehen-gegen-kuba-ist-bullying-mit-kriegerischen-mitteln?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/e2Qi4w/rs:fill:150:0/plain/lido-images/2026/12/12/9d0af3f7-7a72-4705-af40-ec891622f288.jpg" />
       <media:credit>APA-Images / EXPA / Michael Grub</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353788/auf-israels-neuen-premier-eisenkot-wartet-ein-scherbenhaufen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353788/auf-israels-neuen-premier-eisenkot-wartet-ein-scherbenhaufen?ref=rss</link>
-      <title>Auf Israels neuen Premier Eisenkot wartet ein Scherbenhaufen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/_ffbfg/rs:fill:150:0/plain/lido-images/2026/12/11/17ebab2a-94a7-42d6-a45b-856107bddd49.jpg"&gt;Nach der Regierung Benjamin Netanjahus ist Israel international isoliert und militärisch geschwächt. Eine Mammutaufgabe für seinen Nachfolger</description>
-      <pubDate>Fri, 11 Dec 2026 14:12:47 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/_ffbfg/rs:fill:150:0/plain/lido-images/2026/12/11/17ebab2a-94a7-42d6-a45b-856107bddd49.jpg" />
-        <media:content width="800" url="https://i.ds.at/zCRRzA/rs:fill:800:0/plain/lido-images/2026/12/11/17ebab2a-94a7-42d6-a45b-856107bddd49.jpg" />
-        <media:credit>AFP/MAYA LEVIN</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/_ffbfg/rs:fill:150:0/plain/lido-images/2026/12/11/17ebab2a-94a7-42d6-a45b-856107bddd49.jpg" />
-      <media:credit>AFP/MAYA LEVIN</media:credit>
     </item>
   </channel>
 </rss>

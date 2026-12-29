@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › Medien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/medien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356272/ard-und-zdf-stellen-ard-alpha-tagesschau24-und-one-mit-jahresende-ein?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356272/ard-und-zdf-stellen-ard-alpha-tagesschau24-und-one-mit-jahresende-ein?ref=rss</link>
+      <title>ARD und ZDF stellen ARD alpha, tagesschau24 und One mit Jahresende ein</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/teJQRw/rs:fill:150:0/plain/lido-images/2026/12/29/6ec990e7-e03f-4336-a624-2e0a6bee8415.jpg"&gt;Hintergrund ist der Reformstaatsvertrag, der eine Reduzierung der linearen Sender vorschreibt</description>
+      <pubDate>Tue, 29 Dec 2026 13:50:49 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/teJQRw/rs:fill:150:0/plain/lido-images/2026/12/29/6ec990e7-e03f-4336-a624-2e0a6bee8415.jpg" />
+        <media:content width="800" url="https://i.ds.at/Q0kFnQ/rs:fill:800:0/plain/lido-images/2026/12/29/6ec990e7-e03f-4336-a624-2e0a6bee8415.jpg" />
+        <media:credit>Imago</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/teJQRw/rs:fill:150:0/plain/lido-images/2026/12/29/6ec990e7-e03f-4336-a624-2e0a6bee8415.jpg" />
+      <media:credit>Imago</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355797/rechnungshof-kritik-an-wiener-zeitung-finanzprokuratur-prueft-rechtliche-schritte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355797/rechnungshof-kritik-an-wiener-zeitung-finanzprokuratur-prueft-rechtliche-schritte?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/93LAFA/rs:fill:150:0/plain/lido-images/2026/12/07/84c34b25-6bfe-4a1b-b531-20c7109a8ab8.jpg" />
       <media:credit>Sixpackfilm</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353023/new-york-times-kauft-filmplattform-letterboxd-um-330-millionen-dollar?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353023/new-york-times-kauft-filmplattform-letterboxd-um-330-millionen-dollar?ref=rss</link>
-      <title>"New York Times" kauft Filmplattform Letterboxd um 330 Millionen Dollar</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/OCoysw/rs:fill:150:0/plain/lido-images/2026/09/11/de234d2d-1bc8-4e70-9aa4-ec704b6b772a.jpg"&gt;Die „New York Times“ übernimmt die bei Filmfans beliebte Bewertungsplattform. Der Kauf soll im ersten Quartal 2027 abgeschlossen sein</description>
-      <pubDate>Mon, 07 Dec 2026 13:23:04 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/OCoysw/rs:fill:150:0/plain/lido-images/2026/09/11/de234d2d-1bc8-4e70-9aa4-ec704b6b772a.jpg" />
-        <media:content width="800" url="https://i.ds.at/s-j0Nw/rs:fill:800:0/plain/lido-images/2026/09/11/de234d2d-1bc8-4e70-9aa4-ec704b6b772a.jpg" />
-        <media:credit>REUTERS/Kylie Cooper</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/OCoysw/rs:fill:150:0/plain/lido-images/2026/09/11/de234d2d-1bc8-4e70-9aa4-ec704b6b772a.jpg" />
-      <media:credit>REUTERS/Kylie Cooper</media:credit>
     </item>
   </channel>
 </rss>

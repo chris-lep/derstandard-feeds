@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert?ref=rss</link>
+      <title>Nur vage Antworten auf politische Kritik bei Pressekonferenz zum Neujahrskonzert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gmuNtA/rs:fill:150:0/plain/lido-images/2026/12/29/ffd3a6fe-c9f8-46a2-9816-f8cd950dcdfd.jpg"&gt;Die Wiener Philharmoniker und ihr Neujahrsdirigent Tugan Sokhiev stellten sich Fragen der Presse, nachdem der ukrainische Botschafter Sokhiev kritisiert hatte</description>
+      <pubDate>Tue, 29 Dec 2026 15:28:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gmuNtA/rs:fill:150:0/plain/lido-images/2026/12/29/ffd3a6fe-c9f8-46a2-9816-f8cd950dcdfd.jpg" />
+        <media:content width="800" url="https://i.ds.at/MfTVRg/rs:fill:800:0/plain/lido-images/2026/12/29/ffd3a6fe-c9f8-46a2-9816-f8cd950dcdfd.jpg" />
+        <media:credit>APA/GEORG HOCHMUTH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gmuNtA/rs:fill:150:0/plain/lido-images/2026/12/29/ffd3a6fe-c9f8-46a2-9816-f8cd950dcdfd.jpg" />
+      <media:credit>APA/GEORG HOCHMUTH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356148/das-weibliche-gegen-neujahrskonzert-im-ehrbar-saal?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356148/das-weibliche-gegen-neujahrskonzert-im-ehrbar-saal?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/S9KkIw/rs:fill:150:0/plain/lido-images/2026/12/04/87c8e3df-bc90-4d95-92e0-e9ed15327cb3.jpg" />
       <media:credit>Wiener Konzerthaus / Carlos Suar</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352684/celine-dion-kuendigt-zwei-konzerte-in-london-im-sommer-an?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352684/celine-dion-kuendigt-zwei-konzerte-in-london-im-sommer-an?ref=rss</link>
-      <title>Céline Dion kündigt zwei Konzerte in London im Sommer an</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/8gU-TA/rs:fill:150:0/plain/lido-images/2026/12/04/498d801b-f124-461f-bb03-5317ff5e15ed.jpg"&gt;Die beiden Ereignisse sollen am 8. und am 9. Juli 2027 im stark frequentierten Londoner Hyde Park stattfinden</description>
-      <pubDate>Fri, 04 Dec 2026 14:00:01 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/8gU-TA/rs:fill:150:0/plain/lido-images/2026/12/04/498d801b-f124-461f-bb03-5317ff5e15ed.jpg" />
-        <media:content width="800" url="https://i.ds.at/IRh1mw/rs:fill:800:0/plain/lido-images/2026/12/04/498d801b-f124-461f-bb03-5317ff5e15ed.jpg" />
-        <media:credit>REUTERS/Sarah Meyssonnier</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/8gU-TA/rs:fill:150:0/plain/lido-images/2026/12/04/498d801b-f124-461f-bb03-5317ff5e15ed.jpg" />
-      <media:credit>REUTERS/Sarah Meyssonnier</media:credit>
     </item>
   </channel>
 </rss>

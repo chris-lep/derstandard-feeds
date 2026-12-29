@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356320/greaves-maerchen-endet-im-wm-achtelfinale-auch-van-gerwen-out?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356320/greaves-maerchen-endet-im-wm-achtelfinale-auch-van-gerwen-out?ref=rss</link>
+      <title>Greaves' Märchen endet im WM-Achtelfinale, auch van Gerwen out</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/xHTe7A/rs:fill:150:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg"&gt;Der Erfolgslauf der Engländerin endete gegen ihren Landsmann Cross. MvG musste sich überraschend dem Engländer Joyce geschlagen geben</description>
+      <pubDate>Tue, 29 Dec 2026 22:26:09 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/xHTe7A/rs:fill:150:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg" />
+        <media:content width="800" url="https://i.ds.at/DCMqLA/rs:fill:800:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg" />
+        <media:credit>IMAGO/Ian Stephen/Every Second Media</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/xHTe7A/rs:fill:150:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg" />
+      <media:credit>IMAGO/Ian Stephen/Every Second Media</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356233/von-manninger-bis-zanardi-von-wem-die-sportwelt-2026-abschied-nahm?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356233/von-manninger-bis-zanardi-von-wem-die-sportwelt-2026-abschied-nahm?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/fSapMQ/rs:fill:150:0/plain/lido-images/2026/12/14/e072be27-9f0c-41a9-a4ec-36bf88925012.jpg" />
       <media:credit>IMAGO/Aidan Hunter</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353903/beau-greaves-gewinnt-als-zweite-frau-ueberhaupt-ein-match-bei-der-darts-wm?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353903/beau-greaves-gewinnt-als-zweite-frau-ueberhaupt-ein-match-bei-der-darts-wm?ref=rss</link>
-      <title>Beau Greaves gewinnt als zweite Frau überhaupt ein Match bei der Darts-WM</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/yoD0gA/rs:fill:150:0/plain/lido-images/2026/12/09/69465bcb-2eb5-443d-b36a-9c9b780de4f5.jpg"&gt;Und was für eines: Die Engländerin nimmt den Top-Ten-Spieler James Wade mit einem klaren 3:0-Sieg aus dem Turnier</description>
-      <pubDate>Sat, 12 Dec 2026 22:28:23 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/yoD0gA/rs:fill:150:0/plain/lido-images/2026/12/09/69465bcb-2eb5-443d-b36a-9c9b780de4f5.jpg" />
-        <media:content width="800" url="https://i.ds.at/1f9UPg/rs:fill:800:0/plain/lido-images/2026/12/09/69465bcb-2eb5-443d-b36a-9c9b780de4f5.jpg" />
-        <media:credit>IMAGO</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/yoD0gA/rs:fill:150:0/plain/lido-images/2026/12/09/69465bcb-2eb5-443d-b36a-9c9b780de4f5.jpg" />
-      <media:credit>IMAGO</media:credit>
     </item>
   </channel>
 </rss>

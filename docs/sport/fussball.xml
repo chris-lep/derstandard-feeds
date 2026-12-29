@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356321/fu223ball-manchester-city-nur-00-bei-everton?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356321/fu223ball-manchester-city-nur-00-bei-everton?ref=rss</link>
+      <title>Donnarumma auf Ersatzbank: Manchester City patzt im Meisterrennen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/GTfbYQ/rs:fill:150:0/plain/lido-images/2026/12/29/c54e9ab6-7702-4544-a83e-b06170e56b27.jpg"&gt;Die "Citizens" können bei Everton nicht gewinnen. Geronimo Rulli ersetzte den zuletzt fehleranfälligen italienischen Teamgoalie. Arsenal könnte davonziehen</description>
+      <pubDate>Tue, 29 Dec 2026 22:34:22 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/GTfbYQ/rs:fill:150:0/plain/lido-images/2026/12/29/c54e9ab6-7702-4544-a83e-b06170e56b27.jpg" />
+        <media:content width="800" url="https://i.ds.at/1qHp0g/rs:fill:800:0/plain/lido-images/2026/12/29/c54e9ab6-7702-4544-a83e-b06170e56b27.jpg" />
+        <media:credit>Action Images via Reuters//Lee Smith</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/GTfbYQ/rs:fill:150:0/plain/lido-images/2026/12/29/c54e9ab6-7702-4544-a83e-b06170e56b27.jpg" />
+      <media:credit>Action Images via Reuters//Lee Smith</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356230/1000-tore-wird-fuer-ronaldo-besser-sein-als-goldener-ball?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356230/1000-tore-wird-fuer-ronaldo-besser-sein-als-goldener-ball?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/-ERG5A/rs:fill:150:0/plain/lido-images/2026/12/11/33661d2a-0c3b-4492-8c6b-26b371d48c17.jpg" />
       <media:credit>TSV Hartberg</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354213/fu223ball-laimer-glaubt-an-seinen-einsatz-zum-em-quali-auftakt?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354213/fu223ball-laimer-glaubt-an-seinen-einsatz-zum-em-quali-auftakt?ref=rss</link>
-      <title>Verletzter ÖFB-Teamspieler Laimer glaubt an seinen Einsatz zum EM-Quali-Auftakt</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/E20bPA/rs:fill:150:0/plain/lido-images/2026/12/15/3e82e3e2-4bd5-4a96-a894-d3034357cc9c.jpg"&gt;Der Bayern-Profi hofft auf ein Comeback nach Sprunggelenksverletzung Ende Februar</description>
-      <pubDate>Tue, 15 Dec 2026 08:24:42 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/E20bPA/rs:fill:150:0/plain/lido-images/2026/12/15/3e82e3e2-4bd5-4a96-a894-d3034357cc9c.jpg" />
-        <media:content width="800" url="https://i.ds.at/pdzJrg/rs:fill:800:0/plain/lido-images/2026/12/15/3e82e3e2-4bd5-4a96-a894-d3034357cc9c.jpg" />
-        <media:credit>AFP/SAMEER AL-DOUMY</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/E20bPA/rs:fill:150:0/plain/lido-images/2026/12/15/3e82e3e2-4bd5-4a96-a894-d3034357cc9c.jpg" />
-      <media:credit>AFP/SAMEER AL-DOUMY</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss</link>
+      <title>Polizei ermittelt nach Hauseinsturz in Leverkusen gegen Bewohner</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZpcMdw/rs:fill:150:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg"&gt;Ein 56-Jähriger, der bei dem Einsturz des Wohnhauses selbst schwer verletzt wurde, steht unter Verdacht. Vier Todesopfer wurden mittlerweile aus den Trümmern geborgen</description>
+      <pubDate>Tue, 29 Dec 2026 15:29:42 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZpcMdw/rs:fill:150:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg" />
+        <media:content width="800" url="https://i.ds.at/YX24lw/rs:fill:800:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg" />
+        <media:credit>REUTERS/Thilo Schmuelgen</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZpcMdw/rs:fill:150:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg" />
+      <media:credit>REUTERS/Thilo Schmuelgen</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356261/toter-bei-explosion-von-selbstgez252ndeter-rohrbombe-in-sachsen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356261/toter-bei-explosion-von-selbstgez252ndeter-rohrbombe-in-sachsen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/nKBqww/rs:fill:150:0/plain/lido-images/2026/12/16/1b6f62f8-ea70-403c-8c64-db6947902a75.jpg" />
       <media:credit>via REUTERS/Sam Wasson</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354261/politikerin-fl246223te-rentier-guinness-ein-emp246rung-in-australien?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354261/politikerin-fl246223te-rentier-guinness-ein-emp246rung-in-australien?ref=rss</link>
-      <title>Australische Parteichefin flößte Rentier bei Pressetermin Guinness ein</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg"&gt;Die Tierschutzorganisation Peta sieht eine "Missachtung für das Wohlergehen des Tieres"</description>
-      <pubDate>Tue, 15 Dec 2026 09:31:40 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
-        <media:content width="800" url="https://i.ds.at/MwdL3w/rs:fill:800:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
-        <media:credit>via REUTERS/JASON O'BRIEN</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/CGFZMA/rs:fill:150:0/plain/lido-images/2026/12/15/b7a11614-8c9c-47c4-a043-fe164c7550ad.jpg" />
-      <media:credit>via REUTERS/JASON O'BRIEN</media:credit>
     </item>
   </channel>
 </rss>

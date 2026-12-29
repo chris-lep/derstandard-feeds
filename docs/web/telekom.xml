@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Telekom.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/telekom.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 19:54:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356203/ueberwachung-ohne-kamera-6g-macht-jedes-smartphone-zum-radar?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356203/ueberwachung-ohne-kamera-6g-macht-jedes-smartphone-zum-radar?ref=rss</link>
+      <title>Überwachung ohne Kamera: 6G macht jedes Smartphone zum Radar</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Phl-jw/rs:fill:150:0/plain/lido-images/2026/05/06/176b5934-39f4-47bd-9210-245909697be3.jpg"&gt;Bürgerrechtler und Datenschützer warnen vor möglicher Totalüberwachung. Selbst der Herzschlag kann erfasst werden – und dieses Mal ist es kein Aluhut-Märchen</description>
+      <pubDate>Tue, 29 Dec 2026 15:15:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Phl-jw/rs:fill:150:0/plain/lido-images/2026/05/06/176b5934-39f4-47bd-9210-245909697be3.jpg" />
+        <media:content width="800" url="https://i.ds.at/KFNsVQ/rs:fill:800:0/plain/lido-images/2026/05/06/176b5934-39f4-47bd-9210-245909697be3.jpg" />
+        <media:credit>Chandra Phuyal/Pexels</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Phl-jw/rs:fill:150:0/plain/lido-images/2026/05/06/176b5934-39f4-47bd-9210-245909697be3.jpg" />
+      <media:credit>Chandra Phuyal/Pexels</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353742/wie-sich-bald-alle-die-perfekte-android-app-selbst-bauen-koennen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353742/wie-sich-bald-alle-die-perfekte-android-app-selbst-bauen-koennen?ref=rss</link>
