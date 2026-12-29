@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355804/ex-wohnpolitikerin-kathrin-gaal-wird-wohnbau-managerin?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355804/ex-wohnpolitikerin-kathrin-gaal-wird-wohnbau-managerin?ref=rss</link>
+      <title>Ex-Wohnpolitikerin Kathrin Gaál wird Wohnbau-Managerin</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/D2WI-g/rs:fill:150:0/plain/lido-images/2025/11/20/fae3fe90-bcb1-4111-a077-84adfb9c70fd.jpeg"&gt;Die einstige Wiener Wohnbaustadträtin steigt zur Vorstandsvorsitzenden des großen gemeinnützigen Wohnbauträgers Sozialbau AG auf</description>
+      <pubDate>Tue, 29 Dec 2026 08:36:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/D2WI-g/rs:fill:150:0/plain/lido-images/2025/11/20/fae3fe90-bcb1-4111-a077-84adfb9c70fd.jpeg" />
+        <media:content width="800" url="https://i.ds.at/2gt6Aw/rs:fill:800:0/plain/lido-images/2025/11/20/fae3fe90-bcb1-4111-a077-84adfb9c70fd.jpeg" />
+        <media:credit>Foto: Heribert Corn</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/D2WI-g/rs:fill:150:0/plain/lido-images/2025/11/20/fae3fe90-bcb1-4111-a077-84adfb9c70fd.jpeg" />
+      <media:credit>Foto: Heribert Corn</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355810/gibt-es-eine-sanierungspflicht-die-einfach-nicht-befolgt-wird?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355810/gibt-es-eine-sanierungspflicht-die-einfach-nicht-befolgt-wird?ref=rss</link>

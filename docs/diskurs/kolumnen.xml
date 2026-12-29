@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356164/warum-stocker-vom-krieg-spricht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356164/warum-stocker-vom-krieg-spricht?ref=rss</link>
+      <title>Warum Stocker vom Krieg spricht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/osSWcA/rs:fill:150:0/plain/lido-images/2026/12/28/03d87e71-4b48-48b1-b0c0-89ab7da56a9f.jpg"&gt;Russische Angriffe auf europäische Staaten könnten auch Österreich treffen, sagt der Kanzler. Ernsthaft? Ernsthaft.</description>
+      <pubDate>Tue, 29 Dec 2026 10:25:55 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/osSWcA/rs:fill:150:0/plain/lido-images/2026/12/28/03d87e71-4b48-48b1-b0c0-89ab7da56a9f.jpg" />
+        <media:content width="800" url="https://i.ds.at/oPLEsA/rs:fill:800:0/plain/lido-images/2026/12/28/03d87e71-4b48-48b1-b0c0-89ab7da56a9f.jpg" />
+        <media:credit>Foto: Heribert Corn</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/osSWcA/rs:fill:150:0/plain/lido-images/2026/12/28/03d87e71-4b48-48b1-b0c0-89ab7da56a9f.jpg" />
+      <media:credit>Foto: Heribert Corn</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356079/netanjahu-als-brandstifter-in-israel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356079/netanjahu-als-brandstifter-in-israel?ref=rss</link>
+      <title>Netanjahu als Brandstifter in Israel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/h68hdg/rs:fill:150:0/plain/lido-images/2026/12/28/61ee6b95-4093-418e-af2f-d27826369f26.jpg"&gt;Die Bedrohung für den wegen Bestechlichkeit, Betrugs und Untreue in drei Fällen angeklagten Ex-Premier wird immer größer</description>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/h68hdg/rs:fill:150:0/plain/lido-images/2026/12/28/61ee6b95-4093-418e-af2f-d27826369f26.jpg" />
+        <media:content width="800" url="https://i.ds.at/s-e6PA/rs:fill:800:0/plain/lido-images/2026/12/28/61ee6b95-4093-418e-af2f-d27826369f26.jpg" />
+        <media:credit>IMAGO/Mostafa Alkharouf</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/h68hdg/rs:fill:150:0/plain/lido-images/2026/12/28/61ee6b95-4093-418e-af2f-d27826369f26.jpg" />
+      <media:credit>IMAGO/Mostafa Alkharouf</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356074/die-weltaufteiler?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356074/die-weltaufteiler?ref=rss</link>

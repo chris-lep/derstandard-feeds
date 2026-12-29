@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352407/sodbrennen-und-voellegefuehl-nach-dem-festtagsessen-was-hilft?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000352407/sodbrennen-und-voellegefuehl-nach-dem-festtagsessen-was-hilft?ref=rss</link>
+      <title>Sodbrennen und Völlegefühl nach dem Festtagsessen? Was hilft</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1JmKsA/rs:fill:150:0/plain/lido-images/2026/12/28/487b0928-eb2d-4630-9431-58d74755135b.jpg"&gt;Über die Feiertage wurde vielerorts üppig gespeist. Das schmeckt zwar gut, macht sich danach aber womöglich mit unangenehmen Nachwehen bemerkbar</description>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1JmKsA/rs:fill:150:0/plain/lido-images/2026/12/28/487b0928-eb2d-4630-9431-58d74755135b.jpg" />
+        <media:content width="800" url="https://i.ds.at/S2jyyg/rs:fill:800:0/plain/lido-images/2026/12/28/487b0928-eb2d-4630-9431-58d74755135b.jpg" />
+        <media:credit>AdobeStock/KMPZZZ</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1JmKsA/rs:fill:150:0/plain/lido-images/2026/12/28/487b0928-eb2d-4630-9431-58d74755135b.jpg" />
+      <media:credit>AdobeStock/KMPZZZ</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355040/einsamkeit-zu-weihnachten-wollen-wir-uns-verbinden-aber-das-gelingt-nicht-allen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355040/einsamkeit-zu-weihnachten-wollen-wir-uns-verbinden-aber-das-gelingt-nicht-allen?ref=rss</link>

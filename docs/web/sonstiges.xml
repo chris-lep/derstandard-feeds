@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356244/us-untersuchung-wegen-blockierender-tesla-t252rgriffe-ausgeweitet?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356244/us-untersuchung-wegen-blockierender-tesla-t252rgriffe-ausgeweitet?ref=rss</link>
+      <title>3,7 Millionen betroffene Fahrzeuge: US-Überprüfung wegen Tesla-Türgriffe</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aUKLqA/rs:fill:150:0/plain/lido-images/2026/12/29/26087346-4e8a-48ba-ad47-1f7b57438fcf.jpg"&gt;Weil die elektrisch betriebenen Türgriffe ohne mechanische Entriegelung von außen für Probleme sorgten, hat die US-Verkehrssicherheitsbehörde ihre Untersuchung ausgeweitet</description>
+      <pubDate>Tue, 29 Dec 2026 10:40:51 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aUKLqA/rs:fill:150:0/plain/lido-images/2026/12/29/26087346-4e8a-48ba-ad47-1f7b57438fcf.jpg" />
+        <media:content width="800" url="https://i.ds.at/vFn3hA/rs:fill:800:0/plain/lido-images/2026/12/29/26087346-4e8a-48ba-ad47-1f7b57438fcf.jpg" />
+        <media:credit>IMAGO/CFOTO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aUKLqA/rs:fill:150:0/plain/lido-images/2026/12/29/26087346-4e8a-48ba-ad47-1f7b57438fcf.jpg" />
+      <media:credit>IMAGO/CFOTO</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356217/s252dkorea-nordkorea-erbeutet-2026-rekordsumme-mit-cyberdiebst228hlen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356217/s252dkorea-nordkorea-erbeutet-2026-rekordsumme-mit-cyberdiebst228hlen?ref=rss</link>
+      <title>Südkorea wirft Nordkorea milliardenschwere Cyberdiebstähle vor</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dUrYvg/rs:fill:150:0/plain/lido-images/2026/12/29/c4ebe5bb-f58f-4e3a-a931-b90faeade7a6.jpg"&gt;Laut dem südkoreanischen Geheimdienst soll Nordkorea etwa 6,5 Milliarden Euro gestohlen haben</description>
+      <pubDate>Tue, 29 Dec 2026 08:53:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dUrYvg/rs:fill:150:0/plain/lido-images/2026/12/29/c4ebe5bb-f58f-4e3a-a931-b90faeade7a6.jpg" />
+        <media:content width="800" url="https://i.ds.at/jXbEhQ/rs:fill:800:0/plain/lido-images/2026/12/29/c4ebe5bb-f58f-4e3a-a931-b90faeade7a6.jpg" />
+        <media:credit>via REUTERS/KCNA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dUrYvg/rs:fill:150:0/plain/lido-images/2026/12/29/c4ebe5bb-f58f-4e3a-a931-b90faeade7a6.jpg" />
+      <media:credit>via REUTERS/KCNA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354007/sind-ki-sklaven-okay-weil-sie-keine-menschen-sind?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354007/sind-ki-sklaven-okay-weil-sie-keine-menschen-sind?ref=rss</link>

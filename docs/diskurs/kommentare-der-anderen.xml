@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356086/wie-geht-es-mir-in-israel-kann-man-wieder-traeumen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356086/wie-geht-es-mir-in-israel-kann-man-wieder-traeumen?ref=rss</link>
+      <title>Wie geht es mir? In Israel kann man wieder träumen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qe1elg/rs:fill:150:0/plain/lido-images/2026/12/28/2f8743f8-d280-4a55-a285-0efcd5ef1690.jpg"&gt;Bei allen Vorbehalten gegenüber der neuen Regierung unter Gadi Eisenkot weckt sie doch Hoffnung. Die Sorge bleibt aber, denn der Hass ist nicht verschwunden. Er hat nur die Büros in der Knesset gewechselt</description>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qe1elg/rs:fill:150:0/plain/lido-images/2026/12/28/2f8743f8-d280-4a55-a285-0efcd5ef1690.jpg" />
+        <media:content width="800" url="https://i.ds.at/Zvp5QQ/rs:fill:800:0/plain/lido-images/2026/12/28/2f8743f8-d280-4a55-a285-0efcd5ef1690.jpg" />
+        <media:credit>AFP/POOL/OHAD ZWIGENBERG</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qe1elg/rs:fill:150:0/plain/lido-images/2026/12/28/2f8743f8-d280-4a55-a285-0efcd5ef1690.jpg" />
+      <media:credit>AFP/POOL/OHAD ZWIGENBERG</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355711/europa-muss-seine-energie-besser-umverteilen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355711/europa-muss-seine-energie-besser-umverteilen?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356043/in-diesen-wiener-strassen-blockieren-falschparker-besonders-oft-die-bim?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356043/in-diesen-wiener-strassen-blockieren-falschparker-besonders-oft-die-bim?ref=rss</link>
+      <title>In diesen Wiener Straßen blockieren Falschparker besonders oft die Bim</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SyZwpA/rs:fill:150:0/plain/lido-images/2025/09/01/c4d99609-115f-474e-87f9-d1ec28ad3801.jpeg"&gt;Bereits 1326 Mal meldeten die Wiener Linien heuer bis zum 27. Dezember Falschparker. Am öftesten in der Kreuzgasse im 18. Bezirk</description>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SyZwpA/rs:fill:150:0/plain/lido-images/2025/09/01/c4d99609-115f-474e-87f9-d1ec28ad3801.jpeg" />
+        <media:content width="800" url="https://i.ds.at/LPWAaw/rs:fill:800:0/plain/lido-images/2025/09/01/c4d99609-115f-474e-87f9-d1ec28ad3801.jpeg" />
+        <media:credit>APA/HANS KLAUS TECHT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SyZwpA/rs:fill:150:0/plain/lido-images/2025/09/01/c4d99609-115f-474e-87f9-d1ec28ad3801.jpeg" />
+      <media:credit>APA/HANS KLAUS TECHT</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356134/20-kilogramm-feuerwerksk246rper-bei-jugendlichen-in-wien-sichergestellt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356134/20-kilogramm-feuerwerksk246rper-bei-jugendlichen-in-wien-sichergestellt?ref=rss</link>

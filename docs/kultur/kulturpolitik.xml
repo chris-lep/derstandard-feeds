@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Kulturpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/kulturpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:58:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356139/vier-augen-doppelte-rechnung-was-die-direktoren-der-bundesmuseen-verdienen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356139/vier-augen-doppelte-rechnung-was-die-direktoren-der-bundesmuseen-verdienen?ref=rss</link>
+      <title>Vier Augen, doppelte Rechnung: Was die Direktoren der Bundesmuseen verdienen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/71k-dw/rs:fill:150:0/plain/lido-images/2026/12/28/6f8f0a57-0a4d-4df0-83ab-9dcfbf7511b8.jpg"&gt;In den Bundesmuseen hat sich das Vieraugenprinzip bewährt. Doch die Kosten dafür erreichen Rekordhöhen – während die Häuser zugleich über knappe Budgets klagen</description>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/71k-dw/rs:fill:150:0/plain/lido-images/2026/12/28/6f8f0a57-0a4d-4df0-83ab-9dcfbf7511b8.jpg" />
+        <media:content width="800" url="https://i.ds.at/FrwzBA/rs:fill:800:0/plain/lido-images/2026/12/28/6f8f0a57-0a4d-4df0-83ab-9dcfbf7511b8.jpg" />
+        <media:credit>Illustration Der Standard/Lechner, Fotos: Lopez/Hauswirth/picturedesk/Belvedere/Corn</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/71k-dw/rs:fill:150:0/plain/lido-images/2026/12/28/6f8f0a57-0a4d-4df0-83ab-9dcfbf7511b8.jpg" />
+      <media:credit>Illustration Der Standard/Lechner, Fotos: Lopez/Hauswirth/picturedesk/Belvedere/Corn</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356165/lukas-crepaz-bleibt-kaufmaennischer-direktor-der-salzburger-festspiele?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356165/lukas-crepaz-bleibt-kaufmaennischer-direktor-der-salzburger-festspiele?ref=rss</link>

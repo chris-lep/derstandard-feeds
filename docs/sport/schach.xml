@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Schach.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/schach.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356246/magnus-carlsen-wbei-der-schnellschach-wm-von-pranav-venkatesh-entthront?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356246/magnus-carlsen-wbei-der-schnellschach-wm-von-pranav-venkatesh-entthront?ref=rss</link>
+      <title>Magnus Carlsen wurde bei der Schnellschach-WM von Pranav Venkatesh entthront</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/dRM6aA/rs:fill:150:0/plain/lido-images/2026/12/29/87645c85-e681-4534-bfa9-14b845f1c64e.jpg"&gt;Der Titelverteidiger verspielt in der Schlussrunde ein gewonnenes Damenendspiel. Der 20-jährige Inder triumphiert in Istanbul mit zehn Punkten aus 13 Partien. Und der junge Mann hat Lust auf mehr</description>
+      <pubDate>Tue, 29 Dec 2026 11:19:32 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/dRM6aA/rs:fill:150:0/plain/lido-images/2026/12/29/87645c85-e681-4534-bfa9-14b845f1c64e.jpg" />
+        <media:content width="800" url="https://i.ds.at/kF03bg/rs:fill:800:0/plain/lido-images/2026/12/29/87645c85-e681-4534-bfa9-14b845f1c64e.jpg" />
+        <media:credit>IMAGO/Fatma Nur Arslan</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/dRM6aA/rs:fill:150:0/plain/lido-images/2026/12/29/87645c85-e681-4534-bfa9-14b845f1c64e.jpg" />
+      <media:credit>IMAGO/Fatma Nur Arslan</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355928/chapeau-mr-rozman-gothamchess-ist-die-nummer-eins-unter-den-schach-streamern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355928/chapeau-mr-rozman-gothamchess-ist-die-nummer-eins-unter-den-schach-streamern?ref=rss</link>

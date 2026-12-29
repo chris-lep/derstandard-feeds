@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Zeit › Sonstiges.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/zeit.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356154/der-kuriose-fall-des-vielleicht-letzten-hexers-von-england?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356154/der-kuriose-fall-des-vielleicht-letzten-hexers-von-england?ref=rss</link>
+      <title>Der kuriose Fall des vielleicht letzten Hexers von England</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eVkdfw/rs:fill:150:0/plain/lido-images/2026/12/28/f73a6ced-c4a6-4cc4-8628-a925200efee5.jpg"&gt;Richard Wallton verkaufte im 18. Jahrhundert sein Insiderwissen als Astrologe. Nun sieht ein Historiker in ihm den letzten Menschen, der in England wegen Hexerei gehängt wurde</description>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eVkdfw/rs:fill:150:0/plain/lido-images/2026/12/28/f73a6ced-c4a6-4cc4-8628-a925200efee5.jpg" />
+        <media:content width="800" url="https://i.ds.at/rZtWrA/rs:fill:800:0/plain/lido-images/2026/12/28/f73a6ced-c4a6-4cc4-8628-a925200efee5.jpg" />
+        <media:credit>University of Warwick</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eVkdfw/rs:fill:150:0/plain/lido-images/2026/12/28/f73a6ced-c4a6-4cc4-8628-a925200efee5.jpg" />
+      <media:credit>University of Warwick</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356146/biber-koennten-die-verbreitung-von-finnisch-und-ungarisch-ausgeloest-haben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356146/biber-koennten-die-verbreitung-von-finnisch-und-ungarisch-ausgeloest-haben?ref=rss</link>
@@ -16,10 +30,10 @@
       <media:group>
         <media:content width="150" url="https://i.ds.at/OV9ftA/rs:fill:150:0/plain/lido-images/2026/12/01/07698b7f-df98-4d66-b2a9-18e3aaa8c9b2.jpg" />
         <media:content width="800" url="https://i.ds.at/viaGtw/rs:fill:800:0/plain/lido-images/2026/12/01/07698b7f-df98-4d66-b2a9-18e3aaa8c9b2.jpg" />
-        <media:credit>Robert B McGouey via www.imago-i</media:credit>
+        <media:credit>Robert B McGouey / Imago</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/OV9ftA/rs:fill:150:0/plain/lido-images/2026/12/01/07698b7f-df98-4d66-b2a9-18e3aaa8c9b2.jpg" />
-      <media:credit>Robert B McGouey via www.imago-i</media:credit>
+      <media:credit>Robert B McGouey / Imago</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353773/die-wiederauferstehung-der-christlichen-linken-amerikas?ref=rss</guid>

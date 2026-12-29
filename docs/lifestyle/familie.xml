@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Familie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/familie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:42:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</link>
@@ -495,6 +495,20 @@
         <media:credit>Getty Images</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/DONKgw/rs:fill:150:0/plain/lido-images/2026/09/30/37e47571-bfd2-460b-ae7d-13b5d13860f1.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000317930/paartherapeutin-es-gibt-einen-satz-der-ist-ein-game-changer-in-jeder-beziehung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000317930/paartherapeutin-es-gibt-einen-satz-der-ist-ein-game-changer-in-jeder-beziehung?ref=rss</link>
+      <title>Paartherapeutin: "Es gibt einen Satz, der ist ein Game-Changer in jeder Beziehung"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PmgOSA/rs:fill:150:0/plain/lido-images/2026/04/23/f6b10ac7-6e78-40ee-9980-9ceb4c3fe20e.jpg"&gt;Ob eine Beziehung lange hält und harmonisch ist, hängt oft vom Umgang mit Gefühlen ab. Paartherapeutin Katharina Henz weiß, dass dabei ein einfacher Satz den Unterschied macht</description>
+      <pubDate>Mon, 27 Apr 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PmgOSA/rs:fill:150:0/plain/lido-images/2026/04/23/f6b10ac7-6e78-40ee-9980-9ceb4c3fe20e.jpg" />
+        <media:content width="800" url="https://i.ds.at/i652Xw/rs:fill:800:0/plain/lido-images/2026/04/23/f6b10ac7-6e78-40ee-9980-9ceb4c3fe20e.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PmgOSA/rs:fill:150:0/plain/lido-images/2026/04/23/f6b10ac7-6e78-40ee-9980-9ceb4c3fe20e.jpg" />
       <media:credit>Getty Images</media:credit>
     </item>
     <item>

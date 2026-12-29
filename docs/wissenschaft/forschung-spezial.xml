@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355039/touristen-und-einheimische-wie-kann-gutes-miteinander-funktionieren?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355039/touristen-und-einheimische-wie-kann-gutes-miteinander-funktionieren?ref=rss</link>
+      <title>Touristen und Einheimische: Wie kann gutes Miteinander funktionieren?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/YjujPQ/rs:fill:150:0/plain/lido-images/2025/11/27/1247dfe2-21a8-4a00-a980-030bfb75764f.jpeg"&gt;Wo Raum knapp ist, sind Konflikt zwischen Einheimischen und den Besuchermassen oft vorprogrammiert. Nachhaltige Stadtplanung kann die Lage entschärfen</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/YjujPQ/rs:fill:150:0/plain/lido-images/2025/11/27/1247dfe2-21a8-4a00-a980-030bfb75764f.jpeg" />
+        <media:content width="800" url="https://i.ds.at/T9VlnQ/rs:fill:800:0/plain/lido-images/2025/11/27/1247dfe2-21a8-4a00-a980-030bfb75764f.jpeg" />
+        <media:credit>Andreas Tischler / picturedesk.c</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/YjujPQ/rs:fill:150:0/plain/lido-images/2025/11/27/1247dfe2-21a8-4a00-a980-030bfb75764f.jpeg" />
+      <media:credit>Andreas Tischler / picturedesk.c</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000347521/ein-tool-um-minnesaenger-zu-verstehen-und-ins-mittelalter-einzutauchen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000347521/ein-tool-um-minnesaenger-zu-verstehen-und-ins-mittelalter-einzutauchen?ref=rss</link>

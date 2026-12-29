@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:58:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356240/neujahrskonzert-ukrainischer-botschafter-befuerchtet-signalwirkung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356240/neujahrskonzert-ukrainischer-botschafter-befuerchtet-signalwirkung?ref=rss</link>
+      <title>Neujahrskonzert: Ukrainischer Botschafter befürchtet Signalwirkung</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iWCjfA/rs:fill:150:0/plain/lido-images/2026/12/28/5fbfbf05-b0a1-4d6b-9ce8-e3bfdcde1abd.jpg"&gt;Wunsch nach expliziter Positionierung des Dirigenten Tugan Sokhiev - Kritik an Philharmonikern für Schweigen zum Tod von Kiewer Kontrabassist</description>
+      <pubDate>Tue, 29 Dec 2026 10:24:15 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iWCjfA/rs:fill:150:0/plain/lido-images/2026/12/28/5fbfbf05-b0a1-4d6b-9ce8-e3bfdcde1abd.jpg" />
+        <media:content width="800" url="https://i.ds.at/v6UDXQ/rs:fill:800:0/plain/lido-images/2026/12/28/5fbfbf05-b0a1-4d6b-9ce8-e3bfdcde1abd.jpg" />
+        <media:credit>Marc Brenner/Warner Classics</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iWCjfA/rs:fill:150:0/plain/lido-images/2026/12/28/5fbfbf05-b0a1-4d6b-9ce8-e3bfdcde1abd.jpg" />
+      <media:credit>Marc Brenner/Warner Classics</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356169/dirigent-peter-marschik-im-alter-von-68-jahren-gestorben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356169/dirigent-peter-marschik-im-alter-von-68-jahren-gestorben?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/nnqXlQ/rs:fill:150:0/plain/lido-images/2026/11/30/9c2a3283-1e54-4148-bbe3-95e74b100dc5.jpg" />
       <media:credit>Der Standard / Machado</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353725/wie-weihnachtsmaerkte-mit-ihrem-troedel-unser-aller-elend-kompensieren?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353725/wie-weihnachtsmaerkte-mit-ihrem-troedel-unser-aller-elend-kompensieren?ref=rss</link>
-      <title>Wie Weihnachtsmärkte mit ihrem Trödel unser aller Elend kompensieren</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/HQI6wg/rs:fill:150:0/plain/lido-images/2026/11/24/edd0820c-e69d-4e3a-84de-1107c3bcace3.jpg"&gt;Zeit, ein Wort für Punsch, Basteleien und Wollwaren einzulegen: Die Christkindlmärkte haben eine bewahrende, herzerwärmende Funktion</description>
-      <pubDate>Sat, 12 Dec 2026 19:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/HQI6wg/rs:fill:150:0/plain/lido-images/2026/11/24/edd0820c-e69d-4e3a-84de-1107c3bcace3.jpg" />
-        <media:content width="800" url="https://i.ds.at/W8zfzQ/rs:fill:800:0/plain/lido-images/2026/11/24/edd0820c-e69d-4e3a-84de-1107c3bcace3.jpg" />
-        <media:credit>APA/GEORG HOCHMUTH</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/HQI6wg/rs:fill:150:0/plain/lido-images/2026/11/24/edd0820c-e69d-4e3a-84de-1107c3bcace3.jpg" />
-      <media:credit>APA/GEORG HOCHMUTH</media:credit>
     </item>
   </channel>
 </rss>

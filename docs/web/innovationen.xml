@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:58:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:28:39 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356051/microsoft-schiebt-ki-features-von-paint-und-editor-hinter-die-paywall?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356051/microsoft-schiebt-ki-features-von-paint-und-editor-hinter-die-paywall?ref=rss</link>
+      <title>Microsoft schiebt KI-Features von Paint und Editor hinter die Paywall</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/obG3Bw/rs:fill:150:0/plain/lido-images/2026/12/28/7b681023-0541-43b6-a6ed-51bff8d1db7f.jpg"&gt;Die meisten der KI-Funktionen sind bald nur noch gegen 10 Euro pro Monat zugänglich</description>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/obG3Bw/rs:fill:150:0/plain/lido-images/2026/12/28/7b681023-0541-43b6-a6ed-51bff8d1db7f.jpg" />
+        <media:content width="800" url="https://i.ds.at/ysm0pg/rs:fill:800:0/plain/lido-images/2026/12/28/7b681023-0541-43b6-a6ed-51bff8d1db7f.jpg" />
+        <media:credit>DER STANDARD/Pichler</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/obG3Bw/rs:fill:150:0/plain/lido-images/2026/12/28/7b681023-0541-43b6-a6ed-51bff8d1db7f.jpg" />
+      <media:credit>DER STANDARD/Pichler</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356040/grundstuecksbesitzer-in-den-usa-sollen-fuer-rechenzentrums-stromleitungen-enteignet-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356040/grundstuecksbesitzer-in-den-usa-sollen-fuer-rechenzentrums-stromleitungen-enteignet-werden?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/E9N5Gg/rs:fill:150:0/plain/lido-images/2026/12/09/ab436bf1-0293-4a04-ba36-d123cf5725b8.jpg" />
       <media:credit>APA/HARALD SCHNEIDER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352993/forscher-entwickeln-gesundheitstracker-der-auf-die-haut-gewebt-wird?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352993/forscher-entwickeln-gesundheitstracker-der-auf-die-haut-gewebt-wird?ref=rss</link>
-      <title>Forscher entwickeln Gesundheitstracker, der auf die Haut gewebt wird</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/8hCHYw/rs:fill:150:0/plain/lido-images/2026/12/07/ed34dddf-4dc7-48b3-b936-bc70993e995f.jpg"&gt;Nanofasern messen Druck und andere Signale zur Erfassung von Vitalwerten</description>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/8hCHYw/rs:fill:150:0/plain/lido-images/2026/12/07/ed34dddf-4dc7-48b3-b936-bc70993e995f.jpg" />
-        <media:content width="800" url="https://i.ds.at/buospg/rs:fill:800:0/plain/lido-images/2026/12/07/ed34dddf-4dc7-48b3-b936-bc70993e995f.jpg" />
-        <media:credit>Universität Tokio</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/8hCHYw/rs:fill:150:0/plain/lido-images/2026/12/07/ed34dddf-4dc7-48b3-b936-bc70993e995f.jpg" />
-      <media:credit>Universität Tokio</media:credit>
     </item>
   </channel>
 </rss>
