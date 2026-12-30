@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Amerika.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/amerika.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356408/papst-leo-in-grosser-sorge-um-lage-der-menschen-in-kuba?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356408/papst-leo-in-grosser-sorge-um-lage-der-menschen-in-kuba?ref=rss</link>
+      <title>Papst Leo "in großer Sorge" um Lage der Menschen in Kuba</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KL833g/rs:fill:150:0/plain/lido-images/2026/12/30/a6dbdb15-369f-4020-b684-4046f1a53aa2.jpg"&gt;Oberhaupt der katholischen Kirche fordert USA auf, "jede Form von Gewalt zu überwinden und einen Weg des Dialogs und des Friedens zu fördern". Trump entsandte Rubio zu Gesprächen mit Havanna</description>
+      <pubDate>Wed, 30 Dec 2026 16:25:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KL833g/rs:fill:150:0/plain/lido-images/2026/12/30/a6dbdb15-369f-4020-b684-4046f1a53aa2.jpg" />
+        <media:content width="800" url="https://i.ds.at/MGuUew/rs:fill:800:0/plain/lido-images/2026/12/30/a6dbdb15-369f-4020-b684-4046f1a53aa2.jpg" />
+        <media:credit>AFP/TIZIANA FABI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KL833g/rs:fill:150:0/plain/lido-images/2026/12/30/a6dbdb15-369f-4020-b684-4046f1a53aa2.jpg" />
+      <media:credit>AFP/TIZIANA FABI</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356383/reckitt-zahlt-im-streit-um-babynahrung-bis-zu-425-millionen-us-dollar?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356383/reckitt-zahlt-im-streit-um-babynahrung-bis-zu-425-millionen-us-dollar?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/nDz6xw/rs:fill:150:0/plain/lido-images/2026/01/19/25a6ce75-2c11-4537-b1e8-c878424f3855.jpg" />
       <media:credit>APA/HELMUT FOHRINGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355300/historikerin-heather-cox-richardson-bloggt-jede-nacht-zum-verfall-der-usa?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355300/historikerin-heather-cox-richardson-bloggt-jede-nacht-zum-verfall-der-usa?ref=rss</link>
-      <title>Historikerin Heather Cox Richardson bloggt jede Nacht zum Verfall der USA</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/iUbNMQ/rs:fill:150:0/plain/lido-images/2026/12/21/ed8e3422-ea33-45f7-a0cb-e94375bc20a3.jpg"&gt;Abermillionen User auf Facebook, Youtube &amp; Co folgen der Wissenschafterin, die seit 2019 eine akribische Chronologie der Trump-Ära anfertigt, ohne jemals polemisch zu werden</description>
-      <pubDate>Tue, 22 Dec 2026 06:58:41 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/iUbNMQ/rs:fill:150:0/plain/lido-images/2026/12/21/ed8e3422-ea33-45f7-a0cb-e94375bc20a3.jpg" />
-        <media:content width="800" url="https://i.ds.at/SO08jw/rs:fill:800:0/plain/lido-images/2026/12/21/ed8e3422-ea33-45f7-a0cb-e94375bc20a3.jpg" />
-        <media:credit>cc-by-2.0/Peter Stevens</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/iUbNMQ/rs:fill:150:0/plain/lido-images/2026/12/21/ed8e3422-ea33-45f7-a0cb-e94375bc20a3.jpg" />
-      <media:credit>cc-by-2.0/Peter Stevens</media:credit>
     </item>
   </channel>
 </rss>

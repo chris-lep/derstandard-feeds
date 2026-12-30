@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356384/bizarres-problem-mit-airpods-pro-3-verstopft-speicher-von-iphones?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356384/bizarres-problem-mit-airpods-pro-3-verstopft-speicher-von-iphones?ref=rss</link>
+      <title>Bizarres Problem mit Airpods Pro 3 verstopft Speicher von iPhones</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZB8SNA/rs:fill:150:0/plain/lido-images/2025/09/23/edddf4c7-718f-48d3-bdb6-6aa11b8bb010.jpeg"&gt;Ein Fehler im Updatekatalog löst einen wiederholten Download von Firmwarepaketen aus</description>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZB8SNA/rs:fill:150:0/plain/lido-images/2025/09/23/edddf4c7-718f-48d3-bdb6-6aa11b8bb010.jpeg" />
+        <media:content width="800" url="https://i.ds.at/hu96zA/rs:fill:800:0/plain/lido-images/2025/09/23/edddf4c7-718f-48d3-bdb6-6aa11b8bb010.jpeg" />
+        <media:credit>STANDARD/aam</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZB8SNA/rs:fill:150:0/plain/lido-images/2025/09/23/edddf4c7-718f-48d3-bdb6-6aa11b8bb010.jpeg" />
+      <media:credit>STANDARD/aam</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356248/chinas-solarturm-mit-19720-spiegeln-erzeugt-auch-bei-dunkelheit-strom?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356248/chinas-solarturm-mit-19720-spiegeln-erzeugt-auch-bei-dunkelheit-strom?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Of2Zrg/rs:fill:150:0/plain/lido-images/2026/03/26/f1887f64-6fb1-4018-be8b-717b167b6c64.jpg" />
       <media:credit>AFP/US Defense Nuclear Agency/-</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353192/metas-muse-ausprobiert-suesser-und-neugieriger-kleiner-ki-agent?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353192/metas-muse-ausprobiert-suesser-und-neugieriger-kleiner-ki-agent?ref=rss</link>
-      <title>Metas "Muse" ausprobiert: Süßer und neugieriger kleiner KI-Agent</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/GAMBIg/rs:fill:150:0/plain/lido-images/2026/12/09/88153938-2893-43b8-abfc-6130a0acbaba.png"&gt;Mark Zuckerberg hat der abstrakten Idee vom KI-Agenten ein Gesicht gegeben. Muse kann nicht mehr als die Konkurrenz, aber überraschend viel für 0 Euro</description>
-      <pubDate>Wed, 09 Dec 2026 16:30:12 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/GAMBIg/rs:fill:150:0/plain/lido-images/2026/12/09/88153938-2893-43b8-abfc-6130a0acbaba.png" />
-        <media:content width="800" url="https://i.ds.at/pnsEmw/rs:fill:800:0/plain/lido-images/2026/12/09/88153938-2893-43b8-abfc-6130a0acbaba.png" />
-        <media:credit>Muse</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/GAMBIg/rs:fill:150:0/plain/lido-images/2026/12/09/88153938-2893-43b8-abfc-6130a0acbaba.png" />
-      <media:credit>Muse</media:credit>
     </item>
   </channel>
 </rss>

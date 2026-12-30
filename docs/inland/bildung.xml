@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Inland › Bildung.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/bildung.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:49 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356267/was-kinder-lernen-sollen-eltern-wollen-selbstvertrauen-lehrer-ehrlichkeit?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356267/was-kinder-lernen-sollen-eltern-wollen-selbstvertrauen-lehrer-ehrlichkeit?ref=rss</link>
+      <title>Was Kinder lernen sollen: Eltern wollen Selbstvertrauen, Lehrer Ehrlichkeit</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/G6QigA/rs:fill:150:0/plain/lido-images/2026/12/29/724b88a2-d02a-4d58-8854-bd12898884f1.jpg"&gt;Was soll Schule neben Wissen vermitteln? Eine Studie zeigt, welche Charaktereigenschaften Eltern und Lehrkräfte für besonders wichtig halten – und warum ihre Vorstellungen auseinandergehen</description>
+      <pubDate>Wed, 30 Dec 2026 14:05:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/G6QigA/rs:fill:150:0/plain/lido-images/2026/12/29/724b88a2-d02a-4d58-8854-bd12898884f1.jpg" />
+        <media:content width="800" url="https://i.ds.at/Vrxh4g/rs:fill:800:0/plain/lido-images/2026/12/29/724b88a2-d02a-4d58-8854-bd12898884f1.jpg" />
+        <media:credit>imago images/Shotshop</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/G6QigA/rs:fill:150:0/plain/lido-images/2026/12/29/724b88a2-d02a-4d58-8854-bd12898884f1.jpg" />
+      <media:credit>imago images/Shotshop</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356196/wiederkehr-erwartet-zehn-pilotstandorte-zu-sechsj228hriger-volksschule?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356196/wiederkehr-erwartet-zehn-pilotstandorte-zu-sechsj228hriger-volksschule?ref=rss</link>

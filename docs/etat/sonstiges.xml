@@ -6,12 +6,26 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Etat, die in keinem anderen Etat-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356222/arte-doku-zu-burnout-warum-wir-einen-hohen-preis-fuer-anerkennung-zahlen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356222/arte-doku-zu-burnout-warum-wir-einen-hohen-preis-fuer-anerkennung-zahlen?ref=rss</link>
+      <title>Arte-Doku zu Burnout: Warum wir einen hohen Preis für Anerkennung zahlen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/A94a-Q/rs:fill:150:0/plain/lido-images/2026/12/29/bedf871c-72a8-4fb6-a295-636ee9e6700b.jpg"&gt;In einer Folge der Erklär-Reihe "Stimmt es, dass...?" analysieren Fachleute, wie sich chronische Erschöpfung schon vor Jahrhunderten entwickelt hat</description>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/A94a-Q/rs:fill:150:0/plain/lido-images/2026/12/29/bedf871c-72a8-4fb6-a295-636ee9e6700b.jpg" />
+        <media:content width="800" url="https://i.ds.at/l4GVRQ/rs:fill:800:0/plain/lido-images/2026/12/29/bedf871c-72a8-4fb6-a295-636ee9e6700b.jpg" />
+        <media:credit>Arte</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/A94a-Q/rs:fill:150:0/plain/lido-images/2026/12/29/bedf871c-72a8-4fb6-a295-636ee9e6700b.jpg" />
+      <media:credit>Arte</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356350/dinner-for-one-im-wahren-leben-br228uchte-butler-james-einen-notarzt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356350/dinner-for-one-im-wahren-leben-br228uchte-butler-james-einen-notarzt?ref=rss</link>
       <title>Wie viel Promille der Butler James in "Dinner for One" tatsächlich hätte</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/jMohNQ/rs:fill:150:0/plain/lido-images/2026/12/30/b0d3e621-6a3c-4287-bf34-9eaafdc64c89.jpg"&gt;In der Realität bräuchte der Butler nach dem Abend vermutlich einen Notarzt. Hier akribisch nachgerechnet wie hoch sein Alkoholgehalt im Blut sein könnte</description>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jMohNQ/rs:fill:150:0/plain/lido-images/2026/12/30/b0d3e621-6a3c-4287-bf34-9eaafdc64c89.jpg"&gt;In der Realität bräuchte der Butler nach dem Abend vermutlich einen Notarzt. Hier wird akribisch nachgerechnet wie hoch sein Alkoholgehalt im Blut sein könnte</description>
       <pubDate>Wed, 30 Dec 2026 08:24:48 Z</pubDate>
       <media:group>
         <media:content width="150" url="https://i.ds.at/jMohNQ/rs:fill:150:0/plain/lido-images/2026/12/30/b0d3e621-6a3c-4287-bf34-9eaafdc64c89.jpg" />

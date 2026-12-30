@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000347931/wird-nur-noch-mit-ki-agenten-programmiert-kann-das-zur-falle-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000347931/wird-nur-noch-mit-ki-agenten-programmiert-kann-das-zur-falle-werden?ref=rss</link>
+      <title>Wird nur noch mit KI-Agenten programmiert, kann das zur Falle werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/_9ssJQ/rs:fill:150:0/plain/lido-images/2026/11/06/3cea4847-9dfa-42f2-9fa5-37d5bf27ae12.jpg"&gt;Vibe Coding revolutioniert das Programmieren, hat aber Folgen für die Ausbildung von Fachkräften. Übernimmt KI alle Routineaufgaben, werden komplexe Aufgaben zum Problem</description>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/_9ssJQ/rs:fill:150:0/plain/lido-images/2026/11/06/3cea4847-9dfa-42f2-9fa5-37d5bf27ae12.jpg" />
+        <media:content width="800" url="https://i.ds.at/1FmOlw/rs:fill:800:0/plain/lido-images/2026/11/06/3cea4847-9dfa-42f2-9fa5-37d5bf27ae12.jpg" />
+        <media:credit>IMAGO/Zoonar.com/Sirinarth Mekvo</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/_9ssJQ/rs:fill:150:0/plain/lido-images/2026/11/06/3cea4847-9dfa-42f2-9fa5-37d5bf27ae12.jpg" />
+      <media:credit>IMAGO/Zoonar.com/Sirinarth Mekvo</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355529/den-optimalen-platz-fuer-pv-anlagen-im-grossstadtdschungel-finden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355529/den-optimalen-platz-fuer-pv-anlagen-im-grossstadtdschungel-finden?ref=rss</link>
+      <title>Den optimalen Platz für PV-Anlagen im Großstadtdschungel finden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5Afm0Q/rs:fill:150:0/plain/lido-images/2026/12/22/907d19d6-1499-4df9-880e-4f8f7dd7683b.jpg"&gt;Ein interaktives 3D-Tool simuliert Sonneneinstrahlung und Verschattung im urbanen Raum. So soll das Maximum aus Solaranlagen geholt werden</description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5Afm0Q/rs:fill:150:0/plain/lido-images/2026/12/22/907d19d6-1499-4df9-880e-4f8f7dd7683b.jpg" />
+        <media:content width="800" url="https://i.ds.at/TuPMdQ/rs:fill:800:0/plain/lido-images/2026/12/22/907d19d6-1499-4df9-880e-4f8f7dd7683b.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5Afm0Q/rs:fill:150:0/plain/lido-images/2026/12/22/907d19d6-1499-4df9-880e-4f8f7dd7683b.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355087/feindliches-design-draengt-arme-menschen-aus-dem-oeffentlichen-raum?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355087/feindliches-design-draengt-arme-menschen-aus-dem-oeffentlichen-raum?ref=rss</link>

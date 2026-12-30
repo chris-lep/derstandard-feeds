@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356119/was-sie-heute-streamen-koennen-neues-vom-bergdoktor?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356119/was-sie-heute-streamen-koennen-neues-vom-bergdoktor?ref=rss</link>
+      <title>Was Sie heute streamen können: Neues vom "Bergdoktor"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/PuaMEA/rs:fill:150:0/plain/lido-images/2026/12/22/cc887afa-c3cc-4bb2-bfd4-711dc56fdcf1.jpg"&gt;Zwanzig Staffeln, medizinische Notfälle, familiäre Verwicklungen: Dr. Martin Gruber hat am Wilden Kaiser schon einiges durchgemacht. Acht neue Folgen online im ZDF, ab 7. Jänner auf ORF-Kanälen</description>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/PuaMEA/rs:fill:150:0/plain/lido-images/2026/12/22/cc887afa-c3cc-4bb2-bfd4-711dc56fdcf1.jpg" />
+        <media:content width="800" url="https://i.ds.at/mBD3rg/rs:fill:800:0/plain/lido-images/2026/12/22/cc887afa-c3cc-4bb2-bfd4-711dc56fdcf1.jpg" />
+        <media:credit>ZDF und Sabine Finger Fotografie</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/PuaMEA/rs:fill:150:0/plain/lido-images/2026/12/22/cc887afa-c3cc-4bb2-bfd4-711dc56fdcf1.jpg" />
+      <media:credit>ZDF und Sabine Finger Fotografie</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356401/tv-quoten-2026-orf-im-fuenfjahreshoch-meistgesehene-sendung-bei-servus-tv?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356401/tv-quoten-2026-orf-im-fuenfjahreshoch-meistgesehene-sendung-bei-servus-tv?ref=rss</link>
+      <title>TV-Quoten 2026: ORF im Fünfjahreshoch, meistgesehene Sendung bei Servus TV</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/IFu2lQ/rs:fill:150:0/plain/lido-images/2026/12/30/f19040b8-3b51-43c7-990c-e714fa564297.jpg"&gt;Starkes Plus bei ORF 1 sorgte für Zuwachs der ORF-Gruppe – Servus TV mit  zweitstärkstem Jahr seit Senderbestehen, ATV und Puls 4 weitgehend stabil</description>
+      <pubDate>Wed, 30 Dec 2026 12:55:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/IFu2lQ/rs:fill:150:0/plain/lido-images/2026/12/30/f19040b8-3b51-43c7-990c-e714fa564297.jpg" />
+        <media:content width="800" url="https://i.ds.at/bHAIfg/rs:fill:800:0/plain/lido-images/2026/12/30/f19040b8-3b51-43c7-990c-e714fa564297.jpg" />
+        <media:credit>IMAGO/Agencia EFE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/IFu2lQ/rs:fill:150:0/plain/lido-images/2026/12/30/f19040b8-3b51-43c7-990c-e714fa564297.jpg" />
+      <media:credit>IMAGO/Agencia EFE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356391/slow-horses-star-jack-lowden-vermisst-in-drehpausen-die-serienfigur?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356391/slow-horses-star-jack-lowden-vermisst-in-drehpausen-die-serienfigur?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/WVUFqg/rs:fill:150:0/plain/lido-images/2026/12/18/6270a861-3c38-4983-abc8-95f3d79b0728.jpg" />
       <media:credit>HBO Max</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354637/das-geheimnis-des-gelben-zimmers-ist-das-leben-nicht-schoen-tv-tipps-fuer-mittwoch?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354637/das-geheimnis-des-gelben-zimmers-ist-das-leben-nicht-schoen-tv-tipps-fuer-mittwoch?ref=rss</link>
-      <title>"Das Geheimnis des gelben Zimmers", "Ist das Leben nicht schön?": TV-Tipps für Mittwoch</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/JE7PnA/rs:fill:150:0/plain/lido-images/2026/12/21/2d6e49b7-8746-47af-8883-4dad63c9f674.jpg"&gt;Außerdem "Ein (un)möglicher Härtefall", "Christmas in Vienna 2026" und eine Doku über den Regisseur Blake Edwards</description>
-      <pubDate>Wed, 23 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/JE7PnA/rs:fill:150:0/plain/lido-images/2026/12/21/2d6e49b7-8746-47af-8883-4dad63c9f674.jpg" />
-        <media:content width="800" url="https://i.ds.at/C4kz9A/rs:fill:800:0/plain/lido-images/2026/12/21/2d6e49b7-8746-47af-8883-4dad63c9f674.jpg" />
-        <media:credit>© Why Not Productions</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/JE7PnA/rs:fill:150:0/plain/lido-images/2026/12/21/2d6e49b7-8746-47af-8883-4dad63c9f674.jpg" />
-      <media:credit>© Why Not Productions</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355662/erwin-wurm-schoss-fuer-willkommen-oesterreich-foto-von-rubey-und-schwarz-als-weihnachtswitz?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355662/erwin-wurm-schoss-fuer-willkommen-oesterreich-foto-von-rubey-und-schwarz-als-weihnachtswitz?ref=rss</link>
-      <title>Erwin Wurm schoss für "Willkommen Österreich" Foto von Rubey und Schwarz als Weihnachtswitz</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/SR9O6Q/rs:fill:150:0/plain/lido-images/2026/12/22/f5ff98ed-783e-44ba-8896-758152f59f02.jpg"&gt;Wurms Arbeit für Stermann und Grissemann wird bei "Licht ins Dunkel" versteigert</description>
-      <pubDate>Tue, 22 Dec 2026 21:58:49 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/SR9O6Q/rs:fill:150:0/plain/lido-images/2026/12/22/f5ff98ed-783e-44ba-8896-758152f59f02.jpg" />
-        <media:content width="800" url="https://i.ds.at/p_Lnww/rs:fill:800:0/plain/lido-images/2026/12/22/f5ff98ed-783e-44ba-8896-758152f59f02.jpg" />
-        <media:credit>Erwin Wurm für Willkommen Österreich, Screenshot ORF On</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/SR9O6Q/rs:fill:150:0/plain/lido-images/2026/12/22/f5ff98ed-783e-44ba-8896-758152f59f02.jpg" />
-      <media:credit>Erwin Wurm für Willkommen Österreich, Screenshot ORF On</media:credit>
     </item>
   </channel>
 </rss>

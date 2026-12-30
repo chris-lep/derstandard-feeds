@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356385/zwoelf-stunden-in-wiens-kanalisation-warum-das-lebensgefaehrlich-ist?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356385/zwoelf-stunden-in-wiens-kanalisation-warum-das-lebensgefaehrlich-ist?ref=rss</link>
+      <title>Zwölf Stunden in Wiens Kanalisation: Warum das lebensgefährlich ist</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/vLjuEA/rs:fill:150:0/plain/lido-images/2026/12/30/984da7f4-fc07-4934-b701-439144eb4eb9.jpg"&gt;Ein junger Mann verirrte sich nach dem Ausgehen unter die Erde. Ein Aufenthalt in der Kanalisation ist extrem gefährlich und kann tödlich enden. Dem 25-Jährigen drohen bis zu 3500 Euro Strafe</description>
+      <pubDate>Wed, 30 Dec 2026 13:29:13 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/vLjuEA/rs:fill:150:0/plain/lido-images/2026/12/30/984da7f4-fc07-4934-b701-439144eb4eb9.jpg" />
+        <media:content width="800" url="https://i.ds.at/mkyYUQ/rs:fill:800:0/plain/lido-images/2026/12/30/984da7f4-fc07-4934-b701-439144eb4eb9.jpg" />
+        <media:credit>krud</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/vLjuEA/rs:fill:150:0/plain/lido-images/2026/12/30/984da7f4-fc07-4934-b701-439144eb4eb9.jpg" />
+      <media:credit>krud</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356043/in-diesen-wiener-strassen-blockieren-falschparker-besonders-oft-die-bim?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356043/in-diesen-wiener-strassen-blockieren-falschparker-besonders-oft-die-bim?ref=rss</link>

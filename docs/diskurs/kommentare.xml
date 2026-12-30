@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:52 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356273/es-erschreckt-wie-sehr-wir-uns-an-putins-hybriden-krieg-gewoehnt-haben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356273/es-erschreckt-wie-sehr-wir-uns-an-putins-hybriden-krieg-gewoehnt-haben?ref=rss</link>
+      <title>Es erschreckt, wie sehr wir uns an Putins hybriden Krieg gewöhnt haben</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/3Shdgw/rs:fill:150:0/plain/lido-images/2026/12/30/246aa653-d98f-4c6c-9b09-81603bba66e3.jpg"&gt;Kaum jemand merkt noch, in welcher Gefahr Europa im großen Wahljahr 2027 schwebt. Die Staaten müssen Wege finden, sich zu wehren – und das ohne die USA</description>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/3Shdgw/rs:fill:150:0/plain/lido-images/2026/12/30/246aa653-d98f-4c6c-9b09-81603bba66e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/YK-nLg/rs:fill:800:0/plain/lido-images/2026/12/30/246aa653-d98f-4c6c-9b09-81603bba66e3.jpg" />
+        <media:credit>AFP/JOHN MACDOUGALL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/3Shdgw/rs:fill:150:0/plain/lido-images/2026/12/30/246aa653-d98f-4c6c-9b09-81603bba66e3.jpg" />
+      <media:credit>AFP/JOHN MACDOUGALL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354941/pro-kontra-braucht-der-nationalrat-mehr-abgeordnete?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354941/pro-kontra-braucht-der-nationalrat-mehr-abgeordnete?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ciz1tA/rs:fill:150:0/plain/lido-images/2026/12/13/7f016777-c1fb-4009-b091-90a270f276e4.jpg" />
       <media:credit>IMAGO/Andrew Leyden</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353712/optimismus-ist-eine-form-der-demokratischen-selbstverteidigung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353712/optimismus-ist-eine-form-der-demokratischen-selbstverteidigung?ref=rss</link>
-      <title>Optimismus ist eine Form der demokratischen Selbstverteidigung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/xlHIQw/rs:fill:150:0/plain/lido-images/2026/12/11/2b11835c-23ea-45d3-bc61-495d67f41edd.jpg"&gt;Kriege, Krise, Rechtsruck: Verzweiflung scheint vernünftig. Doch Pessimismus ist bequem und nützt jenen, die von Angst leben. Mit Zuversicht lässt sich Widerstand leisten</description>
-      <pubDate>Sun, 13 Dec 2026 16:05:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/xlHIQw/rs:fill:150:0/plain/lido-images/2026/12/11/2b11835c-23ea-45d3-bc61-495d67f41edd.jpg" />
-        <media:content width="800" url="https://i.ds.at/eiXEaQ/rs:fill:800:0/plain/lido-images/2026/12/11/2b11835c-23ea-45d3-bc61-495d67f41edd.jpg" />
-        <media:credit>Getty Images/iStockphoto</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/xlHIQw/rs:fill:150:0/plain/lido-images/2026/12/11/2b11835c-23ea-45d3-bc61-495d67f41edd.jpg" />
-      <media:credit>Getty Images/iStockphoto</media:credit>
     </item>
   </channel>
 </rss>
