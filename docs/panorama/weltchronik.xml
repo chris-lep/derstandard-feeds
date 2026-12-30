@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356325/sechstes-todesopfer-nach-hauseinsturz-in-leverkusen-geborgen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356325/sechstes-todesopfer-nach-hauseinsturz-in-leverkusen-geborgen?ref=rss</link>
+      <title>Alle Vermissten tot aus eingestürztem Haus in Leverkusen geborgen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bl_PlQ/rs:fill:150:0/plain/lido-images/2026/12/30/fa42354a-3f29-4ada-8711-d492353e09c0.jpg"&gt;Die Zahl der Toten steigt damit auf acht, unter ihnen ist ein siebenjähriges Mädchen. Ein 56-Jähriger steht unter Verdacht</description>
+      <pubDate>Wed, 30 Dec 2026 05:20:19 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bl_PlQ/rs:fill:150:0/plain/lido-images/2026/12/30/fa42354a-3f29-4ada-8711-d492353e09c0.jpg" />
+        <media:content width="800" url="https://i.ds.at/SgOl2w/rs:fill:800:0/plain/lido-images/2026/12/30/fa42354a-3f29-4ada-8711-d492353e09c0.jpg" />
+        <media:credit>Kai Kitschenberg via imago-image</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bl_PlQ/rs:fill:150:0/plain/lido-images/2026/12/30/fa42354a-3f29-4ada-8711-d492353e09c0.jpg" />
+      <media:credit>Kai Kitschenberg via imago-image</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/pFUSdw/rs:fill:150:0/plain/lido-images/2026/12/16/bf4a72e5-c881-4891-8940-3e1b65f53161.jpg" />
       <media:credit>REUTERS/POOL New</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354449/anklage-gegen-us-schauspieler-timothy-busfield-erneut-eingereicht?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354449/anklage-gegen-us-schauspieler-timothy-busfield-erneut-eingereicht?ref=rss</link>
-      <title>Anklage gegen US-Schauspieler Timothy Busfield erneut eingereicht</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/nKBqww/rs:fill:150:0/plain/lido-images/2026/12/16/1b6f62f8-ea70-403c-8c64-db6947902a75.jpg"&gt;Gegen den 69-Jährigen wird wegen des mutmaßlichen sexuellen Missbrauchs Minderjähriger ermittelt</description>
-      <pubDate>Wed, 16 Dec 2026 05:03:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/nKBqww/rs:fill:150:0/plain/lido-images/2026/12/16/1b6f62f8-ea70-403c-8c64-db6947902a75.jpg" />
-        <media:content width="800" url="https://i.ds.at/OX8QkQ/rs:fill:800:0/plain/lido-images/2026/12/16/1b6f62f8-ea70-403c-8c64-db6947902a75.jpg" />
-        <media:credit>via REUTERS/Sam Wasson</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/nKBqww/rs:fill:150:0/plain/lido-images/2026/12/16/1b6f62f8-ea70-403c-8c64-db6947902a75.jpg" />
-      <media:credit>via REUTERS/Sam Wasson</media:credit>
     </item>
   </channel>
 </rss>

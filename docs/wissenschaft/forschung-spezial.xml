@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Forschung Spezial.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/forschung-spezial.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355087/feindliches-design-draengt-arme-menschen-aus-dem-oeffentlichen-raum?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355087/feindliches-design-draengt-arme-menschen-aus-dem-oeffentlichen-raum?ref=rss</link>
+      <title>Feindliches Design drängt arme Menschen aus dem öffentlichen Raum</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iaiJMw/rs:fill:150:0/plain/lido-images/2026/04/15/52ea26fd-3099-46d8-88fe-c478e0b4212f.jpg"&gt;Defensive Architektur nimmt Armen und Obdachlosen die Chance, öffentliche Räume zu nutzen. Fachleute fordern mehr soziale Angebote und Gelassenheit im Umgang mit Armut</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iaiJMw/rs:fill:150:0/plain/lido-images/2026/04/15/52ea26fd-3099-46d8-88fe-c478e0b4212f.jpg" />
+        <media:content width="800" url="https://i.ds.at/Kk-CnQ/rs:fill:800:0/plain/lido-images/2026/04/15/52ea26fd-3099-46d8-88fe-c478e0b4212f.jpg" />
+        <media:credit>Florian Gaertner/photothek.de vi</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iaiJMw/rs:fill:150:0/plain/lido-images/2026/04/15/52ea26fd-3099-46d8-88fe-c478e0b4212f.jpg" />
+      <media:credit>Florian Gaertner/photothek.de vi</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354722/warum-wohnungen-immer-weniger-leistbar-werden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354722/warum-wohnungen-immer-weniger-leistbar-werden?ref=rss</link>

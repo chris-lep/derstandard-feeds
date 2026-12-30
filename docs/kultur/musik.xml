@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356337/die-godmother-of-punk-patti-smith-ist-80?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356337/die-godmother-of-punk-patti-smith-ist-80?ref=rss</link>
+      <title>Die "Godmother of Punk" Patti Smith ist 80</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Gtxpxg/rs:fill:150:0/plain/lido-images/2025/10/14/3b61461b-70e4-4b71-bea7-db1ac6f9697a.jpeg"&gt;1975 feierte Smith ihren Durchbruch mit dem Album "Horses". In Wien tritt sie regelmäßig auf. Heute, am 30. Dezember, hat die Autorin und Musik-Ikone Geburtstag</description>
+      <pubDate>Wed, 30 Dec 2026 08:18:53 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Gtxpxg/rs:fill:150:0/plain/lido-images/2025/10/14/3b61461b-70e4-4b71-bea7-db1ac6f9697a.jpeg" />
+        <media:content width="800" url="https://i.ds.at/pXZ2EA/rs:fill:800:0/plain/lido-images/2025/10/14/3b61461b-70e4-4b71-bea7-db1ac6f9697a.jpeg" />
+        <media:credit>imago/ZUMA Press</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Gtxpxg/rs:fill:150:0/plain/lido-images/2025/10/14/3b61461b-70e4-4b71-bea7-db1ac6f9697a.jpeg" />
+      <media:credit>imago/ZUMA Press</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/O71uHA/rs:fill:150:0/plain/lido-images/2026/12/05/4430295f-3cea-447a-b629-75c933a848cf.jpg" />
       <media:credit>IMAGO/ClassicPicture</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352667/wie-dirigent-john-eliot-gardiner-mit-vollendeter-sphaerenharmonie-betoert?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352667/wie-dirigent-john-eliot-gardiner-mit-vollendeter-sphaerenharmonie-betoert?ref=rss</link>
-      <title>Wie Dirigent John Eliot Gardiner mit vollendeter Sphärenharmonie betört</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/S9KkIw/rs:fill:150:0/plain/lido-images/2026/12/04/87c8e3df-bc90-4d95-92e0-e9ed15327cb3.jpg"&gt;Die betagte Musikgröße gastierte mit ihrem jungen Sensationschor im Wiener Konzerthaus</description>
-      <pubDate>Fri, 04 Dec 2026 14:30:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/S9KkIw/rs:fill:150:0/plain/lido-images/2026/12/04/87c8e3df-bc90-4d95-92e0-e9ed15327cb3.jpg" />
-        <media:content width="800" url="https://i.ds.at/0DwvBA/rs:fill:800:0/plain/lido-images/2026/12/04/87c8e3df-bc90-4d95-92e0-e9ed15327cb3.jpg" />
-        <media:credit>Wiener Konzerthaus / Carlos Suar</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/S9KkIw/rs:fill:150:0/plain/lido-images/2026/12/04/87c8e3df-bc90-4d95-92e0-e9ed15327cb3.jpg" />
-      <media:credit>Wiener Konzerthaus / Carlos Suar</media:credit>
     </item>
   </channel>
 </rss>

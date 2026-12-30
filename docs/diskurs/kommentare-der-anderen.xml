@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356168/sobotka-portraet-eine-republik-die-sich-ihrer-kunst-schaemt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356168/sobotka-portraet-eine-republik-die-sich-ihrer-kunst-schaemt?ref=rss</link>
+      <title>Sobotka-Porträt: Eine Republik, die sich ihrer Kunst schämt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aO7jlg/rs:fill:150:0/plain/lido-images/2026/12/28/326b189d-d5b4-4b0c-a93f-0800eb47d3f1.jpg"&gt;Die unsägliche Debatte um Erwin Wurms Arbeit macht Kunst zur "pseudomoralischen" Rechtfertigungsfrage. Das Bild nicht im Parlament zu zeigen, würde die Ressentiments gegen Kunst nur belohnen</description>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aO7jlg/rs:fill:150:0/plain/lido-images/2026/12/28/326b189d-d5b4-4b0c-a93f-0800eb47d3f1.jpg" />
+        <media:content width="800" url="https://i.ds.at/3gqMmQ/rs:fill:800:0/plain/lido-images/2026/12/28/326b189d-d5b4-4b0c-a93f-0800eb47d3f1.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aO7jlg/rs:fill:150:0/plain/lido-images/2026/12/28/326b189d-d5b4-4b0c-a93f-0800eb47d3f1.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356086/wie-geht-es-mir-in-israel-kann-man-wieder-traeumen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356086/wie-geht-es-mir-in-israel-kann-man-wieder-traeumen?ref=rss</link>

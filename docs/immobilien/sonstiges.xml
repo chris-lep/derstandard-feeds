@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Immobilien, die in keinem anderen Immobilien-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356375/kurzzeitvermietungen-register-in-wien-startet-am-1-j228nner?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356375/kurzzeitvermietungen-register-in-wien-startet-am-1-j228nner?ref=rss</link>
+      <title>Register für Kurzzeitvermietungen in Wien startet am 1. Jänner</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/y0O5zw/rs:fill:150:0/plain/lido-images/2026/12/22/9c0f3882-6b01-488a-b57c-9e953daffacd.jpg"&gt;Vermieter müssen Angebote auf Plattformen wie Airbnb und Booking.com künftig elektronisch registrieren</description>
+      <pubDate>Wed, 30 Dec 2026 10:42:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/y0O5zw/rs:fill:150:0/plain/lido-images/2026/12/22/9c0f3882-6b01-488a-b57c-9e953daffacd.jpg" />
+        <media:content width="800" url="https://i.ds.at/kwuH2g/rs:fill:800:0/plain/lido-images/2026/12/22/9c0f3882-6b01-488a-b57c-9e953daffacd.jpg" />
+        <media:credit>IMAGO/Michael Bihlmayer</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/y0O5zw/rs:fill:150:0/plain/lido-images/2026/12/22/9c0f3882-6b01-488a-b57c-9e953daffacd.jpg" />
+      <media:credit>IMAGO/Michael Bihlmayer</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355693/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355693/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren?ref=rss</link>

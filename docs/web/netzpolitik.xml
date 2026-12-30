@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:39 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356346/metas-ki-chef-menschen-sind-spasten-die-kuenftig-von-ki-ersetzt-werden?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356346/metas-ki-chef-menschen-sind-spasten-die-kuenftig-von-ki-ersetzt-werden?ref=rss</link>
+      <title>Metas KI-Chef: Menschen sind "Spasten", die künftig von KI ersetzt werden</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/K9ExoQ/rs:fill:150:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg"&gt;Alexandr Wang trat mit markigen Worten vor Start-up-Gründern auf. Er entschuldigte sich mittlerweile, sieht seine Aussagen aber aus dem Kontext gerissen</description>
+      <pubDate>Wed, 30 Dec 2026 11:03:35 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/K9ExoQ/rs:fill:150:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg" />
+        <media:content width="800" url="https://i.ds.at/6NJH6g/rs:fill:800:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg" />
+        <media:credit>AFP/LUDOVIC MARIN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/K9ExoQ/rs:fill:150:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg" />
+      <media:credit>AFP/LUDOVIC MARIN</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356349/google-bestaetigt-diebstahl-von-gemini-4-code-brisante-frage-bleibt-offen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356349/google-bestaetigt-diebstahl-von-gemini-4-code-brisante-frage-bleibt-offen?ref=rss</link>
+      <title>Google bestätigt Diebstahl von Gemini-4-Code – brisante Frage bleibt offen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EMfOMg/rs:fill:150:0/plain/lido-images/2026/11/29/7a34fdb4-0a15-4a0f-b710-e10e0573c96f.jpg"&gt;Die Angreifer dürften an Zugangsdaten eines Mitarbeiters gekommen sein. Unklar ist jedoch, ob die Angreifer auch die „Kronjuwelen“ der KI-Modelle erbeutet haben</description>
+      <pubDate>Wed, 30 Dec 2026 10:11:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EMfOMg/rs:fill:150:0/plain/lido-images/2026/11/29/7a34fdb4-0a15-4a0f-b710-e10e0573c96f.jpg" />
+        <media:content width="800" url="https://i.ds.at/7yjLDQ/rs:fill:800:0/plain/lido-images/2026/11/29/7a34fdb4-0a15-4a0f-b710-e10e0573c96f.jpg" />
+        <media:credit>REUTERS/Carlos Jasso</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EMfOMg/rs:fill:150:0/plain/lido-images/2026/11/29/7a34fdb4-0a15-4a0f-b710-e10e0573c96f.jpg" />
+      <media:credit>REUTERS/Carlos Jasso</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356242/uvp-gefordert-umweltorganisation-legt-beschwerde-gegen-rechenzentrum-in-nickelsdorf-ein?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356242/uvp-gefordert-umweltorganisation-legt-beschwerde-gegen-rechenzentrum-in-nickelsdorf-ein?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/arj-1Q/rs:fill:150:0/plain/lido-images/2026/12/09/9a9fd747-2144-49d2-b33b-64356e7cff23.jpg" />
       <media:credit>AFP/OLIVER CONTRERAS</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353180/australien-feiert-verdopplung-von-strafen-gegen-social-media-konzerne-als-erfolg?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353180/australien-feiert-verdopplung-von-strafen-gegen-social-media-konzerne-als-erfolg?ref=rss</link>
-      <title>Australien feiert Verdopplung von Strafen gegen Social-Media-Konzerne als Erfolg</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg"&gt;99 Millionen Dollar an Bußgeld schrecken sogar Facebook und Co. ab. Laut australischer Regierung setzen Netzwerke das Verbot für Kinder und Jugendliche konsequenter um, seit die Strafen schärfer sind</description>
-      <pubDate>Wed, 09 Dec 2026 04:47:59 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
-        <media:content width="800" url="https://i.ds.at/UIImGg/rs:fill:800:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
-        <media:credit>REUTERS/Hollie Adams</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EDX_qQ/rs:fill:150:0/plain/lido-images/2026/12/02/63357d5e-8e8e-49d8-9377-0b4d974b7ecf.jpg" />
-      <media:credit>REUTERS/Hollie Adams</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss</link>
-      <title>US-Ermittler: Megaspeed "ermöglichte" Chip-Schmuggel nach China</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg"&gt;Ein chinesischer Manager soll Server mit Nvidia-Chips in Umgehung von US-Verboten nach China umgeleitet haben</description>
-      <pubDate>Tue, 08 Dec 2026 20:46:14 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
-        <media:content width="800" url="https://i.ds.at/VTKGJg/rs:fill:800:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
-        <media:credit>IMAGO/AdMedia</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/h4XrlA/rs:fill:150:0/plain/lido-images/2026/12/08/61ffd195-1562-4ece-9f1b-528775449582.jpg" />
-      <media:credit>IMAGO/AdMedia</media:credit>
     </item>
   </channel>
 </rss>

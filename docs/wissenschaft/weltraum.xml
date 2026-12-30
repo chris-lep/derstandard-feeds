@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Weltraum.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/weltraum.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356357/was-das-raumfahrtjahr-2027-bringt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356357/was-das-raumfahrtjahr-2027-bringt?ref=rss</link>
+      <title>Was das Raumfahrtjahr 2027 bringt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/NiQSFQ/rs:fill:150:0/plain/lido-images/2026/12/30/b296062b-572a-4f75-9d48-bedffaede23d.jpg"&gt;Ohne astronautische Mondlandung, aber mit vielen Highlights: Indien will erstmals Menschen ins All bringen, Europa startet Planetenjäger PLATO und das Bundesheer die ersten eigenen Satelliten</description>
+      <pubDate>Wed, 30 Dec 2026 11:03:50 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/NiQSFQ/rs:fill:150:0/plain/lido-images/2026/12/30/b296062b-572a-4f75-9d48-bedffaede23d.jpg" />
+        <media:content width="800" url="https://i.ds.at/Wdkn1A/rs:fill:800:0/plain/lido-images/2026/12/30/b296062b-572a-4f75-9d48-bedffaede23d.jpg" />
+        <media:credit>AFP/CNS/-</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/NiQSFQ/rs:fill:150:0/plain/lido-images/2026/12/30/b296062b-572a-4f75-9d48-bedffaede23d.jpg" />
+      <media:credit>AFP/CNS/-</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356329/k252hlkreislauf-der-iss-nach-drei-au223eneins228tzen-wieder-repariert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356329/k252hlkreislauf-der-iss-nach-drei-au223eneins228tzen-wieder-repariert?ref=rss</link>
+      <title>Kühlkreislauf der ISS nach drei Außeneinsätzen wieder repariert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/OUHd5Q/rs:fill:150:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg"&gt;Kühlpumpe nach mehrtägiger Reparaturmission erfolgreich ausgetauscht. Der defekte Kreislauf war kurz vor Weihnachten ausgefallen</description>
+      <pubDate>Wed, 30 Dec 2026 05:31:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/OUHd5Q/rs:fill:150:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg" />
+        <media:content width="800" url="https://i.ds.at/ku5Ovg/rs:fill:800:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg" />
+        <media:credit>AFP/NASA/HANDOUT</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/OUHd5Q/rs:fill:150:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg" />
+      <media:credit>AFP/NASA/HANDOUT</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss?ref=rss</link>

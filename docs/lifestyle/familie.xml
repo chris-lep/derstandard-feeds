@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Familie.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/familie.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss</link>
@@ -524,6 +524,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/5Svz4w/rs:fill:150:0/plain/lido-images/2026/04/14/30328901-4a8e-49b5-8302-bd8d6d25d672.jpg" />
       <media:credit>Getty Images</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000315724/eltern-und-alkohol-wann-sie-besser-nicht-vor-ihren-kindern-trinken-sollten?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000315724/eltern-und-alkohol-wann-sie-besser-nicht-vor-ihren-kindern-trinken-sollten?ref=rss</link>
+      <title>Eltern und Alkohol: Wann sie besser nicht vor ihren Kindern trinken sollten</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gKflgg/rs:fill:150:0/plain/lido-images/2026/04/08/958ece6c-4285-4c2f-8230-4bed0db479b6.jpg"&gt;Ein Glas Wein am Abend, während die Kinder im Raum sind, ist das problematisch? Eine neue Langzeitstudie legt nahe: Entscheidend ist weniger der einzelne Moment als ein bestimmtes Alter</description>
+      <pubDate>Thu, 09 Apr 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gKflgg/rs:fill:150:0/plain/lido-images/2026/04/08/958ece6c-4285-4c2f-8230-4bed0db479b6.jpg" />
+        <media:content width="800" url="https://i.ds.at/Roao8g/rs:fill:800:0/plain/lido-images/2026/04/08/958ece6c-4285-4c2f-8230-4bed0db479b6.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gKflgg/rs:fill:150:0/plain/lido-images/2026/04/08/958ece6c-4285-4c2f-8230-4bed0db479b6.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
     </item>
   </channel>
 </rss>

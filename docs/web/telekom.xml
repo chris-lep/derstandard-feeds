@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Telekom.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/telekom.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356342/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356342/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond?ref=rss</link>
+      <title>Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/vVav6Q/rs:fill:150:0/plain/lido-images/2026/12/30/d533c129-69f9-472f-84b8-21f337ae7937.jpg"&gt;Netzwerk soll mehr als 600 Satelliten umfassen</description>
+      <pubDate>Wed, 30 Dec 2026 07:46:41 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/vVav6Q/rs:fill:150:0/plain/lido-images/2026/12/30/d533c129-69f9-472f-84b8-21f337ae7937.jpg" />
+        <media:content width="800" url="https://i.ds.at/Z9AGYg/rs:fill:800:0/plain/lido-images/2026/12/30/d533c129-69f9-472f-84b8-21f337ae7937.jpg" />
+        <media:credit>REUTERS/Agustin Marcarian</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/vVav6Q/rs:fill:150:0/plain/lido-images/2026/12/30/d533c129-69f9-472f-84b8-21f337ae7937.jpg" />
+      <media:credit>REUTERS/Agustin Marcarian</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356203/ueberwachung-ohne-kamera-6g-macht-jedes-smartphone-zum-radar?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356203/ueberwachung-ohne-kamera-6g-macht-jedes-smartphone-zum-radar?ref=rss</link>

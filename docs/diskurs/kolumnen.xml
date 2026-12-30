@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356289/die-nacht-der-abgerissenen-finger?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356289/die-nacht-der-abgerissenen-finger?ref=rss</link>
+      <title>Die Nacht der abgerissenen Finger</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FyFz0Q/rs:fill:150:0/plain/lido-images/2026/12/30/e1f466f5-a5bd-49a6-90e0-a583fd3c99f0.jpg"&gt;Die Silvesterknallerei kann man nicht ganz verbieten, aber eindämmen</description>
+      <pubDate>Wed, 30 Dec 2026 11:51:02 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FyFz0Q/rs:fill:150:0/plain/lido-images/2026/12/30/e1f466f5-a5bd-49a6-90e0-a583fd3c99f0.jpg" />
+        <media:content width="800" url="https://i.ds.at/_sGP3Q/rs:fill:800:0/plain/lido-images/2026/12/30/e1f466f5-a5bd-49a6-90e0-a583fd3c99f0.jpg" />
+        <media:credit>IMAGO/Daniel Scharinger</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FyFz0Q/rs:fill:150:0/plain/lido-images/2026/12/30/e1f466f5-a5bd-49a6-90e0-a583fd3c99f0.jpg" />
+      <media:credit>IMAGO/Daniel Scharinger</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356171/sprechen-wie-der-schnabel-waechst-vom-schlapfenradius-zu-jugendlichen-gfrastern?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356171/sprechen-wie-der-schnabel-waechst-vom-schlapfenradius-zu-jugendlichen-gfrastern?ref=rss</link>
