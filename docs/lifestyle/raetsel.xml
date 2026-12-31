@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Rätsel.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/raetsel.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351644/smart-sudoku-schwierig-73a?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351644/smart-sudoku-schwierig-73a?ref=rss</link>
+      <title>Smart Sudoku sehr schwierig 831b</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png"&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+        <media:content width="800" url="https://i.ds.at/XVjAlg/rs:fill:800:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+        <media:credit>Standard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+      <media:credit>Standard</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351643/smart-sudoku-schwierig-73a?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351643/smart-sudoku-schwierig-73a?ref=rss</link>
+      <title>Smart Sudoku schwierig 831a</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png"&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+        <media:content width="800" url="https://i.ds.at/XVjAlg/rs:fill:800:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+        <media:credit>Standard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
+      <media:credit>Standard</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354967/das-standard-schieberaetsel-vom-31-dezember?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354967/das-standard-schieberaetsel-vom-31-dezember?ref=rss</link>
@@ -678,34 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/D3l7IA/rs:fill:150:0/plain/lido-images/2023/05/24/665c7118-3330-47ed-8546-1d2d8947891a.png" />
       <media:credit>Standard</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354956/das-standard-schieberaetsel-vom-22-dezember?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354956/das-standard-schieberaetsel-vom-22-dezember?ref=rss</link>
-      <title>Das STANDARD Schieberätsel vom 22. Dezember</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg"&gt;Montag bis Freitag: Bringen Sie die Zahlen mit möglichst wenigen Zügen in die richtige Reihenfolge.</description>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-        <media:content width="800" url="https://i.ds.at/HLRYSw/rs:fill:800:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-        <media:credit>DER STANDARD</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-      <media:credit>DER STANDARD</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355186/die-standard-wortsuche-vom-22-dezember?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355186/die-standard-wortsuche-vom-22-dezember?ref=rss</link>
-      <title>Die STANDARD Wortsuche vom 22. Dezember</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg"&gt;Montag bis Freitag: Begriffe aus einem aktuellen STANDARD Artikel verbergen sich horizontal, vertikal oder diagonal im Buchstabengitter</description>
-      <pubDate>Tue, 22 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
-        <media:content width="800" url="https://i.ds.at/evrUVw/rs:fill:800:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
-        <media:credit>DER STANDARD</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/rrOwWQ/rs:fill:150:0/plain/lido-images/2026/05/05/ac8a5c1c-f7ec-4bdf-a7a2-c2f9f8c30988.jpg" />
-      <media:credit>DER STANDARD</media:credit>
     </item>
   </channel>
 </rss>

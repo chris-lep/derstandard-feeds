@@ -2109,6 +2109,16 @@
   "path": "lifestyle/raetsel-sudoku/sudoku",
   "section": "Sudoku"
  },
+ "3000000351643": {
+  "last_seen": "2026-12-31",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000351644": {
+  "last_seen": "2026-12-31",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
  "3000000351652": {
   "last_seen": "2026-12-31",
   "path": "wissenschaft/wissensblogs/sciencefictionblog",
@@ -3763,6 +3773,11 @@
   "last_seen": "2026-12-09",
   "path": "kultur/film",
   "section": "Film"
+ },
+ "3000000352270": {
+  "last_seen": "2026-12-31",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
  },
  "3000000352271": {
   "last_seen": "2026-12-05",
@@ -9799,6 +9814,11 @@
   "path": "sport/fussball/europaleague",
   "section": "Europa League"
  },
+ "3000000353805": {
+  "last_seen": "2026-12-31",
+  "path": "lifestyle/essentrinken",
+  "section": "Essen & Trinken"
+ },
  "3000000353809": {
   "last_seen": "2026-12-12",
   "path": "panorama",
@@ -13064,6 +13084,11 @@
   "path": "diskurs/community/meinforum",
   "section": "meinForum"
  },
+ "3000000354698": {
+  "last_seen": "2026-12-31",
+  "path": "web/games/bestofindiegames",
+  "section": "Indie-Games"
+ },
  "3000000354699": {
   "last_seen": "2026-12-26",
   "path": "diskurs/debatten/kommentare-der-anderen",
@@ -14253,6 +14278,11 @@
   "last_seen": "2026-12-20",
   "path": "panorama/oesterreich",
   "section": "Österreich"
+ },
+ "3000000355030": {
+  "last_seen": "2026-12-31",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000355031": {
   "last_seen": "2026-12-22",
@@ -18369,6 +18399,11 @@
   "path": "panorama/oesterreich",
   "section": "Österreich"
  },
+ "3000000356109": {
+  "last_seen": "2026-12-31",
+  "path": "kultur/film",
+  "section": "Film"
+ },
  "3000000356110": {
   "last_seen": "2026-12-30",
   "path": "etat/tv/tatort",
@@ -18408,6 +18443,11 @@
   "last_seen": "2026-12-31",
   "path": "sport",
   "section": "Sport"
+ },
+ "3000000356131": {
+  "last_seen": "2026-12-31",
+  "path": "etat/tv/serien",
+  "section": "Serien"
  },
  "3000000356133": {
   "last_seen": "2026-12-30",
@@ -18468,6 +18508,11 @@
   "last_seen": "2026-12-31",
   "path": "kultur/film",
   "section": "Film"
+ },
+ "3000000356156": {
+  "last_seen": "2026-12-31",
+  "path": "diskurs/debatten/kommentare-der-anderen",
+  "section": "Kommentare der anderen"
  },
  "3000000356157": {
   "last_seen": "2026-12-31",
@@ -18979,6 +19024,11 @@
   "path": "international/flucht-und-politik",
   "section": "Flucht und Politik"
  },
+ "3000000356313": {
+  "last_seen": "2026-12-31",
+  "path": "sport",
+  "section": "Sport"
+ },
  "3000000356314": {
   "last_seen": "2026-12-31",
   "path": "sport/wintersport",
@@ -19233,6 +19283,11 @@
   "last_seen": "2026-12-31",
   "path": "diskurs/kolumnen/rauscher",
   "section": "Hans Rauscher"
+ },
+ "3000000356387": {
+  "last_seen": "2026-12-31",
+  "path": "web/innovationen/ki",
+  "section": "KI"
  },
  "3000000356388": {
   "last_seen": "2026-12-31",
@@ -19509,6 +19564,11 @@
   "path": "sport/schach",
   "section": "Schach"
  },
+ "3000000356488": {
+  "last_seen": "2026-12-31",
+  "path": "sport/motorsport/formel1",
+  "section": "Formel 1"
+ },
  "3000000356489": {
   "last_seen": "2026-12-31",
   "path": "international/nahost/nahostkonflikt",
@@ -19523,5 +19583,30 @@
   "last_seen": "2026-12-31",
   "path": "international/amerika/kuba",
   "section": "Kuba"
+ },
+ "3000000356494": {
+  "last_seen": "2026-12-31",
+  "path": "sport",
+  "section": "Sport"
+ },
+ "3000000356497": {
+  "last_seen": "2026-12-31",
+  "path": "international/nahost/israel",
+  "section": "Israel"
+ },
+ "3000000356498": {
+  "last_seen": "2026-12-31",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000356501": {
+  "last_seen": "2026-12-31",
+  "path": "panorama/oesterreich",
+  "section": "Österreich"
+ },
+ "3000000356502": {
+  "last_seen": "2026-12-31",
+  "path": "international",
+  "section": "International"
  }
 }

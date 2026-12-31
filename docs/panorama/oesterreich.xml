@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Österreich.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/oesterreich.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356501/14-jaehriger-skifahrer-starb-am-tag-nach-schwerem-sturz?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356501/14-jaehriger-skifahrer-starb-am-tag-nach-schwerem-sturz?ref=rss</link>
+      <title>14-jähriger Skifahrer starb am Tag nach schwerem Sturz</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/5JysEA/rs:fill:150:0/plain/lido-images/2026/03/22/cd6e91b0-9a11-4740-99fc-a1d9c7f4007c.jpg"&gt;Der Jugendliche aus den Niederlanden war mit hohem Tempo eine schwarze Piste abgefahren</description>
+      <pubDate>Thu, 31 Dec 2026 17:34:10 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/5JysEA/rs:fill:150:0/plain/lido-images/2026/03/22/cd6e91b0-9a11-4740-99fc-a1d9c7f4007c.jpg" />
+        <media:content width="800" url="https://i.ds.at/97WDUg/rs:fill:800:0/plain/lido-images/2026/03/22/cd6e91b0-9a11-4740-99fc-a1d9c7f4007c.jpg" />
+        <media:credit>APA/BARBARA GINDL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/5JysEA/rs:fill:150:0/plain/lido-images/2026/03/22/cd6e91b0-9a11-4740-99fc-a1d9c7f4007c.jpg" />
+      <media:credit>APA/BARBARA GINDL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356486/teils-st252rmischer-wind-ab-sonntag-auch-im-osten-k228lter?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356486/teils-st252rmischer-wind-ab-sonntag-auch-im-osten-k228lter?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/y5SObA/rs:fill:150:0/plain/lido-images/2026/12/15/2719ee08-65e6-44b9-a4de-b25ff314e5bb.jpg" />
       <media:credit>IMAGO/Matias Basualdo</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354328/wolfsrudel-in-osttirol-von-wildkamera-aufgenommen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354328/wolfsrudel-in-osttirol-von-wildkamera-aufgenommen?ref=rss</link>
-      <title>Wolfsrudel in Osttirol von Wildkamera aufgenommen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/qUwqeg/rs:fill:150:0/plain/lido-images/2026/04/06/78cc329e-68d9-4e58-a680-f1cc8c4a51bb.jpg"&gt;Es ist noch unklar, ob es sich um ein neues Rudel oder Tiere aus dem Grenzgebiet zu Italien handelt</description>
-      <pubDate>Tue, 15 Dec 2026 11:54:48 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/qUwqeg/rs:fill:150:0/plain/lido-images/2026/04/06/78cc329e-68d9-4e58-a680-f1cc8c4a51bb.jpg" />
-        <media:content width="800" url="https://i.ds.at/l-VQHQ/rs:fill:800:0/plain/lido-images/2026/04/06/78cc329e-68d9-4e58-a680-f1cc8c4a51bb.jpg" />
-        <media:credit>APA/dpa/Bernd Weißbrod</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/qUwqeg/rs:fill:150:0/plain/lido-images/2026/04/06/78cc329e-68d9-4e58-a680-f1cc8c4a51bb.jpg" />
-      <media:credit>APA/dpa/Bernd Weißbrod</media:credit>
     </item>
   </channel>
 </rss>

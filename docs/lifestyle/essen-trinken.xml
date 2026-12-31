@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Essen &amp; Trinken.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/essen-trinken.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:29 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353805/wodka-naturwein-und-negroni-belgrads-neue-barkultur?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353805/wodka-naturwein-und-negroni-belgrads-neue-barkultur?ref=rss</link>
+      <title>Wodka, Naturwein und Negroni: Belgrads neue Barkultur</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/LVja1g/rs:fill:150:0/plain/lido-images/2026/12/17/75937c7c-cb65-49cc-9f4e-736f255f2ebe.jpg"&gt;Die Russen mischen nicht nur die Naturwein-, sondern auch die Specialty-Coffee- und Cocktailszene der Stadt gehörig auf – unser Autor ist durch Belgrad gestreift</description>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/LVja1g/rs:fill:150:0/plain/lido-images/2026/12/17/75937c7c-cb65-49cc-9f4e-736f255f2ebe.jpg" />
+        <media:content width="800" url="https://i.ds.at/_mvj5g/rs:fill:800:0/plain/lido-images/2026/12/17/75937c7c-cb65-49cc-9f4e-736f255f2ebe.jpg" />
+        <media:credit>Georges Desrues</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/LVja1g/rs:fill:150:0/plain/lido-images/2026/12/17/75937c7c-cb65-49cc-9f4e-736f255f2ebe.jpg" />
+      <media:credit>Georges Desrues</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000350745/saure-pho?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000350745/saure-pho?ref=rss</link>

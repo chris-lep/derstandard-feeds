@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Nahost.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/nahost.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356497/sch252sse-am-flughafen-von-tel-aviv-8211-fahrer-verletzt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356497/sch252sse-am-flughafen-von-tel-aviv-8211-fahrer-verletzt?ref=rss</link>
+      <title>Sicherheitskräfte schossen am Flughafen Tel Aviv auf Autofahrer</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MLHmjQ/rs:fill:150:0/plain/lido-images/2026/12/31/5caf90e8-bab4-467c-bfad-14fb365a90c2.jpg"&gt;Der Mann soll versucht haben, mit dem Auto eine Barriere zu durchbrechen. Er wurde leicht verletzt, die Polizei ermittelt</description>
+      <pubDate>Thu, 31 Dec 2026 15:17:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MLHmjQ/rs:fill:150:0/plain/lido-images/2026/12/31/5caf90e8-bab4-467c-bfad-14fb365a90c2.jpg" />
+        <media:content width="800" url="https://i.ds.at/mDHpZw/rs:fill:800:0/plain/lido-images/2026/12/31/5caf90e8-bab4-467c-bfad-14fb365a90c2.jpg" />
+        <media:credit>AFP/JACK GUEZ</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MLHmjQ/rs:fill:150:0/plain/lido-images/2026/12/31/5caf90e8-bab4-467c-bfad-14fb365a90c2.jpg" />
+      <media:credit>AFP/JACK GUEZ</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/C9SP3g/rs:fill:150:0/plain/lido-images/2026/12/20/d2eae683-570a-40b7-a1bb-43a663171a58.jpg" />
       <media:credit>AFP/ILIA YEFIMOVICH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355177/jordanien-richtet-neun-m228nner-hin-verurteilt-wegen-terrorakten?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355177/jordanien-richtet-neun-m228nner-hin-verurteilt-wegen-terrorakten?ref=rss</link>
-      <title>Jordanien richtet neun wegen Terrorakten verurteilte Männer hin</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/nuiw5w/rs:fill:150:0/plain/lido-images/2026/12/20/e87def1e-c245-4746-9766-f866cf024ae0.jpg"&gt;Drei Männer sind wegen eines tödlichen Anschlags auf eine Kirche im Oktober gehängt worden</description>
-      <pubDate>Sun, 20 Dec 2026 08:07:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/nuiw5w/rs:fill:150:0/plain/lido-images/2026/12/20/e87def1e-c245-4746-9766-f866cf024ae0.jpg" />
-        <media:content width="800" url="https://i.ds.at/8sdc3w/rs:fill:800:0/plain/lido-images/2026/12/20/e87def1e-c245-4746-9766-f866cf024ae0.jpg" />
-        <media:credit>REUTERS/Jehad Shelbak</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/nuiw5w/rs:fill:150:0/plain/lido-images/2026/12/20/e87def1e-c245-4746-9766-f866cf024ae0.jpg" />
-      <media:credit>REUTERS/Jehad Shelbak</media:credit>
     </item>
   </channel>
 </rss>

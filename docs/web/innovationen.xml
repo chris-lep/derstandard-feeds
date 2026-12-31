@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356387/vorstellung-und-realitaet-von-kisicherheit-klaffen-bei-anthropic-immer-mehr-auseinander?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356387/vorstellung-und-realitaet-von-kisicherheit-klaffen-bei-anthropic-immer-mehr-auseinander?ref=rss</link>
+      <title>Vorstellung und Realität von KI‑Sicherheit klaffen bei Anthropic immer mehr auseinander</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9bvJdQ/rs:fill:150:0/plain/lido-images/2026/12/22/77c9c8e8-ac02-4187-aa6c-35f9444a8a65.jpg"&gt;Der Dezember war bei dem Unternehmen von aufsehenerregenden Aussagen unter Meineid und aufgeflogenen Trojanern geprägt</description>
+      <pubDate>Thu, 31 Dec 2026 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9bvJdQ/rs:fill:150:0/plain/lido-images/2026/12/22/77c9c8e8-ac02-4187-aa6c-35f9444a8a65.jpg" />
+        <media:content width="800" url="https://i.ds.at/kDTSXQ/rs:fill:800:0/plain/lido-images/2026/12/22/77c9c8e8-ac02-4187-aa6c-35f9444a8a65.jpg" />
+        <media:credit>REUTERS/Shannon Stapleton</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9bvJdQ/rs:fill:150:0/plain/lido-images/2026/12/22/77c9c8e8-ac02-4187-aa6c-35f9444a8a65.jpg" />
+      <media:credit>REUTERS/Shannon Stapleton</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356344/ki-zitiert-bei-wissenschaftlichen-arbeiten-erfundene-personen-oder-unbeteiligte-maenner?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356344/ki-zitiert-bei-wissenschaftlichen-arbeiten-erfundene-personen-oder-unbeteiligte-maenner?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/-yjx-A/rs:fill:150:0/plain/lido-images/2026/05/31/bcf8d1f9-3481-459e-8876-bbad47e1b4ee.jpg" />
       <media:credit>IMAGO/Piero Nigro</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353331/kreditgeber-koennen-iphones-kuenftig-bei-zahlungsrueckstand-aus-der-ferne-sperren?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353331/kreditgeber-koennen-iphones-kuenftig-bei-zahlungsrueckstand-aus-der-ferne-sperren?ref=rss</link>
-      <title>Kreditgeber können iPhones künftig bei Zahlungsrückstand aus der Ferne sperren</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/XKrOww/rs:fill:150:0/plain/lido-images/2026/12/09/fed7ff40-aae6-4b32-91f2-36f154606f41.jpg"&gt;Bislang ist die neue Funktion nur in Südafrika verfügbar</description>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/XKrOww/rs:fill:150:0/plain/lido-images/2026/12/09/fed7ff40-aae6-4b32-91f2-36f154606f41.jpg" />
-        <media:content width="800" url="https://i.ds.at/VoGyJA/rs:fill:800:0/plain/lido-images/2026/12/09/fed7ff40-aae6-4b32-91f2-36f154606f41.jpg" />
-        <media:credit>GETTY IMAGES NORTH AMERICA/MICHA</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/XKrOww/rs:fill:150:0/plain/lido-images/2026/12/09/fed7ff40-aae6-4b32-91f2-36f154606f41.jpg" />
-      <media:credit>GETTY IMAGES NORTH AMERICA/MICHA</media:credit>
     </item>
   </channel>
 </rss>

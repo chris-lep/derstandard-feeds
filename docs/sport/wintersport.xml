@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Wintersport.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/wintersport.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356498/oesv-springerinnen-erleben-in-garmisch-wetterlotterie-debakel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356498/oesv-springerinnen-erleben-in-garmisch-wetterlotterie-debakel?ref=rss</link>
+      <title>ÖSV-Springerinnen erleben in Garmisch-Wetterlotterie Debakel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/aYvpVA/rs:fill:150:0/plain/lido-images/2026/12/31/4fb825cd-f6bd-483e-bb51-7d23ed2d1618.jpg"&gt;Anna Odine Ström gewinnt vor Nika Prevc, Hannah Wiegele landet als beste Österreicherin auf Platz 19</description>
+      <pubDate>Thu, 31 Dec 2026 15:43:35 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/aYvpVA/rs:fill:150:0/plain/lido-images/2026/12/31/4fb825cd-f6bd-483e-bb51-7d23ed2d1618.jpg" />
+        <media:content width="800" url="https://i.ds.at/e-DlsA/rs:fill:800:0/plain/lido-images/2026/12/31/4fb825cd-f6bd-483e-bb51-7d23ed2d1618.jpg" />
+        <media:credit>IMAGO/Steffie Wunderl</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/aYvpVA/rs:fill:150:0/plain/lido-images/2026/12/31/4fb825cd-f6bd-483e-bb51-7d23ed2d1618.jpg" />
+      <media:credit>IMAGO/Steffie Wunderl</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356481/nach-bandscheibenvorfall-feller-will-in-krajnska-gora-erstmals-in-dieser-saison-antreten?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356481/nach-bandscheibenvorfall-feller-will-in-krajnska-gora-erstmals-in-dieser-saison-antreten?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/L9Vpbw/rs:fill:150:0/plain/lido-images/2026/12/18/dded6823-544e-4d3c-a2c2-ad536b842986.jpg" />
       <media:credit>IMAGN IMAGES via Reuters Connect</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354931/hermann-maier-nimmt-den-gelben-helm-ab-partnerschaft-mit-raiffeisen-endet?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354931/hermann-maier-nimmt-den-gelben-helm-ab-partnerschaft-mit-raiffeisen-endet?ref=rss</link>
-      <title>Hermann Maier nimmt den gelben Helm ab: Partnerschaft mit Raiffeisen endet</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/S7xpgQ/rs:fill:150:0/plain/lido-images/2026/12/18/e81629b5-b711-495d-8997-f782adb253c8.jpg"&gt;Herminator und die Bankengruppe gehen nach 28 Jahren getrennte Wege</description>
-      <pubDate>Fri, 18 Dec 2026 07:26:52 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/S7xpgQ/rs:fill:150:0/plain/lido-images/2026/12/18/e81629b5-b711-495d-8997-f782adb253c8.jpg" />
-        <media:content width="800" url="https://i.ds.at/Zfuc9g/rs:fill:800:0/plain/lido-images/2026/12/18/e81629b5-b711-495d-8997-f782adb253c8.jpg" />
-        <media:credit>APA-Images / APA / Hans Klaus Te</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/S7xpgQ/rs:fill:150:0/plain/lido-images/2026/12/18/e81629b5-b711-495d-8997-f782adb253c8.jpg" />
-      <media:credit>APA-Images / APA / Hans Klaus Te</media:credit>
     </item>
   </channel>
 </rss>
