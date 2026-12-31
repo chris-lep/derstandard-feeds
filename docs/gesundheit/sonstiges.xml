@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356485/gro223es-risiko-durch-japans-t252ckische-neujahrskn246del?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356485/gro223es-risiko-durch-japans-t252ckische-neujahrskn246del?ref=rss</link>
+      <title>Großes Risiko durch Japans tückische Neujahrsknödel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/buolzA/rs:fill:150:0/plain/lido-images/2026/12/31/4508a44d-31de-4687-9c22-beebf7dff964.jpg"&gt;Erstickungsgefahr herrscht primär bei älteren Menschen vor</description>
+      <pubDate>Thu, 31 Dec 2026 10:51:24 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/buolzA/rs:fill:150:0/plain/lido-images/2026/12/31/4508a44d-31de-4687-9c22-beebf7dff964.jpg" />
+        <media:content width="800" url="https://i.ds.at/SsBPtQ/rs:fill:800:0/plain/lido-images/2026/12/31/4508a44d-31de-4687-9c22-beebf7dff964.jpg" />
+        <media:credit>AFP/RIE KIKUCHI</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/buolzA/rs:fill:150:0/plain/lido-images/2026/12/31/4508a44d-31de-4687-9c22-beebf7dff964.jpg" />
+      <media:credit>AFP/RIE KIKUCHI</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354796/welche-verletzungen-an-silvester-drohen-und-wie-man-erste-hilfe-leisten-kann?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354796/welche-verletzungen-an-silvester-drohen-und-wie-man-erste-hilfe-leisten-kann?ref=rss</link>
+      <title>Welche Verletzungen an Silvester drohen und wie man Erste Hilfe leisten kann</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/c19UzA/rs:fill:150:0/plain/lido-images/2026/12/29/e7aab0f2-4596-43bf-bb0b-71b660bf4547.jpg"&gt;Feuerwerkskörper können an Silvester schwere Handverletzungen und Verbrennungen verursachen. Was im Ernstfall zu tun ist und welche Maßnahmen entscheidend sind</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/c19UzA/rs:fill:150:0/plain/lido-images/2026/12/29/e7aab0f2-4596-43bf-bb0b-71b660bf4547.jpg" />
+        <media:content width="800" url="https://i.ds.at/pNmWGQ/rs:fill:800:0/plain/lido-images/2026/12/29/e7aab0f2-4596-43bf-bb0b-71b660bf4547.jpg" />
+        <media:credit>IMAGO/snapshot-photography/F.Boi</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/c19UzA/rs:fill:150:0/plain/lido-images/2026/12/29/e7aab0f2-4596-43bf-bb0b-71b660bf4547.jpg" />
+      <media:credit>IMAGO/snapshot-photography/F.Boi</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356366/pollensaison-2027-hat-bereits-zu-weihnachten-2026-begonnen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356366/pollensaison-2027-hat-bereits-zu-weihnachten-2026-begonnen?ref=rss</link>

@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Immobilien › Bauen &amp; Wohnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/immobilien/bauen-wohnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356315/gropyus-ist-endgueltig-insolvent-auch-standort-wien-droht-nun-schliessung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356315/gropyus-ist-endgueltig-insolvent-auch-standort-wien-droht-nun-schliessung?ref=rss</link>
@@ -426,6 +426,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/ZNxOqQ/rs:fill:150:0/plain/lido-images/2026/11/19/27ff20f9-57f0-4e73-80c7-18767885dec6.jpg" />
       <media:credit>Randy Duchaine/Alamy</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000338410/wie-man-eine-schlechte-wohnung-in-fuenf-minuten-erkennt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000338410/wie-man-eine-schlechte-wohnung-in-fuenf-minuten-erkennt?ref=rss</link>
+      <title>Wie man eine schlechte Wohnung in fünf Minuten erkennt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/1jW9AQ/rs:fill:150:0/plain/lido-images/2026/09/08/92143484-367e-4c33-8ff8-9ef779bea8fe.jpg"&gt;Nicht alle Mängel sieht man bei der Besichtigung auf den ersten Blick. Worauf man achten, was man testen und wonach man fragen sollte – eine Checkliste</description>
+      <pubDate>Thu, 10 Sep 2026 04:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/1jW9AQ/rs:fill:150:0/plain/lido-images/2026/09/08/92143484-367e-4c33-8ff8-9ef779bea8fe.jpg" />
+        <media:content width="800" url="https://i.ds.at/-W6-bw/rs:fill:800:0/plain/lido-images/2026/09/08/92143484-367e-4c33-8ff8-9ef779bea8fe.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/1jW9AQ/rs:fill:150:0/plain/lido-images/2026/09/08/92143484-367e-4c33-8ff8-9ef779bea8fe.jpg" />
+      <media:credit>Getty Images</media:credit>
     </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000308745/ab-wann-brauchen-kinder-ein-eigenes-zimmer-und-wie-sollte-es-aussehen?ref=rss</guid>

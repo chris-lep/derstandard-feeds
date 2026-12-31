@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kolumnen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kolumnen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:59:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356143/ein-lichtblick-gegen-dunkle-aufklaerung?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356143/ein-lichtblick-gegen-dunkle-aufklaerung?ref=rss</link>
+      <title>Ein Lichtblick gegen "dunkle Aufklärung"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/ZX6_WQ/rs:fill:150:0/plain/lido-images/2026/12/30/c1f3c0cf-c479-467e-b6ed-cb0d35061b01.jpg"&gt;Wie ein Versuch Peter Thiels, das Bemühen um Wahrheit zu desavouieren, heuer gescheitert ist</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/ZX6_WQ/rs:fill:150:0/plain/lido-images/2026/12/30/c1f3c0cf-c479-467e-b6ed-cb0d35061b01.jpg" />
+        <media:content width="800" url="https://i.ds.at/odrq7Q/rs:fill:800:0/plain/lido-images/2026/12/30/c1f3c0cf-c479-467e-b6ed-cb0d35061b01.jpg" />
+        <media:credit>AFP/TOBIAS SCHWARZ</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/ZX6_WQ/rs:fill:150:0/plain/lido-images/2026/12/30/c1f3c0cf-c479-467e-b6ed-cb0d35061b01.jpg" />
+      <media:credit>AFP/TOBIAS SCHWARZ</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356386/die-brandbeschleuniger?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356386/die-brandbeschleuniger?ref=rss</link>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:59:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354749/2027-entsteht-ein-neues-ein-anderes-europa?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354749/2027-entsteht-ein-neues-ein-anderes-europa?ref=rss</link>
+      <title>2027 entsteht ein neues, ein anderes Europa</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/R7hAgw/rs:fill:150:0/plain/lido-images/2026/12/29/2771cbaf-e61d-42db-8981-c553d050b3a2.jpg"&gt;Die Geschichte zeigt: Immer wenn es richtig brenzlig wurde, hat sich das gemeinsame Europa bewährt, wuchs zusammen und nahm neue Mitgliedsländer auf</description>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/R7hAgw/rs:fill:150:0/plain/lido-images/2026/12/29/2771cbaf-e61d-42db-8981-c553d050b3a2.jpg" />
+        <media:content width="800" url="https://i.ds.at/afuCCQ/rs:fill:800:0/plain/lido-images/2026/12/29/2771cbaf-e61d-42db-8981-c553d050b3a2.jpg" />
+        <media:credit>Dwi Anoraganingrum via www.imago</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/R7hAgw/rs:fill:150:0/plain/lido-images/2026/12/29/2771cbaf-e61d-42db-8981-c553d050b3a2.jpg" />
+      <media:credit>Dwi Anoraganingrum via www.imago</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356273/es-erschreckt-wie-sehr-wir-uns-an-putins-hybriden-krieg-gewoehnt-haben?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356273/es-erschreckt-wie-sehr-wir-uns-an-putins-hybriden-krieg-gewoehnt-haben?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/yT183g/rs:fill:150:0/plain/lido-images/2026/12/12/94fe5f17-5c4d-4372-88ba-eb7bd7d7a4bd.jpg" />
       <media:credit>APA/ROLAND SCHLAGER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353934/trumps-bizarre-einladungspolitik-kann-zum-bumerang-werden?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353934/trumps-bizarre-einladungspolitik-kann-zum-bumerang-werden?ref=rss</link>
-      <title>Trumps bizarre Einladungspolitik kann zum Bumerang werden</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/ciz1tA/rs:fill:150:0/plain/lido-images/2026/12/13/7f016777-c1fb-4009-b091-90a270f276e4.jpg"&gt;Wenn der US-Präsident zum G20-Gipfel nach Miami lädt, will er sich seine Welt mit der Brechstange zurechtklopfen. Doch das geht nicht auf</description>
-      <pubDate>Sun, 13 Dec 2026 18:28:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/ciz1tA/rs:fill:150:0/plain/lido-images/2026/12/13/7f016777-c1fb-4009-b091-90a270f276e4.jpg" />
-        <media:content width="800" url="https://i.ds.at/6UQ-Uw/rs:fill:800:0/plain/lido-images/2026/12/13/7f016777-c1fb-4009-b091-90a270f276e4.jpg" />
-        <media:credit>IMAGO/Andrew Leyden</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/ciz1tA/rs:fill:150:0/plain/lido-images/2026/12/13/7f016777-c1fb-4009-b091-90a270f276e4.jpg" />
-      <media:credit>IMAGO/Andrew Leyden</media:credit>
     </item>
   </channel>
 </rss>

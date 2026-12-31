@@ -6,7 +6,35 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 21:22:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss</link>
+      <title>Was die KI der Forschung 2027 bescheren könnte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/hOXvYQ/rs:fill:150:0/plain/lido-images/2026/12/28/fb856469-fb2d-42d9-9868-ca189920ea9b.jpg"&gt;Im Jahr 2026 sorgte die Künstliche Intelligenz in der Mathematik für den wissenschaftlichen Durchbruch des Jahres. Das war wohl nur der Anfang</description>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/hOXvYQ/rs:fill:150:0/plain/lido-images/2026/12/28/fb856469-fb2d-42d9-9868-ca189920ea9b.jpg" />
+        <media:content width="800" url="https://i.ds.at/AqQ82Q/rs:fill:800:0/plain/lido-images/2026/12/28/fb856469-fb2d-42d9-9868-ca189920ea9b.jpg" />
+        <media:credit>Science / AAAS</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/hOXvYQ/rs:fill:150:0/plain/lido-images/2026/12/28/fb856469-fb2d-42d9-9868-ca189920ea9b.jpg" />
+      <media:credit>Science / AAAS</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356362/die-groesste-mathe-entdeckung-2026-die-niemand-versteht-arithmetic-tensor-geometry?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356362/die-groesste-mathe-entdeckung-2026-die-niemand-versteht-arithmetic-tensor-geometry?ref=rss</link>
+      <title>Die größte Mathe-Entdeckung 2026, die niemand versteht: Arithmetic Tensor Geometry</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9Ooxbg/rs:fill:150:0/plain/lido-images/2026/12/30/5b8cde78-0ad8-420f-9461-7ab957d230b9.jpg"&gt;Ein neues, mit KI erstelltes Mathematikkonzept erweist sich als mächtiger als die bisherigen Entdeckungen von 2026. Was man bisher darüber weiß</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9Ooxbg/rs:fill:150:0/plain/lido-images/2026/12/30/5b8cde78-0ad8-420f-9461-7ab957d230b9.jpg" />
+        <media:content width="800" url="https://i.ds.at/eP_pUw/rs:fill:800:0/plain/lido-images/2026/12/30/5b8cde78-0ad8-420f-9461-7ab957d230b9.jpg" />
+        <media:credit>Getty Images/iStockphoto</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9Ooxbg/rs:fill:150:0/plain/lido-images/2026/12/30/5b8cde78-0ad8-420f-9461-7ab957d230b9.jpg" />
+      <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351168/oxford-oekonom-kasy-ki-strukturiert-unseren-zugang-zur-realitaet?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351168/oxford-oekonom-kasy-ki-strukturiert-unseren-zugang-zur-realitaet?ref=rss</link>

@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Cartoons.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/cartoons.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:59:00 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000352075/cartoons-dezember?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000352075/cartoons-dezember?ref=rss</link>
@@ -52,15 +52,15 @@
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000253356/finde-den-fehler?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000253356/finde-den-fehler?ref=rss</link>
-      <title>Rest-Geschenke</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/vxyf-A/rs:fill:150:0/plain/lido-images/2026/12/14/5fec38d5-1b26-4373-91f2-a69cf6abe0a5.jpg"&gt;Cartoons von Rudi Klein</description>
+      <title>Last Brumm Brumm</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/HZt8IQ/rs:fill:150:0/plain/lido-images/2026/12/31/b7cb7de6-a979-40d4-9cb0-7c038cd4c240.jpg"&gt;Cartoons von Rudi Klein</description>
       <pubDate>Fri, 17 Jan 2025 13:15:21 Z</pubDate>
       <media:group>
-        <media:content width="150" url="https://i.ds.at/vxyf-A/rs:fill:150:0/plain/lido-images/2026/12/14/5fec38d5-1b26-4373-91f2-a69cf6abe0a5.jpg" />
-        <media:content width="800" url="https://i.ds.at/i6JIFg/rs:fill:800:0/plain/lido-images/2026/12/14/5fec38d5-1b26-4373-91f2-a69cf6abe0a5.jpg" />
+        <media:content width="150" url="https://i.ds.at/HZt8IQ/rs:fill:150:0/plain/lido-images/2026/12/31/b7cb7de6-a979-40d4-9cb0-7c038cd4c240.jpg" />
+        <media:content width="800" url="https://i.ds.at/vp2G9g/rs:fill:800:0/plain/lido-images/2026/12/31/b7cb7de6-a979-40d4-9cb0-7c038cd4c240.jpg" />
         <media:credit>Rudi Klein</media:credit>
       </media:group>
-      <media:content width="150" url="https://i.ds.at/vxyf-A/rs:fill:150:0/plain/lido-images/2026/12/14/5fec38d5-1b26-4373-91f2-a69cf6abe0a5.jpg" />
+      <media:content width="150" url="https://i.ds.at/HZt8IQ/rs:fill:150:0/plain/lido-images/2026/12/31/b7cb7de6-a979-40d4-9cb0-7c038cd4c240.jpg" />
       <media:credit>Rudi Klein</media:credit>
     </item>
   </channel>

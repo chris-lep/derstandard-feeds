@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Schach.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/schach.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:28:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356487/carlsen-zum-zehnten-mal-blitzschach-weltmeister-doch-die-elfjaehrige-vize-weltmeisterin-stahl-die-show?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356487/carlsen-zum-zehnten-mal-blitzschach-weltmeister-doch-die-elfjaehrige-vize-weltmeisterin-stahl-die-show?ref=rss</link>
+      <title>Carlsen zum zehnten Mal Blitzschach-Weltmeister, doch die elfjährige Vize-Weltmeisterin stahl die Show</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/QXsKlQ/rs:fill:150:0/plain/lido-images/2026/12/31/33f70bce-d069-43f2-9540-a4fd3ab20d24.jpg"&gt;Hans Niemann, der das Turnier über weite Strecken dominierte, wird am Schluss nur Dritter. Bei den Frauen wird die elfjährige Engländerin Bodhana Sivanandan sensationell Vize-Weltmeisterin</description>
+      <pubDate>Thu, 31 Dec 2026 11:58:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/QXsKlQ/rs:fill:150:0/plain/lido-images/2026/12/31/33f70bce-d069-43f2-9540-a4fd3ab20d24.jpg" />
+        <media:content width="800" url="https://i.ds.at/YAFqew/rs:fill:800:0/plain/lido-images/2026/12/31/33f70bce-d069-43f2-9540-a4fd3ab20d24.jpg" />
+        <media:credit>IMAGO/Berk Yoleri/PS Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/QXsKlQ/rs:fill:150:0/plain/lido-images/2026/12/31/33f70bce-d069-43f2-9540-a4fd3ab20d24.jpg" />
+      <media:credit>IMAGO/Berk Yoleri/PS Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356246/magnus-carlsen-wbei-der-schnellschach-wm-von-pranav-venkatesh-entthront?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356246/magnus-carlsen-wbei-der-schnellschach-wm-von-pranav-venkatesh-entthront?ref=rss</link>

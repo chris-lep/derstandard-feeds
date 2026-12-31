@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354971/begleitmusik-zum-jahreswechsel-die-boellerei?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354971/begleitmusik-zum-jahreswechsel-die-boellerei?ref=rss</link>
+      <title>Begleitmusik zum Jahreswechsel: Die Böllerei</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Sx3EmA/rs:fill:150:0/plain/lido-images/2026/12/18/f7a26faf-da12-4e4b-8e10-8bc20367494b.jpg"&gt;Feuerwerksschauspiele haben in Wien eine lange Tradition. Heute erregt zum Jahreswechsel kaum etwas mehr die Gemüter als Böller und Raketen</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Sx3EmA/rs:fill:150:0/plain/lido-images/2026/12/18/f7a26faf-da12-4e4b-8e10-8bc20367494b.jpg" />
+        <media:content width="800" url="https://i.ds.at/4imu2A/rs:fill:800:0/plain/lido-images/2026/12/18/f7a26faf-da12-4e4b-8e10-8bc20367494b.jpg" />
+        <media:credit>IMAGO/Henricus Lüschen</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Sx3EmA/rs:fill:150:0/plain/lido-images/2026/12/18/f7a26faf-da12-4e4b-8e10-8bc20367494b.jpg" />
+      <media:credit>IMAGO/Henricus Lüschen</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354243/die-bohne-ist-zurueck-parfum-wird-suess-das-sind-die-trends-fuer-2027?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354243/die-bohne-ist-zurueck-parfum-wird-suess-das-sind-die-trends-fuer-2027?ref=rss</link>

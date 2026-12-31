@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Netzpolitik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/netzpolitik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356459/nsa-benennt-anf228llige-verschl252sselungen-sorge-vor-ki-angriffen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356459/nsa-benennt-anf228llige-verschl252sselungen-sorge-vor-ki-angriffen?ref=rss</link>
+      <title>NSA benennt anfällige Verschlüsselungen: Sorge vor KI-Angriffen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg"&gt;Die Warnung erfolgte nach einer vagen Mitteilung am 2. Dezember. Betroffen sei auch die weitverbreitete P-256-Kurve</description>
+      <pubDate>Thu, 31 Dec 2026 06:49:04 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg" />
+        <media:content width="800" url="https://i.ds.at/EPPezw/rs:fill:800:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MaUwJw/rs:fill:150:0/plain/lido-images/2026/12/03/184a4417-fb9f-4665-ac56-f5244555e2bc.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356368/govgpt-in-der-justiz-keine-richtlinie-veraltete-daten-falsches-format?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356368/govgpt-in-der-justiz-keine-richtlinie-veraltete-daten-falsches-format?ref=rss</link>
@@ -691,20 +705,6 @@
         <media:credit>REUTERS/Dado Ruvic</media:credit>
       </media:group>
       <media:content width="150" url="https://i.ds.at/yKcMBg/rs:fill:150:0/plain/lido-images/2026/12/10/2a66966e-9cd4-4ff0-92df-aff934ac18ab.jpg" />
-      <media:credit>REUTERS/Dado Ruvic</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss</link>
-      <title>Meta verliert vor EU-Gericht im Streit um Daten für Werbung</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg"&gt;Meta darf weiterhin nicht ungefragt Daten für personalisierte Werbung nutzen. Entscheidung des Europäischen Datenschutzausschusses im Eilverfahren rechtens</description>
-      <pubDate>Wed, 09 Dec 2026 12:50:01 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
-        <media:content width="800" url="https://i.ds.at/L9eUhA/rs:fill:800:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
-        <media:credit>REUTERS/Dado Ruvic</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/9l9z-Q/rs:fill:150:0/plain/lido-images/2026/12/06/e971c4b8-6ec4-4e20-a2d3-da56317e7318.jpg" />
       <media:credit>REUTERS/Dado Ruvic</media:credit>
     </item>
   </channel>

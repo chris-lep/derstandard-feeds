@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Kultur › Musik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/musik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356490/bleibt-gesund-rapper-haftbefehl-postet-botschaft-zum-jahreswechsel?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356490/bleibt-gesund-rapper-haftbefehl-postet-botschaft-zum-jahreswechsel?ref=rss</link>
+      <title>"Bleibt gesund": Rapper Haftbefehl postet Botschaft zum Jahreswechsel</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/a5Rcaw/rs:fill:150:0/plain/lido-images/2026/12/31/db876107-a3c2-4cb3-a5f3-5630105d6903.jpg"&gt;Der Rapper wünscht allen Fans in seiner Botschaft: "Verliert nie euer Licht"</description>
+      <pubDate>Thu, 31 Dec 2026 12:24:46 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/a5Rcaw/rs:fill:150:0/plain/lido-images/2026/12/31/db876107-a3c2-4cb3-a5f3-5630105d6903.jpg" />
+        <media:content width="800" url="https://i.ds.at/x3eIjQ/rs:fill:800:0/plain/lido-images/2026/12/31/db876107-a3c2-4cb3-a5f3-5630105d6903.jpg" />
+        <media:credit>IMAGO/7aktuell.de | Vincent Brüc</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/a5Rcaw/rs:fill:150:0/plain/lido-images/2026/12/31/db876107-a3c2-4cb3-a5f3-5630105d6903.jpg" />
+      <media:credit>IMAGO/7aktuell.de | Vincent Brüc</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356337/die-godmother-of-punk-patti-smith-ist-80?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356337/die-godmother-of-punk-patti-smith-ist-80?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/WpYciQ/rs:fill:150:0/plain/lido-images/2026/04/27/b08950bd-4322-4bfb-b8c5-74d081feff56.jpg" />
       <media:credit>IMAGO</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352731/drogenurteil-trump-rehabilitiert-jazz-legende-billie-holiday?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352731/drogenurteil-trump-rehabilitiert-jazz-legende-billie-holiday?ref=rss</link>
-      <title>Drogenurteil: Trump rehabilitiert Jazz-Legende Billie Holiday</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/O71uHA/rs:fill:150:0/plain/lido-images/2026/12/05/4430295f-3cea-447a-b629-75c933a848cf.jpg"&gt;Der Bürgerrechtlerin wurde vor 80 Jahren Heroin untergeschoben, um sie mundtot zu machen</description>
-      <pubDate>Sat, 05 Dec 2026 07:51:54 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/O71uHA/rs:fill:150:0/plain/lido-images/2026/12/05/4430295f-3cea-447a-b629-75c933a848cf.jpg" />
-        <media:content width="800" url="https://i.ds.at/YD9hQg/rs:fill:800:0/plain/lido-images/2026/12/05/4430295f-3cea-447a-b629-75c933a848cf.jpg" />
-        <media:credit>IMAGO/ClassicPicture</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/O71uHA/rs:fill:150:0/plain/lido-images/2026/12/05/4430295f-3cea-447a-b629-75c933a848cf.jpg" />
-      <media:credit>IMAGO/ClassicPicture</media:credit>
     </item>
   </channel>
 </rss>

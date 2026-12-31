@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Wissenschaft, die in keinem anderen Wissenschaft-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 12:44:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356299/hallst228tter-gletscher-mit-gr246223tem-masseverlust-in-der-messgeschichte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356299/hallst228tter-gletscher-mit-gr246223tem-masseverlust-in-der-messgeschichte?ref=rss</link>
@@ -314,6 +314,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Fo6Nmw/rs:fill:150:0/plain/lido-images/2025/03/06/eb36a9e2-0729-4b17-82d6-d027d5dad427.jpeg" />
       <media:credit>Giulio_Fornasar - stock.adobe.com</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000305819/wie-man-im-lotto-sicher-gewinnt-und-wie-ziemlich-sicher-nicht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000305819/wie-man-im-lotto-sicher-gewinnt-und-wie-ziemlich-sicher-nicht?ref=rss</link>
+      <title>Wie man im Lotto sicher gewinnt und wie ziemlich sicher nicht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/iZqBcA/rs:fill:150:0/plain/lido-images/2026/01/26/2a0d18f8-5549-4ad0-8c44-6e91b68d0ccf.jpg"&gt;Seit hunderten Jahren suchen Menschen nach Wegen, im Lotto zu gewinnen, doch bisher hat nur einer den Code geknackt. Von ihm können wir eine wichtige Lektion lernen</description>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/iZqBcA/rs:fill:150:0/plain/lido-images/2026/01/26/2a0d18f8-5549-4ad0-8c44-6e91b68d0ccf.jpg" />
+        <media:content width="800" url="https://i.ds.at/ZpWB2Q/rs:fill:800:0/plain/lido-images/2026/01/26/2a0d18f8-5549-4ad0-8c44-6e91b68d0ccf.jpg" />
+        <media:credit>APA/dpa/Tom Weller</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/iZqBcA/rs:fill:150:0/plain/lido-images/2026/01/26/2a0d18f8-5549-4ad0-8c44-6e91b68d0ccf.jpg" />
+      <media:credit>APA/dpa/Tom Weller</media:credit>
     </item>
   </channel>
 </rss>

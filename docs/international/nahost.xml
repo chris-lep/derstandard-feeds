@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Nahost.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/nahost.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss</link>
+      <title>Erhöhte Bereitschaft in Israel wegen neuerlichen Spannungen mit dem Iran</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/9RzYVw/rs:fill:150:0/plain/lido-images/2026/12/31/83b34a74-e64a-4c2b-8c87-473350ddc88e.jpg"&gt;Israels Sicherheitskabinett kommt am Donnerstag zusammen, zuvor wurde das Raketenabwehrsystem des Landes getestet</description>
+      <pubDate>Thu, 31 Dec 2026 12:34:40 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/9RzYVw/rs:fill:150:0/plain/lido-images/2026/12/31/83b34a74-e64a-4c2b-8c87-473350ddc88e.jpg" />
+        <media:content width="800" url="https://i.ds.at/GxsOPw/rs:fill:800:0/plain/lido-images/2026/12/31/83b34a74-e64a-4c2b-8c87-473350ddc88e.jpg" />
+        <media:credit>EPA/ABIR SULTAN</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/9RzYVw/rs:fill:150:0/plain/lido-images/2026/12/31/83b34a74-e64a-4c2b-8c87-473350ddc88e.jpg" />
+      <media:credit>EPA/ABIR SULTAN</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356451/israel-greift-bus-im-libanon-an-und-spricht-von-waffenlieferung?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356451/israel-greift-bus-im-libanon-an-und-spricht-von-waffenlieferung?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/nuiw5w/rs:fill:150:0/plain/lido-images/2026/12/20/e87def1e-c245-4746-9766-f866cf024ae0.jpg" />
       <media:credit>REUTERS/Jehad Shelbak</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355176/huthis-melden-zehn-tote-bei-saudi-arabischen-angriffen-in-sanaa?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355176/huthis-melden-zehn-tote-bei-saudi-arabischen-angriffen-in-sanaa?ref=rss</link>
-      <title>Huthis melden zehn Tote bei saudi-arabischen Angriffen in Sanaa</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EgYbMQ/rs:fill:150:0/plain/lido-images/2026/12/19/0f637414-b299-4cb2-95a7-f7fb62de0850.jpg"&gt;Laut dem Gesundheitsministerium der Huthis sind 33 Menschen bei den Attacken auf eine Straße und eine Tankstelle in Sanaa verletzt worden</description>
-      <pubDate>Sun, 20 Dec 2026 07:59:12 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EgYbMQ/rs:fill:150:0/plain/lido-images/2026/12/19/0f637414-b299-4cb2-95a7-f7fb62de0850.jpg" />
-        <media:content width="800" url="https://i.ds.at/3FGZHA/rs:fill:800:0/plain/lido-images/2026/12/19/0f637414-b299-4cb2-95a7-f7fb62de0850.jpg" />
-        <media:credit>REUTERS/Khaled Abdullah</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EgYbMQ/rs:fill:150:0/plain/lido-images/2026/12/19/0f637414-b299-4cb2-95a7-f7fb62de0850.jpg" />
-      <media:credit>REUTERS/Khaled Abdullah</media:credit>
     </item>
   </channel>
 </rss>
