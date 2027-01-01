@@ -6,7 +6,7 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Mehr Lifestyle.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/mehr-lifestyle.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:24 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354971/begleitmusik-zum-jahreswechsel-die-boellerei?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354971/begleitmusik-zum-jahreswechsel-die-boellerei?ref=rss</link>
@@ -468,6 +468,20 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/mdIAeQ/rs:fill:150:0/plain/lido-images/2026/10/23/07c65a56-6375-4dc9-87dc-6b88e27badc6.jpg" />
       <media:credit>Getty Images/iStockphoto</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000331377/wie-trainiere-ich-richtig-wenn-ich-skinny-fat-bin?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000331377/wie-trainiere-ich-richtig-wenn-ich-skinny-fat-bin?ref=rss</link>
+      <title>Wie trainiere ich richtig, wenn ich "Skinny Fat" bin?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/bU2bwg/rs:fill:150:0/plain/lido-images/2026/07/14/e01943b5-bc2b-4ffa-a6f9-8b8b984b43c6.jpg"&gt;Wenig Muskelmasse, hoher Fettanteil, aber schlanker Körperbau: Fitnesstrainerin Lisi Ströcker erklärt, welche Übungen helfen, fitter zu werden</description>
+      <pubDate>Wed, 15 Jul 2026 10:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/bU2bwg/rs:fill:150:0/plain/lido-images/2026/07/14/e01943b5-bc2b-4ffa-a6f9-8b8b984b43c6.jpg" />
+        <media:content width="800" url="https://i.ds.at/_dKSvg/rs:fill:800:0/plain/lido-images/2026/07/14/e01943b5-bc2b-4ffa-a6f9-8b8b984b43c6.jpg" />
+        <media:credit>Jirattawut - stock.adobe.com</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/bU2bwg/rs:fill:150:0/plain/lido-images/2026/07/14/e01943b5-bc2b-4ffa-a6f9-8b8b984b43c6.jpg" />
+      <media:credit>Jirattawut - stock.adobe.com</media:credit>
     </item>
   </channel>
 </rss>

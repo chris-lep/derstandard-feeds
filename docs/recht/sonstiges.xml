@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Recht, die in keinem anderen Recht-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/recht/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 22:26:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355787/prozess-gegen-ehepaar-das-hilfsbeduerftig-ist-oder-sozialbetrug-betreibt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355787/prozess-gegen-ehepaar-das-hilfsbeduerftig-ist-oder-sozialbetrug-betreibt?ref=rss</link>
+      <title>Prozess gegen Ehepaar, das hilfsbedürftig ist oder Sozialbetrug betreibt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/fZWGnw/rs:fill:150:0/plain/lido-images/2026/12/23/52ee7e55-9265-409e-835e-ede546bd9128.jpg"&gt;Eine 46-Jährige und ihr 48 Jahre alter Gatte müssen sich vor Gericht verantworten. Sie sollen dreiste Betrüger sein, sehen sich aber von Behörden drangsaliert</description>
+      <pubDate>Fri, 01 Jan 2027 12:26:39 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/fZWGnw/rs:fill:150:0/plain/lido-images/2026/12/23/52ee7e55-9265-409e-835e-ede546bd9128.jpg" />
+        <media:content width="800" url="https://i.ds.at/S29ETA/rs:fill:800:0/plain/lido-images/2026/12/23/52ee7e55-9265-409e-835e-ede546bd9128.jpg" />
+        <media:credit>AFP/ISHARA S. KODIKARA</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/fZWGnw/rs:fill:150:0/plain/lido-images/2026/12/23/52ee7e55-9265-409e-835e-ede546bd9128.jpg" />
+      <media:credit>AFP/ISHARA S. KODIKARA</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000355600/raubprozess-gegen-vorbestraften-der-alte-opfer-ueber-treppen-stiess-und-teils-schwer-verletzte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000355600/raubprozess-gegen-vorbestraften-der-alte-opfer-ueber-treppen-stiess-und-teils-schwer-verletzte?ref=rss</link>

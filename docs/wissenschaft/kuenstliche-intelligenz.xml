@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Künstliche Intelligenz.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/kuenstliche-intelligenz.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356426/2027-wird-die-menschheit-mit-einer-ueberlegenen-ki-konfrontiert-wenn-es-nach-stanisaw-lem-geht?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356426/2027-wird-die-menschheit-mit-einer-ueberlegenen-ki-konfrontiert-wenn-es-nach-stanisaw-lem-geht?ref=rss</link>
+      <title>2027 wird die Menschheit mit einer überlegenen KI konfrontiert – wenn es nach Stanisław Lem geht</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/q7211Q/rs:fill:150:0/plain/lido-images/2026/12/30/14bc7677-3127-4a9b-8645-8d46d0227130.jpg"&gt;Das in den 1980er-Jahren erschienene Buch "Also sprach Golem" des polnischen Schriftstellers sagt die Entwicklung von KI voraus und sieht für 2027 Großes auf uns zukommen</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/q7211Q/rs:fill:150:0/plain/lido-images/2026/12/30/14bc7677-3127-4a9b-8645-8d46d0227130.jpg" />
+        <media:content width="800" url="https://i.ds.at/bo3TQQ/rs:fill:800:0/plain/lido-images/2026/12/30/14bc7677-3127-4a9b-8645-8d46d0227130.jpg" />
+        <media:credit>imago/Eastnews</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/q7211Q/rs:fill:150:0/plain/lido-images/2026/12/30/14bc7677-3127-4a9b-8645-8d46d0227130.jpg" />
+      <media:credit>imago/Eastnews</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss</link>

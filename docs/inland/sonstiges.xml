@@ -6,7 +6,49 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Inland, die in keinem anderen Inland-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/inland/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356536/parteien-legten-verm246gensbilanz-vor-nur-214vp-im-minus?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356536/parteien-legten-verm246gensbilanz-vor-nur-214vp-im-minus?ref=rss</link>
+      <title>Parteien legten Vermögensbilanz vor: Nur ÖVP im Minus</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/0WgOsw/rs:fill:150:0/plain/lido-images/2025/05/06/438a43c8-b211-446f-a5e8-39b18a6debde.jpeg"&gt;Der Rechnungshof prüft nun die von den Parteien eingereichten Berichte. Besonders deutlich steigerte die FPÖ ihr Reinvermögen</description>
+      <pubDate>Fri, 01 Jan 2027 12:18:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/0WgOsw/rs:fill:150:0/plain/lido-images/2025/05/06/438a43c8-b211-446f-a5e8-39b18a6debde.jpeg" />
+        <media:content width="800" url="https://i.ds.at/U-J8IQ/rs:fill:800:0/plain/lido-images/2025/05/06/438a43c8-b211-446f-a5e8-39b18a6debde.jpeg" />
+        <media:credit>CHROMORANGE / Ernst Weingartner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/0WgOsw/rs:fill:150:0/plain/lido-images/2025/05/06/438a43c8-b211-446f-a5e8-39b18a6debde.jpeg" />
+      <media:credit>CHROMORANGE / Ernst Weingartner</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354690/jahresausblick-was-2027-bringt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354690/jahresausblick-was-2027-bringt?ref=rss</link>
+      <title>Jahresausblick: Was 2027 bringt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/7oTEhw/rs:fill:150:0/plain/lido-images/2026/12/30/af961ff6-ae9e-4831-9d43-61283221cdc8.jpg"&gt;Von neuen Gesetzen, nationalen wie auch internationalen Wahlen, spannenden Sportereignissen und großen Kulturevents hat das neue Jahr einiges zu bieten. Ein Überblick</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/7oTEhw/rs:fill:150:0/plain/lido-images/2026/12/30/af961ff6-ae9e-4831-9d43-61283221cdc8.jpg" />
+        <media:content width="800" url="https://i.ds.at/x151DQ/rs:fill:800:0/plain/lido-images/2026/12/30/af961ff6-ae9e-4831-9d43-61283221cdc8.jpg" />
+        <media:credit>AFP/TIMOTHY A. CLARY</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/7oTEhw/rs:fill:150:0/plain/lido-images/2026/12/30/af961ff6-ae9e-4831-9d43-61283221cdc8.jpg" />
+      <media:credit>AFP/TIMOTHY A. CLARY</media:credit>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356416/auva-finanznoete-im-ukh-klagenfurt-geht-die-schliessungsangst-um?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356416/auva-finanznoete-im-ukh-klagenfurt-geht-die-schliessungsangst-um?ref=rss</link>
+      <title>AUVA-Finanznöte: Im UKH Klagenfurt geht die Schließungsangst um</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Mp_r7Q/rs:fill:150:0/plain/lido-images/2026/12/30/f3b50ec5-7a2e-4cc1-a8c9-4ffaac81e3ee.jpg"&gt;Interne Papiere des Spitals weisen auf Sorgen der Belegschaft hin, dass es zu einem Bettenabbau oder gar der Schließung kommen könnte. Die AUVA dementiert das</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Mp_r7Q/rs:fill:150:0/plain/lido-images/2026/12/30/f3b50ec5-7a2e-4cc1-a8c9-4ffaac81e3ee.jpg" />
+        <media:content width="800" url="https://i.ds.at/l3HE3A/rs:fill:800:0/plain/lido-images/2026/12/30/f3b50ec5-7a2e-4cc1-a8c9-4ffaac81e3ee.jpg" />
+        <media:credit>Franz Miklautz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Mp_r7Q/rs:fill:150:0/plain/lido-images/2026/12/30/f3b50ec5-7a2e-4cc1-a8c9-4ffaac81e3ee.jpg" />
+      <media:credit>Franz Miklautz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356480/ko-tropfen-sp214-legt-gesetzesvorschlag-vor?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356480/ko-tropfen-sp214-legt-gesetzesvorschlag-vor?ref=rss</link>
@@ -664,48 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/lj7wmg/rs:fill:150:0/plain/lido-images/2026/09/02/7a73defe-ee01-4a58-8efa-f34ac574c327.jpg" />
       <media:credit>APA/ERWIN SCHERIAU</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354924/portugal-will-panzer-aus-oesterreich-kaufen-und-milliardendeal-mit-regierung-abschliessen?ref=rss</link>
-      <title>Portugal will Panzer aus Österreich kaufen und Milliardendeal mit Regierung abschließen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg"&gt;Laut einem ORF-Bericht ist der Kauf von 16 neuen Radpanzern geplant, die von einer US-Rüstungsfirma in Wien hergestellt werden. Der Auftrag soll direkt über die österreichische Regierung laufen</description>
-      <pubDate>Fri, 18 Dec 2026 08:20:09 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
-        <media:content width="800" url="https://i.ds.at/ozgcWw/rs:fill:800:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
-        <media:credit>Andreas Stockinger</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/kszLGw/rs:fill:150:0/plain/lido-images/2025/11/19/64602f89-6d9a-452d-bad4-c63c48374f65.jpeg" />
-      <media:credit>Andreas Stockinger</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354850/nach-ueberstundenrausch-folgt-katerstimmung-im-klagenfurter-rathaus?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354850/nach-ueberstundenrausch-folgt-katerstimmung-im-klagenfurter-rathaus?ref=rss</link>
-      <title>Nach Überstundenrausch folgt Katerstimmung im Klagenfurter Rathaus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/QA-Zcw/rs:fill:150:0/plain/lido-images/2026/07/08/993c944c-99a8-4031-85b0-9651610892a7.jpg"&gt;Der Rohbericht einer Rechnungshofprüfung der Stadt Klagenfurt sorgte für erhebliche politische Turbulenzen. Nun werden personelle Konsequenzen und ein Sondergemeinderat gefordert</description>
-      <pubDate>Thu, 17 Dec 2026 17:57:18 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/QA-Zcw/rs:fill:150:0/plain/lido-images/2026/07/08/993c944c-99a8-4031-85b0-9651610892a7.jpg" />
-        <media:content width="800" url="https://i.ds.at/Ny_y_w/rs:fill:800:0/plain/lido-images/2026/07/08/993c944c-99a8-4031-85b0-9651610892a7.jpg" />
-        <media:credit>APA/WOLFGANG JANNACH</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/QA-Zcw/rs:fill:150:0/plain/lido-images/2026/07/08/993c944c-99a8-4031-85b0-9651610892a7.jpg" />
-      <media:credit>APA/WOLFGANG JANNACH</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354803/gestohlener-morgenstern-hubschrauber-festnahme-in-bulgarien?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354803/gestohlener-morgenstern-hubschrauber-festnahme-in-bulgarien?ref=rss</link>
-      <title>Gestohlener Morgenstern-Hubschrauber: Festnahme in Bulgarien</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/i8M2Jg/rs:fill:150:0/plain/lido-images/2026/11/11/d1db224c-ac77-46e0-ac79-00c0a0882224.jpg"&gt;Berichten zufolge wird ein zweiter Verdächtiger noch gesucht. Eine Spur zum Hubschrauber fehlt weiterhin</description>
-      <pubDate>Thu, 17 Dec 2026 11:48:39 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/i8M2Jg/rs:fill:150:0/plain/lido-images/2026/11/11/d1db224c-ac77-46e0-ac79-00c0a0882224.jpg" />
-        <media:content width="800" url="https://i.ds.at/KDUcyA/rs:fill:800:0/plain/lido-images/2026/11/11/d1db224c-ac77-46e0-ac79-00c0a0882224.jpg" />
-        <media:credit>IMAGO/Marcin Golba</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/i8M2Jg/rs:fill:150:0/plain/lido-images/2026/11/11/d1db224c-ac77-46e0-ac79-00c0a0882224.jpg" />
-      <media:credit>IMAGO/Marcin Golba</media:credit>
     </item>
   </channel>
 </rss>

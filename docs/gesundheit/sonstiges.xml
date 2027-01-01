@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Gesundheit, die in keinem anderen Gesundheit-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/gesundheit/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:24 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000351974/guter-start-ins-neue-jahr-31-gesunde-gewohnheiten-die-2027-fuer-mehr-wohlbefinden-sorgen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000351974/guter-start-ins-neue-jahr-31-gesunde-gewohnheiten-die-2027-fuer-mehr-wohlbefinden-sorgen?ref=rss</link>
+      <title>Guter Start ins Neue Jahr: 31 gesunde Gewohnheiten, die 2027 für mehr Wohlbefinden sorgen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/T7yW5w/rs:fill:150:0/plain/lido-images/2026/12/15/425d3a61-a24d-4fbe-bf17-54af3b5eba18.jpg"&gt;Statt einer langen Liste an guten Vorsätzen, bei deren Umsetzung man oft scheitert, haben wir 31 kleine Gewohnheiten, die langfristig für einen gesünderen Alltag sorgen</description>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/T7yW5w/rs:fill:150:0/plain/lido-images/2026/12/15/425d3a61-a24d-4fbe-bf17-54af3b5eba18.jpg" />
+        <media:content width="800" url="https://i.ds.at/qCqhMQ/rs:fill:800:0/plain/lido-images/2026/12/15/425d3a61-a24d-4fbe-bf17-54af3b5eba18.jpg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/T7yW5w/rs:fill:150:0/plain/lido-images/2026/12/15/425d3a61-a24d-4fbe-bf17-54af3b5eba18.jpg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356485/gro223es-risiko-durch-japans-t252ckische-neujahrskn246del?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356485/gro223es-risiko-durch-japans-t252ckische-neujahrskn246del?ref=rss</link>

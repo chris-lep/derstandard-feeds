@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354594/kopie-auf-knopfdruck-kann-sich-bald-jeder-ein-gta-oder-photoshop-bauen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354594/kopie-auf-knopfdruck-kann-sich-bald-jeder-ein-gta-oder-photoshop-bauen?ref=rss</link>
+      <title>Kopie auf Knopfdruck: Kann sich bald jeder ein GTA oder Photoshop bauen?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Y7m8iw/rs:fill:150:0/plain/lido-images/2026/01/20/23c718f2-dd1f-477a-acd0-6c01ee86fc23.jpg"&gt;Was früher Jahre an Arbeit kostete, erledigen KI-Agenten heute in Tagen. Das Urheberrecht zieht dabei klare Grenzen. Aufhalten kann es die Klonwelle trotzdem kaum</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Y7m8iw/rs:fill:150:0/plain/lido-images/2026/01/20/23c718f2-dd1f-477a-acd0-6c01ee86fc23.jpg" />
+        <media:content width="800" url="https://i.ds.at/Z3vavg/rs:fill:800:0/plain/lido-images/2026/01/20/23c718f2-dd1f-477a-acd0-6c01ee86fc23.jpg" />
+        <media:credit>Rockstar Games</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Y7m8iw/rs:fill:150:0/plain/lido-images/2026/01/20/23c718f2-dd1f-477a-acd0-6c01ee86fc23.jpg" />
+      <media:credit>Rockstar Games</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356387/vorstellung-und-realitaet-von-kisicherheit-klaffen-bei-anthropic-immer-mehr-auseinander?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356387/vorstellung-und-realitaet-von-kisicherheit-klaffen-bei-anthropic-immer-mehr-auseinander?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/65gwQg/rs:fill:150:0/plain/lido-images/2025/11/03/00bc866d-b613-47ec-8186-5ac176531688.jpeg" />
       <media:credit>APA/HARALD SCHNEIDER</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352935/windows-11-zeigt-bald-an-welche-app-das-loeschen-von-ordnern-verhindert?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352935/windows-11-zeigt-bald-an-welche-app-das-loeschen-von-ordnern-verhindert?ref=rss</link>
-      <title>Windows 11 zeigt bald an, welche App das Löschen von Ordnern verhindert</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/-yjx-A/rs:fill:150:0/plain/lido-images/2026/05/31/bcf8d1f9-3481-459e-8876-bbad47e1b4ee.jpg"&gt;Ein neues Feature für den Explorer soll zuverlässig aufklären, wer Dateien und Verzeichnisse in Geiselhaft hält</description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/-yjx-A/rs:fill:150:0/plain/lido-images/2026/05/31/bcf8d1f9-3481-459e-8876-bbad47e1b4ee.jpg" />
-        <media:content width="800" url="https://i.ds.at/Ljdw6g/rs:fill:800:0/plain/lido-images/2026/05/31/bcf8d1f9-3481-459e-8876-bbad47e1b4ee.jpg" />
-        <media:credit>IMAGO/Piero Nigro</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/-yjx-A/rs:fill:150:0/plain/lido-images/2026/05/31/bcf8d1f9-3481-459e-8876-bbad47e1b4ee.jpg" />
-      <media:credit>IMAGO/Piero Nigro</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 22:44:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356531/fu223ball-innenverteidiger-handl-von-austria-wien-zu-schlusslicht-wac?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356531/fu223ball-innenverteidiger-handl-von-austria-wien-zu-schlusslicht-wac?ref=rss</link>
+      <title>Innenverteidiger Johannes Handl wechselt von Austria Wien zum WAC</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/remxow/rs:fill:150:0/plain/lido-images/2027/01/01/27df5796-7c9b-4551-b979-8914e8c34adf.jpg"&gt;Der 28-Jährige absolvierte 167 Pflichtspiele für die Veilchen. Zuletzt kam er nur noch zu einem Kurzeinsatz, nachdem Neo-Trainer Max Uhlig auf eine Viererkette umgestellt hatte</description>
+      <pubDate>Fri, 01 Jan 2027 11:12:01 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/remxow/rs:fill:150:0/plain/lido-images/2027/01/01/27df5796-7c9b-4551-b979-8914e8c34adf.jpg" />
+        <media:content width="800" url="https://i.ds.at/fz9cXQ/rs:fill:800:0/plain/lido-images/2027/01/01/27df5796-7c9b-4551-b979-8914e8c34adf.jpg" />
+        <media:credit>APA/DIETMAR STIPLOVSEK</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/remxow/rs:fill:150:0/plain/lido-images/2027/01/01/27df5796-7c9b-4551-b979-8914e8c34adf.jpg" />
+      <media:credit>APA/DIETMAR STIPLOVSEK</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356455/arsenal-baut-tabellenfuehrung-aus-manchester-united-gewinnt-wieder?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356455/arsenal-baut-tabellenfuehrung-aus-manchester-united-gewinnt-wieder?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/TYmBOQ/rs:fill:150:0/plain/lido-images/2026/12/15/449ee9ba-f0d4-49ff-97da-d968a6a1ba7d.jpg" />
       <media:credit>IMAGO/Guilherme Veiga</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354437/umwaelzungen-in-bundesliga-sturm-boss-jauk-aufsichtsratschef?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354437/umwaelzungen-in-bundesliga-sturm-boss-jauk-aufsichtsratschef?ref=rss</link>
-      <title>Umwälzungen in Bundesliga: Sturm-Boss Jauk Aufsichtsratschef</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/DFSHsw/rs:fill:150:0/plain/lido-images/2026/12/15/365e11c7-ec41-478c-9788-1110e9a9d864.jpg"&gt;Höchstes Ligagremium zu mehr als Hälfte neu besetzt, Annerl erste Stellvertreterin. Auch Zagiczek, Daxl und Vienna-Vize Schmid neu dabei. Jauk: "Bewährte Erfahrung und frische Impulse"</description>
-      <pubDate>Tue, 15 Dec 2026 20:27:08 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/DFSHsw/rs:fill:150:0/plain/lido-images/2026/12/15/365e11c7-ec41-478c-9788-1110e9a9d864.jpg" />
-        <media:content width="800" url="https://i.ds.at/E4_cnw/rs:fill:800:0/plain/lido-images/2026/12/15/365e11c7-ec41-478c-9788-1110e9a9d864.jpg" />
-        <media:credit>APA/ERWIN SCHERIAU</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/DFSHsw/rs:fill:150:0/plain/lido-images/2026/12/15/365e11c7-ec41-478c-9788-1110e9a9d864.jpg" />
-      <media:credit>APA/ERWIN SCHERIAU</media:credit>
     </item>
   </channel>
 </rss>

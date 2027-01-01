@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Reisen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/reisen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:32:25 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354071/reisehoroskop-wohin-die-sterne-uns-2027-auf-urlaub-schicken?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354071/reisehoroskop-wohin-die-sterne-uns-2027-auf-urlaub-schicken?ref=rss</link>
+      <title>Reisehoroskop: Wohin die Sterne uns 2027 auf Urlaub schicken</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/FOdMYQ/rs:fill:150:0/plain/lido-images/2026/12/14/f7b7a312-73af-4b22-a0ea-8796ddeb5f16.jpg"&gt;Urlaub nach Wetter, Budget und persönlichen Vorlieben zu planen, war gestern. 2027 übernehmen Saturn, Jupiter und eine Reihe von Tourismusorganisationen die Reiseberatung</description>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/FOdMYQ/rs:fill:150:0/plain/lido-images/2026/12/14/f7b7a312-73af-4b22-a0ea-8796ddeb5f16.jpg" />
+        <media:content width="800" url="https://i.ds.at/fXU1_w/rs:fill:800:0/plain/lido-images/2026/12/14/f7b7a312-73af-4b22-a0ea-8796ddeb5f16.jpg" />
+        <media:credit>AFP/RICARDO ARDUENGO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/FOdMYQ/rs:fill:150:0/plain/lido-images/2026/12/14/f7b7a312-73af-4b22-a0ea-8796ddeb5f16.jpg" />
+      <media:credit>AFP/RICARDO ARDUENGO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354952/kristallsauna-nachtzug-oder-walmuseum-europas-spannendste-reiseerlebnisse-2027?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354952/kristallsauna-nachtzug-oder-walmuseum-europas-spannendste-reiseerlebnisse-2027?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Xxknow/rs:fill:150:0/plain/lido-images/2026/12/01/2b371d8f-f2e8-4bae-a998-d2b52568477b.jpg" />
       <media:credit>IMAGO/Igor Soban/PIXSELL</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352020/214sterreicher-d252rfen-bis-ende-2028-weiter-ohne-visum-nach-china-reisen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352020/214sterreicher-d252rfen-bis-ende-2028-weiter-ohne-visum-nach-china-reisen?ref=rss</link>
-      <title>Österreicher dürfen bis Ende 2028 weiter ohne Visum nach China reisen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/0VY6rg/rs:fill:150:0/plain/lido-images/2026/12/01/a6835d23-0398-4f5c-97c0-cd3de81c52af.jpg"&gt;Peking verlängert Visafreiheit für Staatsbürger aus 49 Staaten</description>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/0VY6rg/rs:fill:150:0/plain/lido-images/2026/12/01/a6835d23-0398-4f5c-97c0-cd3de81c52af.jpg" />
-        <media:content width="800" url="https://i.ds.at/dddpdA/rs:fill:800:0/plain/lido-images/2026/12/01/a6835d23-0398-4f5c-97c0-cd3de81c52af.jpg" />
-        <media:credit>EPA/JESSICA LEE</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/0VY6rg/rs:fill:150:0/plain/lido-images/2026/12/01/a6835d23-0398-4f5c-97c0-cd3de81c52af.jpg" />
-      <media:credit>EPA/JESSICA LEE</media:credit>
     </item>
   </channel>
 </rss>
