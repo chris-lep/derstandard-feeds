@@ -7769,6 +7769,11 @@
   "path": "lifestyle/mehrlifestyle",
   "section": "Mehr Lifestyle"
  },
+ "3000000353273": {
+  "last_seen": "2027-01-01",
+  "path": "wissenschaft/forschungspezial",
+  "section": "Forschung Spezial"
+ },
  "3000000353275": {
   "last_seen": "2027-01-01",
   "path": "lifestyle/modebeauty/kosmetik",
@@ -13744,6 +13749,11 @@
   "path": "kultur/musik",
   "section": "Musik"
  },
+ "3000000354855": {
+  "last_seen": "2027-01-01",
+  "path": "lifestyle/modebeauty/derletzteschrei",
+  "section": "Kolumne: Der letzte Schrei"
+ },
  "3000000354856": {
   "last_seen": "2026-12-27",
   "path": "web/netzpolitik",
@@ -13804,6 +13814,11 @@
   "path": "kultur/buehne/musiktheater",
   "section": "Musiktheater"
  },
+ "3000000354872": {
+  "last_seen": "2027-01-01",
+  "path": "inland/sachpolitik/heer-zivildienst",
+  "section": "Heer & Zivildienst"
+ },
  "3000000354874": {
   "last_seen": "2026-12-21",
   "path": "kultur/musik",
@@ -13843,6 +13858,16 @@
   "last_seen": "2026-12-19",
   "path": "kultur/musik",
   "section": "Musik"
+ },
+ "3000000354884": {
+  "last_seen": "2027-01-01",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000354885": {
+  "last_seen": "2027-01-01",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
  },
  "3000000354886": {
   "last_seen": "2027-01-01",
@@ -16729,6 +16754,11 @@
   "path": "international/amerika/usa",
   "section": "USA"
  },
+ "3000000355656": {
+  "last_seen": "2027-01-01",
+  "path": "diskurs/kommentare/tschi",
+  "section": "Martin Tschiderer"
+ },
  "3000000355657": {
   "last_seen": "2026-12-25",
   "path": "etat/tv/tvtagebuch",
@@ -18534,6 +18564,11 @@
   "path": "sport",
   "section": "Sport"
  },
+ "3000000356126": {
+  "last_seen": "2027-01-01",
+  "path": "etat/tv/serien",
+  "section": "Serien"
+ },
  "3000000356131": {
   "last_seen": "2027-01-01",
   "path": "etat/tv/serien",
@@ -18999,6 +19034,11 @@
   "path": "etat/menschen",
   "section": "Medienmenschen"
  },
+ "3000000356277": {
+  "last_seen": "2027-01-01",
+  "path": "web/innovationen/ki",
+  "section": "KI"
+ },
  "3000000356279": {
   "last_seen": "2027-01-01",
   "path": "kultur/musik",
@@ -19068,6 +19108,11 @@
   "last_seen": "2027-01-01",
   "path": "kultur",
   "section": "Kultur"
+ },
+ "3000000356297": {
+  "last_seen": "2027-01-01",
+  "path": "etat/menschen",
+  "section": "Medienmenschen"
  },
  "3000000356298": {
   "last_seen": "2027-01-01",
@@ -19499,6 +19544,11 @@
   "path": "wissenschaft/kuenstlicheintelligenz",
   "section": "Künstliche Intelligenz"
  },
+ "3000000356437": {
+  "last_seen": "2027-01-01",
+  "path": "diskurs/debatten/kommentare-der-anderen",
+  "section": "Kommentare der anderen"
+ },
  "3000000356439": {
   "last_seen": "2027-01-01",
   "path": "web/webmix",
@@ -19759,6 +19809,11 @@
   "path": "international/europa/grossbritannien",
   "section": "Großbritannien"
  },
+ "3000000356515": {
+  "last_seen": "2027-01-01",
+  "path": "inland/bundespraesident",
+  "section": "Bundespräsident"
+ },
  "3000000356517": {
   "last_seen": "2027-01-01",
   "path": "international/nahost",
@@ -19798,6 +19853,11 @@
   "last_seen": "2027-01-01",
   "path": "international/amerika/usa",
   "section": "USA"
+ },
+ "3000000356526": {
+  "last_seen": "2027-01-01",
+  "path": "international/europa/ungarn",
+  "section": "Ungarn"
  },
  "3000000356527": {
   "last_seen": "2027-01-01",
@@ -19849,9 +19909,114 @@
   "path": "kultur/musik",
   "section": "Musik"
  },
+ "3000000356538": {
+  "last_seen": "2027-01-01",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000356539": {
+  "last_seen": "2027-01-01",
+  "path": "diskurs/kommentare/stuiber",
+  "section": "Petra Stuiber"
+ },
  "3000000356541": {
   "last_seen": "2027-01-01",
   "path": "web",
   "section": "Web"
+ },
+ "3000000356542": {
+  "last_seen": "2027-01-01",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000356543": {
+  "last_seen": "2027-01-01",
+  "path": "lifestyle/raetsel-sudoku/sudoku",
+  "section": "Sudoku"
+ },
+ "3000000356546": {
+  "last_seen": "2027-01-01",
+  "path": "web",
+  "section": "Web"
+ },
+ "3000000356547": {
+  "last_seen": "2027-01-01",
+  "path": "sport/fussball/deutscheliga",
+  "section": "Deutsche Bundesliga"
+ },
+ "3000000356548": {
+  "last_seen": "2027-01-01",
+  "path": "sport/tennis",
+  "section": "Tennis"
+ },
+ "3000000356549": {
+  "last_seen": "2027-01-01",
+  "path": "sport",
+  "section": "Sport"
+ },
+ "3000000356552": {
+  "last_seen": "2027-01-01",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000356553": {
+  "last_seen": "2027-01-01",
+  "path": "sport/wintersport/ski",
+  "section": "Skisport"
+ },
+ "3000000356555": {
+  "last_seen": "2027-01-01",
+  "path": "panorama/oesterreich/verkehrssache",
+  "section": "Verkehr"
+ },
+ "3000000356556": {
+  "last_seen": "2027-01-01",
+  "path": "sport/wintersport",
+  "section": "Wintersport"
+ },
+ "3000000356557": {
+  "last_seen": "2027-01-01",
+  "path": "international/nahost/libanon",
+  "section": "Libanon"
+ },
+ "3000000356558": {
+  "last_seen": "2027-01-01",
+  "path": "international/amerika/kuba",
+  "section": "Kuba"
+ },
+ "3000000356559": {
+  "last_seen": "2027-01-01",
+  "path": "international/europa/frankreich",
+  "section": "Frankreich"
+ },
+ "3000000356560": {
+  "last_seen": "2027-01-01",
+  "path": "sport/fussball",
+  "section": "Fußball"
+ },
+ "3000000356561": {
+  "last_seen": "2027-01-01",
+  "path": "international/nahost/iran",
+  "section": "Iran"
+ },
+ "3000000356562": {
+  "last_seen": "2027-01-01",
+  "path": "sport/tennis",
+  "section": "Tennis"
+ },
+ "3000000356563": {
+  "last_seen": "2027-01-01",
+  "path": "sport/wintersport/eishockey",
+  "section": "Eishockey"
+ },
+ "3000000356564": {
+  "last_seen": "2027-01-01",
+  "path": "kultur/musik",
+  "section": "Musik"
+ },
+ "3000000356565": {
+  "last_seen": "2027-01-01",
+  "path": "sport/fussball/premierleague",
+  "section": "Premier League"
  }
 }

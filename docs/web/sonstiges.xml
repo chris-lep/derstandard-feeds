@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Web, die in keinem anderen Web-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356546/mutma223licher-cyberangriff-auf-mehrere-deutsche-landtage?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356546/mutma223licher-cyberangriff-auf-mehrere-deutsche-landtage?ref=rss</link>
+      <title>Mutmaßlicher Cyberangriff auf mehrere deutsche Landtage</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/gLEgaA/rs:fill:150:0/plain/lido-images/2027/01/01/fb84a4ba-472a-4214-b6f4-b46e9b9a0487.jpg"&gt;Die Internetangebote der Verwaltungen wurde vorsorglich vom Netz genommen. Ein IT-Dienstleister der Landtage dürfte von einem Cyberangriff betroffen sein</description>
+      <pubDate>Fri, 01 Jan 2027 14:04:07 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/gLEgaA/rs:fill:150:0/plain/lido-images/2027/01/01/fb84a4ba-472a-4214-b6f4-b46e9b9a0487.jpg" />
+        <media:content width="800" url="https://i.ds.at/leI-GA/rs:fill:800:0/plain/lido-images/2027/01/01/fb84a4ba-472a-4214-b6f4-b46e9b9a0487.jpg" />
+        <media:credit>REUTERS/Dado Ruvic</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/gLEgaA/rs:fill:150:0/plain/lido-images/2027/01/01/fb84a4ba-472a-4214-b6f4-b46e9b9a0487.jpg" />
+      <media:credit>REUTERS/Dado Ruvic</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356541/banken-online-dienste-in-italien-und-niederlanden-eingeschr228nkt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356541/banken-online-dienste-in-italien-und-niederlanden-eingeschr228nkt?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/DclZYA/rs:fill:150:0/plain/lido-images/2026/11/24/8d940d1b-ae37-411f-a9a1-be12a1fa14e3.jpg" />
       <media:credit>REUTERS/Carlos Barria</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352128/us-luftfahrtbehoerde-will-endlich-die-disketten-ausmustern?ref=rss</link>
-      <title>US-Luftfahrtbehörde will endlich die Disketten ausmustern</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg"&gt;Bis Ende 2028 sollen die Systeme, die noch auf Datenträger aus den 1980ern angewiesen sind, mit einer digitalen Plattform ersetzt werden</description>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
-        <media:content width="800" url="https://i.ds.at/h7kH5g/rs:fill:800:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
-        <media:credit>Pexels/S J</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/FULomg/rs:fill:150:0/plain/lido-images/2026/12/02/786ef872-9cb6-4f21-a676-4dd4cd7f6765.jpg" />
-      <media:credit>Pexels/S J</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Sport, die in keinem anderen Sport-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 22:37:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356549/ryan-joyce-erster-halbfinalist-bei-der-darts-wm?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356549/ryan-joyce-erster-halbfinalist-bei-der-darts-wm?ref=rss</link>
+      <title>Littler gewinnt hochklassiges Viertelfinale der Darts-WM und trifft auf Humphries</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Fvcmxg/rs:fill:150:0/plain/lido-images/2027/01/01/1c252570-556a-4267-b676-ba87cbfc662b.jpg"&gt;"The Nuke" bezwang Rob Cross mit 5:3, "Cool Hand Luke" besiegte Andrew Gilding 5:1. Zuvor schied der zweifache Ex-Champion Gary Anderson klar aus</description>
+      <pubDate>Fri, 01 Jan 2027 14:35:48 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Fvcmxg/rs:fill:150:0/plain/lido-images/2027/01/01/1c252570-556a-4267-b676-ba87cbfc662b.jpg" />
+        <media:content width="800" url="https://i.ds.at/1c6SFQ/rs:fill:800:0/plain/lido-images/2027/01/01/1c252570-556a-4267-b676-ba87cbfc662b.jpg" />
+        <media:credit>Action Images via Reuters/Peter</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Fvcmxg/rs:fill:150:0/plain/lido-images/2027/01/01/1c252570-556a-4267-b676-ba87cbfc662b.jpg" />
+      <media:credit>Action Images via Reuters/Peter</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356494/julia-mayer-gewinnt-wie-im-vorjahr-wiener-silvesterlauf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356494/julia-mayer-gewinnt-wie-im-vorjahr-wiener-silvesterlauf?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/myxL8Q/rs:fill:150:0/plain/lido-images/2026/12/16/8947ba19-5336-40c7-8fab-718b79e98362.jpg" />
       <media:credit>EPA/Jon Buckle for OIS/IOC / HAN</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354310/eu-greift-in-den-sport-ein-ioc-kaempft-gegen-neue-russland-sanktionen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354310/eu-greift-in-den-sport-ein-ioc-kaempft-gegen-neue-russland-sanktionen?ref=rss</link>
-      <title>IOC kämpft gegen Russland-Sanktionen, Putin erkennt "Prozess zur Entpolitisierung des Weltsports"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg"&gt;Mit einem Sanktionspaket will die EU russische Symbolik bei Sportwettbewerben unterbinden. IOC-Präsidentin Coventry stemmt sich gegen die Maßnahmen</description>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
-        <media:content width="800" url="https://i.ds.at/FVMV4w/rs:fill:800:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
-        <media:credit>IMAGO/Anton Basanayev</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/0gexHA/rs:fill:150:0/plain/lido-images/2026/12/15/9fa46efc-8c7d-4471-8c12-ae1e515e9973.jpg" />
-      <media:credit>IMAGO/Anton Basanayev</media:credit>
     </item>
   </channel>
 </rss>

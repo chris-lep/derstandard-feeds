@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356277/franzoesische-stadt-wehrt-sich-gegen-ki-slop-plakate?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356277/franzoesische-stadt-wehrt-sich-gegen-ki-slop-plakate?ref=rss</link>
+      <title>Französische Stadt wehrt sich gegen KI-Slop-Plakate</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/jyTphA/rs:fill:150:0/plain/lido-images/2026/12/29/df5b3ff9-9a64-4706-acdb-766ca95de232.jpg"&gt;Die Gemeinde Sète druckt keine Poster mehr, die gänzlich von Künstlicher Intelligenz erstellt wurden</description>
+      <pubDate>Fri, 01 Jan 2027 14:02:12 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/jyTphA/rs:fill:150:0/plain/lido-images/2026/12/29/df5b3ff9-9a64-4706-acdb-766ca95de232.jpg" />
+        <media:content width="800" url="https://i.ds.at/0pBbog/rs:fill:800:0/plain/lido-images/2026/12/29/df5b3ff9-9a64-4706-acdb-766ca95de232.jpg" />
+        <media:credit>EPA/GUILLAUME HORCAJUELO</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/jyTphA/rs:fill:150:0/plain/lido-images/2026/12/29/df5b3ff9-9a64-4706-acdb-766ca95de232.jpg" />
+      <media:credit>EPA/GUILLAUME HORCAJUELO</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354594/kopie-auf-knopfdruck-kann-sich-bald-jeder-ein-gta-oder-photoshop-bauen?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354594/kopie-auf-knopfdruck-kann-sich-bald-jeder-ein-gta-oder-photoshop-bauen?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/x5XRJQ/rs:fill:150:0/plain/lido-images/2026/12/11/84a8a26a-da16-4352-8770-b5788754504e.jpg" />
       <media:credit>REUTERS/Brendan McDermid</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353486/noch-immer-keine-siri-ai-apple-gibt-der-eu-die-schuld?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353486/noch-immer-keine-siri-ai-apple-gibt-der-eu-die-schuld?ref=rss</link>
-      <title>Noch immer keine Siri AI? Apple gibt der EU die Schuld</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/65gwQg/rs:fill:150:0/plain/lido-images/2025/11/03/00bc866d-b613-47ec-8186-5ac176531688.jpeg"&gt;EU-Vorschriften würden dem Datenschutz schaden, ist das Unternehmen überzeugt. Die EU sieht dahinter in Wirklichkeite einen Missbrauch der Marktmacht</description>
-      <pubDate>Thu, 10 Dec 2026 16:58:30 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/65gwQg/rs:fill:150:0/plain/lido-images/2025/11/03/00bc866d-b613-47ec-8186-5ac176531688.jpeg" />
-        <media:content width="800" url="https://i.ds.at/fSkT2g/rs:fill:800:0/plain/lido-images/2025/11/03/00bc866d-b613-47ec-8186-5ac176531688.jpeg" />
-        <media:credit>APA/HARALD SCHNEIDER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/65gwQg/rs:fill:150:0/plain/lido-images/2025/11/03/00bc866d-b613-47ec-8186-5ac176531688.jpeg" />
-      <media:credit>APA/HARALD SCHNEIDER</media:credit>
     </item>
   </channel>
 </rss>

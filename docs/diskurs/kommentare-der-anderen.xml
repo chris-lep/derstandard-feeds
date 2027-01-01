@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Diskurs › Kommentare der anderen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/diskurs/kommentare-der-anderen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:40:11 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356437/van-der-bellen-wir-sollten-offen-fuereinander-bleiben?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356437/van-der-bellen-wir-sollten-offen-fuereinander-bleiben?ref=rss</link>
+      <title>Van der Bellen: "Wir sollten offen füreinander bleiben"</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/-FUV6Q/rs:fill:150:0/plain/lido-images/2027/01/01/dbd04f48-1d5d-4de0-a943-33077e89e5e3.jpg"&gt;In seiner Neujahrsansprache wirbt der Bundespräsident für ein besseres Verständnis der Generationen füreinander – und sagt: "Ist es einem jungen Menschen heute wirklich zu verdenken, wenn er sich Sorgen macht"</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/-FUV6Q/rs:fill:150:0/plain/lido-images/2027/01/01/dbd04f48-1d5d-4de0-a943-33077e89e5e3.jpg" />
+        <media:content width="800" url="https://i.ds.at/h-YkFg/rs:fill:800:0/plain/lido-images/2027/01/01/dbd04f48-1d5d-4de0-a943-33077e89e5e3.jpg" />
+        <media:credit>APA/HBF/KULEC</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/-FUV6Q/rs:fill:150:0/plain/lido-images/2027/01/01/dbd04f48-1d5d-4de0-a943-33077e89e5e3.jpg" />
+      <media:credit>APA/HBF/KULEC</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356112/der-euro-ist-25-mehr-als-ein-stueck-europa-fuer-die-hosentasche?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356112/der-euro-ist-25-mehr-als-ein-stueck-europa-fuer-die-hosentasche?ref=rss</link>
