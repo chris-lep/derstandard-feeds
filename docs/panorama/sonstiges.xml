@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:43:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353801/zehn-dinge-auf-die-wir-uns-2027-freuen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000353801/zehn-dinge-auf-die-wir-uns-2027-freuen?ref=rss</link>
+      <title>Zehn Dinge, auf die wir uns 2027 freuen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/8nwI0g/rs:fill:150:0/plain/lido-images/2026/12/28/eba467c1-e536-473a-ae09-cf58d45530d2.jpg"&gt;Die Weltpolitik dürfen wir nicht aus den Augen verlieren. Unabhängig davon können wir uns aber mit persönlichen Zielen und Lichtblicken für das neue Jahr motivieren. Die STANDARD-Redaktion wünscht ein gutes neues Jahr!</description>
+      <pubDate>Thu, 31 Dec 2026 22:59:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/8nwI0g/rs:fill:150:0/plain/lido-images/2026/12/28/eba467c1-e536-473a-ae09-cf58d45530d2.jpg" />
+        <media:content width="800" url="https://i.ds.at/NiSyHA/rs:fill:800:0/plain/lido-images/2026/12/28/eba467c1-e536-473a-ae09-cf58d45530d2.jpg" />
+        <media:credit>REUTERS/Eduardo Munoz</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/8nwI0g/rs:fill:150:0/plain/lido-images/2026/12/28/eba467c1-e536-473a-ae09-cf58d45530d2.jpg" />
+      <media:credit>REUTERS/Eduardo Munoz</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356472/pkw-lenker-fl252chtete-in-o214-mit-illegaler-pyrotechnik-vor-polizei?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356472/pkw-lenker-fl252chtete-in-o214-mit-illegaler-pyrotechnik-vor-polizei?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Aekpmg/rs:fill:150:0/plain/lido-images/2025/04/03/28e6a28f-8e0b-42bb-853b-4b7d36bc8992.jpeg" />
       <media:credit>IMAGO/Daniel Scharinger</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355139/24-j228hriger-nach-attacke-in-elterlicher-wohnung-in-wien-festgenommen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355139/24-j228hriger-nach-attacke-in-elterlicher-wohnung-in-wien-festgenommen?ref=rss</link>
-      <title>24-Jähriger nach Attacke in elterlicher Wohnung in Wien festgenommen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/uQZYcw/rs:fill:150:0/plain/lido-images/2024/03/27/3b71668d-4f41-4591-a234-3e408f0a630a.jpeg"&gt;Den Schilderungen eines Polizeisprechers zufolge dürfte der 24-Jährige unter dem Einfluss von Alkohol und Medikamenten gestanden sein</description>
-      <pubDate>Sat, 19 Dec 2026 10:48:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/uQZYcw/rs:fill:150:0/plain/lido-images/2024/03/27/3b71668d-4f41-4591-a234-3e408f0a630a.jpeg" />
-        <media:content width="800" url="https://i.ds.at/kG6hIw/rs:fill:800:0/plain/lido-images/2024/03/27/3b71668d-4f41-4591-a234-3e408f0a630a.jpeg" />
-        <media:credit>Heribert Corn</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/uQZYcw/rs:fill:150:0/plain/lido-images/2024/03/27/3b71668d-4f41-4591-a234-3e408f0a630a.jpeg" />
-      <media:credit>Heribert Corn</media:credit>
     </item>
   </channel>
 </rss>

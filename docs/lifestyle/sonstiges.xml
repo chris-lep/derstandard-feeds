@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Lifestyle, die in keinem anderen Lifestyle-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:05:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:43:39 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356298/musterhaft-produkte-die-wir-uns-goennen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356298/musterhaft-produkte-die-wir-uns-goennen?ref=rss</link>
+      <title>Musterhaft: Produkte, die wir uns gönnen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/qwrpBg/rs:fill:150:0/plain/lido-images/2026/12/29/b8e6bbbf-2f13-4378-8b45-f74f4a89b44b.jpg"&gt;Floral oder geometrisch? Wir mögen Ornamente, ob auf der Jacke oder dem Teppich</description>
+      <pubDate>Fri, 01 Jan 2027 03:30:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/qwrpBg/rs:fill:150:0/plain/lido-images/2026/12/29/b8e6bbbf-2f13-4378-8b45-f74f4a89b44b.jpg" />
+        <media:content width="800" url="https://i.ds.at/6c_XKQ/rs:fill:800:0/plain/lido-images/2026/12/29/b8e6bbbf-2f13-4378-8b45-f74f4a89b44b.jpg" />
+        <media:credit>Etro</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/qwrpBg/rs:fill:150:0/plain/lido-images/2026/12/29/b8e6bbbf-2f13-4378-8b45-f74f4a89b44b.jpg" />
+      <media:credit>Etro</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000351824/uhren-von-van-cleef-arpels-die-mechanik-der-poesie?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000351824/uhren-von-van-cleef-arpels-die-mechanik-der-poesie?ref=rss</link>
