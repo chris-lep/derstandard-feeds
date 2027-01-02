@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Rätsel.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/raetsel.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:18:26 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355827/standardraetsel-d-11481?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355827/standardraetsel-d-11481?ref=rss</link>
+      <title>Standardrätsel D 11481</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/eqM6Eg/rs:fill:150:0/plain/lido-images/2023/05/19/17b073a2-2297-406c-a459-faf4e5a469ef.png"&gt;Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Phoenixen-Rätsel des STANDARD</description>
+      <pubDate>Fri, 01 Jan 2027 23:01:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/eqM6Eg/rs:fill:150:0/plain/lido-images/2023/05/19/17b073a2-2297-406c-a459-faf4e5a469ef.png" />
+        <media:content width="800" url="https://i.ds.at/iNmHuA/rs:fill:800:0/plain/lido-images/2023/05/19/17b073a2-2297-406c-a459-faf4e5a469ef.png" />
+        <media:credit>Standard</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/eqM6Eg/rs:fill:150:0/plain/lido-images/2023/05/19/17b073a2-2297-406c-a459-faf4e5a469ef.png" />
+      <media:credit>Standard</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354884/sudoku-sschwierig-6434a?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354884/sudoku-sschwierig-6434a?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/-OduGg/rs:fill:150:0/plain/lido-images/2023/05/24/adb513c4-86c3-420d-83aa-1c09f71fe61a.png" />
       <media:credit>Standard</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354958/das-standard-schieberaetsel-vom-23-dezember?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354958/das-standard-schieberaetsel-vom-23-dezember?ref=rss</link>
-      <title>Das STANDARD Schieberätsel vom 23. Dezember</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg"&gt;Montag bis Freitag: Bringen Sie die Zahlen mit möglichst wenigen Zügen in die richtige Reihenfolge.</description>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-        <media:content width="800" url="https://i.ds.at/HLRYSw/rs:fill:800:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-        <media:credit>DER STANDARD</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/7LEWcQ/rs:fill:150:0/plain/lido-images/2026/11/02/3c46fffa-b302-46eb-b001-c8731b286c9c.jpg" />
-      <media:credit>DER STANDARD</media:credit>
     </item>
   </channel>
 </rss>

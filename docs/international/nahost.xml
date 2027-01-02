@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik International › Nahost.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/nahost.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:18:23 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera?ref=rss</link>
+      <title>USA und Israel starten erneut massive Angriffe auf den Iran – Luftabwehr in Israel, Jordanien und Emiraten aktiviert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/EyyUuw/rs:fill:150:0/plain/lido-images/2027/01/01/c8f0b1b3-b2bb-49e5-b4fe-25565935445b.jpg"&gt;Ziel der US-israelischen Angriffe dürften der Oberste Führer Mojtaba Khamenei und etliche weitere ranghohe Regimevertreter gewesen sein. Die neue Offensive soll laut US-Berichten "Tage dauern"</description>
+      <pubDate>Fri, 01 Jan 2027 23:18:44 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/EyyUuw/rs:fill:150:0/plain/lido-images/2027/01/01/c8f0b1b3-b2bb-49e5-b4fe-25565935445b.jpg" />
+        <media:content width="800" url="https://i.ds.at/a36hLw/rs:fill:800:0/plain/lido-images/2027/01/01/c8f0b1b3-b2bb-49e5-b4fe-25565935445b.jpg" />
+        <media:credit>AFP/ATTA KENARE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/EyyUuw/rs:fill:150:0/plain/lido-images/2027/01/01/c8f0b1b3-b2bb-49e5-b4fe-25565935445b.jpg" />
+      <media:credit>AFP/ATTA KENARE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356561/iran-gro223britannien-zieht-botschaftspersonal-aus-teheran-ab?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356561/iran-gro223britannien-zieht-botschaftspersonal-aus-teheran-ab?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/lgYStA/rs:fill:150:0/plain/lido-images/2026/12/21/0d2b22ea-038e-4091-92f8-c14463344c54.jpg" />
       <media:credit>REUTERS/Amir Cohen</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355263/zwei-schiffe-in-strasse-von-hormus-getroffen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355263/zwei-schiffe-in-strasse-von-hormus-getroffen?ref=rss</link>
-      <title>Zwei Schiffe in Straße von Hormus getroffen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/vudurQ/rs:fill:150:0/plain/lido-images/2026/12/21/53746337-3e35-4b17-ae7e-93008a43e022.jpg"&gt;Auf beiden Schiffen ist Feuer ausgebrochen, Informationen über Verletzte gibt es keine. Der Brand ist mittlerweile gelöscht</description>
-      <pubDate>Mon, 21 Dec 2026 05:30:10 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/vudurQ/rs:fill:150:0/plain/lido-images/2026/12/21/53746337-3e35-4b17-ae7e-93008a43e022.jpg" />
-        <media:content width="800" url="https://i.ds.at/E0TFAw/rs:fill:800:0/plain/lido-images/2026/12/21/53746337-3e35-4b17-ae7e-93008a43e022.jpg" />
-        <media:credit>AFP/ISNA/RAZIEH POUDAT</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/vudurQ/rs:fill:150:0/plain/lido-images/2026/12/21/53746337-3e35-4b17-ae7e-93008a43e022.jpg" />
-      <media:credit>AFP/ISNA/RAZIEH POUDAT</media:credit>
     </item>
   </channel>
 </rss>
