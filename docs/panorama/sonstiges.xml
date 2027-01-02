@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Panorama, die in keinem anderen Panorama-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356581/eiskletterer-in-salzburg-nach-sieben-stunden-geborgen?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356581/eiskletterer-in-salzburg-nach-sieben-stunden-geborgen?ref=rss</link>
+      <title>Eiskletterer in Salzburg nach sieben Stunden geborgen</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/XO8tIg/rs:fill:150:0/plain/lido-images/2026/02/20/a4ef09ba-c687-4bf7-910a-32fc4cc7ff17.jpg"&gt;Der 18-Jährige konnte nach sieben Stunden bei Föhnsturm und Lawinengefahr von den Einsatzkräften gerettet werden</description>
+      <pubDate>Sat, 02 Jan 2027 09:57:14 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/XO8tIg/rs:fill:150:0/plain/lido-images/2026/02/20/a4ef09ba-c687-4bf7-910a-32fc4cc7ff17.jpg" />
+        <media:content width="800" url="https://i.ds.at/krGYQA/rs:fill:800:0/plain/lido-images/2026/02/20/a4ef09ba-c687-4bf7-910a-32fc4cc7ff17.jpg" />
+        <media:credit>APA/BARBARA GINDL</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/XO8tIg/rs:fill:150:0/plain/lido-images/2026/02/20/a4ef09ba-c687-4bf7-910a-32fc4cc7ff17.jpg" />
+      <media:credit>APA/BARBARA GINDL</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000353956/arena-bleibt-und-kaffee-ist-gesund-die-schoensten-good-news-aus-2026?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000353956/arena-bleibt-und-kaffee-ist-gesund-die-schoensten-good-news-aus-2026?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/F6AzcQ/rs:fill:150:0/plain/lido-images/2026/11/29/153ae8cb-3443-4aeb-a123-4d1cd3b8d17c.jpg" />
       <media:credit>IMAGO/Sachelle Babbar</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355206/weisse-weihnachten-2026-nur-in-den-bergen?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355206/weisse-weihnachten-2026-nur-in-den-bergen?ref=rss</link>
-      <title>Weiße Weihnachten 2026 nur in den Bergen</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg"&gt;Die Temperaturen sind in den Niederungen deutlich zu hoch für Schnee. Am 24. Dezember wird es in keiner einzigen Landeshauptstadt weiß werden</description>
-      <pubDate>Sun, 20 Dec 2026 10:16:43 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
-        <media:content width="800" url="https://i.ds.at/kVNoaA/rs:fill:800:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
-        <media:credit>AFP/INA FASSBENDER</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/GDsNFw/rs:fill:150:0/plain/lido-images/2026/12/20/3bc34d9e-46de-4a05-9f02-12d14fe45b1e.jpg" />
-      <media:credit>AFP/INA FASSBENDER</media:credit>
     </item>
   </channel>
 </rss>

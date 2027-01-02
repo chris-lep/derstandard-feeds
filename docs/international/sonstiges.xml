@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts International, die in keinem anderen International-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/international/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356578/aber-diesmal-wissen-die-usa-und-israel-genau-was-sie-tun-oder?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356578/aber-diesmal-wissen-die-usa-und-israel-genau-was-sie-tun-oder?ref=rss</link>
+      <title>Aber diesmal wissen die USA und Israel genau, was sie tun, oder?</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/KwEljw/rs:fill:150:0/plain/lido-images/2027/01/02/11ee1e95-36fc-456d-853e-f15fc2b65da8.jpg"&gt;Die Eliminierung der letzten Nichtmilitärs in der iranischen Führung könnte die Macht der Revolutionsgarden erst einmal weiter stärken</description>
+      <pubDate>Sat, 02 Jan 2027 10:26:25 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/KwEljw/rs:fill:150:0/plain/lido-images/2027/01/02/11ee1e95-36fc-456d-853e-f15fc2b65da8.jpg" />
+        <media:content width="800" url="https://i.ds.at/1XwPAA/rs:fill:800:0/plain/lido-images/2027/01/02/11ee1e95-36fc-456d-853e-f15fc2b65da8.jpg" />
+        <media:credit>AFP/ATTA KENARE</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/KwEljw/rs:fill:150:0/plain/lido-images/2027/01/02/11ee1e95-36fc-456d-853e-f15fc2b65da8.jpg" />
+      <media:credit>AFP/ATTA KENARE</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356533/langj228hriger-uno-generalsekret228r-guterres-aus-dem-amt-geschieden?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356533/langj228hriger-uno-generalsekret228r-guterres-aus-dem-amt-geschieden?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/PPlfvg/rs:fill:150:0/plain/lido-images/2026/12/21/a51689cf-81f7-4d9d-bcf8-752990a33445.jpg" />
       <media:credit>Lev Radin via www.imago-images.d</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355440/usa-ueben-mit-fragebogen-druck-auf-eu-in-migrationsfragen-aus?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000355440/usa-ueben-mit-fragebogen-druck-auf-eu-in-migrationsfragen-aus?ref=rss</link>
-      <title>USA üben mit Fragebogen Druck auf EU in Migrationsfragen aus</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/EcatBQ/rs:fill:150:0/plain/lido-images/2026/12/21/c9ec95d7-f55e-42c5-8dcf-308a8d3611a7.jpg"&gt;In dem Dokument fragt die US-Botschaft, wie gut die Mitgliedstaaten den EU-Pakt zu Migration und Asyl, sowie die EU-Abschiebeverordnung umsetzen</description>
-      <pubDate>Mon, 21 Dec 2026 16:42:40 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/EcatBQ/rs:fill:150:0/plain/lido-images/2026/12/21/c9ec95d7-f55e-42c5-8dcf-308a8d3611a7.jpg" />
-        <media:content width="800" url="https://i.ds.at/8UNUfw/rs:fill:800:0/plain/lido-images/2026/12/21/c9ec95d7-f55e-42c5-8dcf-308a8d3611a7.jpg" />
-        <media:credit>REUTERS/Annabelle Gordon</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/EcatBQ/rs:fill:150:0/plain/lido-images/2026/12/21/c9ec95d7-f55e-42c5-8dcf-308a8d3611a7.jpg" />
-      <media:credit>REUTERS/Annabelle Gordon</media:credit>
     </item>
   </channel>
 </rss>

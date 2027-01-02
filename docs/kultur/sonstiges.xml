@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed: Artikel des derStandard-Ressorts Kultur, die in keinem anderen Kultur-Feed dieses Projekts landen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/kultur/sonstiges.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355394/ueber-den-grossen-mann-der-die-richtung-vorgibt?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355394/ueber-den-grossen-mann-der-die-richtung-vorgibt?ref=rss</link>
+      <title>Über den großen Mann, der die Richtung vorgibt</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/6OUI0Q/rs:fill:150:0/plain/lido-images/2026/12/21/3ca16b44-4298-4681-a252-392a58608a5f.jpg"&gt;"Anführer. Wann Einzelne den Lauf der Geschichte prägen": Jared Diamonds merkwürdiges Konvolut über Charisma und kluge Entscheider und Weichensteller in Politik, Wirtschaft, Sport und Religion</description>
+      <pubDate>Sat, 02 Jan 2027 09:48:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/6OUI0Q/rs:fill:150:0/plain/lido-images/2026/12/21/3ca16b44-4298-4681-a252-392a58608a5f.jpg" />
+        <media:content width="800" url="https://i.ds.at/SBQ0Qg/rs:fill:800:0/plain/lido-images/2026/12/21/3ca16b44-4298-4681-a252-392a58608a5f.jpg" />
+        <media:credit>GETTY IMAGES NORTH AMERICA/WIN M</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/6OUI0Q/rs:fill:150:0/plain/lido-images/2026/12/21/3ca16b44-4298-4681-a252-392a58608a5f.jpg" />
+      <media:credit>GETTY IMAGES NORTH AMERICA/WIN M</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356295/mit-wasserballett-beim-neujahrskonzert-wird-eine-alte-hollywood-tradition-belebt?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356295/mit-wasserballett-beim-neujahrskonzert-wird-eine-alte-hollywood-tradition-belebt?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/iwmNIg/rs:fill:150:0/plain/lido-images/2026/11/30/83a00e18-e1c6-43a0-b590-049b12a885a3.jpg" />
       <media:credit>Der Standard / Machado</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354049/von-artus-bis-zeus-warum-heldenfiguren-fast-immer-das-gleiche-erleben?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354049/von-artus-bis-zeus-warum-heldenfiguren-fast-immer-das-gleiche-erleben?ref=rss</link>
-      <title>Von Artus bis Herkules: Warum Heldenfiguren immer das Gleiche erleben</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/R6Et-Q/rs:fill:150:0/plain/lido-images/2025/12/19/1235497c-a861-4782-8979-202011e79c6a.jpg"&gt;Ein MIT-Forscher hat 36 mythische Heldenfiguren untersucht. Die Ergebnisse legen nahe, dass die Vorstellungen von Helden nicht unabhängig voneinander entstanden sind</description>
-      <pubDate>Mon, 14 Dec 2026 09:43:15 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/R6Et-Q/rs:fill:150:0/plain/lido-images/2025/12/19/1235497c-a861-4782-8979-202011e79c6a.jpg" />
-        <media:content width="800" url="https://i.ds.at/WeLJQA/rs:fill:800:0/plain/lido-images/2025/12/19/1235497c-a861-4782-8979-202011e79c6a.jpg" />
-        <media:credit>Archäologischer Park Pompeji</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/R6Et-Q/rs:fill:150:0/plain/lido-images/2025/12/19/1235497c-a861-4782-8979-202011e79c6a.jpg" />
-      <media:credit>Archäologischer Park Pompeji</media:credit>
     </item>
   </channel>
 </rss>

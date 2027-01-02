@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Etat › TV &amp; Streaming.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/etat/tv-streaming.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000355510/das-finale-von-babylon-berlin-und-beetlejuice-beetlejuice-streaming-und-tv-tipps-fuer-samstag?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000355510/das-finale-von-babylon-berlin-und-beetlejuice-beetlejuice-streaming-und-tv-tipps-fuer-samstag?ref=rss</link>
+      <title>Das Finale von "Babylon Berlin" und "Beetlejuice Beetlejuice": Streaming- und TV-Tipps für Samstag</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/tl85rQ/rs:fill:150:0/plain/lido-images/2024/08/27/b8441b31-236a-45d3-84a5-43bec8f45f06.jpeg"&gt;"The Darkness – Tod im Eis", "Erzgebirgskrimi: Wintermord", "Yellowstone – Park der Extreme" und Zirkus Roncalli</description>
+      <pubDate>Sat, 02 Jan 2027 05:11:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/tl85rQ/rs:fill:150:0/plain/lido-images/2024/08/27/b8441b31-236a-45d3-84a5-43bec8f45f06.jpeg" />
+        <media:content width="800" url="https://i.ds.at/nmviqA/rs:fill:800:0/plain/lido-images/2024/08/27/b8441b31-236a-45d3-84a5-43bec8f45f06.jpeg" />
+        <media:credit>Warner Bros. Entertainment Inc.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/tl85rQ/rs:fill:150:0/plain/lido-images/2024/08/27/b8441b31-236a-45d3-84a5-43bec8f45f06.jpeg" />
+      <media:credit>Warner Bros. Entertainment Inc.</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356126/kuppeln-auf-netflix-later-daters-die-zweite-chance-fuer-die-liebe?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356126/kuppeln-auf-netflix-later-daters-die-zweite-chance-fuer-die-liebe?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/kZ07kw/rs:fill:150:0/plain/lido-images/2026/12/24/3886c544-bb4e-4e6d-881c-d1ace0fdbc69.jpg" />
       <media:credit>ZiB 2 Screenshot ORF On</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354786/der-nussknacker-et-das-leben-des-brian-tv-tipps-fuer-donnerstag?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354786/der-nussknacker-et-das-leben-des-brian-tv-tipps-fuer-donnerstag?ref=rss</link>
-      <title>"Der Nussknacker", "E.T.", "Das Leben des Brian": TV-Tipps für Donnerstag</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/j0EhkQ/rs:fill:150:0/plain/lido-images/2026/12/17/7f5d2414-5258-4ee1-ad37-d427a1daf621.jpg"&gt;Außerdem "Licht ins Dunkel" und der Märchenfilm "Drei Haselnüsse für Aschenbrödel"</description>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/j0EhkQ/rs:fill:150:0/plain/lido-images/2026/12/17/7f5d2414-5258-4ee1-ad37-d427a1daf621.jpg" />
-        <media:content width="800" url="https://i.ds.at/iEYEfA/rs:fill:800:0/plain/lido-images/2026/12/17/7f5d2414-5258-4ee1-ad37-d427a1daf621.jpg" />
-        <media:credit>© Kiran West</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/j0EhkQ/rs:fill:150:0/plain/lido-images/2026/12/17/7f5d2414-5258-4ee1-ad37-d427a1daf621.jpg" />
-      <media:credit>© Kiran West</media:credit>
     </item>
   </channel>
 </rss>

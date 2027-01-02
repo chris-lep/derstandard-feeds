@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Weltchronik.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/weltchronik.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356572/silvesterbilanz-in-italien-28-j228hriger-gestorben-300-verletzte?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356572/silvesterbilanz-in-italien-28-j228hriger-gestorben-300-verletzte?ref=rss</link>
+      <title>Silvesterbilanz in Italien: 28-Jähriger gestorben, 300 Verletzte</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/OB8D9Q/rs:fill:150:0/plain/lido-images/2027/01/01/7f890443-a85a-40e8-a4f1-40bbf078c8c5.jpg"&gt;Die Zahl der Verletzten liegt leicht über dem Vorjahreswert</description>
+      <pubDate>Sat, 02 Jan 2027 08:04:31 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/OB8D9Q/rs:fill:150:0/plain/lido-images/2027/01/01/7f890443-a85a-40e8-a4f1-40bbf078c8c5.jpg" />
+        <media:content width="800" url="https://i.ds.at/kChICg/rs:fill:800:0/plain/lido-images/2027/01/01/7f890443-a85a-40e8-a4f1-40bbf078c8c5.jpg" />
+        <media:credit>dpa-Zentralbild/Patrick Pleul</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/OB8D9Q/rs:fill:150:0/plain/lido-images/2027/01/01/7f890443-a85a-40e8-a4f1-40bbf078c8c5.jpg" />
+      <media:credit>dpa-Zentralbild/Patrick Pleul</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356518/t246dliche-b246llerunf228lle-in-deutschland?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356518/t246dliche-b246llerunf228lle-in-deutschland?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/Vk0HKQ/rs:fill:150:0/plain/lido-images/2026/12/19/00453de3-119d-4076-a161-52315ad3b710.jpg" />
       <media:credit>IMAGO/Zoonar.com/Markus Grummt</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354942/vier-tote-nach-bootsungl252ck-vor-lampedusa-32-220berlebende?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354942/vier-tote-nach-bootsungl252ck-vor-lampedusa-32-220berlebende?ref=rss</link>
-      <title>16 Tote bei Bootsunglück vor Lampedusa</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/3DqwXw/rs:fill:150:0/plain/lido-images/2026/12/18/8b1cb5f9-2ae7-442d-b9fc-692c6ea3e022.jpg"&gt;Nach Angaben der Behörden handelt es sich ausschließlich um Frauen und Kinder. 32 Überlebende wurden nahe der italienischen Küste geborgen</description>
-      <pubDate>Fri, 18 Dec 2026 08:23:57 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/3DqwXw/rs:fill:150:0/plain/lido-images/2026/12/18/8b1cb5f9-2ae7-442d-b9fc-692c6ea3e022.jpg" />
-        <media:content width="800" url="https://i.ds.at/WEK_vw/rs:fill:800:0/plain/lido-images/2026/12/18/8b1cb5f9-2ae7-442d-b9fc-692c6ea3e022.jpg" />
-        <media:credit>IMAGO/Daniel Kubirski</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/3DqwXw/rs:fill:150:0/plain/lido-images/2026/12/18/8b1cb5f9-2ae7-442d-b9fc-692c6ea3e022.jpg" />
-      <media:credit>IMAGO/Daniel Kubirski</media:credit>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Wissenschaft › Natur.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/wissenschaft/natur.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 00:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:36 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356294/fossilien-in-urzeitlicher-kohle-passen-zu-keiner-bekannten-lebensform?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356294/fossilien-in-urzeitlicher-kohle-passen-zu-keiner-bekannten-lebensform?ref=rss</link>
+      <title>Fossilien in urzeitlicher Kohle passen zu keiner bekannten Lebensform</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/MDoLNg/rs:fill:150:0/plain/lido-images/2026/12/29/9dd21331-fda1-4e8a-9994-d5eba007befc.jpg"&gt;Heiße Vulkanasche dürfte die Organismen vor 450 Millionen Jahren verkohlt haben. Ihr Gewebe war bereits geordnet, ihre Verwandtschaft ist ungeklärt</description>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/MDoLNg/rs:fill:150:0/plain/lido-images/2026/12/29/9dd21331-fda1-4e8a-9994-d5eba007befc.jpg" />
+        <media:content width="800" url="https://i.ds.at/Ncgz_g/rs:fill:800:0/plain/lido-images/2026/12/29/9dd21331-fda1-4e8a-9994-d5eba007befc.jpg" />
+        <media:credit>Erik Tihelka et al.</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/MDoLNg/rs:fill:150:0/plain/lido-images/2026/12/29/9dd21331-fda1-4e8a-9994-d5eba007befc.jpg" />
+      <media:credit>Erik Tihelka et al.</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356048/zwei-grosse-pandas-ohne-schwarze-flecken-geben-der-wissenschaft-raetsel-auf?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356048/zwei-grosse-pandas-ohne-schwarze-flecken-geben-der-wissenschaft-raetsel-auf?ref=rss</link>

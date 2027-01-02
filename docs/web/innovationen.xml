@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Web › Innovationen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/web/innovationen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356264/spaghetti-mit-strom-forscher-entwickeln-essbare-batterienudeln?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356264/spaghetti-mit-strom-forscher-entwickeln-essbare-batterienudeln?ref=rss</link>
+      <title>Spaghetti mit Strom: Forscher entwickeln essbare Batterienudeln</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/Lx-EWQ/rs:fill:150:0/plain/lido-images/2025/10/22/a21892df-9e9d-4152-b00a-7d5c8a93d191.jpeg"&gt;Die Batterien sollen implantierte biomedizinische Geräte mit Strom versorgen und werden nach einem Tag wieder ausgeschieden</description>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/Lx-EWQ/rs:fill:150:0/plain/lido-images/2025/10/22/a21892df-9e9d-4152-b00a-7d5c8a93d191.jpeg" />
+        <media:content width="800" url="https://i.ds.at/DswsSw/rs:fill:800:0/plain/lido-images/2025/10/22/a21892df-9e9d-4152-b00a-7d5c8a93d191.jpeg" />
+        <media:credit>Getty Images</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/Lx-EWQ/rs:fill:150:0/plain/lido-images/2025/10/22/a21892df-9e9d-4152-b00a-7d5c8a93d191.jpeg" />
+      <media:credit>Getty Images</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356277/franzoesische-stadt-wehrt-sich-gegen-ki-slop-plakate?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356277/franzoesische-stadt-wehrt-sich-gegen-ki-slop-plakate?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/g84bfA/rs:fill:150:0/plain/lido-images/2026/09/13/8e7a4af7-48a5-41dc-a15a-872056d639ef.jpg" />
       <media:credit>AFP/FABRICE COFFRINI/JULIEN DE R</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000353648/automatisierte-ki-entwicklung-anthropic-erh246ht-risikoeinsch228tzung?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000353648/automatisierte-ki-entwicklung-anthropic-erh246ht-risikoeinsch228tzung?ref=rss</link>
-      <title>Anthropic erhöht Risikoeinschätzung für KI-Entwicklung von "gering" auf "ungewiss"</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/x5XRJQ/rs:fill:150:0/plain/lido-images/2026/12/11/84a8a26a-da16-4352-8770-b5788754504e.jpg"&gt;Das Unternehmen kann nach eigenen Angaben nicht mehr mit Sicherheit sagen, dass das Risiko durch automatisierte KI-Entwicklung gering ist</description>
-      <pubDate>Fri, 11 Dec 2026 06:13:40 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/x5XRJQ/rs:fill:150:0/plain/lido-images/2026/12/11/84a8a26a-da16-4352-8770-b5788754504e.jpg" />
-        <media:content width="800" url="https://i.ds.at/PmXrFw/rs:fill:800:0/plain/lido-images/2026/12/11/84a8a26a-da16-4352-8770-b5788754504e.jpg" />
-        <media:credit>REUTERS/Brendan McDermid</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/x5XRJQ/rs:fill:150:0/plain/lido-images/2026/12/11/84a8a26a-da16-4352-8770-b5788754504e.jpg" />
-      <media:credit>REUTERS/Brendan McDermid</media:credit>
     </item>
   </channel>
 </rss>

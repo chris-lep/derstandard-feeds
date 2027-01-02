@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Lifestyle › Reisen.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/lifestyle/reisen.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:37 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354058/die-schoensten-urlaubsfotos-unserer-userinnen-und-user-der-woche?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000354058/die-schoensten-urlaubsfotos-unserer-userinnen-und-user-der-woche?ref=rss</link>
+      <title>Die schönsten Urlaubsfotos unserer Userinnen und User der Woche</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/AtMtAQ/rs:fill:150:0/plain/lido-images/2026/12/14/66638152-ac65-4089-b45c-9f5bb24f9b59.jpg"&gt;Wohin unsere Userinnen und User verreist sind – KW 53/2026</description>
+      <pubDate>Sat, 02 Jan 2027 06:12:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/AtMtAQ/rs:fill:150:0/plain/lido-images/2026/12/14/66638152-ac65-4089-b45c-9f5bb24f9b59.jpg" />
+        <media:content width="800" url="https://i.ds.at/C9vI9g/rs:fill:800:0/plain/lido-images/2026/12/14/66638152-ac65-4089-b45c-9f5bb24f9b59.jpg" />
+        <media:credit>Jutta Bronner</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/AtMtAQ/rs:fill:150:0/plain/lido-images/2026/12/14/66638152-ac65-4089-b45c-9f5bb24f9b59.jpg" />
+      <media:credit>Jutta Bronner</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000354071/reisehoroskop-wohin-die-sterne-uns-2027-auf-urlaub-schicken?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000354071/reisehoroskop-wohin-die-sterne-uns-2027-auf-urlaub-schicken?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/PwyQfA/rs:fill:150:0/plain/lido-images/2026/12/01/1cb91086-a4e2-4275-ae31-c051fe3c3ffe.jpg" />
       <media:credit>AFP/ANNE-CHRISTINE POUJOULAT</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000352066/eu-einig-app-f252r-reisende-soll-grenzkontrollen-erleichtern?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000352066/eu-einig-app-f252r-reisende-soll-grenzkontrollen-erleichtern?ref=rss</link>
-      <title>App für Reisende soll Grenzkontrollen erleichtern</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/Xxknow/rs:fill:150:0/plain/lido-images/2026/12/01/2b371d8f-f2e8-4bae-a998-d2b52568477b.jpg"&gt;Die Anwendung soll in das EU-System für die digitale Ein- und Ausreise eingebunden werden. EU-Parlament und EU-Staaten müssen noch formal zustimmen</description>
-      <pubDate>Tue, 01 Dec 2026 15:58:36 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/Xxknow/rs:fill:150:0/plain/lido-images/2026/12/01/2b371d8f-f2e8-4bae-a998-d2b52568477b.jpg" />
-        <media:content width="800" url="https://i.ds.at/WyTchQ/rs:fill:800:0/plain/lido-images/2026/12/01/2b371d8f-f2e8-4bae-a998-d2b52568477b.jpg" />
-        <media:credit>IMAGO/Igor Soban/PIXSELL</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/Xxknow/rs:fill:150:0/plain/lido-images/2026/12/01/2b371d8f-f2e8-4bae-a998-d2b52568477b.jpg" />
-      <media:credit>IMAGO/Igor Soban/PIXSELL</media:credit>
     </item>
   </channel>
 </rss>

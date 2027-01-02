@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Panorama › Wien.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/panorama/wien.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 13:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:35 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356575/2026-wurden-in-wien-rund-1000-e-mopeds-gesammelt-und-geschreddert?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356575/2026-wurden-in-wien-rund-1000-e-mopeds-gesammelt-und-geschreddert?ref=rss</link>
+      <title>2026 wurden in Wien rund 1000 E-Mopeds gesammelt und geschreddert</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/mvsSjw/rs:fill:150:0/plain/lido-images/2027/01/02/3d125bf4-aa0a-406e-9c11-8fdd72d99dac.jpg"&gt;Die StVO-Novelle verbannte die Fahrzeuge von Radwegen</description>
+      <pubDate>Sat, 02 Jan 2027 08:28:17 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/mvsSjw/rs:fill:150:0/plain/lido-images/2027/01/02/3d125bf4-aa0a-406e-9c11-8fdd72d99dac.jpg" />
+        <media:content width="800" url="https://i.ds.at/jXpTPw/rs:fill:800:0/plain/lido-images/2027/01/02/3d125bf4-aa0a-406e-9c11-8fdd72d99dac.jpg" />
+        <media:credit>APA/ROLAND SCHLAGER</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/mvsSjw/rs:fill:150:0/plain/lido-images/2027/01/02/3d125bf4-aa0a-406e-9c11-8fdd72d99dac.jpg" />
+      <media:credit>APA/ROLAND SCHLAGER</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356508/35-silvesterpfad-680000-besucher-waren-dabei?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356508/35-silvesterpfad-680000-besucher-waren-dabei?ref=rss</link>

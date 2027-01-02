@@ -6,7 +6,21 @@
     <description>Inoffizieller Feed der derStandard-Rubrik Sport › Fußball.</description>
     <language>de-AT</language>
     <atom:link href="https://chris-lep.github.io/derstandard-feeds/sport/fussball.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 22:40:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:34 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="true">https://www.derstandard.at/story/3000000356377/sensationsmeister-in-england-verteilungskampf-im-oefb-fuenf-steile-thesen-zum-fussballjahr-2027?ref=rss</guid>
+      <link>https://www.derstandard.at/story/3000000356377/sensationsmeister-in-england-verteilungskampf-im-oefb-fuenf-steile-thesen-zum-fussballjahr-2027?ref=rss</link>
+      <title>Sensationsmeister in England, Verteilungskampf im ÖFB: Fünf steile Thesen zum Fußballjahr 2027</title>
+      <description>&lt;img style="float: right" src="https://i.ds.at/SpE0aw/rs:fill:150:0/plain/lido-images/2026/12/31/54ec0c33-d538-451c-a9fb-f37458a2cbd7.jpg"&gt;Achtung, Spoiler mit Augenzwinkern: Rapid kommt doch noch ins Schwitzen, Österreichs Fußballerinnen erleben nach einem schwierigen Frühling eine erfreuliche WM</description>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 Z</pubDate>
+      <media:group>
+        <media:content width="150" url="https://i.ds.at/SpE0aw/rs:fill:150:0/plain/lido-images/2026/12/31/54ec0c33-d538-451c-a9fb-f37458a2cbd7.jpg" />
+        <media:content width="800" url="https://i.ds.at/nYs0lQ/rs:fill:800:0/plain/lido-images/2026/12/31/54ec0c33-d538-451c-a9fb-f37458a2cbd7.jpg" />
+        <media:credit>EPA/FIRAS ABDULLAH</media:credit>
+      </media:group>
+      <media:content width="150" url="https://i.ds.at/SpE0aw/rs:fill:150:0/plain/lido-images/2026/12/31/54ec0c33-d538-451c-a9fb-f37458a2cbd7.jpg" />
+      <media:credit>EPA/FIRAS ABDULLAH</media:credit>
+    </item>
     <item>
       <guid isPermaLink="true">https://www.derstandard.at/story/3000000356565/f252nfter-heimsieg-in-serie-leeds-weiter-furios?ref=rss</guid>
       <link>https://www.derstandard.at/story/3000000356565/f252nfter-heimsieg-in-serie-leeds-weiter-furios?ref=rss</link>
@@ -692,20 +706,6 @@
       </media:group>
       <media:content width="150" url="https://i.ds.at/0HC_3A/rs:fill:150:0/plain/lido-images/2026/12/16/031e280e-d49b-4b6f-bdfb-b669e7243e8a.jpg" />
       <media:credit>AFP/PAUL ELLIS</media:credit>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.derstandard.at/story/3000000354629/nach-trump-ehrung-fifa-ueberarbeitet-umstrittenen-friedenspreis?ref=rss</guid>
-      <link>https://www.derstandard.at/story/3000000354629/nach-trump-ehrung-fifa-ueberarbeitet-umstrittenen-friedenspreis?ref=rss</link>
-      <title>Nach Ehrung für Trump: Fifa überarbeitet umstrittenen Friedenspreis</title>
-      <description>&lt;img style="float: right" src="https://i.ds.at/595Zsg/rs:fill:150:0/plain/lido-images/2026/12/16/c552ce24-fbfc-40a1-8e96-4baecd038757.jpg"&gt;Auf Empfehlung der Kommission für soziale Verantwortung werde die Fifa-Administration einen Vorschlag mit "klar definierten Vergabekriterien erarbeiten"</description>
-      <pubDate>Wed, 16 Dec 2026 15:41:05 Z</pubDate>
-      <media:group>
-        <media:content width="150" url="https://i.ds.at/595Zsg/rs:fill:150:0/plain/lido-images/2026/12/16/c552ce24-fbfc-40a1-8e96-4baecd038757.jpg" />
-        <media:content width="800" url="https://i.ds.at/IjlBZg/rs:fill:800:0/plain/lido-images/2026/12/16/c552ce24-fbfc-40a1-8e96-4baecd038757.jpg" />
-        <media:credit>IMAGO</media:credit>
-      </media:group>
-      <media:content width="150" url="https://i.ds.at/595Zsg/rs:fill:150:0/plain/lido-images/2026/12/16/c552ce24-fbfc-40a1-8e96-4baecd038757.jpg" />
-      <media:credit>IMAGO</media:credit>
     </item>
   </channel>
 </rss>
